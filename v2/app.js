@@ -62,7 +62,7 @@ const chap = n => S.idx.chapitres.find(c => c.num === +n);
 const partInfo = slug => { for (const c of S.idx.chapitres) for (const p of c.parties) if (p.slug === slug) return { c, p }; return null; };
 async function loadPart(slug) {
   if (!S.parts[slug]) {
-    const r = await fetch(`contenu/${slug}.json`);
+    const r = await fetch(`contenu/${slug}.json?v=${window.VERSION || ''}`);
     S.parts[slug] = (await r.json()).cartes.map(x => ({ ...x, slug }));
   }
   return S.parts[slug];
@@ -539,7 +539,7 @@ async function demarrer() {
   APP.innerHTML = '<div class="scroll" style="align-items:center;justify-content:center"><span class="spin"></span></div>';
   const { data: { session } } = await sb.auth.getSession();
   if (!session) return vLogin();
-  const [idxR, elR] = await Promise.all([fetch('contenu/index.json').then(r => r.json()), sb.from('eleves').select('*').eq('user_id', session.user.id).maybeSingle()]);
+  const [idxR, elR] = await Promise.all([fetch(`contenu/index.json?v=${window.VERSION || ''}`).then(r => r.json()), sb.from('eleves').select('*').eq('user_id', session.user.id).maybeSingle()]);
   S.idx = idxR; S.idxComplet = idxR; S.eleve = elR.data || null;
   if (!S.eleve) {
     let { data: prof } = await sb.from('profs').select('id,nom').eq('id', session.user.id).maybeSingle();

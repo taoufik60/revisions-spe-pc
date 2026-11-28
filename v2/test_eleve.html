@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Page de TEST (données fictives, aucune connexion à la vraie base). Utilisée par outils/verifier.py -->
+<html lang="fr" data-theme="ocean">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TEST eleve · PC Lab</title>
+<link rel="stylesheet" href="style.css">
+<script>
+const P0 = new URLSearchParams(location.search);
+localStorage.setItem('pclab_mode', P0.get('m') || 'clair');
+['accueil', 'carte_q', 'carte_r', 'revient', 'chap'].forEach(k => localStorage.setItem('pclab_tour_' + k, '1'));
+window.TEST_ROLE = 'eleve'; window.ERREURS = [];
+const ce = console.error; console.error = (...a) => { window.ERREURS.push(String(a[0] && a[0].stack || a[0])); ce(...a); };
+window.addEventListener('error', e => window.ERREURS.push(e.message));
+window.addEventListener('unhandledrejection', e => window.ERREURS.push(String(e.reason)));
+setInterval(() => { document.documentElement.dataset.erreurs = JSON.stringify(window.ERREURS); }, 300);
+</script>
+</head>
+<body>
+<div id="app"></div>
+<script src="tests/faux_supabase.js"></script>
+<script src="app.js"></script>
+<script src="prof.js"></script>
+<script>
+/* scénario « série » : joue une série entière (1re carte Non, 3e À moitié, le reste Oui) */
+if (P0.get('scenario') === 'serie') (async () => {
+  const att = ms => new Promise(r => setTimeout(r, ms));
+  await att(1500);
+  for (let k = 0; k < 80 && !document.querySelector('.done'); k++) {
+    document.getElementById('voir')?.click(); await att(100);
+    document.querySelector(`[data-r="${k === 0 ? 0 : k === 2 ? 1 : 2}"]`)?.click(); await att(100);
+  }
+  document.documentElement.dataset.scenario = document.querySelector('.done') ? 'fini' : 'bloque';
+})();
+</script>
+</body>
+</html>

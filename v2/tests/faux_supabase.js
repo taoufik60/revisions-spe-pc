@@ -1,0 +1,75 @@
+/* PC Lab v2 — faux Supabase pour les tests (aucune donnée réelle, aucune connexion).
+   Les pages test_prof.html et test_eleve.html le chargent à la place de la vraie base.
+   Les données (classe fictive de 28 élèves) sont générées au chargement, toujours les mêmes. */
+'use strict';
+const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invalid';
+(() => {
+  const ROLE = window.TEST_ROLE || 'prof';
+  let graine = 42; const alea = () => (graine = (graine * 16807) % 2147483647) / 2147483647;
+  const jourIso = d => d.toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
+  const ilYa = n => { const d = new Date(); d.setDate(d.getDate() - n); return d; };
+  // cartes des chapitres 1 à 6, lues dans le vrai index
+  const x = new XMLHttpRequest(); x.open('GET', 'contenu/index.json', false); x.send();
+  const idx = JSON.parse(x.responseText);
+  const idsPart = p => p.ordre ? p.ordre.map(k => `${p.slug}-${k}`) : Array.from({ length: p.n }, (_, i) => `${p.slug}-${String(i + 1).padStart(2, '0')}`);
+  const ouverts = [1, 2, 3, 4, 5, 6];
+  const cartes = idx.chapitres.filter(c => ouverts.includes(c.num)).flatMap(c => c.parties.flatMap(idsPart));
+  const PRENOMS = ['Inès', 'Yanis', 'Lina', 'Adam', null, 'Rayan', 'Chloé', 'Lucas', 'Maëlys', 'TS1-26-10', 'Léa', 'Mathis', 'Aya', 'Lucas B.', 'Sarah', 'Noah', 'Jade', 'Hugo', 'Manon', null, 'Enzo', 'Bilal', 'Camille', 'Enzo M.', 'Zoé', 'Louis', 'Anaïs', 'Mehdi'];
+  const D = { classes: [{ id: 'c1', prof_id: 'p', nom: 'TS1 Spé PC', annee: '2026-2027', objectif_seances: 3, message: 'DS vendredi sur les chapitres 4 et 5.', message_le: ilYa(3).toISOString() }], cc: ouverts.map(n => ({ classe_id: 'c1', chapter_id: n, active: true })), masq: [], el: [], suivi: [], act: [] };
+  PRENOMS.forEach((p, i) => {
+    const id = 'e' + String(i + 1).padStart(2, '0'), assidu = alea();
+    D.el.push({ id, eleve_id: id, classe_id: 'c1', identifiant: `TS1-26-${String(i + 1).padStart(2, '0')}`, prenom: p && !p.startsWith('TS1') ? p : null, user_id: i === 0 ? 'u-eleve' : 'u' + i, theme: 'ocean', actif: true });
+    if (assidu < 0.15) return; // quelques élèves n'ont jamais travaillé
+    cartes.forEach(c => { if (alea() < assidu) { const b = 1 + Math.floor(alea() * 5); D.suivi.push({ eleve_id: id, carte_id: c, boite: b, a_consolider: alea() < 0.15, prochaine: jourIso(ilYa(Math.floor(alea() * 10) - 5)), nb_reponses: 1 + b }); } });
+    for (let j = 0; j < 80; j++) if (alea() < assidu * 0.6) {
+      const ch = ouverts[Math.floor(alea() * ouverts.length)], sec = 120 + Math.floor(alea() * 1500), d = ilYa(j);
+      d.setHours(16 + Math.floor(alea() * 6), Math.floor(alea() * 60));
+      D.act.push({ eleve_id: id, jour: jourIso(d), chapitre: ch, secondes: sec, cartes: Math.max(1, Math.round(sec / 22)), derniere: d.toISOString() });
+    }
+  });
+  const moi = D.el[0];
+  // ---- requêtes « tables »
+  function Q(t) { this.t = t; this.f = {}; }
+  ['select', 'order', 'limit'].forEach(m => Q.prototype[m] = function () { return this; });
+  Q.prototype.eq = function (k, v) { this.f[k] = v; return this; };
+  Q.prototype.in = function (k, v) { this.f[k] = new Set(v); return this; };
+  Q.prototype.range = function (a, b) { this.r = [a, b]; return this; };
+  Q.prototype.single = Q.prototype.maybeSingle = function () { this.un = true; return this; };
+  ['insert', 'update', 'upsert'].forEach(m => Q.prototype[m] = function (v) { this.w = m; this.v = v; return this; });
+  Q.prototype.delete = function () { this.w = 'delete'; return this; };
+  const filtre = (l, f) => l.filter(o => Object.entries(f).every(([k, v]) => v instanceof Set ? v.has(o[k]) : o[k] === v));
+  Q.prototype.then = function (ok, ko) {
+    let d = null; const t = this.t;
+    const table = { classes: D.classes, eleves: D.el, classe_chapitres: D.cc, classe_parties_masquees: D.masq, carte_suivi: D.suivi }[t];
+    if (t === 'profs') d = ROLE === 'prof' ? { id: 'p', nom: 'Test' } : null;
+    else if (this.w === 'insert') { const v = { ...this.v }; if (t === 'classes') v.id = 'c' + (D.classes.length + 1); if (t === 'eleves') { v.id = v.eleve_id = 'n' + D.el.length; v.actif = true; } table && table.push(v); d = v; }
+    else if (this.w === 'update') { filtre(table, this.f).forEach(o => Object.assign(o, this.v)); }
+    else if (this.w === 'upsert') { const o = table.find(o => o.classe_id === this.v.classe_id && o.chapter_id === this.v.chapter_id); o ? Object.assign(o, this.v) : table.push({ ...this.v }); }
+    else if (this.w === 'delete') { filtre(table, this.f).forEach(o => table.splice(table.indexOf(o), 1)); }
+    else if (t === 'eleves' && this.f.user_id) d = ROLE === 'eleve' && this.f.user_id === 'u-eleve' ? moi : null;
+    else if (table) { d = filtre(table, this.f); if (this.r) d = d.slice(this.r[0], this.r[1] + 1); if (this.un) d = d[0] || null; }
+    return Promise.resolve({ data: d, error: null }).then(ok, ko);
+  };
+  // ---- fonctions « rpc »
+  const semaineDe = j => { const d = new Date(j + 'T12:00:00'); return Math.floor((new Date().setHours(12, 0, 0, 0) - d) / 864e5 / 7); };
+  function profEleves() {
+    return D.el.filter(e => e.actif).map(e => {
+      const a = D.act.filter(t => t.eleve_id === e.eleve_id), s = D.suivi.filter(t => t.eleve_id === e.eleve_id);
+      const der = a.map(t => t.derniere).sort().pop() || null, sem = k => new Set(a.filter(t => semaineDe(t.jour) === k && t.cartes >= 5).map(t => t.jour)).size;
+      return { eleve_id: e.eleve_id, identifiant: e.identifiant, prenom: e.prenom, actif: true, derniere: der, jours_7: new Set(a.filter(t => (Date.now() - new Date(t.derniere)) < 7 * 864e5).map(t => t.jour)).size, s0: sem(0), s1: sem(1), s2: sem(2), s3: sem(3), vues: s.length, acquises: s.filter(t => t.boite >= 4 && !t.a_consolider).length, a_consolider: s.filter(t => t.a_consolider || t.boite <= 1).length };
+    });
+  }
+  function profCartes() { const g = {}; D.suivi.forEach(t => { const r = g[t.carte_id] = g[t.carte_id] || { carte_id: t.carte_id, reponses: 0, non: 0, consolider: 0 }; r.reponses += t.nb_reponses; r.non += t.boite <= 2 ? 1 : 0; r.consolider += t.a_consolider || t.boite <= 1 ? 1 : 0; }); return Object.values(g); }
+  const reponse = d => ({ data: d, error: null });
+  function rpc(n, a) {
+    if (n === 'prof_activite') { const l = D.act.slice(); const p = Promise.resolve(reponse(l)); p.range = (x, y) => Promise.resolve(reponse(l.slice(x, y + 1))); return p; }
+    const r = {
+      prof_eleves: () => profEleves(), prof_cartes: () => profCartes(), prof_nouveau_pin: () => '483920', initialiser_prof: () => true, maj_preferences: () => null,
+      seances_semaine: () => 2,
+      repondre_carte: () => { const s = D.suivi.find(t => t.eleve_id === moi.id && t.carte_id === a.p_carte_id) || { eleve_id: moi.id, carte_id: a.p_carte_id, boite: 0, a_consolider: false, nb_reponses: 0 }; if (!D.suivi.includes(s)) D.suivi.push(s); s.boite = a.p_reponse === 2 ? Math.min(5, s.boite + 1) : 1; s.a_consolider = a.p_reponse < 2; s.prochaine = jourIso(ilYa(-1)); return s; },
+    }[n];
+    return Promise.resolve(reponse(r ? r() : null));
+  }
+  const session = { user: { id: ROLE === 'prof' ? 'p' : 'u-eleve' } };
+  window.supabase = { createClient: () => ({ auth: { getSession: async () => ({ data: { session } }), signOut: async () => ({}), signUp: async () => ({ data: { user: { id: 'u' + Math.random() } }, error: null }), signInWithPassword: async () => ({ data: { session }, error: null }) }, from: t => new Q(t), rpc }) };
+})();
