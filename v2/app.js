@@ -300,6 +300,14 @@ async function vCartes(kind, arg) {
   S.session = { kind, cards, queue: cards.map((_, i) => i), pos: 0, revealed: false, flipped: false, acquired: 0, retries: 0, seen: new Set(), moitie: new Set(), finies: new Set(), hard: new Set(), title, sub, back, backLabel, color, total: cards.length };
   drawCarte();
 }
+/* fiche de révision en fin de série : les cartes ratées puis à moitié, question + réponse */
+function ficheRevision(s) {
+  const ids = [...s.hard], rates = ids.filter(i => s.seen.has(i)), moit = ids.filter(i => !s.seen.has(i));
+  if (!ids.length) return '';
+  const item = (i, rate) => { const c = s.cards[i], img = c.image ? `<img src="img/${esc(c.image)}" alt="Schéma">` : '';
+    return `<article class="fiche-carte"><span class="fiche-tag ${rate ? 'rate' : 'moitie'}">${rate ? 'Ratée' : 'À moitié'}</span><div class="fiche-q">${c.question}</div><div class="fiche-r">${c.reponse}</div>${img}</article>`; };
+  return `<section class="fiche mx"><h2>Ma fiche de révision</h2><p class="petit">${ids.length > 1 ? `Les ${ids.length} cartes` : 'La carte'} à retravailler dans cette série.</p>${rates.map(i => item(i, true)).join('')}${moit.map(i => item(i, false)).join('')}</section>`;
+}
 function drawCarte() {
   const s = S.session, done = s.pos >= s.queue.length;
   const top = `<div class="top" style="gap:10px;padding-bottom:16px"><div class="top-row"><a class="back" href="${s.back}">${ICON.back}${esc(s.backLabel)}</a>${BADGE}</div>
@@ -314,12 +322,12 @@ function drawCarte() {
       else localStorage.removeItem(ser.cle);
     }
     const suite = ser && ser.k + 1 < ser.nb ? tailles(ser.st.ordre.length)[ser.k + 1] : 0;
-    page(top + `<div class="done"><span style="width:72px;height:72px;border-radius:999px;background:#DDF1E4;display:flex;align-items:center;justify-content:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D6B3E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg></span>
+    page(top + `<div class="done${nh ? ' avec-fiche' : ''}"><span style="width:72px;height:72px;border-radius:999px;background:#DDF1E4;display:flex;align-items:center;justify-content:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D6B3E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg></span>
     <p style="margin:0;font-size:24px;font-weight:800;color:var(--title)">${ser ? `Série ${ser.k + 1} / ${ser.nb} terminée !` : 'Paquet terminé !'}</p><p style="margin:0;font-size:17px;font-weight:700;color:var(--ink)">${s.total - s.hard.size} carte${s.total - s.hard.size > 1 ? 's' : ''} réussie${s.total - s.hard.size > 1 ? 's' : ''} sur ${s.total} !</p><p style="margin:0;font-size:14px;color:var(--muted)">Les cartes ratées reviendront demain.</p>
-    ${nh ? `<button class="btn-main ${s.color}" style="width:100%;margin-top:10px" id="hard">Revoir mes ${nh} cartes difficiles</button>` : '<p style="margin:0;font-weight:700;color:#1D6B3E">Aucune carte difficile : bravo !</p>'}
+    ${nh ? `<button class="btn-main ${s.color}" style="width:100%;margin-top:10px" id="hard">${nh > 1 ? `Revoir mes ${nh} cartes difficiles` : 'Revoir ma carte difficile'}</button>` : '<p style="margin:0;font-weight:700;color:#1D6B3E">Aucune carte difficile : bravo !</p>'}
     ${suite ? `<button class="btn-main ch" style="width:100%" id="serieSuiv">Continuer avec la série ${ser.k + 2} (${suite} cartes)</button><a class="link-discret" href="${s.back}" style="text-decoration:none;font-weight:700">M'arrêter là</a>` : ''}
     ${s.kind === 'examen' && S.examPool && S.examPool.pool.some(x => !S.examPool.faites.has(x.id)) ? `<button class="btn-main gen" style="width:100%" id="suivante">Série suivante (${Math.min(SERIE_EXAMEN, S.examPool.pool.filter(x => !S.examPool.faites.has(x.id)).length)} cartes)</button>` : ''}
-    <button class="link-discret" style="text-decoration:none;color:var(--${s.color});font-weight:700" id="again">Recommencer ${s.kind === 'examen' || ser ? 'cette série' : 'tout le paquet'}</button></div>`, 'accueil');
+    <button class="link-discret" style="text-decoration:none;color:var(--${s.color});font-weight:700" id="again">Recommencer ${s.kind === 'examen' || ser ? 'cette série' : 'tout le paquet'}</button></div>${ficheRevision(s)}`, 'accueil');
     const ss = document.getElementById('serieSuiv');
     if (ss) ss.onclick = () => vCartes('partie', ser.slug);
     const sv = document.getElementById('suivante');
