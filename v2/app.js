@@ -300,12 +300,12 @@ async function vCartes(kind, arg) {
   S.session = { kind, cards, queue: cards.map((_, i) => i), pos: 0, revealed: false, flipped: false, acquired: 0, retries: 0, seen: new Set(), moitie: new Set(), finies: new Set(), hard: new Set(), title, sub, back, backLabel, color, total: cards.length };
   drawCarte();
 }
-/* fiche de révision en fin de série : les cartes ratées puis à moitié, question + réponse */
+/* fiche de révision en fin de série : les cartes à revoir puis presque sues, question + réponse */
 function ficheRevision(s) {
   const ids = [...s.hard], rates = ids.filter(i => s.seen.has(i)), moit = ids.filter(i => !s.seen.has(i));
   if (!ids.length) return '';
   const item = (i, rate) => { const c = s.cards[i], img = c.image ? `<img src="img/${esc(c.image)}" alt="Schéma">` : '';
-    return `<article class="fiche-carte"><span class="fiche-tag ${rate ? 'rate' : 'moitie'}">${rate ? 'Ratée' : 'À moitié'}</span><div class="fiche-q">${c.question}</div><div class="fiche-r">${c.reponse}</div>${img}</article>`; };
+    return `<article class="fiche-carte"><span class="fiche-tag ${rate ? 'rate' : 'moitie'}">${rate ? 'À revoir' : 'Presque'}</span><div class="fiche-q">${c.question}</div><div class="fiche-r">${c.reponse}</div>${img}</article>`; };
   return `<section class="fiche mx"><h2>Ma fiche de révision</h2><p class="petit">${ids.length > 1 ? `Les ${ids.length} cartes` : 'La carte'} à retravailler dans cette série.</p>${rates.map(i => item(i, true)).join('')}${moit.map(i => item(i, false)).join('')}</section>`;
 }
 function drawCarte() {
@@ -323,7 +323,7 @@ function drawCarte() {
     }
     const suite = ser && ser.k + 1 < ser.nb ? tailles(ser.st.ordre.length)[ser.k + 1] : 0;
     page(top + `<div class="done${nh ? ' avec-fiche' : ''}"><span style="width:72px;height:72px;border-radius:999px;background:#DDF1E4;display:flex;align-items:center;justify-content:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D6B3E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg></span>
-    <p style="margin:0;font-size:24px;font-weight:800;color:var(--title)">${ser ? `Série ${ser.k + 1} / ${ser.nb} terminée !` : 'Paquet terminé !'}</p><p style="margin:0;font-size:17px;font-weight:700;color:var(--ink)">${s.total - s.hard.size} carte${s.total - s.hard.size > 1 ? 's' : ''} réussie${s.total - s.hard.size > 1 ? 's' : ''} sur ${s.total} !</p><p style="margin:0;font-size:14px;color:var(--muted)">Les cartes ratées reviendront demain.</p>
+    <p style="margin:0;font-size:24px;font-weight:800;color:var(--title)">${ser ? `Série ${ser.k + 1} / ${ser.nb} terminée !` : 'Paquet terminé !'}</p><p style="margin:0;font-size:17px;font-weight:700;color:var(--ink)">${s.total - s.hard.size} carte${s.total - s.hard.size > 1 ? 's' : ''} réussie${s.total - s.hard.size > 1 ? 's' : ''} sur ${s.total} !</p><p style="margin:0;font-size:14px;color:var(--muted)">Les cartes à revoir reviendront bientôt.</p>
     ${nh ? `<button class="btn-main ${s.color}" style="width:100%;margin-top:10px" id="hard">${nh > 1 ? `Revoir mes ${nh} cartes difficiles` : 'Revoir ma carte difficile'}</button>` : '<p style="margin:0;font-weight:700;color:#1D6B3E">Aucune carte difficile : bravo !</p>'}
     ${suite ? `<button class="btn-main ch" style="width:100%" id="serieSuiv">Continuer avec la série ${ser.k + 2} (${suite} cartes)</button><a class="link-discret" href="${s.back}" style="text-decoration:none;font-weight:700">M'arrêter là</a>` : ''}
     ${s.kind === 'examen' && S.examPool && S.examPool.pool.some(x => !S.examPool.faites.has(x.id)) ? `<button class="btn-main gen" style="width:100%" id="suivante">Série suivante (${Math.min(SERIE_EXAMEN, S.examPool.pool.filter(x => !S.examPool.faites.has(x.id)).length)} cartes)</button>` : ''}
@@ -342,8 +342,8 @@ function drawCarte() {
   const tag = !s.flipped ? (c.type ? `<p class="tag ${c.type === 'SITUATION' ? 'sit' : ''}">${esc(c.type)}</p>` : '<p class="tag">Question</p>') : '<p class="tag rep">Réponse</p>';
   const body = !s.flipped ? `<div class="qtxt">${c.question}</div>${img('q')}` : `<div class="atxt">${c.reponse}</div>${img('a')}`;
   const rate = s.seen.has(s.queue[s.pos]), moitie = !rate && s.moitie.has(s.queue[s.pos]) && s.queue.indexOf(s.queue[s.pos]) < s.pos;
-  const revient = rate ? '<span class="revient rate" role="img" aria-label="Carte ratée tout à l\'heure : elle revient" title="Carte ratée tout à l\'heure : elle revient">↻</span>'
-    : moitie ? '<span class="revient moitie" role="img" aria-label="Carte connue à moitié : elle revient" title="Carte connue à moitié : elle revient">↻</span>' : '';
+  const revient = rate ? '<span class="revient rate" role="img" aria-label="Carte à revoir : elle revient" title="Carte à revoir : elle revient">↻</span>'
+    : moitie ? '<span class="revient moitie" role="img" aria-label="Carte presque sue : elle revient" title="Carte presque sue : elle revient">↻</span>' : '';
   const actions = !s.revealed ? `<button class="btn-main ${s.color}" id="voir">Voir la réponse</button>`
     : `<p class="ask">Tu avais trouvé ?</p><div class="grade"><button class="g0" data-r="0">Non</button><button class="g1" data-r="1">À moitié</button><button class="g2" data-r="2">Oui</button></div>`;
   page(top + `<div class="mx" style="display:flex;flex-direction:column;margin-top:4px"><div class="card" id="carte">${revient}${tag}${body}</div>
@@ -351,9 +351,9 @@ function drawCarte() {
   const show = () => { s.revealed = true; s.flipped = true; drawCarte(); };
   document.getElementById('carte').onclick = () => { if (!s.revealed) show(); else { s.flipped = !s.flipped; drawCarte(); } };
   const v = document.getElementById('voir'); if (v) v.onclick = show;
-  if (!s.revealed && revient && localStorage.getItem('pclab_tour_carte_q')) tour('revient', [{ sel: '.revient', text: '<b>↻</b> Cette carte revient : tu l\'avais <b>ratée</b> (rouge) ou connue <b>à moitié</b> (ambre).' }]);
+  if (!s.revealed && revient && localStorage.getItem('pclab_tour_carte_q')) tour('revient', [{ sel: '.revient', text: '<b>↻</b> Cette carte revient : tu ne la connaissais <b>pas encore</b> (rouge) ou <b>presque</b> (ambre).' }]);
   else if (!s.revealed) tour('carte_q', [{ sel: '#voir', text: 'Cherche la réponse <b>dans ta tête</b>, puis touche ici.' }]);
-  else tour('carte_r', [{ sel: '.grade', text: 'Sois honnête : une carte <b>ratée revient demain</b>, une carte réussie revient plus tard.' }]);
+  else tour('carte_r', [{ sel: '.grade', text: 'Sois honnête : une carte <b>non sue revient bientôt</b>, une carte réussie revient plus tard.' }]);
   APP.querySelectorAll('[data-r]').forEach(b => b.onclick = () => {
     const rep = +b.dataset.r, i = s.queue[s.pos];
     enregistrer(c.id, rep);
