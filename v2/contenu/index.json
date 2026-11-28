@@ -5,6 +5,11 @@
    "titre": "Réactions acide-base",
    "parties": [
     {
+     "slug": "ch1-p0-formules-calcul",
+     "titre": "Formules de calcul",
+     "n": 14
+    },
+    {
      "slug": "ch1-p1-acides-bases-ph",
      "titre": "Acides, bases et pH",
      "n": 14
