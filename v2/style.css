@@ -325,7 +325,7 @@ a.chip { display: inline-flex; align-items: center; text-decoration: none; }
 .nav-jour { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 16px; }
 .btn-nav { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--card); border: 1px solid var(--line); color: var(--ink); font-size: 24px; line-height: 1; text-decoration: none; }
 .btn-nav.off { opacity: .35; }
-.mini7 { display: inline-flex; align-items: flex-end; gap: 2px; height: 16px; vertical-align: middle; margin-left: 4px; }
+.mini7 { display: inline-flex; align-items: flex-end; gap: 2px; height: 16px; vertical-align: middle; margin-top: 2px; }
 .mini7 span { width: 6px; border-radius: 2px; background: var(--gen); }
 .mini7 span.vide { background: var(--line); }
 .repli summary { cursor: pointer; list-style: none; }

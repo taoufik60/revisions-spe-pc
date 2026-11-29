@@ -220,6 +220,23 @@ function exporterCSV() {
   a.download = `PC-Lab_${classe().nom.replace(/\W+/g, '-')}_${auj()}.csv`; a.click();
 }
 
+/* cartes différentes revues par chaque élève entre deux jours (heure de Paris) ; null si la lecture échoue */
+async function cartesVuesPeriode(debut, fin) {
+  const ids = P.el.map(e => e.eleve_id), vues = {};
+  const jourParis = t => new Date(t).toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
+  for (let i = 0; i < ids.length; i += 40) {
+    for (let from = 0; ; from += 1000) {
+      // marge d'un jour de chaque côté (décalage horaire), puis tri sur la date de Paris
+      const { data, error } = await sb.from('carte_reponses').select('eleve_id,carte_id,cree_le').in('eleve_id', ids.slice(i, i + 40))
+        .gte('cree_le', jourPlus(debut, -1) + 'T00:00:00Z').lt('cree_le', jourPlus(fin, 2) + 'T00:00:00Z').order('id').range(from, from + 999);
+      if (error || !data) return null;
+      data.forEach(r => { const j = jourParis(r.cree_le); if (j >= debut && j <= fin) (vues[r.eleve_id] = vues[r.eleve_id] || new Set()).add(r.carte_id); });
+      if (data.length < 1000) break;
+    }
+  }
+  return vues;
+}
+
 /* =====================================================================
    LES ÉLÈVES : une seule liste
    ===================================================================== */
@@ -253,9 +270,11 @@ async function vProfEleves(arg, date) {
   const l7 = per === 'semaine' ? Array.from({ length: 7 }, (_, i) => jourPlus(P.date, i)) : [];
   const max7 = Math.max(900, ...rows.flatMap(r => l7.map(j => somme(r.t.filter(x => x.jour === j)))));
   const mini = r => `<span class="mini7" title="Lundi → dimanche">${l7.map(j => { const v = somme(r.t.filter(x => x.jour === j)); return `<span style="height:${v ? Math.max(12, pct(v, max7)) : 4}%" class="${v ? '' : 'vide'}"></span>`; }).join('')}</span>`;
+  const vuesP = per === 'total' ? null : await cartesVuesPeriode(P.date, per === 'jour' ? P.date : jourPlus(P.date, 6));
+  const nbVues = r => vuesP ? `${pluriel(vuesP[r.e.eleve_id]?.size || 0, 'carte vue', 'cartes vues')}<br>` : '';
   const meta = r => !r.sec ? esc(r.st.t)
-    : per === 'jour' ? `${pluriel(r.cartes, 'réponse')}${r.chaps.length ? ` · Ch. ${r.chaps.join(', ')}` : ''} · ${heureFr(r.der)}`
-    : per === 'semaine' ? `${pluriel(r.cartes, 'réponse')} ${mini(r)}` : `${pluriel(r.e.vues, 'carte vue', 'cartes vues')}<br>${pluriel(r.cartes, 'réponse')}`;
+    : per === 'jour' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}${r.chaps.length ? `<br>Ch. ${r.chaps.join(', ')}` : ''}<br>${heureFr(r.der)}`
+    : per === 'semaine' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}<br>${mini(r)}` : `${pluriel(r.e.vues, 'carte vue', 'cartes vues')}<br>${pluriel(r.cartes, 'réponse')}`;
   const ligne = r => `<a class="item el ${r.sec ? '' : 'inactif'}" href="#/prof/eleve/${r.e.eleve_id}"><span class="dot ${r.st.c}" title="${LIB[r.st.c]}"></span>
     <span class="body"><span class="tt">${nomEl(r.e)}</span><span class="meta"><span>${meta(r)}</span></span></span>
     <span class="jauge">${r.sec ? `<b>${duree(r.sec)}</b>` : '–'}</span>${ICON.chev}</a>`;

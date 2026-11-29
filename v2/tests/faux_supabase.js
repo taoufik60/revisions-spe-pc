@@ -33,6 +33,12 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
   ['select', 'order', 'limit'].forEach(m => Q.prototype[m] = function () { return this; });
   Q.prototype.eq = function (k, v) { this.f[k] = v; return this; };
   Q.prototype.in = function (k, v) { this.f[k] = new Set(v); return this; };
+  Q.prototype.gte = function (k, v) { this.min = [k, v]; return this; };
+  Q.prototype.lt = function (k, v) { this.max = [k, v]; return this; };
+  // réponses carte par carte, reconstituées à partir de l'activité fictive
+  let reponses = null;
+  const lesReponses = () => reponses || (reponses = D.act.flatMap(t => { const l = cartes.filter(c => c.startsWith(`ch${t.chapitre}-`)), n = Math.max(1, Math.round(t.cartes * .6));
+    return Array.from({ length: t.cartes }, (_, i) => ({ eleve_id: t.eleve_id, carte_id: l[i % Math.min(n, l.length)], cree_le: t.derniere })); }));
   Q.prototype.range = function (a, b) { this.r = [a, b]; return this; };
   Q.prototype.single = Q.prototype.maybeSingle = function () { this.un = true; return this; };
   ['insert', 'update', 'upsert'].forEach(m => Q.prototype[m] = function (v) { this.w = m; this.v = v; return this; });
@@ -40,14 +46,14 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
   const filtre = (l, f) => l.filter(o => Object.entries(f).every(([k, v]) => v instanceof Set ? v.has(o[k]) : o[k] === v));
   Q.prototype.then = function (ok, ko) {
     let d = null; const t = this.t;
-    const table = { classes: D.classes, eleves: D.el, classe_chapitres: D.cc, classe_parties_masquees: D.masq, carte_suivi: D.suivi }[t];
+    const table = { classes: D.classes, eleves: D.el, classe_chapitres: D.cc, classe_parties_masquees: D.masq, carte_suivi: D.suivi, carte_reponses: t === 'carte_reponses' ? lesReponses() : null }[t];
     if (t === 'profs') d = ROLE === 'prof' ? { id: 'p', nom: 'Test' } : null;
     else if (this.w === 'insert') { const v = { ...this.v }; if (t === 'classes') v.id = 'c' + (D.classes.length + 1); if (t === 'eleves') { v.id = v.eleve_id = 'n' + D.el.length; v.actif = true; } table && table.push(v); d = v; }
     else if (this.w === 'update') { filtre(table, this.f).forEach(o => Object.assign(o, this.v)); }
     else if (this.w === 'upsert') { const o = table.find(o => o.classe_id === this.v.classe_id && o.chapter_id === this.v.chapter_id); o ? Object.assign(o, this.v) : table.push({ ...this.v }); }
     else if (this.w === 'delete') { filtre(table, this.f).forEach(o => table.splice(table.indexOf(o), 1)); }
     else if (t === 'eleves' && this.f.user_id) d = ROLE === 'eleve' && this.f.user_id === 'u-eleve' ? moi : null;
-    else if (table) { d = filtre(table, this.f); if (this.r) d = d.slice(this.r[0], this.r[1] + 1); if (this.un) d = d[0] || null; }
+    else if (table) { d = filtre(table, this.f); if (this.min) d = d.filter(o => o[this.min[0]] >= this.min[1]); if (this.max) d = d.filter(o => o[this.max[0]] < this.max[1]); if (this.r) d = d.slice(this.r[0], this.r[1] + 1); if (this.un) d = d[0] || null; }
     return Promise.resolve({ data: d, error: null }).then(ok, ko);
   };
   // ---- fonctions « rpc »
