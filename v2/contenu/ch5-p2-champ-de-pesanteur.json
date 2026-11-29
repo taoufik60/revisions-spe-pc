@@ -23,7 +23,7 @@
   {
    "titre": "Coordonnées de l'accélération",
    "type": "SITUATION",
-   "question": "Chute libre. <small>Référentiel terrestre supposé galiléen. Repère : (Ox) horizontal, (Oz) vertical vers le haut, O au sol.</small><br/>Donner les coordonnées de <span class=\"vec\">a</span>.",
+   "question": "Chute libre. <small>Référentiel terrestre supposé galiléen.</small><br/>Donner les coordonnées de <span class=\"vec\">a</span>.",
    "reponse": "Dans ce repère :<br/><span class=\"f\">a<sub>x</sub> = 0</span><br/><span class=\"f\">a<sub>z</sub> = − g</span>",
    "image": "pes-repere.svg",
    "image_cote": "q",
@@ -32,16 +32,16 @@
   {
    "titre": "Axe (Oz) vers le bas",
    "type": "MÉTHODE",
-   "question": "Chute libre : seul le poids agit. <small>Référentiel terrestre supposé galiléen.</small><br/>L'axe (Oz) est vertical, orienté <b>vers le bas</b>. Que vaut <b>a<sub>z</sub></b> ?",
+   "question": "Chute libre : seul le poids agit. <small>Référentiel terrestre supposé galiléen.</small><br/>Que vaut <b>a<sub>z</sub></b> ?",
    "reponse": "<span class=\"f\">a<sub>z</sub> = + g</span><br/><small>Le signe dépend toujours de l'<b>orientation des axes</b>.</small>",
-   "image": null,
-   "image_cote": null,
+   "image": "pes-repere-bas.svg",
+   "image_cote": "q",
    "id": "ch5-p2-champ-de-pesanteur-04"
   },
   {
    "titre": "Coordonnées de la vitesse initiale",
    "type": "SITUATION",
-   "question": "<span class=\"vec\">v</span><sub>0</sub> fait un angle α avec l'axe (Ox) horizontal. Donner les <b>coordonnées</b> de <span class=\"vec\">v</span><sub>0</sub>.",
+   "question": "Donner les <b>coordonnées</b> de <span class=\"nw\"><span class=\"vec\">v</span><sub>0</sub></span>.",
    "reponse": "<span class=\"f\">v<sub>0x</sub> = v<sub>0</sub> cos α</span><br/><span class=\"f\">v<sub>0z</sub> = v<sub>0</sub> sin α</span>",
    "image": "pes-v0.svg",
    "image_cote": "q",
@@ -50,8 +50,8 @@
   {
    "titre": "Balle lâchée",
    "type": "SITUATION",
-   "question": "Une balle est <b>lâchée sans vitesse initiale</b> d'une hauteur h. Seul le poids agit (frottements négligés). <small>Référentiel terrestre supposé galiléen. Repère : (Ox) horizontal, (Oz) vertical vers le haut, O au sol.</small><br/>Établir <span class=\"vec\">v</span>(t), puis <span class=\"vec\">OM</span>(t).",
-   "reponse": "Dans ce repère :<br/><span class=\"f\">a<sub>x</sub> = 0 ; a<sub>z</sub> = − g</span><br/><small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\"><span class=\"vec\">v</span><sub>0</sub> = <span class=\"vec\">0</span></span></small><br/><span class=\"f\">v<sub>x</sub> = 0 ; v<sub>z</sub> = − g t</span><br/><small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\">x(0) = 0 et z(0) = h</span></small><br/><span class=\"f\">x = 0 ; z = − <span class=\"fr\"><span>1</span><span>2</span></span> g t² + h</span>",
+   "question": "Une balle est <b>lâchée sans vitesse initiale</b> d'une hauteur h. Seul le poids agit (frottements négligés). <small>Référentiel terrestre supposé galiléen.</small><br/>Établir <span class=\"vec\">v</span>(t), puis <span class=\"vec\">OM</span>(t).",
+   "reponse": "Dans ce repère :<br/><span class=\"f\">a<sub>x</sub> = 0 ; a<sub>z</sub> = − g</span><br/><small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\"><span class=\"nw\"><span class=\"vec\">v</span><sub>0</sub></span> = <span class=\"vec\">0</span></span></small><br/><span class=\"f\">v<sub>x</sub> = 0 ; v<sub>z</sub> = − g t</span><br/><small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\">x(0) = 0 et z(0) = h</span></small><br/><span class=\"f\">x = 0 ; z = − <span class=\"fr\"><span>1</span><span>2</span></span> g t² + h</span>",
    "image": "pes-balle-lachee.svg",
    "image_cote": "q",
    "id": "ch5-p2-champ-de-pesanteur-06"
@@ -59,7 +59,7 @@
   {
    "titre": "Tir : la vitesse",
    "type": "SITUATION",
-   "question": "Tir depuis A(0 ; h) avec <span class=\"vec\">v</span><sub>0</sub> incliné de α. Seul le poids agit (frottements négligés). <small>Référentiel terrestre supposé galiléen. Repère : (Ox) horizontal, (Oz) vertical vers le haut, O au sol.</small><br/>Établir les coordonnées de <span class=\"vec\">v</span>(t).",
+   "question": "Tir depuis A(0 ; h) avec <span class=\"nw\"><span class=\"vec\">v</span><sub>0</sub></span> incliné de α. Seul le poids agit (frottements négligés). <small>Référentiel terrestre supposé galiléen.</small><br/>Établir les coordonnées de <span class=\"vec\">v</span>(t).",
    "reponse": "Dans ce repère :<br/><span class=\"f\">a<sub>x</sub> = 0 ; a<sub>z</sub> = − g</span><br/><small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\">v<sub>0x</sub> = v<sub>0</sub> cos α et v<sub>0z</sub> = v<sub>0</sub> sin α</span></small><br/><span class=\"f\">v<sub>x</sub> = v<sub>0</sub> cos α</span><br/><span class=\"f\">v<sub>z</sub> = − g t + v<sub>0</sub> sin α</span>",
    "image": "pes-tir.svg",
    "image_cote": "q",
@@ -68,7 +68,7 @@
   {
    "titre": "Tir : équations horaires",
    "type": "SITUATION",
-   "question": "Tir depuis A(0 ; h) avec <span class=\"vec\">v</span><sub>0</sub> incliné de α. Seul le poids agit (frottements négligés). <small>Référentiel terrestre supposé galiléen. Repère : (Ox) horizontal, (Oz) vertical vers le haut, O au sol.</small><br/>Données :<br/><span class=\"f\">v<sub>x</sub> = v<sub>0</sub> cos α</span><br/><span class=\"f\">v<sub>z</sub> = − g t + v<sub>0</sub> sin α</span><br/>Établir les <b>équations horaires</b> x(t) et z(t).",
+   "question": "Tir depuis A(0 ; h) avec <span class=\"nw\"><span class=\"vec\">v</span><sub>0</sub></span> incliné de α. Seul le poids agit (frottements négligés). <small>Référentiel terrestre supposé galiléen.</small><br/>Données :<br/><span class=\"f\">v<sub>x</sub> = v<sub>0</sub> cos α</span><br/><span class=\"f\">v<sub>z</sub> = − g t + v<sub>0</sub> sin α</span><br/>Établir les <b>équations horaires</b> x(t) et z(t).",
    "reponse": "<small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\">x(0) = 0 et z(0) = h</span></small><br/><span class=\"f\">x = v<sub>0</sub> cos α · t</span><br/><span class=\"f\">z = − <span class=\"fr\"><span>1</span><span>2</span></span> g t² + v<sub>0</sub> sin α · t + h</span>",
    "image": "pes-tir.svg",
    "image_cote": "q",

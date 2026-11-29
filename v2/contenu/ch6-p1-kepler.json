@@ -42,7 +42,7 @@
    "titre": "Force de gravitation : vecteur",
    "type": "MÉTHODE",
    "question": "Donner l'<b>expression vectorielle</b> de la force de gravitation exercée par A sur B.",
-   "reponse": "<span class=\"f\"><span class=\"vec\">F</span><sub>A/B</sub> = − G <span class=\"fr\"><span>m × M</span><span>d²</span></span> <span class=\"vec\">u</span></span><br/><small><span class=\"vec\">u</span> : vecteur unitaire orienté de A vers B.<br/>Le signe − : la force est dirigée vers A (elle est attractive).</small>",
+   "reponse": "<span class=\"f\"><span class=\"nw\"><span class=\"vec\">F</span><sub>A/B</sub></span> = − G <span class=\"fr\"><span>m × M</span><span>d²</span></span> <span class=\"vec\">u</span></span><br/><small><span class=\"vec\">u</span> : vecteur unitaire orienté de A vers B.<br/>Le signe − : la force est dirigée vers A (elle est attractive).</small>",
    "image": "ch6-kepler-force.svg",
    "image_cote": "a",
    "id": "ch6-p1-kepler-06"
@@ -51,7 +51,7 @@
    "titre": "Repère de Frenet",
    "type": "MÉTHODE",
    "question": "Qu'est-ce que le <b>repère de Frenet</b> ?",
-   "reponse": "Un repère <b>mobile</b>, lié au point M :<br/><span class=\"vec\">u</span><sub>t</sub> tangent à la trajectoire, dans le sens du mouvement ;<br/><span class=\"vec\">u</span><sub>n</sub> perpendiculaire, vers le centre du cercle.",
+   "reponse": "Un repère <b>mobile</b>, lié au point M :<br/><span class=\"nw\"><span class=\"vec\">u</span><sub>t</sub></span> tangent à la trajectoire, dans le sens du mouvement ;<br/><span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span> perpendiculaire, vers le centre du cercle.",
    "image": "cine-frenet.svg",
    "image_cote": "a",
    "id": "ch6-p1-kepler-04"
@@ -60,7 +60,7 @@
    "titre": "Vecteur vitesse dans le repère de Frenet",
    "type": "MÉTHODE",
    "question": "Comment s'écrit le <b>vecteur vitesse</b> dans le repère de Frenet ?",
-   "reponse": "<span class=\"f\"><span class=\"vec\">v</span> = v <span class=\"vec\">u</span><sub>t</sub></span><br/><small>La vitesse est toujours tangente à la trajectoire.</small>",
+   "reponse": "<span class=\"f\"><span class=\"vec\">v</span> = v <span class=\"nw\"><span class=\"vec\">u</span><sub>t</sub></span></span><br/><small>La vitesse est toujours tangente à la trajectoire.</small>",
    "image": null,
    "image_cote": null,
    "id": "ch6-p1-kepler-12"
@@ -69,7 +69,7 @@
    "titre": "Accélération : mouvement circulaire",
    "type": "MÉTHODE",
    "question": "Donner le <b>vecteur accélération</b> d'un mouvement circulaire, dans le repère de Frenet.",
-   "reponse": "<span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>dv</span><span>dt</span></span> <span class=\"vec\">u</span><sub>t</sub> + <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"vec\">u</span><sub>n</sub></span>",
+   "reponse": "<span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>dv</span><span>dt</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>t</sub></span> + <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span>",
    "image": null,
    "image_cote": null,
    "id": "ch6-p1-kepler-08"
@@ -78,7 +78,7 @@
    "titre": "Mouvement circulaire uniforme",
    "type": "MÉTHODE",
    "question": "Que devient le vecteur accélération si le mouvement circulaire est <b>uniforme</b> ?",
-   "reponse": "v est constante, donc <span class=\"fr\"><span>dv</span><span>dt</span></span> = 0 :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"vec\">u</span><sub>n</sub></span>",
+   "reponse": "v est constante, donc <span class=\"fr\"><span>dv</span><span>dt</span></span> = 0 :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span>",
    "image": null,
    "image_cote": null,
    "id": "ch6-p1-kepler-09"
@@ -95,8 +95,8 @@
   {
    "titre": "Satellite : vecteur accélération",
    "type": "SITUATION",
-   "question": "Un satellite (masse m) décrit une orbite circulaire de rayon R autour de la Terre (masse M<sub>T</sub>), dans le référentiel géocentrique supposé galiléen.<br/>Il n'est soumis qu'à la force exercée par la Terre :<br/><span class=\"f\"><span class=\"vec\">F</span> = G <span class=\"fr\"><span>m × M<sub>T</sub></span><span>R²</span></span> <span class=\"vec\">u</span><sub>n</sub></span><br/>Établir l'expression de son <b>vecteur accélération</b>.",
-   "reponse": "2<sup>e</sup> loi de Newton :<br/><span class=\"f\">m <span class=\"vec\">a</span> = <span class=\"vec\">F</span></span><br/><span class=\"f\">m <span class=\"vec\">a</span> = G <span class=\"fr\"><span>m × M<sub>T</sub></span><span>R²</span></span> <span class=\"vec\">u</span><sub>n</sub></span><br/>On simplifie par m :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span> <span class=\"vec\">u</span><sub>n</sub></span>",
+   "question": "Un satellite (masse m) décrit une orbite circulaire de rayon R autour de la Terre (masse M<sub>T</sub>), dans le référentiel géocentrique supposé galiléen.<br/>Il n'est soumis qu'à la force exercée par la Terre :<br/><span class=\"f\"><span class=\"vec\">F</span> = G <span class=\"fr\"><span>m × M<sub>T</sub></span><span>R²</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span><br/>Établir l'expression de son <b>vecteur accélération</b>.",
+   "reponse": "2<sup>e</sup> loi de Newton :<br/><span class=\"f\">m <span class=\"vec\">a</span> = <span class=\"vec\">F</span></span><br/><span class=\"f\">m <span class=\"vec\">a</span> = G <span class=\"fr\"><span>m × M<sub>T</sub></span><span>R²</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span><br/>On simplifie par m :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span>",
    "image": null,
    "image_cote": null,
    "id": "ch6-p1-kepler-07"
@@ -104,8 +104,8 @@
   {
    "titre": "Satellite : mouvement uniforme",
    "type": "SITUATION",
-   "question": "Un satellite (masse m) décrit une orbite circulaire de rayon R autour de la Terre (masse M<sub>T</sub>), dans le référentiel géocentrique supposé galiléen.<br/>Données :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span> <span class=\"vec\">u</span><sub>n</sub></span><br/>Dans le repère de Frenet :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>dv</span><span>dt</span></span> <span class=\"vec\">u</span><sub>t</sub> + <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"vec\">u</span><sub>n</sub></span><br/>Montrer que son mouvement est <b>uniforme</b>.",
-   "reponse": "On identifie les coordonnées sur <span class=\"vec\">u</span><sub>t</sub> :<br/><span class=\"vec\">a</span> n'a pas de composante sur <span class=\"vec\">u</span><sub>t</sub>, donc<br/><span class=\"f\"><span class=\"fr\"><span>dv</span><span>dt</span></span> = 0</span><br/>v est constante : le mouvement est <b>uniforme</b>.",
+   "question": "Un satellite (masse m) décrit une orbite circulaire de rayon R autour de la Terre (masse M<sub>T</sub>), dans le référentiel géocentrique supposé galiléen.<br/>Données :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span><br/>Dans le repère de Frenet :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>dv</span><span>dt</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>t</sub></span> + <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span><br/>Montrer que son mouvement est <b>uniforme</b>.",
+   "reponse": "On identifie les coordonnées sur <span class=\"nw\"><span class=\"vec\">u</span><sub>t</sub></span> :<br/><span class=\"vec\">a</span> n'a pas de composante sur <span class=\"nw\"><span class=\"vec\">u</span><sub>t</sub></span>, donc<br/><span class=\"f\"><span class=\"fr\"><span>dv</span><span>dt</span></span> = 0</span><br/>v est constante : le mouvement est <b>uniforme</b>.",
    "image": null,
    "image_cote": null,
    "id": "ch6-p1-kepler-10"
@@ -113,8 +113,8 @@
   {
    "titre": "Satellite : expression de la vitesse",
    "type": "SITUATION",
-   "question": "Un satellite (masse m) a un mouvement circulaire uniforme de rayon R autour de la Terre (masse M<sub>T</sub>), dans le référentiel géocentrique supposé galiléen.<br/>Données :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span> <span class=\"vec\">u</span><sub>n</sub></span> et <span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"vec\">u</span><sub>n</sub></span><br/>Établir l'expression de sa <b>vitesse</b> v.",
-   "reponse": "On égalise les coordonnées sur <span class=\"vec\">u</span><sub>n</sub> :<br/><span class=\"f\"><span class=\"fr\"><span>v²</span><span>R</span></span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span></span><br/>On multiplie par R :<br/><span class=\"f\">v² = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R</span></span></span><br/>Une vitesse est positive :<br/><span class=\"f\">v = <span class=\"rac\"><span><span class=\"fr\"><span>G × M<sub>T</sub></span><span>R</span></span></span></span></span>",
+   "question": "Un satellite (masse m) a un mouvement circulaire uniforme de rayon R autour de la Terre (masse M<sub>T</sub>), dans le référentiel géocentrique supposé galiléen.<br/>Données :<br/><span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span> et <span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>v²</span><span>R</span></span> <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span></span><br/>Établir l'expression de sa <b>vitesse</b> v.",
+   "reponse": "On égalise les coordonnées sur <span class=\"nw\"><span class=\"vec\">u</span><sub>n</sub></span> :<br/><span class=\"f\"><span class=\"fr\"><span>v²</span><span>R</span></span> = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R²</span></span></span><br/>On multiplie par R :<br/><span class=\"f\">v² = <span class=\"fr\"><span>G × M<sub>T</sub></span><span>R</span></span></span><br/>Une vitesse est positive :<br/><span class=\"f\">v = <span class=\"rac\"><span><span class=\"fr\"><span>G × M<sub>T</sub></span><span>R</span></span></span></span></span>",
    "image": null,
    "image_cote": null,
    "id": "ch6-p1-kepler-11"

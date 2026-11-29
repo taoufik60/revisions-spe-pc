@@ -68,7 +68,7 @@
   {
    "titre": "Coordonnées de l'accélération",
    "type": "SITUATION",
-   "question": "Une particule de charge q se déplace dans le condensateur. <small>Référentiel terrestre supposé galiléen. Repère du schéma : O au point d'entrée, (Ox) horizontal, (Oy) vers la plaque +. Poids et frottements négligés.</small><br/>Données : <span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>q</span><span>m</span></span> <span class=\"vec\">E</span></span>, avec <span class=\"vec\">E</span> dirigé de la plaque + vers la plaque −, de valeur E.<br/>Donner les coordonnées de <span class=\"vec\">a</span>.",
+   "question": "Une particule de charge q se déplace dans le condensateur. <small>Référentiel terrestre supposé galiléen. Poids et frottements négligés.</small><br/>Données : <span class=\"f\"><span class=\"vec\">a</span> = <span class=\"fr\"><span>q</span><span>m</span></span> <span class=\"vec\">E</span></span><br/>Donner les coordonnées de <span class=\"vec\">a</span>.",
    "reponse": "Dans ce repère :<br/><span class=\"f\">a<sub>x</sub> = 0</span><br/><span class=\"f\">a<sub>y</sub> = − <span class=\"fr\"><span>q E</span><span>m</span></span></span><br/><small>q avec son signe</small>",
    "image": "elec-condensateur.png",
    "image_cote": "q",
@@ -95,7 +95,7 @@
   {
    "titre": "Établir la vitesse",
    "type": "SITUATION",
-   "question": "Une particule de charge q entre en O dans le condensateur avec <span class=\"vec\">v</span><sub>0</sub> horizontale. <small>Référentiel terrestre supposé galiléen. Repère du schéma : O au point d'entrée, (Ox) horizontal, (Oy) vers la plaque +. Poids et frottements négligés.</small><br/>Données :<br/><span class=\"f\">a<sub>x</sub> = 0 ; a<sub>y</sub> = − <span class=\"fr\"><span>q E</span><span>m</span></span></span><br/>Établir les coordonnées de <span class=\"vec\">v</span>(t).",
+   "question": "Une particule de charge q entre en O dans le condensateur avec <span class=\"nw\"><span class=\"vec\">v</span><sub>0</sub></span> horizontale. <small>Référentiel terrestre supposé galiléen. Poids et frottements négligés.</small><br/>Données :<br/><span class=\"f\">a<sub>x</sub> = 0 ; a<sub>y</sub> = − <span class=\"fr\"><span>q E</span><span>m</span></span></span><br/>Établir les coordonnées de <span class=\"vec\">v</span>(t).",
    "reponse": "<small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\">v<sub>0x</sub> = v<sub>0</sub> et v<sub>0y</sub> = 0</span></small><br/><span class=\"f\">v<sub>x</sub> = v<sub>0</sub></span><br/><span class=\"f\">v<sub>y</sub> = − <span class=\"fr\"><span>q E</span><span>m</span></span> t</span>",
    "image": "elec-condensateur.png",
    "image_cote": "q",
@@ -104,7 +104,7 @@
   {
    "titre": "Établir les équations horaires",
    "type": "SITUATION",
-   "question": "Une particule de charge q entre en O dans le condensateur avec <span class=\"vec\">v</span><sub>0</sub> horizontale. <small>Référentiel terrestre supposé galiléen. Repère du schéma : O au point d'entrée, (Ox) horizontal, (Oy) vers la plaque +. Poids et frottements négligés.</small><br/>Données :<br/><span class=\"f\">v<sub>x</sub> = v<sub>0</sub></span><br/><span class=\"f\">v<sub>y</sub> = − <span class=\"fr\"><span>q E</span><span>m</span></span> t</span><br/>Établir les <b>équations horaires</b> x(t) et y(t).",
+   "question": "Une particule de charge q entre en O dans le condensateur avec <span class=\"nw\"><span class=\"vec\">v</span><sub>0</sub></span> horizontale. <small>Référentiel terrestre supposé galiléen. Poids et frottements négligés.</small><br/>Données :<br/><span class=\"f\">v<sub>x</sub> = v<sub>0</sub></span><br/><span class=\"f\">v<sub>y</sub> = − <span class=\"fr\"><span>q E</span><span>m</span></span> t</span><br/>Établir les <b>équations horaires</b> x(t) et y(t).",
    "reponse": "<small style=\"color: #0B7A72\">On primitive avec :<br/><span style=\"white-space: nowrap\">x(0) = 0 et y(0) = 0</span></small><br/><span class=\"f\">x = v<sub>0</sub> t</span><br/><span class=\"f\">y = − <span class=\"fr\"><span>1</span><span>2</span></span> <span class=\"fr\"><span>q E</span><span>m</span></span> t²</span>",
    "image": "elec-condensateur.png",
    "image_cote": "q",

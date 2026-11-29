@@ -33,7 +33,7 @@
    "titre": "1re loi de Newton",
    "type": null,
    "question": "Énoncer la <b>1<sup>re</sup> loi de Newton</b> (principe d'inertie).",
-   "reponse": "Dans un référentiel galiléen :<br/><span class=\"f\">Σ <span class=\"vec\">F</span> = <span class=\"vec\">0</span></span><br/><small>⇔ G est <b>immobile</b> ou en <b>mouvement rectiligne uniforme</b>.</small>",
+   "reponse": "Dans un référentiel galiléen, si<br/><span class=\"f\">Σ <span class=\"vec\">F</span> = <span class=\"vec\">0</span></span><br/><small>le centre de masse du système <b>persévère</b> dans son état de repos ou de mouvement rectiligne uniforme.</small>",
    "image": null,
    "image_cote": null,
    "id": "ch5-p1-lois-de-newton-04"
@@ -95,7 +95,7 @@
   {
    "titre": "Tension d'un câble",
    "type": null,
-   "question": "Une grue soulève un bloc de masse m avec une accélération a<sub>z</sub> vers le haut. Forces : poids et tension du câble (frottements négligés). <small>Référentiel terrestre supposé galiléen, axe (Oz) vertical vers le haut.</small><br/> Exprimer la <b>tension T</b> du câble.",
+   "question": "Une grue soulève un bloc de masse m avec une accélération a<sub>z</sub> vers le haut. Forces : poids et tension du câble (frottements négligés). <small>Référentiel terrestre supposé galiléen.</small><br/> Exprimer la <b>tension T</b> du câble.",
    "reponse": "2<sup>e</sup> loi de Newton :<br/><span class=\"f\"><span class=\"vec\">P</span> + <span class=\"vec\">T</span> = m <span class=\"vec\">a</span></span><br/>On projette sur (Oz) :<br/><small>P<sub>z</sub> = − m g (vers le bas) ; T<sub>z</sub> = + T (vers le haut)</small><br/><span class=\"f\">− m g + T = m a<sub>z</sub></span><br/>On isole T :<br/><span class=\"f\">T = m (g + a<sub>z</sub>)</span>",
    "image": "newton-grue.svg",
    "image_cote": "q",
@@ -105,7 +105,7 @@
    "titre": "3e loi de Newton",
    "type": null,
    "question": "Énoncer la <b>3<sup>e</sup> loi de Newton</b>.",
-   "reponse": "<span class=\"f\"><span class=\"vec\">F</span><sub>A/B</sub> = − <span class=\"vec\">F</span><sub>B/A</sub></span><br/><small>même direction, même valeur, sens opposés</small>",
+   "reponse": "<span class=\"f\"><span class=\"nw\"><span class=\"vec\">F</span><sub>A/B</sub></span> = − <span class=\"nw\"><span class=\"vec\">F</span><sub>B/A</sub></span></span><br/><small>même direction, même valeur, sens opposés</small>",
    "image": "newton-terre-lune.svg",
    "image_cote": "a",
    "id": "ch5-p1-lois-de-newton-12"
