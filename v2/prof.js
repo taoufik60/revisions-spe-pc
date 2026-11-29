@@ -254,8 +254,8 @@ async function vProfEleves(arg, date) {
   const max7 = Math.max(900, ...rows.flatMap(r => l7.map(j => somme(r.t.filter(x => x.jour === j)))));
   const mini = r => `<span class="mini7" title="Lundi → dimanche">${l7.map(j => { const v = somme(r.t.filter(x => x.jour === j)); return `<span style="height:${v ? Math.max(12, pct(v, max7)) : 4}%" class="${v ? '' : 'vide'}"></span>`; }).join('')}</span>`;
   const meta = r => !r.sec ? esc(r.st.t)
-    : per === 'jour' ? `${pluriel(r.cartes, 'carte')}${r.chaps.length ? ` · Ch. ${r.chaps.join(', ')}` : ''} · ${heureFr(r.der)}`
-    : per === 'semaine' ? `${pluriel(r.cartes, 'carte')} ${mini(r)}` : pluriel(r.cartes, 'carte faite', 'cartes faites');
+    : per === 'jour' ? `${pluriel(r.cartes, 'réponse')}${r.chaps.length ? ` · Ch. ${r.chaps.join(', ')}` : ''} · ${heureFr(r.der)}`
+    : per === 'semaine' ? `${pluriel(r.cartes, 'réponse')} ${mini(r)}` : `${pluriel(r.e.vues, 'carte vue', 'cartes vues')}<br>${pluriel(r.cartes, 'réponse')}`;
   const ligne = r => `<a class="item el ${r.sec ? '' : 'inactif'}" href="#/prof/eleve/${r.e.eleve_id}"><span class="dot ${r.st.c}" title="${LIB[r.st.c]}"></span>
     <span class="body"><span class="tt">${nomEl(r.e)}</span><span class="meta"><span>${meta(r)}</span></span></span>
     <span class="jauge">${r.sec ? `<b>${duree(r.sec)}</b>` : '–'}</span>${ICON.chev}</a>`;
