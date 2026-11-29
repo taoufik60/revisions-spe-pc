@@ -2,7 +2,7 @@
    Quatre onglets, un rôle chacun : Accueil (ce qui demande votre attention), Élèves, Chapitres, Réglages. */
 'use strict';
 
-const P = { classes: [], classeId: null, el: null, cartes: null, cc: null, suivi: null, charge: 0, filtre: null, cherche: '', proj: null };
+const P = { classes: [], classeId: null, el: null, cartes: null, cc: null, suivi: null, charge: 0, tri: null, cherche: '', proj: null };
 const IC = {
   eleves: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.6c3 .1 5.5 1.9 5.5 5.4"/></svg>',
   reglages: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
@@ -241,11 +241,14 @@ async function cartesVuesPeriode(debut, fin) {
    LES ÉLÈVES : une seule liste
    ===================================================================== */
 const PERIODES = [['jour', "Aujourd'hui"], ['semaine', 'Semaine'], ['total', 'Depuis le début']];
+const TRIS = [['der', 'Connexion'], ['temps', 'Temps'], ['vues', 'Cartes vues'], ['rep', 'Réponses']];
 async function vProfEleves(arg, date) {
-  if (arg === 'suivre' || arg === 'tous') { P.filtre = arg; localStorage.setItem('pclab_prof_filtre', arg); }
+  // « Voir » les élèves à suivre (depuis l'accueil) : la semaine, les moins actifs en premier, inactifs dépliés
+  if (arg === 'suivre') { P.periode = 'semaine'; P.date = null; P.tri = { cle: 'temps', sens: 1 }; P.inactifs = true; history.replaceState(null, '', '#/prof/eleves'); }
   if (['jour', 'semaine', 'total'].includes(arg)) { P.periode = arg; localStorage.setItem('pclab_prof_periode', arg); P.date = date || null; }
   if (!P.periode) P.periode = localStorage.getItem('pclab_prof_periode') || 'jour';
-  if (!['tous', 'suivre'].includes(P.filtre)) P.filtre = localStorage.getItem('pclab_prof_filtre') || 'tous';
+  if (!P.tri) { try { P.tri = JSON.parse(localStorage.getItem('pclab_prof_tri')); } catch (e) { } }
+  if (!P.tri || !TRIS.some(([k]) => k === P.tri.cle)) P.tri = { cle: 'temps', sens: -1 };
   if (!frais()) attente('eleves'); await charger();
   const a = auj(), n = P.el.length, per = P.periode;
   // période affichée
@@ -264,14 +267,26 @@ async function vProfEleves(arg, date) {
     const t = tempsDe(e.eleve_id).filter(filtreT);
     return { e, st: statut(e), sec: somme(t), cartes: somme(t, 'cartes'), chaps: [...new Set(t.map(x => x.chapitre))].filter(Boolean).sort((x, y) => x - y), der: t.map(x => x.derniere).sort().pop(), t };
   });
-  const vus = rows.filter(r => (P.filtre === 'tous' || r.st.c !== 'vert') && (!q || (r.e.identifiant + ' ' + (r.e.prenom || '')).toLowerCase().includes(q)))
-    .sort((x, y) => y.sec - x.sec || x.st.ordre - y.st.ordre || (x.e.prenom || x.e.identifiant).localeCompare(y.e.prenom || y.e.identifiant));
   const actifs = rows.filter(r => r.sec);
   const l7 = per === 'semaine' ? Array.from({ length: 7 }, (_, i) => jourPlus(P.date, i)) : [];
   const max7 = Math.max(900, ...rows.flatMap(r => l7.map(j => somme(r.t.filter(x => x.jour === j)))));
   const mini = r => `<span class="mini7" title="Lundi → dimanche">${l7.map(j => { const v = somme(r.t.filter(x => x.jour === j)); return `<span style="height:${v ? Math.max(12, pct(v, max7)) : 4}%" class="${v ? '' : 'vide'}"></span>`; }).join('')}</span>`;
   const vuesP = per === 'total' ? null : await cartesVuesPeriode(P.date, per === 'jour' ? P.date : jourPlus(P.date, 6));
   const nbVues = r => vuesP ? `${pluriel(vuesP[r.e.eleve_id]?.size || 0, 'carte vue', 'cartes vues')}<br>` : '';
+  // tri ; la dernière connexion (dernière carte répondue) n'a de sens que dans la vue jour
+  const tris = TRIS.filter(([k]) => per === 'jour' || k !== 'der');
+  const tri = tris.some(([k]) => k === P.tri.cle) ? P.tri : { cle: 'temps', sens: -1 };
+  const val = {
+    der: r => r.der || '',
+    temps: r => r.sec,
+    vues: r => per === 'total' ? r.e.vues : (vuesP?.[r.e.eleve_id]?.size || 0),
+    rep: r => r.cartes,
+  }[tri.cle];
+  const nomTri = r => r.e.prenom || r.e.identifiant;
+  const trouves = rows.filter(r => !q || (r.e.identifiant + ' ' + (r.e.prenom || '')).toLowerCase().includes(q));
+  const vus = trouves.filter(r => r.sec).sort((x, y) => { const a1 = val(x), b1 = val(y); return (a1 > b1 ? 1 : a1 < b1 ? -1 : 0) * tri.sens || nomTri(x).localeCompare(nomTri(y)); });
+  // les élèves sans activité sur la période sont regroupés en bas, repliés
+  const sans = trouves.filter(r => !r.sec).sort((x, y) => x.st.ordre - y.st.ordre || nomTri(x).localeCompare(nomTri(y)));
   const meta = r => !r.sec ? esc(r.st.t)
     : per === 'jour' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}${r.chaps.length ? `<br>Ch. ${r.chaps.join(', ')}` : ''}<br>${heureFr(r.der)}`
     : per === 'semaine' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}<br>${mini(r)}` : `${pluriel(r.e.vues, 'carte vue', 'cartes vues')}<br>${pluriel(r.cartes, 'réponse')}`;
@@ -283,13 +298,17 @@ async function vProfEleves(arg, date) {
   <div class="seg mx" role="tablist">${PERIODES.map(([k, l]) => `<button class="${per === k ? 'on' : ''}" data-per="${k}">${l}</button>`).join('')}</div>
   ${per !== 'total' ? `<div class="nav-jour mx"><button class="btn-nav" data-date="${prec}" aria-label="Précédent">‹</button><b>${lib}</b>${suiv ? `<button class="btn-nav" data-date="${suiv}" aria-label="Suivant">›</button>` : '<span class="btn-nav off">›</span>'}</div>` : ''}
   <p class="resume mx"><b>${actifs.length} / ${n}</b> ${per === 'total' ? 'ont déjà travaillé' : 'ont travaillé'} · <b>${duree(somme(actifs, 'sec'))}</b> au total</p>
-  <div class="chips mx">${[['tous', 'Tous'], ['suivre', 'À suivre']].map(([k, l]) => `<button class="chip ${P.filtre === k ? 'on' : ''}" data-f="${k}">${l}</button>`).join('')}</div>
-  <div class="mx liste-el">${vus.map(ligne).join('') || '<p class="note">Aucun élève ici.</p>'}</div>
+  <p class="petit mx" style="margin:0 16px">Trier par</p>
+  <div class="chips tris mx">${tris.map(([k, l]) => `<button class="chip ${tri.cle === k ? 'on' : ''}" data-tri="${k}">${l}${tri.cle === k ? (tri.sens < 0 ? ' ↓' : ' ↑') : ''}</button>`).join('')}</div>
+  <div class="mx liste-el">${vus.map(ligne).join('') || `<p class="note">${q && !sans.length ? 'Aucun élève trouvé.' : 'Aucun élève actif ici.'}</p>`}</div>
+  ${sans.length ? `<details class="panel mx repli sans-activite" ${P.inactifs || q ? 'open' : ''}><summary><b>${pluriel(sans.length, 'élève')} sans activité</b></summary><div class="liste-el">${sans.map(ligne).join('')}</div></details>` : ''}
   <p class="note">À droite : temps de travail sur la période. Pastille <span class="dot vert in"></span> révise régulièrement · <span class="dot orange in"></span> à relancer · <span class="dot rouge in"></span> rien depuis 10 jours.</p>`, 'eleves');
   const re = () => surPlaceP(() => vProfEleves());
   APP.querySelectorAll('[data-per]').forEach(b => b.onclick = () => { P.periode = b.dataset.per; localStorage.setItem('pclab_prof_periode', P.periode); P.date = null; re(); });
   APP.querySelectorAll('[data-date]').forEach(b => b.onclick = () => { P.date = b.dataset.date; re(); });
-  APP.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { P.filtre = b.dataset.f; localStorage.setItem('pclab_prof_filtre', P.filtre); re(); });
+  const rep = APP.querySelector('details.sans-activite'); if (rep) rep.addEventListener('toggle', () => { if (!q) P.inactifs = rep.open; });
+  // toucher à nouveau le même tri inverse l'ordre
+  APP.querySelectorAll('[data-tri]').forEach(b => b.onclick = () => { const k = b.dataset.tri; P.tri = { cle: k, sens: tri.cle === k ? -tri.sens : -1 }; localStorage.setItem('pclab_prof_tri', JSON.stringify(P.tri)); re(); });
   const c = document.getElementById('cherche');
   c.oninput = () => { P.cherche = c.value; clearTimeout(c._t); c._t = setTimeout(async () => { await surPlaceP(() => vProfEleves()); const n2 = document.getElementById('cherche'); n2.focus(); n2.setSelectionRange(n2.value.length, n2.value.length); }, 250); };
 }
