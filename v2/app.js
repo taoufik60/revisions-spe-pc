@@ -297,8 +297,23 @@ async function vCartes(kind, arg) {
     title = 'Préparer un examen'; sub = 'Ch. ' + nums.join(', '); back = '#/examen'; backLabel = 'Examen'; color = 'gen';
   }
   if (!cards.length) { page(head(back, backLabel, esc(title)) + '<p class="note" style="margin-top:30px">Aucune carte à revoir ici pour le moment.</p>', 'accueil'); return; }
-  S.session = { kind, cards, queue: cards.map((_, i) => i), pos: 0, revealed: false, flipped: false, acquired: 0, retries: 0, seen: new Set(), moitie: new Set(), finies: new Set(), hard: new Set(), title, sub, back, backLabel, color, total: cards.length };
+  S.session = { kind, cards, queue: cards.map((_, i) => i), pos: 0, revealed: false, flipped: false, acquired: 0, retries: 0, seen: new Set(), moitie: new Set(), finies: new Set(), hard: new Set(), reussies: new Set(), vus: {}, title, sub, back, backLabel, color, total: cards.length };
   drawCarte();
+}
+/* carte intercalée quand la carte à revoir est la dernière : de préférence une carte réussie, jamais deux fois la même de suite */
+function carteRappel(s, i) {
+  const c = s.cards[i];
+  let autres = s.cards.filter(x => x.id !== c.id);
+  if (!autres.length) { // séance d'une seule carte : on prend dans son paquet
+    autres = (S.parts[c.slug] || []).filter(x => x.id !== c.id);
+    const vues = autres.filter(x => S.suivi[x.id]); if (vues.length) autres = vues;
+  }
+  const neuves = autres.filter(x => x.id !== s.dernierRappel), choix = neuves.length ? neuves : autres;
+  if (!choix.length) return null;
+  const ok = choix.filter(x => s.reussies.has(x.id)), lot = ok.length ? ok : choix;
+  const min = Math.min(...lot.map(x => s.vus[x.id] || 0)), x = melanger(lot.filter(y => (s.vus[y.id] || 0) === min))[0];
+  s.vus[x.id] = min + 1; s.dernierRappel = x.id;
+  return { c: x, vert: s.reussies.has(x.id) };
 }
 /* fiche de révision en fin de série : les cartes à revoir puis presque sues, question + réponse */
 function ficheRevision(s) {
@@ -337,12 +352,14 @@ function drawCarte() {
     if (h) h.onclick = () => { const q = [...s.hard].sort((a, b) => a - b); Object.assign(s, { queue: q, pos: 0, acquired: 0, retries: 0, seen: new Set(), moitie: new Set(), finies: new Set(), hard: new Set(), total: q.length }); drawCarte(); };
     return;
   }
-  const c = s.cards[s.queue[s.pos]];
+  const e = s.queue[s.pos], rappel = typeof e === 'object' ? e : null;
+  const c = rappel ? rappel.c : s.cards[e];
   const img = side => c.image && c.image_cote === side ? `<img src="img/${esc(c.image)}" alt="Schéma">` : '';
   const tag = !s.flipped ? (c.type ? `<p class="tag ${c.type === 'SITUATION' ? 'sit' : ''}">${esc(c.type)}</p>` : '<p class="tag">Question</p>') : '<p class="tag rep">Réponse</p>';
   const body = !s.flipped ? `<div class="qtxt">${c.question}</div>${img('q')}` : `<div class="atxt">${c.reponse}</div>${img('a')}`;
   const rate = s.seen.has(s.queue[s.pos]), moitie = !rate && s.moitie.has(s.queue[s.pos]) && s.queue.indexOf(s.queue[s.pos]) < s.pos;
-  const revient = rate ? '<span class="revient rate" role="img" aria-label="Carte à revoir : elle revient" title="Carte à revoir : elle revient">↻</span>'
+  const revient = rappel?.vert ? '<span class="revient ok" role="img" aria-label="Carte déjà sue : petit rappel" title="Carte déjà sue : petit rappel">↻</span>'
+    : rate ? '<span class="revient rate" role="img" aria-label="Carte à revoir : elle revient" title="Carte à revoir : elle revient">↻</span>'
     : moitie ? '<span class="revient moitie" role="img" aria-label="Carte presque sue : elle revient" title="Carte presque sue : elle revient">↻</span>' : '';
   const actions = !s.revealed ? `<button class="btn-main ${s.color}" id="voir">Voir la réponse</button>`
     : `<p class="ask">Tu avais trouvé ?</p><div class="grade"><button class="g0" data-r="0">Non</button><button class="g1" data-r="1">À moitié</button><button class="g2" data-r="2">Oui</button></div>`;
@@ -351,19 +368,28 @@ function drawCarte() {
   const show = () => { s.revealed = true; s.flipped = true; drawCarte(); };
   document.getElementById('carte').onclick = () => { if (!s.revealed) show(); else { s.flipped = !s.flipped; drawCarte(); } };
   const v = document.getElementById('voir'); if (v) v.onclick = show;
-  if (!s.revealed && revient && localStorage.getItem('pclab_tour_carte_q')) tour('revient', [{ sel: '.revient', text: '<b>↻</b> Cette carte revient : tu ne la connaissais <b>pas encore</b> (rouge) ou <b>presque</b> (ambre).' }]);
+  if (!s.revealed && revient && localStorage.getItem('pclab_tour_carte_q')) tour('revient', [{ sel: '.revient', text: '<b>↻</b> Cette carte revient : tu ne la connaissais <b>pas encore</b> (rouge) ou <b>presque</b> (ambre). En <b>vert</b> : tu la sais déjà, petit rappel.' }]);
   else if (!s.revealed) tour('carte_q', [{ sel: '#voir', text: 'Cherche la réponse <b>dans ta tête</b>, puis touche ici.' }]);
   else tour('carte_r', [{ sel: '.grade', text: 'Sois honnête : une carte <b>non sue revient bientôt</b>, une carte réussie revient plus tard.' }]);
   APP.querySelectorAll('[data-r]').forEach(b => b.onclick = () => {
     const rep = +b.dataset.r, i = s.queue[s.pos];
+    const suite = () => { s.pos++; s.revealed = false; s.flipped = false; drawCarte(); };
+    if (rappel) return suite(); // carte intercalée : sans effet sur la progression
     enregistrer(c.id, rep);
     const remettre = k => { const at = s.pos + 1 + k; at < s.queue.length ? s.queue.splice(at, 0, i) : s.queue.push(i); };
-    if (rep === 0) { remettre(RETOUR_NON[Math.floor(Math.random() * RETOUR_NON.length)]); s.seen.add(i); s.retries++; }
+    const seule = !s.queue.slice(s.pos + 1).some(x => x !== i); // plus aucune autre carte à intercaler
+    if (rep === 2) s.reussies.add(c.id); else s.reussies.delete(c.id);
+    if (rep < 2 && seule) { // elle revient jusqu'au « Oui », après une autre carte
+      const autre = carteRappel(s, i);
+      s.queue.splice(s.pos + 1, s.queue.length, ...(autre ? [autre, i] : [i]));
+      if (rep === 0) { s.seen.add(i); s.retries++; } else s.moitie.add(i);
+    }
+    else if (rep === 0) { remettre(RETOUR_NON[Math.floor(Math.random() * RETOUR_NON.length)]); s.seen.add(i); s.retries++; }
     else if (rep === 1 && !s.moitie.has(i)) { s.moitie.add(i); remettre(RETOUR_MOITIE); }
     else s.finies.add(i);
     s.acquired = s.finies.size;
     if (rep < 2) s.hard.add(i);
-    s.pos++; s.revealed = false; s.flipped = false; drawCarte();
+    suite();
   });
 }
 
