@@ -125,6 +125,21 @@ function seriesPartie(p) {
   const t = tailles(ids.length), k = Math.min(st.k, t.length - 1), debut = t.slice(0, k).reduce((a, b) => a + b, 0);
   return { cle, st, k, nb: t.length, ids: st.ordre.slice(debut, debut + t[k]) };
 }
+/* reprise d'une série commencée aujourd'hui sur cet appareil */
+const cleReprise = slug => 'pclab_reprise_' + slug;
+function lireReprise(slug, se) {
+  let r = null; try { r = JSON.parse(localStorage.getItem(cleReprise(slug))); } catch (e) { }
+  return r && r.jour === auj() && r.k === se.k && r.ids.join() === se.ids.join() && r.queue.length ? r : null;
+}
+function noterReprise(s) {
+  if (s.kind !== 'partie' || !S.serie || s.serieFinie) return;
+  const cle = cleReprise(S.serie.slug), queue = s.queue.slice(s.pos).filter(x => typeof x === 'number');
+  try {
+    if (!queue.length) return localStorage.removeItem(cle);
+    localStorage.setItem(cle, JSON.stringify({ jour: auj(), k: S.serie.k, ids: s.cards.map(c => c.id), queue, retries: s.retries,
+      seen: [...s.seen], moitie: [...s.moitie], finies: [...s.finies], hard: [...s.hard], reussies: [...s.reussies] }));
+  } catch (e) { }
+}
 const chapNumDe = c => { const i = partInfo(c.slug); return i ? i.c.num : 0; };
 function entrelacer(cards) {
   const groupes = new Map(); cards.forEach(c => { const n = chapNumDe(c); if (!groupes.has(n)) groupes.set(n, []); groupes.get(n).push(c); });
@@ -224,7 +239,7 @@ function vPartie(slug) {
   const { c, p } = info, i = c.parties.indexOf(p) + 1, r = compte(idsPart(p)), vues = p.n - r.nouvelle;
   const sub = (c.parties.length > 1 ? `Partie ${i} / ${c.parties.length} · ` : '') + `Ch. ${c.num} ${esc(c.titre)}`;
   page(head(`#/chapitre/${c.num}`, `Chapitre ${c.num}`, esc(p.titre), sub) + `<div style="height:4px"></div>
-  ${(() => { const se = seriesPartie(p); return big('ch compact', `#/cartes/partie/${slug}`, ICON.cards, 'Flashcards', se.nb > 1 ? `${p.n} cartes en ${se.nb} séries · prochaine : série ${se.k + 1} (${se.ids.length} cartes)` : `${p.n} cartes${vues ? '' : ' · pas encore commencé'}${r.due ? ` · ${r.due} à revoir` : ''}`); })()}
+  ${(() => { const se = seriesPartie(p), rp = lireReprise(slug, se), reste = rp ? new Set(rp.queue).size : 0; return big('ch compact', `#/cartes/partie/${slug}`, ICON.cards, 'Flashcards', rp ? `Reprendre${se.nb > 1 ? ` la série ${se.k + 1}` : ''} · ${reste} carte${reste > 1 ? 's' : ''} restante${reste > 1 ? 's' : ''}` : se.nb > 1 ? `${p.n} cartes en ${se.nb} séries · prochaine : série ${se.k + 1} (${se.ids.length} cartes)` : `${p.n} cartes${vues ? '' : ' · pas encore commencé'}${r.due ? ` · ${r.due} à revoir` : ''}`); })()}
   ${big('mid compact off', '#', ICON.qcm, 'QCM', 'Bientôt disponible')}
   <a class="link-discret" href="#/consulter/${slug}">Consulter les cartes</a>`, 'accueil');
 }
@@ -298,6 +313,9 @@ async function vCartes(kind, arg) {
   }
   if (!cards.length) { page(head(back, backLabel, esc(title)) + '<p class="note" style="margin-top:30px">Aucune carte à revoir ici pour le moment.</p>', 'accueil'); return; }
   S.session = { kind, cards, queue: cards.map((_, i) => i), pos: 0, revealed: false, flipped: false, acquired: 0, retries: 0, seen: new Set(), moitie: new Set(), finies: new Set(), hard: new Set(), reussies: new Set(), vus: {}, title, sub, back, backLabel, color, total: cards.length };
+  const rp = kind === 'partie' ? lireReprise(arg, S.serie) : null;
+  if (rp && rp.queue.every(i => i < cards.length)) Object.assign(S.session, { queue: rp.queue, retries: rp.retries || 0, seen: new Set(rp.seen), moitie: new Set(rp.moitie),
+    finies: new Set(rp.finies), hard: new Set(rp.hard), reussies: new Set(rp.reussies), acquired: rp.finies.length, reprise: true });
   drawCarte();
 }
 /* carte intercalée quand la carte à revoir est la dernière : de préférence une carte réussie, jamais deux fois la même de suite */
@@ -333,6 +351,7 @@ function drawCarte() {
     const ser = s.kind === 'partie' && S.serie && S.serie.nb > 1 ? S.serie : null;
     if (ser && !s.serieFinie) {
       s.serieFinie = true;
+      try { localStorage.removeItem(cleReprise(ser.slug)); } catch (e) { }
       if (ser.k + 1 < ser.nb) { ser.st.k = ser.k + 1; localStorage.setItem(ser.cle, JSON.stringify(ser.st)); }
       else localStorage.removeItem(ser.cle);
     }
@@ -363,7 +382,8 @@ function drawCarte() {
     : moitie ? '<span class="revient moitie" role="img" aria-label="Carte presque sue : elle revient" title="Carte presque sue : elle revient">↻</span>' : '';
   const actions = !s.revealed ? `<button class="btn-main ${s.color}" id="voir">Voir la réponse</button>`
     : `<p class="ask">Tu avais trouvé ?</p><div class="grade"><button class="g0" data-r="0">Non</button><button class="g1" data-r="1">À moitié</button><button class="g2" data-r="2">Oui</button></div>`;
-  page(top + `<div class="mx" style="display:flex;flex-direction:column;margin-top:4px"><div class="card" id="carte">${revient}${tag}${body}</div>
+  const reste = s.total - s.acquired, reprise = s.reprise ? `<p class="reprise" role="status">C'est la suite : encore ${reste} carte${reste > 1 ? 's' : ''}</p>` : '';
+  page(top + `<div class="mx" style="display:flex;flex-direction:column;margin-top:4px">${reprise}<div class="card" id="carte">${revient}${tag}${body}</div>
   <div style="display:flex;flex-direction:column;gap:10px;padding-top:18px">${actions}</div></div>`, 'accueil');
   const show = () => { s.revealed = true; s.flipped = true; drawCarte(); };
   document.getElementById('carte').onclick = () => { if (!s.revealed) show(); else { s.flipped = !s.flipped; drawCarte(); } };
@@ -373,7 +393,7 @@ function drawCarte() {
   else tour('carte_r', [{ sel: '.grade', text: 'Sois honnête : une carte <b>non sue revient bientôt</b>, une carte réussie revient plus tard.' }]);
   APP.querySelectorAll('[data-r]').forEach(b => b.onclick = () => {
     const rep = +b.dataset.r, i = s.queue[s.pos];
-    const suite = () => { s.pos++; s.revealed = false; s.flipped = false; drawCarte(); };
+    const suite = () => { s.pos++; s.revealed = false; s.flipped = false; s.reprise = false; noterReprise(s); drawCarte(); };
     if (rappel) return suite(); // carte intercalée : sans effet sur la progression
     enregistrer(c.id, rep);
     const remettre = k => { const at = s.pos + 1 + k; at < s.queue.length ? s.queue.splice(at, 0, i) : s.queue.push(i); };

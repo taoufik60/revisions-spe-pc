@@ -403,3 +403,6 @@ button.btn-nav { cursor: pointer; font: inherit; font-size: 24px; }
 .fiche-r { font-size: 16px; color: var(--ink); line-height: 1.45; padding-top: 8px; border-top: 1px dashed var(--line); }
 .fiche-carte img { max-width: 100%; max-height: 200px; object-fit: contain; align-self: center; }
 .done.avec-fiche { flex: 0 0 auto; padding: 22px 24px 8px; }
+
+/* bandeau « on reprend » au retour dans une série commencée */
+.reprise { align-self: center; margin: 0 0 10px; padding: 6px 14px; border-radius: 999px; background: var(--g2bg, #DDF1E4); color: var(--g2tx, #1D6B3E); font-size: 14px; font-weight: 700; text-align: center; }
