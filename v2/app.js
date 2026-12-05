@@ -181,7 +181,7 @@ function alerteSauvegarde() {
 /* ---------- routes ---------- */
 const ROUTES = {
   accueil: vAccueil, chapitres: vChapitres, chapitre: vChapitre, partie: vPartie, complet: vComplet,
-  cartes: vCartes, consulter: vConsulter, revisions: vRevisions, examen: vExamen, progression: vProgression, profil: vProfil,
+  cartes: vCartes, consulter: vConsulter, revisions: vRevisions, examen: vExamen, progression: vProgression, profil: vProfil, bonus: vBonus,
   aide: () => vAide(false), bienvenue: revoirExplications,
 };
 async function route() {
@@ -203,7 +203,7 @@ async function vAccueil() {
   let due = 0, vues = 0; chapitres().forEach(x => idsChap(x).forEach(id => { if (aRevoir(id)) due++; if (S.suivi[id]) vues++; }));
   const n = Math.min(due, MAX_RETARD), min = Math.max(1, Math.round(n * 0.6));
   let mission = false; try { mission = localStorage.getItem('pclab_mission') === auj(); } catch (e) { }
-  const jour = mission ? `<div class="jour-fait mx" role="status"><span class="ok" aria-hidden="true">✓</span><span><b>Mission du jour réussie !</b>${n ? `<a href="#/cartes/jour">Bonus : encore ${due} carte${due > 1 ? 's' : ''} en réserve ›</a>` : '<small>De nouvelles cartes t\'attendront demain.</small>'}</span></div>`
+  const jour = mission ? `<div class="jour-fait mx" role="status"><span class="ok" aria-hidden="true">✓</span><span><b>Mission du jour réussie !</b>${n ? '<a href="#/bonus">Bonus : clique ici ›</a>' : '<small>De nouvelles cartes t\'attendront demain.</small>'}</span></div>`
     : n ? big('jour', '#/cartes/jour', ICON.cards, 'Mission du jour', `${n} carte${n > 1 ? 's' : ''} · environ ${min} minute${min > 1 ? 's' : ''}`, 'data-tour="jour"')
     : vues ? `<div class="jour-fait mx" role="status"><span class="ok" aria-hidden="true">✓</span><span><b>Cartes du jour : c'est fait</b><small>De nouvelles cartes t'attendront demain.</small></span></div>` : '';
   page(`<div class="top home"><div><h1>Bonjour !</h1><p>${DEVISE}</p></div>${BADGE}</div><div style="height:10px"></div>
@@ -429,6 +429,17 @@ function drawCarte() {
   });
 }
 
+/* ---------- bonus du jour (après la mission) ---------- */
+async function vBonus() {
+  const due = (await loadAll()).filter(x => aRevoir(x.id)).length, n = Math.min(due, MAX_RETARD), min = Math.max(1, Math.round(n * 0.6));
+  if (!due) return vAccueil();
+  page(head('#/accueil', 'Accueil', 'Bonus du jour') + `<div class="panel mx bonus-page">
+    <p class="bonus-n"><b>${due}</b> carte${due > 1 ? 's' : ''} en réserve</p>
+    <p>Ta mission du jour est faite. Ces cartes sont aussi à revoir, mais rien ne presse : si tu ne les fais pas aujourd'hui, elles reviendront dans tes prochaines missions.</p>
+    <p>Une série bonus, c'est <b>${MAX_RETARD} cartes au maximum</b>, les plus fragiles d'abord.</p></div>
+  ${big('gen', '#/cartes/jour', ICON.cards, 'Faire une série bonus', `${n} carte${n > 1 ? 's' : ''} · environ ${min} minute${min > 1 ? 's' : ''}`)}
+  <a class="link-discret" href="#/accueil" style="text-decoration:none;font-weight:700">Pas maintenant</a>`, 'accueil');
+}
 /* ---------- consulter ---------- */
 async function vConsulter(slug) {
   if (!partInfo(slug)) return vAccueil();

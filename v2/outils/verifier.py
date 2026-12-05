@@ -14,7 +14,7 @@ PAGES = [
   ('eleve', 'accueil'), ('eleve', 'chapitres'), ('eleve', 'chapitre/1'), ('eleve', 'partie/ch1-p0-formules-calcul'),
   ('eleve', 'cartes/partie/ch1-p0-formules-calcul'), ('eleve', 'consulter/ch1-p1-acides-bases-ph'), ('eleve', 'complet/5'),
   ('eleve', 'revisions'), ('eleve', 'examen'), ('eleve', 'cartes/jour'), ('eleve', 'cartes/difficiles/tous'),
-  ('eleve', 'progression'), ('eleve', 'profil'), ('eleve', 'cartes/partie/ch1-p0-formules-calcul', 'serie'),
+  ('eleve', 'progression'), ('eleve', 'bonus'), ('eleve', 'profil'), ('eleve', 'cartes/partie/ch1-p0-formules-calcul', 'serie'),
 ]
 
 def chrome():
