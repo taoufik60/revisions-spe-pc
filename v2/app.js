@@ -435,8 +435,8 @@ async function vBonus() {
   if (!due) return vAccueil();
   page(head('#/accueil', 'Accueil', 'Bonus du jour') + `<div class="panel mx bonus-page">
     <p class="bonus-n"><b>${due}</b> carte${due > 1 ? 's' : ''} en réserve</p>
-    <p>Ta mission du jour est faite. Ces cartes sont aussi à revoir, mais rien ne presse : si tu ne les fais pas aujourd'hui, elles reviendront dans tes prochaines missions.</p>
-    <p>Une série bonus, c'est <b>${MAX_RETARD} cartes au maximum</b>, les plus fragiles d'abord.</p></div>
+    <p>À toi de voir : tu peux les faire maintenant ou les laisser pour tes prochaines missions.</p>
+    <p><b>${MAX_RETARD} cartes</b> par série.</p></div>
   ${big('gen', '#/cartes/jour', ICON.cards, 'Faire une série bonus', `${n} carte${n > 1 ? 's' : ''} · environ ${min} minute${min > 1 ? 's' : ''}`)}
   <a class="link-discret" href="#/accueil" style="text-decoration:none;font-weight:700">Pas maintenant</a>`, 'accueil');
 }
