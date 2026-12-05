@@ -200,14 +200,21 @@ function chapCourant() {
 }
 async function vAccueil() {
   const c = chapCourant();
-  let due = 0; chapitres().forEach(x => idsChap(x).forEach(id => { if (aRevoir(id)) due++; }));
+  let due = 0, vues = 0; chapitres().forEach(x => idsChap(x).forEach(id => { if (aRevoir(id)) due++; if (S.suivi[id]) vues++; }));
+  const n = Math.min(due, MAX_RETARD), min = Math.max(1, Math.round(n * 0.6));
+  let mission = false; try { mission = localStorage.getItem('pclab_mission') === auj(); } catch (e) { }
+  const jour = mission ? `<div class="jour-fait mx" role="status"><span class="ok" aria-hidden="true">✓</span><span><b>Mission du jour réussie !</b>${n ? `<a href="#/cartes/jour">Bonus : encore ${due} carte${due > 1 ? 's' : ''} en réserve ›</a>` : '<small>De nouvelles cartes t\'attendront demain.</small>'}</span></div>`
+    : n ? big('jour', '#/cartes/jour', ICON.cards, 'Mission du jour', `${n} carte${n > 1 ? 's' : ''} · environ ${min} minute${min > 1 ? 's' : ''}`, 'data-tour="jour"')
+    : vues ? `<div class="jour-fait mx" role="status"><span class="ok" aria-hidden="true">✓</span><span><b>Cartes du jour : c'est fait</b><small>De nouvelles cartes t'attendront demain.</small></span></div>` : '';
   page(`<div class="top home"><div><h1>Bonjour !</h1><p>${DEVISE}</p></div>${BADGE}</div><div style="height:10px"></div>
   ${S.message ? `<div class="panel mx msg-eleve"><b>Message de ton professeur</b><div>${esc(S.message.message).replace(/\n/g, '<br>')}</div><small>${new Date(S.message.message_le).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}</small></div>` : ''}
+  ${jour}
   ${c ? big('ch compact', `#/chapitre/${c.num}`, ICON.book, 'Travailler un chapitre', `Ch. ${c.num} · ${esc(c.titre)}`, 'data-tour="chap"') : '<p class="note">Ton professeur n\'a pas encore ouvert de chapitre.</p>'}
-  ${big('gen compact', '#/revisions', ICON.cal, 'Révisions générales', due ? `${due} carte${due > 1 ? 's' : ''} à revoir aujourd'hui` : 'Rien à revoir aujourd\'hui', 'data-tour="rev"')}`, 'accueil');
+  ${big('gen compact', '#/revisions', ICON.cal, 'Révisions générales', 'Préparer un examen, cartes à consolider', 'data-tour="rev"')}`, 'accueil');
   tour('accueil', [
     { sel: '[data-tour="chap"]', text: 'Travaille le chapitre vu en classe, <b>partie par partie</b>.' },
-    { sel: '[data-tour="rev"]', text: 'Chaque jour, tes <b>cartes à revoir</b> t\'attendent ici.' },
+    { sel: '[data-tour="jour"]', text: 'Ta <b>mission du jour</b> : les cartes à revoir aujourd\'hui. Si tu veux, tu pourras ensuite en faire plus.' },
+    { sel: '[data-tour="rev"]', text: 'Pour <b>préparer un examen</b> ou revoir tes cartes difficiles.' },
     { sel: 'nav.tabs a[href="#/progression"]', text: 'Ta <b>progression</b>, carte par carte.' },
     { sel: 'nav.tabs a[href="#/profil"]', text: 'Couleurs et <b>installation</b> sur ton téléphone.' },
   ]);
@@ -241,7 +248,7 @@ function vPartie(slug) {
   page(head(`#/chapitre/${c.num}`, `Chapitre ${c.num}`, esc(p.titre), sub) + `<div style="height:4px"></div>
   ${(() => { const se = seriesPartie(p), rp = lireReprise(slug, se), reste = rp ? new Set(rp.queue).size : 0; return big('ch compact', `#/cartes/partie/${slug}`, ICON.cards, 'Flashcards', rp ? `Reprendre${se.nb > 1 ? ` la série ${se.k + 1}` : ''} · ${reste} carte${reste > 1 ? 's' : ''} restante${reste > 1 ? 's' : ''}` : se.nb > 1 ? `${p.n} cartes en ${se.nb} séries · prochaine : série ${se.k + 1} (${se.ids.length} cartes)` : `${p.n} cartes${vues ? '' : ' · pas encore commencé'}${r.due ? ` · ${r.due} à revoir` : ''}`); })()}
   ${big('mid compact off', '#', ICON.qcm, 'QCM', 'Bientôt disponible')}
-  <a class="link-discret" href="#/consulter/${slug}">Consulter les cartes</a>`, 'accueil');
+  ${S.consulter !== false ? `<a class="link-discret" href="#/consulter/${slug}">Consulter les cartes</a>` : ''}`, 'accueil');
 }
 function vComplet(n) {
   const c = chap(n); if (!c) return vAccueil();
@@ -256,9 +263,9 @@ async function vRevisions() {
   const due = all.filter(x => aRevoir(x.id)), dif = all.filter(x => etat(x.id) === 'consolider').length;
   const retard = due.length > MAX_RETARD, n = Math.min(due.length, MAX_RETARD), min = Math.max(1, Math.round(n * 0.6));
   page(head('#/accueil', 'Accueil', 'Révisions générales', 'Tous les chapitres déjà vus en classe') + `<div style="height:4px"></div>
-  ${n ? big('gen', '#/cartes/jour', ICON.cards, 'Mes cartes du jour', `${n} carte${n > 1 ? 's' : ''} · environ ${min} minute${min > 1 ? 's' : ''}`)
+  ${n ? big('gen', '#/cartes/jour', ICON.cards, 'Mission du jour', `${n} carte${n > 1 ? 's' : ''} · environ ${min} minute${min > 1 ? 's' : ''}`)
       : `<div class="mx" style="background:var(--doneBg);border-radius:18px;padding:20px;display:flex;gap:14px;align-items:center;color:var(--doneTx)"><b style="font-size:18px">Cartes du jour : c'est fait</b></div>`}
-  ${retard ? `<p class="note" style="text-align:left;margin:0 20px;color:var(--muted)">Tu as pris un peu de retard, ce n'est pas grave : on te propose ${MAX_RETARD} cartes par jour, les plus fragiles d'abord. Le reste suivra.</p>` : ''}
+  ${retard ? `<p class="note" style="text-align:left;margin:0 20px;color:var(--muted)">Tu as pris un peu de retard, ce n'est pas grave : ta mission, c'est ${MAX_RETARD} cartes, les plus fragiles d'abord. Tu pourras en faire plus en bonus.</p>` : ''}
   <a class="big genmid mx" href="#/examen"><span class="row"><span style="flex:1;display:flex;flex-direction:column;gap:3px"><span style="font-size:17px;font-weight:800">Préparer un examen</span><span style="font-size:14px;color:var(--genText)">Choisis tes chapitres : DS, bac blanc, bac</span></span><span class="go">${ICON.go}</span></span></a>
   <a class="row-link mx" href="#/cartes/difficiles/tous"><span><b>Mes cartes à consolider</b><small>${dif} carte${dif > 1 ? 's' : ''}, tous chapitres</small></span>${ICON.chev}</a>`, 'accueil');
 }
@@ -303,7 +310,8 @@ async function vCartes(kind, arg) {
     back = arg === 'tous' ? '#/revisions' : `#/complet/${arg}`; backLabel = 'Retour'; color = arg === 'tous' ? 'gen' : 'ch';
   } else if (kind === 'jour') {
     cards = entrelacer(parFragilite((await loadAll()).filter(x => aRevoir(x.id))).slice(0, MAX_RETARD));
-    title = 'Mes cartes du jour'; sub = 'Tous chapitres'; back = '#/revisions'; backLabel = 'Révisions'; color = 'gen';
+    let fait = false; try { fait = localStorage.getItem('pclab_mission') === auj(); } catch (e) { }
+    title = fait ? 'Bonus du jour' : 'Mission du jour'; sub = 'Tous chapitres'; back = '#/accueil'; backLabel = 'Accueil'; color = 'gen';
   } else if (kind === 'examen') {
     const nums = arg.split(',').map(Number).filter(n => chap(n));
     const pool = (await Promise.all(nums.map(loadChap))).flat().filter(x => S.suivi[x.id]);
@@ -349,6 +357,8 @@ function drawCarte() {
   if (done) {
     const nh = s.hard.size;
     const ser = s.kind === 'partie' && S.serie && S.serie.nb > 1 ? S.serie : null;
+    if (s.kind === 'jour' && !s.missionNotee) { s.missionNotee = true; try { localStorage.setItem('pclab_mission', auj()); } catch (e) { } }
+    const bonus = s.kind === 'jour' ? Object.keys(S.suivi).filter(aRevoir).length : 0;
     if (ser && !s.serieFinie) {
       s.serieFinie = true;
       try { localStorage.removeItem(cleReprise(ser.slug)); } catch (e) { }
@@ -356,12 +366,14 @@ function drawCarte() {
       else localStorage.removeItem(ser.cle);
     }
     const suite = ser && ser.k + 1 < ser.nb ? tailles(ser.st.ordre.length)[ser.k + 1] : 0;
-    page(top + `<div class="done${nh ? ' avec-fiche' : ''}"><span style="width:72px;height:72px;border-radius:999px;background:#DDF1E4;display:flex;align-items:center;justify-content:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D6B3E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg></span>
-    <p style="margin:0;font-size:24px;font-weight:800;color:var(--title)">${ser ? `Série ${ser.k + 1} / ${ser.nb} terminée !` : 'Paquet terminé !'}</p><p style="margin:0;font-size:17px;font-weight:700;color:var(--ink)">${s.total - s.hard.size} carte${s.total - s.hard.size > 1 ? 's' : ''} réussie${s.total - s.hard.size > 1 ? 's' : ''} sur ${s.total} !</p><p style="margin:0;font-size:14px;color:var(--muted)">Les cartes à revoir reviendront bientôt.</p>
-    ${nh ? `<button class="btn-main ${s.color}" style="width:100%;margin-top:10px" id="hard">${nh > 1 ? `Revoir mes ${nh} cartes difficiles` : 'Revoir ma carte difficile'}</button>` : '<p style="margin:0;font-weight:700;color:#1D6B3E">Aucune carte difficile : bravo !</p>'}
+    page(top + `<div class="done${nh && s.kind !== 'jour' ? ' avec-fiche' : ''}">${s.kind === 'jour' ? '<p class="bravo">Bravo !</p>' : `<span style="width:72px;height:72px;border-radius:999px;background:#DDF1E4;display:flex;align-items:center;justify-content:center"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1D6B3E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L19 7"/></svg></span>`}
+    <p style="margin:0;font-size:24px;font-weight:800;color:var(--title)">${ser ? `Série ${ser.k + 1} / ${ser.nb} terminée !` : s.kind === 'jour' ? (s.title === 'Bonus du jour' ? 'Bonus terminé !' : 'Mission du jour réussie !') : 'Paquet terminé !'}</p>${s.kind === 'jour' ? '' : `<p style="margin:0;font-size:17px;font-weight:700;color:var(--ink)">${s.total - s.hard.size} carte${s.total - s.hard.size > 1 ? 's' : ''} réussie${s.total - s.hard.size > 1 ? 's' : ''} sur ${s.total} !</p><p style="margin:0;font-size:14px;color:var(--muted)">Les cartes à revoir reviendront bientôt.</p>
+    ${nh ? `<button class="btn-main ${s.color}" style="width:100%;margin-top:10px" id="hard">${nh > 1 ? `Revoir mes ${nh} cartes difficiles` : 'Revoir ma carte difficile'}</button>` : '<p style="margin:0;font-weight:700;color:#1D6B3E">Aucune carte difficile : bravo !</p>'}`}
     ${suite ? `<button class="btn-main ch" style="width:100%" id="serieSuiv">Continuer avec la série ${ser.k + 2} (${suite} cartes)</button><a class="link-discret" href="${s.back}" style="text-decoration:none;font-weight:700">M'arrêter là</a>` : ''}
+    ${bonus ? `<button class="btn-main gen" style="width:100%" id="bonus">Continuer en bonus (${Math.min(bonus, MAX_RETARD)} cartes)</button><a class="link-discret" href="#/accueil" style="text-decoration:none;font-weight:700">M'arrêter là</a>` : ''}
     ${s.kind === 'examen' && S.examPool && S.examPool.pool.some(x => !S.examPool.faites.has(x.id)) ? `<button class="btn-main gen" style="width:100%" id="suivante">Série suivante (${Math.min(SERIE_EXAMEN, S.examPool.pool.filter(x => !S.examPool.faites.has(x.id)).length)} cartes)</button>` : ''}
-    <button class="link-discret" style="text-decoration:none;color:var(--${s.color});font-weight:700" id="again">Recommencer ${s.kind === 'examen' || ser ? 'cette série' : 'tout le paquet'}</button></div>${ficheRevision(s)}`, 'accueil');
+    <button class="link-discret" style="text-decoration:none;color:var(--${s.color});font-weight:700${s.kind === 'jour' ? ';display:none' : ''}" id="again">Recommencer ${s.kind === 'examen' || ser ? 'cette série' : 'tout le paquet'}</button></div>${s.kind === 'jour' ? '' : ficheRevision(s)}`, 'accueil');
+    const bo = document.getElementById('bonus'); if (bo) bo.onclick = () => vCartes('jour');
     const ss = document.getElementById('serieSuiv');
     if (ss) ss.onclick = () => vCartes('partie', ser.slug);
     const sv = document.getElementById('suivante');
@@ -416,6 +428,7 @@ function drawCarte() {
 /* ---------- consulter ---------- */
 async function vConsulter(slug) {
   if (!partInfo(slug)) return vAccueil();
+  if (S.consulter === false) { location.replace(`#/partie/${slug}`); return; }
   const { p } = partInfo(slug), cards = await loadPart(slug);
   if (!S.consult || S.consult.slug !== slug) S.consult = { slug, q: '', open: 0, shown: false };
   const k = S.consult, norm = x => x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/<[^>]+>/g, ' ');
@@ -600,7 +613,7 @@ async function demarrer() {
     try { S.suivi = JSON.parse(localStorage.getItem('pclab_apercu_suivi') || '{}'); } catch (e) { S.suivi = {}; }
   } else {
     S.theme = S.eleve.theme || 'ocean';
-    try { const { data: cl } = await sb.from('classes').select('message,message_le').eq('id', S.eleve.classe_id).maybeSingle(); S.message = cl && cl.message ? cl : null; } catch (e) { }
+    try { const { data: cl } = await sb.from('classes').select('*').eq('id', S.eleve.classe_id).maybeSingle(); S.message = cl && cl.message ? cl : null; S.consulter = !cl || cl.consulter !== false; } catch (e) { }
     const { data: cc } = await sb.from('classe_chapitres').select('chapter_id').eq('classe_id', S.eleve.classe_id).eq('active', true);
     S.ouverts = (cc || []).map(x => +x.chapter_id);
     try { const { data: pm, error } = await sb.from('classe_parties_masquees').select('slug').eq('classe_id', S.eleve.classe_id); if (!error) masquerParties(new Set((pm || []).map(x => x.slug))); } catch (e) { }

@@ -21,8 +21,11 @@ create table if not exists classes (
   message          text,                 -- message affiché sur l'accueil des élèves
   message_le       timestamptz,
   objectif_seances smallint not null default 3 check (objectif_seances between 1 and 7),
+  consulter        boolean not null default true,   -- « Consulter les cartes » visible pour les élèves
   cree_le          timestamptz not null default now()
 );
+
+alter table classes add column if not exists consulter boolean not null default true;
 
 create table if not exists eleves (
   id          uuid primary key default gen_random_uuid(),

@@ -15,7 +15,7 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
   const ouverts = [1, 2, 3, 4, 5, 6];
   const cartes = idx.chapitres.filter(c => ouverts.includes(c.num)).flatMap(c => c.parties.flatMap(idsPart));
   const PRENOMS = ['Inès', 'Yanis', 'Lina', 'Adam', null, 'Rayan', 'Chloé', 'Lucas', 'Maëlys', 'TS1-26-10', 'Léa', 'Mathis', 'Aya', 'Lucas B.', 'Sarah', 'Noah', 'Jade', 'Hugo', 'Manon', null, 'Enzo', 'Bilal', 'Camille', 'Enzo M.', 'Zoé', 'Louis', 'Anaïs', 'Mehdi'];
-  const D = { classes: [{ id: 'c1', prof_id: 'p', nom: 'TS1 Spé PC', annee: '2026-2027', objectif_seances: 3, message: 'DS vendredi sur les chapitres 4 et 5.', message_le: ilYa(3).toISOString() }], cc: ouverts.map(n => ({ classe_id: 'c1', chapter_id: n, active: true })), masq: [], el: [], suivi: [], act: [] };
+  const D = { classes: [{ id: 'c1', prof_id: 'p', nom: 'TS1 Spé PC', annee: '2026-2027', objectif_seances: 3, consulter: true, message: 'DS vendredi sur les chapitres 4 et 5.', message_le: ilYa(3).toISOString() }], cc: ouverts.map(n => ({ classe_id: 'c1', chapter_id: n, active: true })), masq: [], el: [], suivi: [], act: [] };
   PRENOMS.forEach((p, i) => {
     const id = 'e' + String(i + 1).padStart(2, '0'), assidu = alea();
     D.el.push({ id, eleve_id: id, classe_id: 'c1', identifiant: `TS1-26-${String(i + 1).padStart(2, '0')}`, prenom: p && !p.startsWith('TS1') ? p : null, user_id: i === 0 ? 'u-eleve' : 'u' + i, theme: 'ocean', actif: true });

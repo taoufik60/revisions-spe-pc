@@ -485,6 +485,7 @@ async function vProfReglages(sous) {
   <div class="mx liste-reg">
     <a class="row-link" href="#/prof/reglages/comptes"><span><b>Comptes élèves et codes</b><small>${pluriel(P.el.length, 'compte')} · créer, imprimer</small></span>${ICON.chev}</a>
     <div class="row-link"><span><b>Objectif de la semaine</b><small>Séances attendues par élève</small></span><span class="stepper"><button id="objM" aria-label="Moins">−</button><b id="objV">${objectif()}</b><button id="objP" aria-label="Plus">+</button></span></div>
+    <div class="row-link"><span><b>Consulter les cartes</b><small id="consTxt">${cl.consulter === false ? 'Masqué pour les élèves' : 'Les élèves peuvent lire les cartes et leurs réponses'}</small></span><button class="interrupteur" id="cons" role="switch" aria-checked="${cl.consulter !== false}" aria-label="Consulter les cartes"><span></span></button></div>
     <a class="row-link" href="#/prof/reglages/classe"><span><b>Classes</b><small>Renommer, créer une autre classe</small></span>${ICON.chev}</a>
     <button class="row-link" id="exp"><span><b>Exporter les résultats</b><small>Fichier pour Excel ou LibreOffice</small></span>${ICON.chev}</button>
     <a class="row-link" href="#/accueil"><span><b>Voir l'application comme un élève</b><small>Votre progression de test reste sur cet appareil</small></span>${ICON.chev}</a>
@@ -496,6 +497,14 @@ async function vProfReglages(sous) {
     const { error } = await sb.from('classes').update({ objectif_seances: v }).eq('id', cl.id);
     if (error) return toast('Enregistrement impossible.');
     cl.objectif_seances = v; document.getElementById('objV').textContent = v;
+  };
+  document.getElementById('cons').onclick = async () => {
+    const b = document.getElementById('cons'), v = cl.consulter === false;
+    const { error } = await sb.from('classes').update({ consulter: v }).eq('id', cl.id);
+    if (error) return toast('Enregistrement impossible : lancez d\'abord la mise à jour 4 dans Supabase.');
+    cl.consulter = v; b.setAttribute('aria-checked', v);
+    document.getElementById('consTxt').textContent = v ? 'Les élèves peuvent lire les cartes et leurs réponses' : 'Masqué pour les élèves';
+    toast(v ? '« Consulter les cartes » est de nouveau visible.' : '« Consulter les cartes » est masqué pour les élèves.');
   };
   document.getElementById('objM').onclick = () => majObj(-1);
   document.getElementById('objP').onclick = () => majObj(1);
