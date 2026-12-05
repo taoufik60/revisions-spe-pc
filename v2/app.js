@@ -211,9 +211,13 @@ async function vAccueil() {
   ${jour}
   ${c ? big('ch compact', `#/chapitre/${c.num}`, ICON.book, 'Travailler un chapitre', `Ch. ${c.num} · ${esc(c.titre)}`, 'data-tour="chap"') : '<p class="note">Ton professeur n\'a pas encore ouvert de chapitre.</p>'}
   ${big('gen compact', '#/revisions', ICON.cal, 'Révisions générales', 'Préparer un examen, cartes à consolider', 'data-tour="rev"')}`, 'accueil');
-  tour('accueil', [
+  const capsMission = [
+    { sel: '[data-tour="jour"]', text: 'Ta <b>mission du jour</b> : les cartes à revoir aujourd\'hui. Fais-la <b>en premier</b>, c\'est ce qui t\'aide le plus à retenir.' },
+  ];
+  if (localStorage.getItem('pclab_tour_accueil')) { tour('mission', capsMission); return; }
+  if (document.querySelector('[data-tour="jour"]')) localStorage.setItem('pclab_tour_mission', '1');
+  tour('accueil', [...capsMission,
     { sel: '[data-tour="chap"]', text: 'Travaille le chapitre vu en classe, <b>partie par partie</b>.' },
-    { sel: '[data-tour="jour"]', text: 'Ta <b>mission du jour</b> : les cartes à revoir aujourd\'hui. Si tu veux, tu pourras ensuite en faire plus.' },
     { sel: '[data-tour="rev"]', text: 'Pour <b>préparer un examen</b> ou revoir tes cartes difficiles.' },
     { sel: 'nav.tabs a[href="#/progression"]', text: 'Ta <b>progression</b>, carte par carte.' },
     { sel: 'nav.tabs a[href="#/profil"]', text: 'Couleurs et <b>installation</b> sur ton téléphone.' },
@@ -373,7 +377,7 @@ function drawCarte() {
     ${bonus ? `<button class="btn-main gen" style="width:100%" id="bonus">Continuer en bonus (${Math.min(bonus, MAX_RETARD)} cartes)</button><a class="link-discret" href="#/accueil" style="text-decoration:none;font-weight:700">M'arrêter là</a>` : ''}
     ${s.kind === 'examen' && S.examPool && S.examPool.pool.some(x => !S.examPool.faites.has(x.id)) ? `<button class="btn-main gen" style="width:100%" id="suivante">Série suivante (${Math.min(SERIE_EXAMEN, S.examPool.pool.filter(x => !S.examPool.faites.has(x.id)).length)} cartes)</button>` : ''}
     <button class="link-discret" style="text-decoration:none;color:var(--${s.color});font-weight:700${s.kind === 'jour' ? ';display:none' : ''}" id="again">Recommencer ${s.kind === 'examen' || ser ? 'cette série' : 'tout le paquet'}</button></div>${s.kind === 'jour' ? '' : ficheRevision(s)}`, 'accueil');
-    const bo = document.getElementById('bonus'); if (bo) bo.onclick = () => vCartes('jour');
+    const bo = document.getElementById('bonus'); if (bo) { bo.onclick = () => vCartes('jour'); tour('bonus', [{ sel: '#bonus', text: 'Mission accomplie ! Le <b>bonus</b> est facultatif : continue seulement si tu en as envie.' }]); }
     const ss = document.getElementById('serieSuiv');
     if (ss) ss.onclick = () => vCartes('partie', ser.slug);
     const sv = document.getElementById('suivante');
