@@ -428,3 +428,12 @@ button.btn-nav { cursor: pointer; font: inherit; font-size: 24px; }
 
 .bonus-page { gap: 10px; } .bonus-page p { margin: 0; line-height: 1.45; }
 .bonus-page .bonus-n { font-size: 20px; font-weight: 800; color: var(--title); } .bonus-page .bonus-n b { font-size: 34px; color: var(--gen); }
+
+/* grille du professeur : progression par chapitre */
+.seg.deux { grid-template-columns: 1fr 1fr; }
+.grille-ch { padding: 6px 12px; gap: 0; }
+.grille-ch .gr { display: grid; align-items: center; gap: 4px; min-height: 34px; border-top: 1px solid var(--line2); text-decoration: none; color: var(--ink); }
+.grille-ch .gr.h { border-top: none; min-height: 28px; font-size: 13px; font-weight: 800; color: var(--muted); } .grille-ch .gr.h span { text-align: center; } .grille-ch .gr.h span:first-child { text-align: left; }
+.grille-ch .nm { font-size: 13px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grille-ch .gr.classe { border-top: 2px solid var(--line); }
+.grille-ch .mb { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: var(--line2); } .grille-ch .mb span { height: 100%; }

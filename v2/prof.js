@@ -290,6 +290,8 @@ async function vProfEleves(arg, date) {
   const meta = r => !r.sec ? esc(r.st.t)
     : per === 'jour' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}${r.chaps.length ? `<br>Ch. ${r.chaps.join(', ')}` : ''}<br>${heureFr(r.der)}`
     : per === 'semaine' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}<br>${mini(r)}` : `${pluriel(r.e.vues, 'carte vue', 'cartes vues')}<br>${pluriel(r.cartes, 'réponse')}`;
+  if (!P.vueT) P.vueT = localStorage.getItem('pclab_prof_vue') || 'liste';
+  const grille = per === 'total' && P.vueT === 'grille';
   const ligne = r => `<a class="item el ${r.sec ? '' : 'inactif'}" href="#/prof/eleve/${r.e.eleve_id}"><span class="dot ${r.st.c}" title="${LIB[r.st.c]}"></span>
     <span class="body"><span class="tt">${nomEl(r.e)}</span><span class="meta"><span>${meta(r)}</span></span></span>
     <span class="jauge">${r.sec ? `<b>${duree(r.sec)}</b>` : '–'}</span>${ICON.chev}</a>`;
@@ -297,13 +299,15 @@ async function vProfEleves(arg, date) {
   <div class="mx outils"><label class="field" style="flex:1">${ICON.search}<input id="cherche" placeholder="Chercher un élève" value="${esc(P.cherche)}"></label></div>
   <div class="seg mx" role="tablist">${PERIODES.map(([k, l]) => `<button class="${per === k ? 'on' : ''}" data-per="${k}">${l}</button>`).join('')}</div>
   ${per !== 'total' ? `<div class="nav-jour mx"><button class="btn-nav" data-date="${prec}" aria-label="Précédent">‹</button><b>${lib}</b>${suiv ? `<button class="btn-nav" data-date="${suiv}" aria-label="Suivant">›</button>` : '<span class="btn-nav off">›</span>'}</div>` : ''}
-  <p class="resume mx"><b>${actifs.length} / ${n}</b> ${per === 'total' ? 'ont déjà travaillé' : 'ont travaillé'} · <b>${duree(somme(actifs, 'sec'))}</b> au total</p>
+  ${per === 'total' ? `<div class="seg deux mx" role="tablist">${[['liste', 'Liste'], ['grille', 'Par chapitre']].map(([k, l]) => `<button class="${P.vueT === k ? 'on' : ''}" data-vue="${k}">${l}</button>`).join('')}</div>` : ''}
+  ${grille ? grilleChapitres(trouves.map(r => r.e).sort((x, y) => nomTri({ e: x }).localeCompare(nomTri({ e: y })))) : `<p class="resume mx"><b>${actifs.length} / ${n}</b> ${per === 'total' ? 'ont déjà travaillé' : 'ont travaillé'} · <b>${duree(somme(actifs, 'sec'))}</b> au total</p>
   <p class="petit mx" style="margin:0 16px">Trier par</p>
   <div class="chips tris mx">${tris.map(([k, l]) => `<button class="chip ${tri.cle === k ? 'on' : ''}" data-tri="${k}">${l}${tri.cle === k ? (tri.sens < 0 ? ' ↓' : ' ↑') : ''}</button>`).join('')}</div>
   <div class="mx liste-el">${vus.map(ligne).join('') || `<p class="note">${q && !sans.length ? 'Aucun élève trouvé.' : 'Aucun élève actif ici.'}</p>`}</div>
   ${sans.length ? `<details class="panel mx repli sans-activite" ${P.inactifs || q ? 'open' : ''}><summary><b>${pluriel(sans.length, 'élève')} sans activité</b></summary><div class="liste-el">${sans.map(ligne).join('')}</div></details>` : ''}
-  <p class="note">À droite : temps de travail sur la période. Pastille <span class="dot vert in"></span> révise régulièrement · <span class="dot orange in"></span> à relancer · <span class="dot rouge in"></span> rien depuis 10 jours.</p>`, 'eleves');
+  <p class="note">À droite : temps de travail sur la période. Pastille <span class="dot vert in"></span> révise régulièrement · <span class="dot orange in"></span> à relancer · <span class="dot rouge in"></span> rien depuis 10 jours.</p>`}`, 'eleves');
   const re = () => surPlaceP(() => vProfEleves());
+  APP.querySelectorAll('[data-vue]').forEach(b => b.onclick = () => { P.vueT = b.dataset.vue; localStorage.setItem('pclab_prof_vue', P.vueT); re(); });
   APP.querySelectorAll('[data-per]').forEach(b => b.onclick = () => { P.periode = b.dataset.per; localStorage.setItem('pclab_prof_periode', P.periode); P.date = null; re(); });
   APP.querySelectorAll('[data-date]').forEach(b => b.onclick = () => { P.date = b.dataset.date; re(); });
   const rep = APP.querySelector('details.sans-activite'); if (rep) rep.addEventListener('toggle', () => { if (!q) P.inactifs = rep.open; });
@@ -311,6 +315,24 @@ async function vProfEleves(arg, date) {
   APP.querySelectorAll('[data-tri]').forEach(b => b.onclick = () => { const k = b.dataset.tri; P.tri = { cle: k, sens: tri.cle === k ? -tri.sens : -1 }; localStorage.setItem('pclab_prof_tri', JSON.stringify(P.tri)); re(); });
   const c = document.getElementById('cherche');
   c.oninput = () => { P.cherche = c.value; clearTimeout(c._t); c._t = setTimeout(async () => { await surPlaceP(() => vProfEleves()); const n2 = document.getElementById('cherche'); n2.focus(); n2.setSelectionRange(n2.value.length, n2.value.length); }, 250); };
+}
+
+/* ---------- grille : progression de chaque élève par chapitre (mêmes couleurs que chez l'élève) ---------- */
+function grilleChapitres(eleves) {
+  const ch = chapOuverts(), et = b => b <= 1 ? 'decouverte' : b === 2 ? 'cours' : b === 3 ? 'retenue' : 'maitrisee';
+  const chapDe = {}; ch.forEach(c => idsChap(c).forEach(id => chapDe[id] = c.num));
+  const nb = {}; ch.forEach(c => nb[c.num] = idsChap(c).length || 1);
+  const z = () => ({ decouverte: 0, cours: 0, retenue: 0, maitrisee: 0 });
+  const par = {}; P.suivi.forEach(s => { const c = chapDe[s.carte_id]; if (!c) return; ((par[s.eleve_id] ||= {})[c] ||= z())[et(s.boite)]++; });
+  const mb = (r, n) => `<span class="mb">${r ? ETAPES.map(([k]) => r[k] ? `<span style="width:${(100 * r[k] / n).toFixed(1)}%;background:${coulEtape(k)}"></span>` : '').join('') : ''}</span>`;
+  const cols = `grid-template-columns:minmax(78px,1.3fr) repeat(${ch.length},minmax(26px,1fr))`;
+  const tous = P.el.map(e => e.eleve_id), classe = c => { const t = z(); tous.forEach(i => { const r = par[i]?.[c]; if (r) for (const k in t) t[k] += r[k]; }); return t; };
+  if (!ch.length) return '<p class="note">Aucun chapitre ouvert pour cette classe.</p>';
+  return `<div class="panel mx grille-ch"><div class="gr h" style="${cols}"><span>Ch.</span>${ch.map(c => `<span>${c.num}</span>`).join('')}</div>
+  ${eleves.map(e => `<a class="gr" style="${cols}" href="#/prof/eleve/${e.eleve_id}"><span class="nm">${esc(e.prenom || e.identifiant)}</span>${ch.map(c => `<span>${mb(par[e.eleve_id]?.[c.num], nb[c.num])}</span>`).join('')}</a>`).join('') || '<p class="note">Aucun élève trouvé.</p>'}
+  <div class="gr classe" style="${cols}"><span class="nm">Classe</span>${ch.map(c => `<span>${mb(classe(c.num), nb[c.num] * Math.max(tous.length, 1))}</span>`).join('')}</div></div>
+  <div class="etapes-leg mx">${ETAPES.slice().reverse().map(([k, s1]) => `<span><i style="background:${coulEtape(k)}"></i><small>${s1[0].toUpperCase() + s1.slice(1)}</small></span>`).join('')}</div>
+  <p class="note">Gris clair : cartes pas encore vues. Touchez un élève pour voir le détail.</p>`;
 }
 
 /* ---------- fiche élève : tout sur une page ---------- */
