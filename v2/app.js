@@ -608,6 +608,25 @@ function vLoginProf(msg = '') {
 
 /* réglages de la classe vus par l'élève : message du professeur, « Consulter les cartes » (aussi dans l'aperçu du professeur) */
 function reglagesClasse(cl) { S.message = cl && cl.message ? cl : null; S.consulter = !cl || cl.consulter !== false; }
+/* Un téléphone peut rester ouvert plusieurs jours sur le site : le message, les chapitres ouverts et « Consulter les cartes »
+   sont relus en revenant sur l'accueil ou sur la page. Seul l'accueil est redessiné : rien ne bouge pendant une série. */
+let relu = 0;
+const surAccueil = () => /^#?\/?(accueil)?$/.test(location.hash);
+async function relireClasse() {
+  if (S.apercu || !S.eleve || !S.pret || document.visibilityState === 'hidden' || Date.now() - relu < 10000) return;
+  relu = Date.now();
+  const etat = () => JSON.stringify([S.message && [S.message.message, S.message.message_le], S.consulter, S.ouverts.slice().sort(), [...(S.masquees || [])].sort()]), avant = etat(), id = S.eleve.classe_id;
+  try {
+    const [cl, cc, pm] = await Promise.all([sb.from('classes').select('*').eq('id', id).maybeSingle(), sb.from('classe_chapitres').select('chapter_id').eq('classe_id', id).eq('active', true), sb.from('classe_parties_masquees').select('slug').eq('classe_id', id)]);
+    if (cl.error || !cl.data || cc.error || !cc.data) return; // base injoignable : on garde ce qui est affiché
+    reglagesClasse(cl.data); S.ouverts = cc.data.map(x => +x.chapter_id);
+    if (!pm.error && pm.data) masquerParties(new Set(pm.data.map(x => x.slug)));
+  } catch (e) { return; }
+  if (etat() !== avant && surAccueil() && !document.getElementById('tour')) surPlace(vAccueil);
+}
+document.addEventListener('visibilitychange', relireClasse);
+window.addEventListener('hashchange', () => { if (surAccueil()) relireClasse(); });
+setInterval(() => { if (surAccueil()) relireClasse(); }, 60000);
 
 /* ---------- démarrage ---------- */
 async function demarrer() {
@@ -647,6 +666,7 @@ async function demarrer() {
     await qcm;
   }
   document.documentElement.dataset.theme = S.theme;
+  S.pret = true; relu = Date.now();
   route();
 }
 demarrer();
