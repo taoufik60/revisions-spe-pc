@@ -6,10 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TEST prof · PC Lab</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="qcm.css">
 <script>
 const P0 = new URLSearchParams(location.search);
 localStorage.setItem('pclab_mode', P0.get('m') || 'clair');
-['accueil', 'carte_q', 'carte_r', 'revient', 'chap'].forEach(k => localStorage.setItem('pclab_tour_' + k, '1'));
+['accueil', 'carte_q', 'carte_r', 'revient', 'chap', 'mission', 'bonus', 'qcm', 'qcm_err', 'qcm_ok'].forEach(k => localStorage.setItem('pclab_tour_' + k, '1'));
 window.TEST_ROLE = 'prof'; window.ERREURS = [];
 const ce = console.error; console.error = (...a) => { window.ERREURS.push(String(a[0] && a[0].stack || a[0])); ce(...a); };
 window.addEventListener('error', e => window.ERREURS.push(e.message));
@@ -20,6 +21,8 @@ setInterval(() => { document.documentElement.dataset.erreurs = JSON.stringify(wi
 <body>
 <div id="app"></div>
 <script src="tests/faux_supabase.js"></script>
+<script src="figures.js"></script>
+<script src="qcm.js"></script>
 <script src="app.js"></script>
 <script src="prof.js"></script>
 </body>

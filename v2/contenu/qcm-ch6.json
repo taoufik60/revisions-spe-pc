@@ -1,0 +1,6282 @@
+{
+"chapitre": 6,
+"partie": "ch6-p1-kepler",
+"tirage": 6,
+"series": [
+{
+"titre": "Les trois lois de Kepler",
+"questions": [
+{
+"id": "ch6-q108",
+"carte": "ch6-p1-kepler-01",
+"type": "cours",
+"theme": "Satellite GPS",
+"enonce": "On étudie le mouvement d'un satellite GPS autour de la Terre.",
+"consigne": "Indiquer le référentiel adapté à cette étude.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Le référentiel géocentrique",
+"fautes": [
+{
+"r": "Le référentiel terrestre",
+"e": "Il est lié au sol, qui tourne avec la Terre : la trajectoire n'y est pas un cercle."
+},
+{
+"r": "Le référentiel héliocentrique",
+"e": "Il est centré sur le Soleil : on l'utilise pour les planètes."
+},
+{
+"r": "Un référentiel lié au satellite",
+"e": "Dans ce référentiel, le satellite est immobile."
+}
+],
+"correction": "On choisit un référentiel centré sur l'astre attracteur, autour duquel le corps tourne.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Planète Vénus",
+"enonce": "On étudie le mouvement de la planète Vénus autour du Soleil.",
+"bonne": "Le référentiel héliocentrique",
+"fautes": [
+{
+"r": "Le référentiel géocentrique",
+"e": "Il est centré sur la Terre : on l'utilise pour les satellites de la Terre."
+},
+{
+"r": "Le référentiel terrestre",
+"e": "Il est lié au sol : on l'utilise pour les mouvements à la surface de la Terre."
+},
+{
+"r": "Un référentiel lié à Vénus",
+"e": "Dans ce référentiel, Vénus est immobile."
+}
+]
+},
+{
+"theme": "Titan",
+"enonce": "On étudie le mouvement de Titan, un satellite de Saturne, autour de sa planète.",
+"bonne": "Un référentiel centré sur Saturne",
+"fautes": [
+{
+"r": "Le référentiel géocentrique",
+"e": "Il est centré sur la Terre. Ici, l'astre attracteur est Saturne."
+},
+{
+"r": "Le référentiel héliocentrique",
+"e": "Dans ce référentiel, Titan suit aussi Saturne autour du Soleil : la trajectoire est compliquée."
+},
+{
+"r": "Un référentiel lié à Titan",
+"e": "Dans ce référentiel, Titan est immobile."
+}
+]
+}
+],
+"notion": "Choix du référentiel"
+},
+{
+"id": "ch6-q101",
+"carte": "ch6-p1-kepler-01",
+"type": "schema",
+"theme": "Comète de Halley",
+"enonce": "La comète de Halley (point C) est en orbite autour du Soleil (en jaune). On étudie son mouvement dans le référentiel héliocentrique.",
+"consigne": "Choisir le schéma conforme à la première loi de Kepler.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "ellipse",
+"petit": true,
+"soleil": "foyer"
+},
+"fautes": [
+{
+"r": {
+"type": "ellipse",
+"petit": true,
+"soleil": "centre"
+},
+"e": "Le Soleil n'est pas au centre de l'ellipse, mais à l'un de ses foyers."
+},
+{
+"r": {
+"type": "ellipse",
+"petit": true,
+"soleil": "bord"
+},
+"e": "Le Soleil est à l'intérieur de l'ellipse, à l'un de ses foyers."
+},
+{
+"r": {
+"type": "ellipse",
+"petit": true,
+"soleil": "petitaxe"
+},
+"e": "Les foyers d'une ellipse sont sur son grand axe, pas sur son petit axe."
+}
+],
+"correction": "La trajectoire est une ellipse dont le Soleil occupe un des foyers. Les foyers sont sur le grand axe, de part et d'autre du centre.",
+"figCorr": null,
+"notion": "Première loi : l'ellipse et son foyer",
+"variantes": [
+{
+"theme": "Satellite d'observation",
+"enonce": "Un satellite décrit une ellipse autour de la Terre. On étudie son mouvement dans le référentiel géocentrique.",
+"consigne": "Préciser la position de la Terre par rapport à cette ellipse.",
+"bonne": "Elle occupe l'un des deux foyers.",
+"fautes": [
+{
+"r": "Elle est au centre de l'ellipse.",
+"e": "L'astre attracteur est à un foyer, décalé du centre sur le grand axe."
+},
+{
+"r": "Elle est à une extrémité du grand axe.",
+"e": "Les extrémités du grand axe sont sur la trajectoire. Un foyer est à l'intérieur de l'ellipse."
+},
+{
+"r": "Elle est sur le petit axe, entre le centre et la trajectoire.",
+"e": "Les foyers d'une ellipse sont sur son grand axe, pas sur son petit axe."
+}
+],
+"correction": "D'après la première loi de Kepler, l'astre attracteur occupe un des foyers de l'ellipse. Les foyers sont sur le grand axe, de part et d'autre du centre."
+}
+]
+},
+{
+"id": "ch6-q115",
+"carte": "ch6-p1-kepler-01",
+"type": "schema",
+"theme": "Vocabulaire de l'ellipse",
+"enonce": "On a représenté l'orbite elliptique d'une planète. O est le centre de l'ellipse et S le Soleil.",
+"consigne": "Indiquer la longueur qui correspond au demi-grand axe a.",
+"donnees": null,
+"fig": {
+"type": "axes",
+"n": [
+2,
+1,
+3,
+4
+]
+},
+"tableau": null,
+"bonne": "La longueur 2",
+"fautes": [
+{
+"r": "La longueur 1",
+"e": "C'est le grand axe : la distance entre les deux extrémités de l'ellipse."
+},
+{
+"r": "La longueur 3",
+"e": "C'est la distance du Soleil au point le plus éloigné. Le demi-grand axe part du centre de l'ellipse."
+},
+{
+"r": "La longueur 4",
+"e": "C'est le demi-petit axe."
+}
+],
+"correction": "Le demi-grand axe est la moitié du grand axe : il va du centre O de l'ellipse à l'extrémité la plus éloignée.",
+"figCorr": null,
+"variantes": [
+{
+"fig": {
+"type": "axes",
+"n": [
+3,
+4,
+1,
+2
+]
+},
+"bonne": "La longueur 3",
+"fautes": [
+{
+"r": "La longueur 1",
+"e": "C'est la distance du Soleil au point le plus éloigné. Le demi-grand axe part du centre de l'ellipse."
+},
+{
+"r": "La longueur 2",
+"e": "C'est le demi-petit axe."
+},
+{
+"r": "La longueur 4",
+"e": "C'est le grand axe : la distance entre les deux extrémités de l'ellipse."
+}
+]
+},
+{
+"fig": {
+"type": "axes",
+"n": [
+1,
+3,
+2,
+4
+]
+},
+"bonne": "La longueur 1",
+"fautes": [
+{
+"r": "La longueur 2",
+"e": "C'est la distance du Soleil au point le plus éloigné. Le demi-grand axe part du centre de l'ellipse."
+},
+{
+"r": "La longueur 3",
+"e": "C'est le grand axe : la distance entre les deux extrémités de l'ellipse."
+},
+{
+"r": "La longueur 4",
+"e": "C'est le demi-petit axe."
+}
+]
+},
+{
+"fig": {
+"type": "axes",
+"n": [
+4,
+2,
+1,
+3
+]
+},
+"bonne": "La longueur 4",
+"fautes": [
+{
+"r": "La longueur 1",
+"e": "C'est la distance du Soleil au point le plus éloigné. Le demi-grand axe part du centre de l'ellipse."
+},
+{
+"r": "La longueur 2",
+"e": "C'est le grand axe : la distance entre les deux extrémités de l'ellipse."
+},
+{
+"r": "La longueur 3",
+"e": "C'est le demi-petit axe."
+}
+]
+}
+],
+"notion": "Demi-grand axe sur un schéma"
+},
+{
+"id": "ch6-q104",
+"carte": "ch6-p1-kepler-01",
+"type": "calcul",
+"theme": "Comète Tchouri",
+"enonce": "La comète Tchouri passe à 1,24 ua du Soleil S au point le plus proche P, et à 5,68 ua au point le plus éloigné A.",
+"consigne": "Calculer le demi-grand axe a de son orbite.",
+"donnees": null,
+"fig": {
+"type": "ellipse",
+"soleil": "foyer",
+"cotes": [
+"1,24 ua",
+"5,68 ua"
+]
+},
+"tableau": null,
+"bonne": "a = 3,46 ua",
+"fautes": [
+{
+"r": "a = 6,92 ua",
+"e": "C'est la longueur PA, le grand axe. Il faut la diviser par 2."
+},
+{
+"r": "a = 2,22 ua",
+"e": "Tu as pris la moitié de la différence. Le grand axe est la somme PS + SA."
+},
+{
+"r": "a = 5,68 ua",
+"e": "C'est la distance maximale au Soleil, pas le demi-grand axe."
+}
+],
+"correction": "Le grand axe est PA = PS + SA = 1,24 + 5,68 = 6,92 ua, donc a = {PA|2} = 3,46 ua.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Comète d'Encke",
+"enonce": "La comète d'Encke passe à 0,34 ua du Soleil S au point le plus proche P, et à 4,10 ua au point le plus éloigné A.",
+"fig": {
+"type": "ellipse",
+"soleil": "foyer",
+"cotes": [
+"0,34 ua",
+"4,10 ua"
+]
+},
+"bonne": "a = 2,22 ua",
+"fautes": [
+{
+"r": "a = 4,44 ua",
+"e": "C'est la longueur PA, le grand axe. Il faut la diviser par 2."
+},
+{
+"r": "a = 1,88 ua",
+"e": "Tu as pris la moitié de la différence. Le grand axe est la somme PS + SA."
+},
+{
+"r": "a = 4,10 ua",
+"e": "C'est la distance maximale au Soleil, pas le demi-grand axe."
+}
+],
+"correction": "Le grand axe est PA = PS + SA = 0,34 + 4,10 = 4,44 ua, donc a = {PA|2} = 2,22 ua."
+},
+{
+"theme": "Planète naine Pluton",
+"enonce": "La planète naine Pluton passe à 29,7 ua du Soleil S au point le plus proche P, et à 49,3 ua au point le plus éloigné A.",
+"fig": {
+"type": "ellipse",
+"soleil": "foyer",
+"cotes": [
+"29,7 ua",
+"49,3 ua"
+]
+},
+"bonne": "a = 39,5 ua",
+"fautes": [
+{
+"r": "a = 79,0 ua",
+"e": "C'est la longueur PA, le grand axe. Il faut la diviser par 2."
+},
+{
+"r": "a = 9,80 ua",
+"e": "Tu as pris la moitié de la différence. Le grand axe est la somme PS + SA."
+},
+{
+"r": "a = 49,3 ua",
+"e": "C'est la distance maximale au Soleil, pas le demi-grand axe."
+}
+],
+"correction": "Le grand axe est PA = PS + SA = 29,7 + 49,3 = 79,0 ua, donc a = {PA|2} = 39,5 ua."
+},
+{
+"theme": "Planète naine Éris",
+"enonce": "La planète naine Éris passe à 38,3 ua du Soleil S au point le plus proche P, et à 97,5 ua au point le plus éloigné A.",
+"fig": {
+"type": "ellipse",
+"soleil": "foyer",
+"cotes": [
+"38,3 ua",
+"97,5 ua"
+]
+},
+"bonne": "a = 67,9 ua",
+"fautes": [
+{
+"r": "a = 135,8 ua",
+"e": "C'est la longueur PA, le grand axe. Il faut la diviser par 2."
+},
+{
+"r": "a = 29,6 ua",
+"e": "Tu as pris la moitié de la différence. Le grand axe est la somme PS + SA."
+},
+{
+"r": "a = 97,5 ua",
+"e": "C'est la distance maximale au Soleil, pas le demi-grand axe."
+}
+],
+"correction": "Le grand axe est PA = PS + SA = 38,3 + 97,5 = 135,8 ua, donc a = {PA|2} = 67,9 ua."
+},
+{
+"theme": "Astéroïde Phaéton",
+"enonce": "L'astéroïde Phaéton passe à 0,14 ua du Soleil S au point le plus proche P, et à 2,40 ua au point le plus éloigné A.",
+"fig": {
+"type": "ellipse",
+"soleil": "foyer",
+"cotes": [
+"0,14 ua",
+"2,40 ua"
+]
+},
+"bonne": "a = 1,27 ua",
+"fautes": [
+{
+"r": "a = 2,54 ua",
+"e": "C'est la longueur PA, le grand axe. Il faut la diviser par 2."
+},
+{
+"r": "a = 1,13 ua",
+"e": "Tu as pris la moitié de la différence. Le grand axe est la somme PS + SA."
+},
+{
+"r": "a = 2,40 ua",
+"e": "C'est la distance maximale au Soleil, pas le demi-grand axe."
+}
+],
+"correction": "Le grand axe est PA = PS + SA = 0,14 + 2,40 = 2,54 ua, donc a = {PA|2} = 1,27 ua."
+}
+],
+"notion": "Calcul du demi-grand axe"
+},
+{
+"id": "ch6-q110",
+"carte": "ch6-p1-kepler-02",
+"type": "schema",
+"theme": "Orbite d'une comète",
+"enonce": "Une comète décrit une orbite elliptique autour du Soleil S. On repère quatre points de sa trajectoire.",
+"consigne": "Indiquer le point où sa vitesse est la plus grande.",
+"donnees": null,
+"fig": {
+"type": "ellipsepts",
+"cote": "g"
+},
+"tableau": null,
+"bonne": "Le point M₁",
+"fautes": [
+{
+"r": "Le point M₃",
+"e": "C'est l'inverse : la vitesse y est la plus petite."
+},
+{
+"r": "Le point M₂",
+"e": "Ce n'est pas le point le plus proche du Soleil."
+},
+{
+"r": "Le point M₄",
+"e": "Ce n'est pas le point le plus proche du Soleil."
+}
+],
+"correction": "D'après la deuxième loi de Kepler, plus la comète est proche du Soleil, plus elle est rapide. Le point M₁ est le plus proche du Soleil.",
+"figCorr": null,
+"variantes": [
+{
+"fig": {
+"type": "ellipsepts",
+"cote": "d"
+},
+"bonne": "Le point M₃",
+"fautes": [
+{
+"r": "Le point M₁",
+"e": "C'est l'inverse : la vitesse y est la plus petite."
+},
+{
+"r": "Le point M₂",
+"e": "Ce n'est pas le point le plus proche du Soleil."
+},
+{
+"r": "Le point M₄",
+"e": "Ce n'est pas le point le plus proche du Soleil."
+}
+],
+"correction": "D'après la deuxième loi de Kepler, plus la comète est proche du Soleil, plus elle est rapide. Le point M₃ est le plus proche du Soleil."
+},
+{
+"consigne": "Indiquer le point où sa vitesse est la plus petite.",
+"bonne": "Le point M₃",
+"fautes": [
+{
+"r": "Le point M₁",
+"e": "C'est l'inverse : la vitesse y est la plus grande."
+},
+{
+"r": "Le point M₂",
+"e": "Ce n'est pas le point le plus éloigné du Soleil."
+},
+{
+"r": "Le point M₄",
+"e": "Ce n'est pas le point le plus éloigné du Soleil."
+}
+],
+"correction": "D'après la deuxième loi de Kepler, plus la comète est proche du Soleil, plus elle est rapide. Le point M₃ est le plus éloigné du Soleil."
+},
+{
+"consigne": "Indiquer le point où sa vitesse est la plus petite.",
+"fig": {
+"type": "ellipsepts",
+"cote": "d"
+},
+"fautes": [
+{
+"r": "Le point M₃",
+"e": "C'est l'inverse : la vitesse y est la plus grande."
+},
+{
+"r": "Le point M₂",
+"e": "Ce n'est pas le point le plus éloigné du Soleil."
+},
+{
+"r": "Le point M₄",
+"e": "Ce n'est pas le point le plus éloigné du Soleil."
+}
+],
+"correction": "D'après la deuxième loi de Kepler, plus la comète est proche du Soleil, plus elle est rapide. Le point M₁ est le plus éloigné du Soleil."
+}
+],
+"notion": "Deuxième loi : vitesse sur l'orbite"
+},
+{
+"id": "ch6-q102",
+"carte": "ch6-p1-kepler-02",
+"type": "raison",
+"theme": "Vitesse d'une comète",
+"enonce": "Une comète tourne autour du Soleil S. Elle met la même durée Δt pour aller de P₁ à P₂ et de P₃ à P₄.",
+"consigne": "À l'aide de la deuxième loi de Kepler, comparer ses vitesses sur ces deux arcs.",
+"donnees": null,
+"fig": {
+"type": "aires"
+},
+"tableau": null,
+"bonne": "Elle est plus rapide de P₁ à P₂ : l'arc est plus long pour la même durée.",
+"fautes": [
+{
+"r": "Elle est plus rapide de P₃ à P₄ : elle est plus loin du Soleil.",
+"e": "C'est l'inverse : loin du Soleil, un arc plus court suffit pour balayer la même aire."
+},
+{
+"r": "Sa vitesse est la même : les aires balayées sont égales.",
+"e": "Des aires égales ne donnent pas des arcs égaux : la distance au Soleil change."
+},
+{
+"r": "Sa vitesse est la même : les deux durées sont égales.",
+"e": "Pour une même durée, il faut comparer les longueurs des arcs."
+}
+],
+"correction": "Pendant des durées égales, le segment Soleil-comète balaie des aires égales. Près du Soleil, ce segment est plus court : l'arc est donc plus long et la vitesse plus grande.",
+"figCorr": null,
+"notion": "Deuxième loi : comparer deux vitesses",
+"autre": "ch6-q110"
+},
+{
+"id": "ch6-q103",
+"carte": "ch6-p1-kepler-02",
+"type": "raison",
+"theme": "Exoplanète",
+"enonce": "Une exoplanète décrit une orbite circulaire autour de son étoile E. La figure montre les aires balayées pendant deux durées égales Δt.",
+"consigne": "À l'aide de la deuxième loi de Kepler, justifier que son mouvement est uniforme.",
+"donnees": null,
+"fig": {
+"type": "secteurs"
+},
+"tableau": null,
+"bonne": "Les aires sont égales, donc les arcs parcourus pendant Δt sont égaux.",
+"fautes": [
+{
+"r": "La trajectoire est un cercle, donc la vitesse est toujours constante.",
+"e": "Un mouvement circulaire n'est pas toujours uniforme : il faut un argument sur la vitesse."
+},
+{
+"r": "Le rayon est constant, donc l'accélération est nulle.",
+"e": "En mouvement circulaire uniforme, l'accélération n'est pas nulle : elle est centripète."
+},
+{
+"r": "La période est constante, donc la vitesse est constante.",
+"e": "Sur une ellipse, la période est aussi constante, et pourtant la vitesse varie."
+}
+],
+"correction": "Sur un cercle, deux secteurs de même aire ont des arcs de même longueur. Des arcs égaux pendant des durées égales : la vitesse est constante.",
+"figCorr": null,
+"notion": "Deuxième loi : cas d'une orbite circulaire",
+"autre": "ch6-q111"
+},
+{
+"id": "ch6-q111",
+"carte": "ch6-p1-kepler-02",
+"type": "raison",
+"theme": "Loi des aires",
+"enonce": "Une comète met 30 jours pour parcourir un arc de son orbite elliptique. Sur un second arc, l'aire balayée par le segment Soleil-comète est 2 fois plus grande.",
+"consigne": "Déterminer la durée du parcours sur le second arc.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "60 jours",
+"fautes": [
+{
+"r": "30 jours",
+"e": "Ce serait vrai si les deux aires étaient égales."
+},
+{
+"r": "15 jours",
+"e": "C'est l'inverse : il faut plus de temps pour balayer une aire plus grande."
+},
+{
+"r": "On ne peut pas la calculer sans la longueur de l'arc.",
+"e": "Elle est inutile : la durée est proportionnelle à l'aire balayée."
+}
+],
+"correction": "Des aires égales sont balayées pendant des durées égales. Une aire 2 fois plus grande demande une durée 2 fois plus grande : 2 × 30 = 60 jours.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Une comète met 12 jours pour parcourir un arc de son orbite elliptique. Sur un second arc, l'aire balayée par le segment Soleil-comète est 3 fois plus grande.",
+"bonne": "36 jours",
+"fautes": [
+{
+"r": "12 jours",
+"e": "Ce serait vrai si les deux aires étaient égales."
+},
+{
+"r": "4 jours",
+"e": "C'est l'inverse : il faut plus de temps pour balayer une aire plus grande."
+},
+{
+"r": "On ne peut pas la calculer sans la longueur de l'arc.",
+"e": "Elle est inutile : la durée est proportionnelle à l'aire balayée."
+}
+],
+"correction": "Des aires égales sont balayées pendant des durées égales. Une aire 3 fois plus grande demande une durée 3 fois plus grande : 3 × 12 = 36 jours."
+},
+{
+"enonce": "Une comète met 20 jours pour parcourir un arc de son orbite elliptique. Sur un second arc, l'aire balayée par le segment Soleil-comète est 4 fois plus grande.",
+"bonne": "80 jours",
+"fautes": [
+{
+"r": "20 jours",
+"e": "Ce serait vrai si les deux aires étaient égales."
+},
+{
+"r": "5 jours",
+"e": "C'est l'inverse : il faut plus de temps pour balayer une aire plus grande."
+},
+{
+"r": "On ne peut pas la calculer sans la longueur de l'arc.",
+"e": "Elle est inutile : la durée est proportionnelle à l'aire balayée."
+}
+],
+"correction": "Des aires égales sont balayées pendant des durées égales. Une aire 4 fois plus grande demande une durée 4 fois plus grande : 4 × 20 = 80 jours."
+},
+{
+"enonce": "Une comète met 48 jours pour parcourir un arc de son orbite elliptique. Sur un second arc, l'aire balayée par le segment Soleil-comète est 3 fois plus grande.",
+"bonne": "144 jours",
+"fautes": [
+{
+"r": "48 jours",
+"e": "Ce serait vrai si les deux aires étaient égales."
+},
+{
+"r": "16 jours",
+"e": "C'est l'inverse : il faut plus de temps pour balayer une aire plus grande."
+},
+{
+"r": "On ne peut pas la calculer sans la longueur de l'arc.",
+"e": "Elle est inutile : la durée est proportionnelle à l'aire balayée."
+}
+],
+"correction": "Des aires égales sont balayées pendant des durées égales. Une aire 3 fois plus grande demande une durée 3 fois plus grande : 3 × 48 = 144 jours."
+}
+],
+"notion": "Deuxième loi : égalité des aires"
+},
+{
+"id": "ch6-q109",
+"carte": "ch6-p1-kepler-03",
+"type": "cours",
+"theme": "Troisième loi de Kepler",
+"enonce": "On note T la période de révolution d'un corps et a le demi-grand axe de son orbite.",
+"consigne": "Choisir l'énoncé correct de la troisième loi de Kepler.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "{T²|a³} est le même pour tous les corps en orbite autour d'un même astre.",
+"fautes": [
+{
+"r": "{T²|a³} est le même pour tous les corps du Système solaire.",
+"e": "Il faut le même astre attracteur : la valeur n'est pas la même autour du Soleil et autour de Jupiter."
+},
+{
+"r": "{T³|a²} est le même pour tous les corps en orbite autour d'un même astre.",
+"e": "Exposants inversés : c'est T² et a³."
+},
+{
+"r": "{T|a} est le même pour tous les corps en orbite autour d'un même astre.",
+"e": "T n'est pas proportionnelle à a."
+},
+{
+"r": "{T²|a³} ne dépend que de la masse du corps qui tourne.",
+"e": "Il ne dépend que de la masse de l'astre attracteur."
+}
+],
+"correction": "C'est la loi des périodes. La valeur de {T²|a³} ne dépend que de la masse de l'astre attracteur.",
+"figCorr": null,
+"notion": "Énoncé de la troisième loi",
+"autre": "ch6-q114"
+},
+{
+"id": "ch6-q107",
+"carte": "ch6-p1-kepler-03",
+"type": "schema",
+"theme": "Planètes du Système solaire",
+"enonce": "On a placé quatre planètes sur un graphique donnant T² en fonction de a³, avec T la période de révolution et a le demi-grand axe.",
+"consigne": "À l'aide de la figure, préciser la relation entre T² et a³. Nommer la loi correspondante.",
+"donnees": null,
+"fig": {
+"type": "droite",
+"x": [
+0,
+4
+],
+"y": [
+0,
+4
+],
+"px": 1,
+"py": 1,
+"xl": "a³ (ua³)",
+"yl": "T² (an²)",
+"k": 1,
+"pts": [
+[
+0.058,
+0.058,
+"Mercure",
+8,
+-44
+],
+[
+0.378,
+0.378,
+"Vénus"
+],
+[
+1,
+1,
+"Terre"
+],
+[
+3.54,
+3.54,
+"Mars"
+]
+]
+},
+"tableau": null,
+"bonne": "T² est proportionnel à a³ : c'est la troisième loi de Kepler.",
+"fautes": [
+{
+"r": "T² est proportionnel à a³ : c'est la deuxième loi de Kepler.",
+"e": "La relation est juste, mais la deuxième loi est celle des aires."
+},
+{
+"r": "T est proportionnelle à a : c'est la troisième loi de Kepler.",
+"e": "Lis les axes : le graphique donne T² en fonction de a³."
+},
+{
+"r": "T² est inversement proportionnel à a³ : c'est la troisième loi de Kepler.",
+"e": "T² augmente quand a³ augmente : ce n'est pas une proportionnalité inverse."
+}
+],
+"correction": "Les points sont alignés sur une droite qui passe par l'origine : T² = k × a³, donc {T²|a³} = constante.",
+"figCorr": null,
+"notion": "Troisième loi sur un graphique",
+"autre": "ch6-q116"
+},
+{
+"id": "ch6-q105",
+"carte": "ch6-p1-kepler-03",
+"type": "raison",
+"theme": "Satellites de Neptune",
+"enonce": "Protée et Triton sont deux satellites de Neptune. Leurs orbites sont supposées circulaires, de rayon R.",
+"consigne": "Comparer leurs périodes de révolution. Justifier.",
+"donnees": "Protée : R = 1,18 × 10⁵ km<br>Triton : R = 3,55 × 10⁵ km",
+"fig": null,
+"tableau": null,
+"bonne": "Triton a la plus grande période, car {T²|R³} est le même pour les deux.",
+"fautes": [
+{
+"r": "Protée a la plus grande période, car {T²|R³} est le même pour les deux.",
+"e": "Si R est plus petit, R³ est plus petit, donc T² aussi."
+},
+{
+"r": "Triton a la plus grande période, car ce satellite est plus massif.",
+"e": "La masse du satellite n'intervient pas dans la troisième loi de Kepler."
+},
+{
+"r": "Leurs périodes sont égales, car ils tournent autour de la même planète.",
+"e": "C'est le rapport {T²|R³} qui est le même, pas la période T."
+}
+],
+"correction": "Les deux satellites tournent autour du même astre : {T²|R³} = constante. Triton a le plus grand rayon R, donc la plus grande période T.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Satellites de Saturne",
+"enonce": "Encelade et Titan sont deux satellites de Saturne. Leurs orbites sont supposées circulaires, de rayon R.",
+"donnees": "Encelade : R = 2,38 × 10⁵ km<br>Titan : R = 1,22 × 10⁶ km",
+"bonne": "Titan a la plus grande période, car {T²|R³} est le même pour les deux.",
+"fautes": [
+{
+"r": "Encelade a la plus grande période, car {T²|R³} est le même pour les deux.",
+"e": "Si R est plus petit, R³ est plus petit, donc T² aussi."
+},
+{
+"r": "Titan a la plus grande période, car ce satellite est plus massif.",
+"e": "La masse du satellite n'intervient pas dans la troisième loi de Kepler."
+},
+{
+"r": "Leurs périodes sont égales, car ils tournent autour de la même planète.",
+"e": "C'est le rapport {T²|R³} qui est le même, pas la période T."
+}
+],
+"correction": "Les deux satellites tournent autour du même astre : {T²|R³} = constante. Titan a le plus grand rayon R, donc la plus grande période T."
+},
+{
+"theme": "Satellites de Jupiter",
+"enonce": "Io et Callisto sont deux satellites de Jupiter. Leurs orbites sont supposées circulaires, de rayon R.",
+"donnees": "Io : R = 4,22 × 10⁵ km<br>Callisto : R = 1,88 × 10⁶ km",
+"bonne": "Callisto a la plus grande période, car {T²|R³} est le même pour les deux.",
+"fautes": [
+{
+"r": "Io a la plus grande période, car {T²|R³} est le même pour les deux.",
+"e": "Si R est plus petit, R³ est plus petit, donc T² aussi."
+},
+{
+"r": "Callisto a la plus grande période, car ce satellite est plus massif.",
+"e": "La masse du satellite n'intervient pas dans la troisième loi de Kepler."
+},
+{
+"r": "Leurs périodes sont égales, car ils tournent autour de la même planète.",
+"e": "C'est le rapport {T²|R³} qui est le même, pas la période T."
+}
+],
+"correction": "Les deux satellites tournent autour du même astre : {T²|R³} = constante. Callisto a le plus grand rayon R, donc la plus grande période T."
+},
+{
+"theme": "Satellites d'Uranus",
+"enonce": "Miranda et Titania sont deux satellites d'Uranus. Leurs orbites sont supposées circulaires, de rayon R.",
+"donnees": "Miranda : R = 1,30 × 10⁵ km<br>Titania : R = 4,36 × 10⁵ km",
+"bonne": "Titania a la plus grande période, car {T²|R³} est le même pour les deux.",
+"fautes": [
+{
+"r": "Miranda a la plus grande période, car {T²|R³} est le même pour les deux.",
+"e": "Si R est plus petit, R³ est plus petit, donc T² aussi."
+},
+{
+"r": "Titania a la plus grande période, car ce satellite est plus massif.",
+"e": "La masse du satellite n'intervient pas dans la troisième loi de Kepler."
+},
+{
+"r": "Leurs périodes sont égales, car ils tournent autour de la même planète.",
+"e": "C'est le rapport {T²|R³} qui est le même, pas la période T."
+}
+],
+"correction": "Les deux satellites tournent autour du même astre : {T²|R³} = constante. Titania a le plus grand rayon R, donc la plus grande période T."
+}
+],
+"notion": "Troisième loi : comparer deux périodes"
+},
+{
+"id": "ch6-q106",
+"carte": "ch6-p1-kepler-03",
+"type": "calcul",
+"theme": "Planète naine Cérès",
+"enonce": "La planète naine Cérès tourne autour du Soleil. Le demi-grand axe de son orbite est a = 2,77 ua.",
+"consigne": "À l'aide de la troisième loi de Kepler, déterminer sa période de révolution.",
+"donnees": "Terre : a = 1,00 ua et T = 1,00 an",
+"fig": null,
+"tableau": null,
+"bonne": "T = 4,6 ans",
+"fautes": [
+{
+"r": "T = 2,8 ans",
+"e": "T n'est pas proportionnelle à a : c'est T² qui est proportionnel à a³."
+},
+{
+"r": "T = 21 ans",
+"e": "C'est la valeur de T². Il reste à prendre la racine carrée."
+},
+{
+"r": "T = 2,0 ans",
+"e": "Tu as inversé les exposants : c'est {T²|a³} qui est constant, pas {T³|a²}."
+}
+],
+"correction": "{T²|a³} a la même valeur pour cet astre et pour la Terre : {T²|2,77³} = {1,00²|1,00³}. Donc T = √[2,77³] = 4,6 ans.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Jupiter",
+"enonce": "La planète Jupiter tourne autour du Soleil. Le demi-grand axe de son orbite est a = 5,20 ua.",
+"bonne": "T = 12 ans",
+"fautes": [
+{
+"r": "T = 5,2 ans",
+"e": "T n'est pas proportionnelle à a : c'est T² qui est proportionnel à a³."
+},
+{
+"r": "T = 140 ans",
+"e": "C'est la valeur de T². Il reste à prendre la racine carrée."
+},
+{
+"r": "T = 3,0 ans",
+"e": "Tu as inversé les exposants : c'est {T²|a³} qui est constant, pas {T³|a²}."
+}
+],
+"correction": "{T²|a³} a la même valeur pour cet astre et pour la Terre : {T²|5,20³} = {1,00²|1,00³}. Donc T = √[5,20³] = 12 ans."
+},
+{
+"theme": "Saturne",
+"enonce": "La planète Saturne tourne autour du Soleil. Le demi-grand axe de son orbite est a = 9,54 ua.",
+"bonne": "T = 29 ans",
+"fautes": [
+{
+"r": "T = 9,5 ans",
+"e": "T n'est pas proportionnelle à a : c'est T² qui est proportionnel à a³."
+},
+{
+"r": "T = 870 ans",
+"e": "C'est la valeur de T². Il reste à prendre la racine carrée."
+},
+{
+"r": "T = 4,5 ans",
+"e": "Tu as inversé les exposants : c'est {T²|a³} qui est constant, pas {T³|a²}."
+}
+],
+"correction": "{T²|a³} a la même valeur pour cet astre et pour la Terre : {T²|9,54³} = {1,00²|1,00³}. Donc T = √[9,54³] = 29 ans."
+},
+{
+"theme": "Planète naine Pluton",
+"enonce": "La planète naine Pluton tourne autour du Soleil. Le demi-grand axe de son orbite est a = 39,5 ua.",
+"bonne": "T = 248 ans",
+"fautes": [
+{
+"r": "T = 39,5 ans",
+"e": "T n'est pas proportionnelle à a : c'est T² qui est proportionnel à a³."
+},
+{
+"r": "T = 6,16 × 10⁴ ans",
+"e": "C'est la valeur de T². Il reste à prendre la racine carrée."
+},
+{
+"r": "T = 11,6 ans",
+"e": "Tu as inversé les exposants : c'est {T²|a³} qui est constant, pas {T³|a²}."
+}
+],
+"correction": "{T²|a³} a la même valeur pour cet astre et pour la Terre : {T²|39,5³} = {1,00²|1,00³}. Donc T = √[39,5³] = 248 ans."
+},
+{
+"theme": "Astéroïde Vesta",
+"enonce": "L'astéroïde Vesta tourne autour du Soleil. Le demi-grand axe de son orbite est a = 2,36 ua.",
+"bonne": "T = 3,6 ans",
+"fautes": [
+{
+"r": "T = 2,4 ans",
+"e": "T n'est pas proportionnelle à a : c'est T² qui est proportionnel à a³."
+},
+{
+"r": "T = 13 ans",
+"e": "C'est la valeur de T². Il reste à prendre la racine carrée."
+},
+{
+"r": "T = 1,8 an",
+"e": "Tu as inversé les exposants : c'est {T²|a³} qui est constant, pas {T³|a²}."
+}
+],
+"correction": "{T²|a³} a la même valeur pour cet astre et pour la Terre : {T²|2,36³} = {1,00²|1,00³}. Donc T = √[2,36³] = 3,6 ans."
+}
+],
+"notion": "Troisième loi : calculer une période"
+},
+{
+"id": "ch6-q112",
+"carte": "ch6-p1-kepler-03",
+"type": "calcul",
+"theme": "Uranus",
+"enonce": "La planète Uranus met 84,0 ans pour faire un tour autour du Soleil.",
+"consigne": "À l'aide de la troisième loi de Kepler, déterminer le demi-grand axe a de son orbite.",
+"donnees": "Terre : a = 1,00 ua et T = 1,00 an",
+"fig": null,
+"tableau": null,
+"bonne": "a = 19,2 ua",
+"fautes": [
+{
+"r": "a = 84,0 ua",
+"e": "a n'est pas proportionnel à T : c'est a³ qui est proportionnel à T²."
+},
+{
+"r": "a = 770 ua",
+"e": "Tu as inversé les exposants : a³ = T², donc a est la racine cubique de T²."
+},
+{
+"r": "a = 7,06 × 10³ ua",
+"e": "C'est la valeur de a³. Il reste à prendre la racine cubique."
+}
+],
+"correction": "Avec les données de la Terre, {T²|a³} = 1 an²·ua⁻³. Donc a³ = T² = 84,0² et a = 19,2 ua (racine cubique).",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Neptune",
+"enonce": "La planète Neptune met 165 ans pour faire un tour autour du Soleil.",
+"bonne": "a = 30,1 ua",
+"fautes": [
+{
+"r": "a = 165 ua",
+"e": "a n'est pas proportionnel à T : c'est a³ qui est proportionnel à T²."
+},
+{
+"r": "a = 2,12 × 10³ ua",
+"e": "Tu as inversé les exposants : a³ = T², donc a est la racine cubique de T²."
+},
+{
+"r": "a = 2,72 × 10⁴ ua",
+"e": "C'est la valeur de a³. Il reste à prendre la racine cubique."
+}
+],
+"correction": "Avec les données de la Terre, {T²|a³} = 1 an²·ua⁻³. Donc a³ = T² = 165² et a = 30,1 ua (racine cubique)."
+},
+{
+"theme": "Astéroïde Hygie",
+"enonce": "L'astéroïde Hygie met 5,57 ans pour faire un tour autour du Soleil.",
+"bonne": "a = 3,14 ua",
+"fautes": [
+{
+"r": "a = 5,57 ua",
+"e": "a n'est pas proportionnel à T : c'est a³ qui est proportionnel à T²."
+},
+{
+"r": "a = 13,1 ua",
+"e": "Tu as inversé les exposants : a³ = T², donc a est la racine cubique de T²."
+},
+{
+"r": "a = 31,0 ua",
+"e": "C'est la valeur de a³. Il reste à prendre la racine cubique."
+}
+],
+"correction": "Avec les données de la Terre, {T²|a³} = 1 an²·ua⁻³. Donc a³ = T² = 5,57² et a = 3,14 ua (racine cubique)."
+},
+{
+"theme": "Comète d'Encke",
+"enonce": "La comète d'Encke met 3,30 ans pour faire un tour autour du Soleil.",
+"bonne": "a = 2,22 ua",
+"fautes": [
+{
+"r": "a = 3,30 ua",
+"e": "a n'est pas proportionnel à T : c'est a³ qui est proportionnel à T²."
+},
+{
+"r": "a = 5,99 ua",
+"e": "Tu as inversé les exposants : a³ = T², donc a est la racine cubique de T²."
+},
+{
+"r": "a = 10,9 ua",
+"e": "C'est la valeur de a³. Il reste à prendre la racine cubique."
+}
+],
+"correction": "Avec les données de la Terre, {T²|a³} = 1 an²·ua⁻³. Donc a³ = T² = 3,30² et a = 2,22 ua (racine cubique)."
+},
+{
+"theme": "Jupiter",
+"enonce": "La planète Jupiter met 11,9 ans pour faire un tour autour du Soleil.",
+"bonne": "a = 5,21 ua",
+"fautes": [
+{
+"r": "a = 11,9 ua",
+"e": "a n'est pas proportionnel à T : c'est a³ qui est proportionnel à T²."
+},
+{
+"r": "a = 41,1 ua",
+"e": "Tu as inversé les exposants : a³ = T², donc a est la racine cubique de T²."
+},
+{
+"r": "a = 142 ua",
+"e": "C'est la valeur de a³. Il reste à prendre la racine cubique."
+}
+],
+"correction": "Avec les données de la Terre, {T²|a³} = 1 an²·ua⁻³. Donc a³ = T² = 11,9² et a = 5,21 ua (racine cubique)."
+}
+],
+"notion": "Troisième loi : calculer un demi-grand axe"
+},
+{
+"id": "ch6-q113",
+"carte": "ch6-p1-kepler-03",
+"type": "calcul",
+"theme": "Io et Ganymède",
+"enonce": "Io et Ganymède sont en orbite circulaire autour de Jupiter. La période de révolution d'Io est T₁ = 1,77 jour.",
+"consigne": "À l'aide de la troisième loi de Kepler, calculer la période de révolution de Ganymède.",
+"donnees": "Io : R₁ = 4,22 × 10⁵ km<br>Ganymède : R₂ = 1,07 × 10⁶ km",
+"fig": null,
+"tableau": null,
+"bonne": "T₂ = 7,1 jours",
+"fautes": [
+{
+"r": "T₂ = 4,5 jours",
+"e": "T n'est pas proportionnelle à R : c'est T² qui est proportionnel à R³."
+},
+{
+"r": "T₂ = 0,44 jour",
+"e": "Rapport inversé : plus R est grand, plus T est grande."
+},
+{
+"r": "T₂ = 3,3 jours",
+"e": "Tu as inversé les exposants : c'est {T²|R³} qui est constant."
+}
+],
+"correction": "{T₂²|R₂³} = {T₁²|R₁³}, donc T₂ = T₁ × √[{R₂³|R₁³}] = 1,77 × √[{(1,07 × 10⁶)³|(4,22 × 10⁵)³}] = 7,1 jours.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Encelade et Titan",
+"enonce": "Encelade et Titan sont en orbite circulaire autour de Saturne. La période de révolution d'Encelade est T₁ = 1,37 jour.",
+"consigne": "À l'aide de la troisième loi de Kepler, calculer la période de révolution de Titan.",
+"donnees": "Encelade : R₁ = 2,38 × 10⁵ km<br>Titan : R₂ = 1,22 × 10⁶ km",
+"bonne": "T₂ = 15,9 jours",
+"fautes": [
+{
+"r": "T₂ = 7,0 jours",
+"e": "T n'est pas proportionnelle à R : c'est T² qui est proportionnel à R³."
+},
+{
+"r": "T₂ = 0,12 jour",
+"e": "Rapport inversé : plus R est grand, plus T est grande."
+},
+{
+"r": "T₂ = 4,1 jours",
+"e": "Tu as inversé les exposants : c'est {T²|R³} qui est constant."
+}
+],
+"correction": "{T₂²|R₂³} = {T₁²|R₁³}, donc T₂ = T₁ × √[{R₂³|R₁³}] = 1,37 × √[{(1,22 × 10⁶)³|(2,38 × 10⁵)³}] = 15,9 jours."
+},
+{
+"theme": "Miranda et Obéron",
+"enonce": "Miranda et Obéron sont en orbite circulaire autour d'Uranus. La période de révolution de Miranda est T₁ = 1,41 jour.",
+"consigne": "À l'aide de la troisième loi de Kepler, calculer la période de révolution d'Obéron.",
+"donnees": "Miranda : R₁ = 1,30 × 10⁵ km<br>Obéron : R₂ = 5,84 × 10⁵ km",
+"bonne": "T₂ = 13,4 jours",
+"fautes": [
+{
+"r": "T₂ = 6,3 jours",
+"e": "T n'est pas proportionnelle à R : c'est T² qui est proportionnel à R³."
+},
+{
+"r": "T₂ = 0,15 jour",
+"e": "Rapport inversé : plus R est grand, plus T est grande."
+},
+{
+"r": "T₂ = 3,8 jours",
+"e": "Tu as inversé les exposants : c'est {T²|R³} qui est constant."
+}
+],
+"correction": "{T₂²|R₂³} = {T₁²|R₁³}, donc T₂ = T₁ × √[{R₂³|R₁³}] = 1,41 × √[{(5,84 × 10⁵)³|(1,30 × 10⁵)³}] = 13,4 jours."
+},
+{
+"theme": "Phobos et Deimos",
+"enonce": "Phobos et Deimos sont en orbite circulaire autour de Mars. La période de révolution de Phobos est T₁ = 7,66 heures.",
+"consigne": "À l'aide de la troisième loi de Kepler, calculer la période de révolution de Deimos.",
+"donnees": "Phobos : R₁ = 9,38 × 10³ km<br>Deimos : R₂ = 2,35 × 10⁴ km",
+"bonne": "T₂ = 30,4 heures",
+"fautes": [
+{
+"r": "T₂ = 19,2 heures",
+"e": "T n'est pas proportionnelle à R : c'est T² qui est proportionnel à R³."
+},
+{
+"r": "T₂ = 1,9 heure",
+"e": "Rapport inversé : plus R est grand, plus T est grande."
+},
+{
+"r": "T₂ = 14,1 heures",
+"e": "Tu as inversé les exposants : c'est {T²|R³} qui est constant."
+}
+],
+"correction": "{T₂²|R₂³} = {T₁²|R₁³}, donc T₂ = T₁ × √[{R₂³|R₁³}] = 7,66 × √[{(2,35 × 10⁴)³|(9,38 × 10³)³}] = 30,4 heures."
+}
+],
+"notion": "Troisième loi : d'un satellite à l'autre"
+},
+{
+"id": "ch6-q114",
+"carte": "ch6-p1-kepler-03",
+"type": "raison",
+"theme": "Deux valeurs différentes",
+"enonce": "Pour les planètes du Système solaire, {T²|a³} = 3,0 × 10⁻¹⁹ s²·m⁻³. Pour les satellites de Jupiter, {T²|a³} = 3,1 × 10⁻¹⁶ s²·m⁻³.",
+"consigne": "Expliquer pourquoi ces deux valeurs sont différentes.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Les astres attracteurs sont différents et n'ont pas la même masse.",
+"fautes": [
+{
+"r": "La troisième loi de Kepler ne s'applique pas aux satellites.",
+"e": "Elle s'applique à tous les corps qui tournent autour d'un même astre."
+},
+{
+"r": "Les satellites sont moins massifs que les planètes du Système solaire.",
+"e": "La masse du corps qui tourne n'intervient pas dans {T²|a³}."
+},
+{
+"r": "Les satellites sont plus proches de leur astre que les planètes.",
+"e": "{T²|a³} ne dépend pas de la distance : il est le même pour tous les satellites d'un même astre."
+}
+],
+"correction": "{T²|a³} = {4π²|G × M}, avec M la masse de l'astre attracteur : le Soleil dans un cas, la planète dans l'autre.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Pour les planètes du Système solaire, {T²|a³} = 3,0 × 10⁻¹⁹ s²·m⁻³. Pour les satellites de Saturne, {T²|a³} = 1,0 × 10⁻¹⁵ s²·m⁻³."
+},
+{
+"enonce": "Pour les planètes du Système solaire, {T²|a³} = 3,0 × 10⁻¹⁹ s²·m⁻³. Pour les satellites d'Uranus, {T²|a³} = 6,8 × 10⁻¹⁵ s²·m⁻³."
+}
+],
+"notion": "Constante de la troisième loi"
+},
+{
+"id": "ch6-q116",
+"carte": "ch6-p1-kepler-03",
+"type": "calcul",
+"theme": "Trouver l'intrus",
+"enonce": "Trois de ces quatre satellites tournent autour de Jupiter. Le quatrième tourne autour d'une autre planète.",
+"consigne": "À l'aide de la troisième loi de Kepler, identifier l'intrus.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Satellite",
+"R (10⁸ m)",
+"T (10⁵ s)"
+],
+"lignes": [
+[
+"1",
+"4,22",
+"1,53"
+],
+[
+"2",
+"6,71",
+"3,07"
+],
+[
+"3",
+"12,2",
+"13,8"
+],
+[
+"4",
+"10,7",
+"6,18"
+]
+]
+},
+"bonne": "Le satellite 3",
+"fautes": [
+{
+"r": "Le satellite 1",
+"e": "Son rapport {T²|R³} vaut 0,031 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+},
+{
+"r": "Le satellite 2",
+"e": "Son rapport {T²|R³} vaut 0,031 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+},
+{
+"r": "Le satellite 4",
+"e": "Son rapport {T²|R³} vaut 0,031 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+}
+],
+"correction": "On calcule {T²|R³} pour chaque satellite. On trouve 0,031 pour trois d'entre eux et 0,10 pour le satellite 3 (en 10⁻¹⁴ s²·m⁻³). L'intrus est Titan, satellite de Saturne.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Trois de ces quatre satellites tournent autour de Saturne. Le quatrième tourne autour d'une autre planète.",
+"tableau": {
+"tete": [
+"Satellite",
+"R (10⁸ m)",
+"T (10⁵ s)"
+],
+"lignes": [
+[
+"1",
+"4,22",
+"1,53"
+],
+[
+"2",
+"3,77",
+"2,36"
+],
+[
+"3",
+"5,27",
+"3,90"
+],
+[
+"4",
+"12,2",
+"13,8"
+]
+]
+},
+"bonne": "Le satellite 1",
+"fautes": [
+{
+"r": "Le satellite 2",
+"e": "Son rapport {T²|R³} vaut 0,10 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+},
+{
+"r": "Le satellite 3",
+"e": "Son rapport {T²|R³} vaut 0,10 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+},
+{
+"r": "Le satellite 4",
+"e": "Son rapport {T²|R³} vaut 0,10 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+}
+],
+"correction": "On calcule {T²|R³} pour chaque satellite. On trouve 0,10 pour trois d'entre eux et 0,031 pour le satellite 1 (en 10⁻¹⁴ s²·m⁻³). L'intrus est Io, satellite de Jupiter."
+},
+{
+"enonce": "Trois de ces quatre satellites tournent autour d'Uranus. Le quatrième tourne autour d'une autre planète.",
+"tableau": {
+"tete": [
+"Satellite",
+"R (10⁸ m)",
+"T (10⁵ s)"
+],
+"lignes": [
+[
+"1",
+"1,91",
+"2,18"
+],
+[
+"2",
+"3,77",
+"2,36"
+],
+[
+"3",
+"4,36",
+"7,52"
+],
+[
+"4",
+"5,84",
+"11,6"
+]
+]
+},
+"bonne": "Le satellite 2",
+"fautes": [
+{
+"r": "Le satellite 1",
+"e": "Son rapport {T²|R³} vaut 0,68 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+},
+{
+"r": "Le satellite 3",
+"e": "Son rapport {T²|R³} vaut 0,68 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+},
+{
+"r": "Le satellite 4",
+"e": "Son rapport {T²|R³} vaut 0,68 (en 10⁻¹⁴ s²·m⁻³), comme celui de deux autres satellites."
+}
+],
+"correction": "On calcule {T²|R³} pour chaque satellite. On trouve 0,68 pour trois d'entre eux et 0,10 pour le satellite 2 (en 10⁻¹⁴ s²·m⁻³). L'intrus est Dioné, satellite de Saturne."
+}
+],
+"notion": "Troisième loi : repérer l'intrus"
+}
+]
+},
+{
+"titre": "Force de gravitation et accélération",
+"questions": [
+{
+"id": "ch6-q201",
+"carte": "ch6-p1-kepler-04",
+"type": "schema",
+"theme": "Station spatiale",
+"enonce": "Une station spatiale S décrit une orbite circulaire autour de la Terre T. La flèche sur la trajectoire indique le sens du mouvement.",
+"consigne": "Choisir le schéma où le repère de Frenet est correctement placé.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"ext"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "~u~_(n) est toujours dirigé vers le centre du cercle."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"antitan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "~u~_(t) est dans le sens du mouvement."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"n",
+"tan"
+],
+[
+"u",
+"t",
+"centre"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "Tu as échangé les deux : ~u~_(t) est tangent à la trajectoire, ~u~_(n) est dirigé vers le centre."
+}
+],
+"correction": "~u~_(t) est tangent à la trajectoire, dans le sens du mouvement. ~u~_(n) est perpendiculaire à ~u~_(t) et dirigé vers le centre.",
+"figCorr": null,
+"variantes": [
+{
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"ext"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "~u~_(n) est toujours dirigé vers le centre du cercle."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"antitan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "~u~_(t) est dans le sens du mouvement."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"n",
+"tan"
+],
+[
+"u",
+"t",
+"centre"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "Tu as échangé les deux : ~u~_(t) est tangent à la trajectoire, ~u~_(n) est dirigé vers le centre."
+}
+]
+},
+{
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"ext"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"e": "~u~_(n) est toujours dirigé vers le centre du cercle."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"antitan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"e": "~u~_(t) est dans le sens du mouvement."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"n",
+"tan"
+],
+[
+"u",
+"t",
+"centre"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"e": "Tu as échangé les deux : ~u~_(t) est tangent à la trajectoire, ~u~_(n) est dirigé vers le centre."
+}
+]
+},
+{
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"ext"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "~u~_(n) est toujours dirigé vers le centre du cercle."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"t",
+"antitan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "~u~_(t) est dans le sens du mouvement."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"u",
+"n",
+"tan"
+],
+[
+"u",
+"t",
+"centre"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "Tu as échangé les deux : ~u~_(t) est tangent à la trajectoire, ~u~_(n) est dirigé vers le centre."
+}
+]
+}
+],
+"notion": "Placer le repère de Frenet"
+},
+{
+"id": "ch6-q215",
+"carte": "ch6-p1-kepler-06",
+"type": "cours",
+"theme": "Bilan des forces",
+"enonce": "Un satellite est en orbite circulaire autour de la Terre, à 800 km d'altitude. Il n'y a pas de frottements.",
+"consigne": "Faire le bilan des forces exercées sur le satellite.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Une seule force : la force de gravitation exercée par la Terre.",
+"fautes": [
+{
+"r": "La force de gravitation et une force qui pousse le satellite vers l'avant.",
+"e": "Le satellite n'a pas besoin d'être poussé : sans frottements, il garde sa vitesse."
+},
+{
+"r": "La force de gravitation et une force centrifuge qui la compense.",
+"e": "Si les forces se compensaient, le satellite irait en ligne droite."
+},
+{
+"r": "Aucune force, car le satellite ne tombe pas sur la Terre.",
+"e": "Sans force, le satellite irait en ligne droite. C'est la gravitation qui courbe sa trajectoire."
+},
+{
+"r": "La force de gravitation exercée par la Terre et le poids du satellite.",
+"e": "Tu comptes deux fois la même action : l'attraction de la Terre."
+}
+],
+"correction": "Seule la Terre agit sur le satellite. Cette force courbe la trajectoire, sans changer la valeur de la vitesse.",
+"figCorr": null,
+"notion": "Bilan des forces sur un satellite",
+"variantes": [
+{
+"theme": "Bilan des forces",
+"enonce": "Un élève affirme : « Un satellite reste en orbite circulaire, car aucune force ne s'exerce sur lui. »",
+"consigne": "Choisir la réponse correcte à cet élève.",
+"bonne": "C'est faux : la force de gravitation exercée par la Terre courbe sa trajectoire.",
+"fautes": [
+{
+"r": "C'est vrai : il n'y a plus de gravitation à cette altitude.",
+"e": "La force de gravitation diminue avec la distance, mais elle n'est pas nulle."
+},
+{
+"r": "C'est vrai : sans force, le mouvement est circulaire uniforme.",
+"e": "Sans force, le satellite irait en ligne droite à vitesse constante."
+},
+{
+"r": "C'est faux : une force le pousse vers l'avant en permanence.",
+"e": "Le satellite n'a pas besoin d'être poussé : sans frottements, il garde sa vitesse."
+}
+],
+"correction": "Une seule force agit sur le satellite : la gravitation exercée par la Terre. Sans elle, il irait en ligne droite."
+}
+]
+},
+{
+"id": "ch6-q209",
+"carte": "ch6-p1-kepler-06",
+"type": "cours",
+"theme": "Jupiter et Io",
+"enonce": "Io est un satellite de Jupiter.",
+"consigne": "Choisir la description correcte de la force exercée par Jupiter sur Io.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Direction : la droite qui passe par les deux centres.<br>Sens : d'Io vers Jupiter.",
+"fautes": [
+{
+"r": "Direction : la droite qui passe par les deux centres.<br>Sens : de Jupiter vers Io.",
+"e": "La gravitation est attractive : la force est dirigée vers l'astre qui attire."
+},
+{
+"r": "Direction : la tangente à la trajectoire.<br>Sens : celui du mouvement.",
+"e": "C'est la description du vecteur vitesse, pas de la force."
+},
+{
+"r": "Direction : la verticale.<br>Sens : vers le bas.",
+"e": "Cette description vaut pour un objet près du sol, pas pour un astre en orbite."
+}
+],
+"correction": "La force de gravitation est attractive et portée par la droite qui joint les centres : Jupiter attire Io vers son centre.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Saturne et Titan",
+"enonce": "Titan est un satellite de Saturne.",
+"consigne": "Choisir la description correcte de la force exercée par Saturne sur Titan.",
+"bonne": "Direction : la droite qui passe par les deux centres.<br>Sens : de Titan vers Saturne.",
+"fautes": [
+{
+"r": "Direction : la droite qui passe par les deux centres.<br>Sens : de Saturne vers Titan.",
+"e": "La gravitation est attractive : la force est dirigée vers l'astre qui attire."
+},
+{
+"r": "Direction : la tangente à la trajectoire.<br>Sens : celui du mouvement.",
+"e": "C'est la description du vecteur vitesse, pas de la force."
+},
+{
+"r": "Direction : la verticale.<br>Sens : vers le bas.",
+"e": "Cette description vaut pour un objet près du sol, pas pour un astre en orbite."
+}
+],
+"correction": "La force de gravitation est attractive et portée par la droite qui joint les centres : Saturne attire Titan vers son centre."
+},
+{
+"theme": "Mars et Phobos",
+"enonce": "Phobos est un satellite de Mars.",
+"consigne": "Choisir la description correcte de la force exercée par Mars sur Phobos.",
+"bonne": "Direction : la droite qui passe par les deux centres.<br>Sens : de Phobos vers Mars.",
+"fautes": [
+{
+"r": "Direction : la droite qui passe par les deux centres.<br>Sens : de Mars vers Phobos.",
+"e": "La gravitation est attractive : la force est dirigée vers l'astre qui attire."
+},
+{
+"r": "Direction : la tangente à la trajectoire.<br>Sens : celui du mouvement.",
+"e": "C'est la description du vecteur vitesse, pas de la force."
+},
+{
+"r": "Direction : la verticale.<br>Sens : vers le bas.",
+"e": "Cette description vaut pour un objet près du sol, pas pour un astre en orbite."
+}
+],
+"correction": "La force de gravitation est attractive et portée par la droite qui joint les centres : Mars attire Phobos vers son centre."
+}
+],
+"notion": "Direction et sens de la force"
+},
+{
+"id": "ch6-q202",
+"carte": "ch6-p1-kepler-06",
+"type": "schema",
+"theme": "Satellite d'observation",
+"enonce": "Le satellite Sentinel-2, noté S, est en orbite circulaire autour de la Terre T.",
+"consigne": "Choisir le schéma représentant, sans souci d'échelle, la force exercée par la Terre sur le satellite.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"centre"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"ext"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "La gravitation est attractive : la force est dirigée vers la Terre."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"tan"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "C'est la direction de la vitesse. La force est portée par la droite (TS)."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"deT"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "C'est la force exercée par le satellite sur la Terre : elle s'applique en T."
+}
+],
+"correction": "La force s'applique sur le satellite (en S). Elle est portée par la droite (TS) et dirigée vers la Terre.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Télescope Hubble",
+"enonce": "Le télescope spatial Hubble, noté S, est en orbite circulaire autour de la Terre T.",
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"centre"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"ext"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "La gravitation est attractive : la force est dirigée vers la Terre."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"tan"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "C'est la direction de la vitesse. La force est portée par la droite (TS)."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"deT"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "C'est la force exercée par le satellite sur la Terre : elle s'applique en T."
+}
+]
+},
+{
+"theme": "Satellite météo",
+"enonce": "Un satellite météo, noté S, est en orbite circulaire autour de la Terre T.",
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"centre"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"ext"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "La gravitation est attractive : la force est dirigée vers la Terre."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"tan"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "C'est la direction de la vitesse. La force est portée par la droite (TS)."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"F",
+"",
+"deT"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "C'est la force exercée par le satellite sur la Terre : elle s'applique en T."
+}
+]
+}
+],
+"notion": "Schéma de la force de gravitation"
+},
+{
+"id": "ch6-q216",
+"carte": "ch6-p1-kepler-06",
+"type": "schema",
+"theme": "Deux positions",
+"enonce": "Un satellite tourne autour de la Terre T. On le représente à deux instants, en A et en B.",
+"consigne": "Choisir le schéma représentant, sans souci d'échelle, la force exercée par la Terre sur le satellite en A et en B.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "deuxforces",
+"petit": true,
+"mode": "centre"
+},
+"fautes": [
+{
+"r": {
+"type": "deuxforces",
+"petit": true,
+"mode": "bas"
+},
+"e": "La force n'est pas toujours dirigée vers le bas de la feuille : elle est dirigée vers le centre de la Terre."
+},
+{
+"r": {
+"type": "deuxforces",
+"petit": true,
+"mode": "tan"
+},
+"e": "C'est la direction de la vitesse. La force est dirigée vers le centre de la Terre."
+},
+{
+"r": {
+"type": "deuxforces",
+"petit": true,
+"mode": "ext"
+},
+"e": "La gravitation est attractive : la force est dirigée vers la Terre."
+}
+],
+"correction": "En chaque point, la force est dirigée vers le centre de la Terre. Sa direction change donc au cours du mouvement.",
+"figCorr": null,
+"notion": "Force en deux points de l'orbite",
+"autre": "ch6-q202"
+},
+{
+"id": "ch6-q203",
+"carte": "ch6-p1-kepler-06",
+"type": "expr",
+"theme": "Sonde martienne",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de Mars, à l'altitude h. Mars a pour masse M_(M) et pour rayon R_(M).",
+"consigne": "Donner, dans le repère de Frenet, l'expression vectorielle de la force exercée par Mars sur S.",
+"donnees": null,
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Mars",
+"rh": [
+"R",
+"M"
+]
+},
+"tableau": null,
+"bonne": "~F~ = G {m × M_(M)|(R_(M) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~F~ = − G {m × M_(M)|(R_(M) + h)²} ~u~_(n)",
+"e": "~u~_(n) est dirigé vers le centre, comme la force : pas de signe −."
+},
+{
+"r": "~F~ = G {m × M_(M)|h²} ~u~_(n)",
+"e": "La distance se mesure depuis le centre de l'astre : R_(M) + h."
+},
+{
+"r": "~F~ = G {m × M_(M)|R_(M) + h} ~u~_(n)",
+"e": "La distance entre les centres doit être au carré."
+},
+{
+"r": "~F~ = G {m × M_(M)|(R_(M) + h)²} ~u~_(t)",
+"e": "La force est dirigée vers le centre : elle est portée par ~u~_(n), pas par ~u~_(t)."
+}
+],
+"correction": "La distance entre les centres est R_(M) + h. La force est attractive, donc de même sens que ~u~_(n).",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Satellite météo",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de la Terre, à l'altitude h. La Terre a pour masse M_(T) et pour rayon R_(T).",
+"consigne": "Donner, dans le repère de Frenet, l'expression vectorielle de la force exercée par la Terre sur S.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Terre",
+"rh": [
+"R",
+"T"
+]
+},
+"bonne": "~F~ = G {m × M_(T)|(R_(T) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~F~ = − G {m × M_(T)|(R_(T) + h)²} ~u~_(n)",
+"e": "~u~_(n) est dirigé vers le centre, comme la force : pas de signe −."
+},
+{
+"r": "~F~ = G {m × M_(T)|h²} ~u~_(n)",
+"e": "La distance se mesure depuis le centre de l'astre : R_(T) + h."
+},
+{
+"r": "~F~ = G {m × M_(T)|R_(T) + h} ~u~_(n)",
+"e": "La distance entre les centres doit être au carré."
+},
+{
+"r": "~F~ = G {m × M_(T)|(R_(T) + h)²} ~u~_(t)",
+"e": "La force est dirigée vers le centre : elle est portée par ~u~_(n), pas par ~u~_(t)."
+}
+],
+"correction": "La distance entre les centres est R_(T) + h. La force est attractive, donc de même sens que ~u~_(n)."
+},
+{
+"theme": "Sonde lunaire",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de la Lune, à l'altitude h. La Lune a pour masse M_(L) et pour rayon R_(L).",
+"consigne": "Donner, dans le repère de Frenet, l'expression vectorielle de la force exercée par la Lune sur S.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Lune",
+"rh": [
+"R",
+"L"
+]
+},
+"bonne": "~F~ = G {m × M_(L)|(R_(L) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~F~ = − G {m × M_(L)|(R_(L) + h)²} ~u~_(n)",
+"e": "~u~_(n) est dirigé vers le centre, comme la force : pas de signe −."
+},
+{
+"r": "~F~ = G {m × M_(L)|h²} ~u~_(n)",
+"e": "La distance se mesure depuis le centre de l'astre : R_(L) + h."
+},
+{
+"r": "~F~ = G {m × M_(L)|R_(L) + h} ~u~_(n)",
+"e": "La distance entre les centres doit être au carré."
+},
+{
+"r": "~F~ = G {m × M_(L)|(R_(L) + h)²} ~u~_(t)",
+"e": "La force est dirigée vers le centre : elle est portée par ~u~_(n), pas par ~u~_(t)."
+}
+],
+"correction": "La distance entre les centres est R_(L) + h. La force est attractive, donc de même sens que ~u~_(n)."
+},
+{
+"theme": "Sonde vers Vénus",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de Vénus, à l'altitude h. Vénus a pour masse M_(V) et pour rayon R_(V).",
+"consigne": "Donner, dans le repère de Frenet, l'expression vectorielle de la force exercée par Vénus sur S.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Vénus",
+"rh": [
+"R",
+"V"
+]
+},
+"bonne": "~F~ = G {m × M_(V)|(R_(V) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~F~ = − G {m × M_(V)|(R_(V) + h)²} ~u~_(n)",
+"e": "~u~_(n) est dirigé vers le centre, comme la force : pas de signe −."
+},
+{
+"r": "~F~ = G {m × M_(V)|h²} ~u~_(n)",
+"e": "La distance se mesure depuis le centre de l'astre : R_(V) + h."
+},
+{
+"r": "~F~ = G {m × M_(V)|R_(V) + h} ~u~_(n)",
+"e": "La distance entre les centres doit être au carré."
+},
+{
+"r": "~F~ = G {m × M_(V)|(R_(V) + h)²} ~u~_(t)",
+"e": "La force est dirigée vers le centre : elle est portée par ~u~_(n), pas par ~u~_(t)."
+}
+],
+"correction": "La distance entre les centres est R_(V) + h. La force est attractive, donc de même sens que ~u~_(n)."
+}
+],
+"notion": "Force dans le repère de Frenet"
+},
+{
+"id": "ch6-q204",
+"carte": "ch6-p1-kepler-06",
+"type": "expr",
+"theme": "Encelade",
+"enonce": "Encelade (E), de masse m, décrit une orbite circulaire de rayon R autour de Saturne, de masse M_(S). Le vecteur unitaire ~u~ est orienté de Saturne vers Encelade.",
+"consigne": "Donner l'expression vectorielle de la force exercée par Saturne sur Encelade.",
+"donnees": null,
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"",
+"ext"
+]
+],
+"astre": "Saturne",
+"S": "E",
+"R": true
+},
+"tableau": null,
+"bonne": "~F~ = − G {m × M_(S)|R²} ~u~",
+"fautes": [
+{
+"r": "~F~ = G {m × M_(S)|R²} ~u~",
+"e": "~F~ est dirigée vers Saturne, donc de sens opposé à ~u~ : il faut un signe −."
+},
+{
+"r": "~F~ = − G {m × M_(S)|R²}",
+"e": "Un vecteur ne peut pas être égal à un nombre : il manque ~u~."
+},
+{
+"r": "~F~ = − G {m + M_(S)|R²} ~u~",
+"e": "On multiplie les masses, on ne les additionne pas."
+},
+{
+"r": "~F~ = − G {m × M_(S)|R} ~u~",
+"e": "La distance doit être au carré."
+}
+],
+"correction": "La force est attractive : elle est dirigée d'Encelade vers Saturne, donc de sens opposé à ~u~. D'où le signe −.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Phobos",
+"enonce": "Phobos (P), de masse m, décrit une orbite circulaire de rayon R autour de Mars, de masse M_(M). Le vecteur unitaire ~u~ est orienté de Mars vers Phobos.",
+"consigne": "Donner l'expression vectorielle de la force exercée par Mars sur Phobos.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"",
+"ext"
+]
+],
+"astre": "Mars",
+"S": "P",
+"R": true
+},
+"bonne": "~F~ = − G {m × M_(M)|R²} ~u~",
+"fautes": [
+{
+"r": "~F~ = G {m × M_(M)|R²} ~u~",
+"e": "~F~ est dirigée vers Mars, donc de sens opposé à ~u~ : il faut un signe −."
+},
+{
+"r": "~F~ = − G {m × M_(M)|R²}",
+"e": "Un vecteur ne peut pas être égal à un nombre : il manque ~u~."
+},
+{
+"r": "~F~ = − G {m + M_(M)|R²} ~u~",
+"e": "On multiplie les masses, on ne les additionne pas."
+},
+{
+"r": "~F~ = − G {m × M_(M)|R} ~u~",
+"e": "La distance doit être au carré."
+}
+],
+"correction": "La force est attractive : elle est dirigée de Phobos vers Mars, donc de sens opposé à ~u~. D'où le signe −."
+},
+{
+"theme": "Io",
+"enonce": "Io (I), de masse m, décrit une orbite circulaire de rayon R autour de Jupiter, de masse M_(J). Le vecteur unitaire ~u~ est orienté de Jupiter vers Io.",
+"consigne": "Donner l'expression vectorielle de la force exercée par Jupiter sur Io.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"",
+"ext"
+]
+],
+"astre": "Jupiter",
+"S": "I",
+"R": true
+},
+"bonne": "~F~ = − G {m × M_(J)|R²} ~u~",
+"fautes": [
+{
+"r": "~F~ = G {m × M_(J)|R²} ~u~",
+"e": "~F~ est dirigée vers Jupiter, donc de sens opposé à ~u~ : il faut un signe −."
+},
+{
+"r": "~F~ = − G {m × M_(J)|R²}",
+"e": "Un vecteur ne peut pas être égal à un nombre : il manque ~u~."
+},
+{
+"r": "~F~ = − G {m + M_(J)|R²} ~u~",
+"e": "On multiplie les masses, on ne les additionne pas."
+},
+{
+"r": "~F~ = − G {m × M_(J)|R} ~u~",
+"e": "La distance doit être au carré."
+}
+],
+"correction": "La force est attractive : elle est dirigée d'Io vers Jupiter, donc de sens opposé à ~u~. D'où le signe −."
+},
+{
+"theme": "Triton",
+"enonce": "Triton (T), de masse m, décrit une orbite circulaire de rayon R autour de Neptune, de masse M_(N). Le vecteur unitaire ~u~ est orienté de Neptune vers Triton.",
+"consigne": "Donner l'expression vectorielle de la force exercée par Neptune sur Triton.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"",
+"ext"
+]
+],
+"astre": "Neptune",
+"S": "T",
+"R": true
+},
+"bonne": "~F~ = − G {m × M_(N)|R²} ~u~",
+"fautes": [
+{
+"r": "~F~ = G {m × M_(N)|R²} ~u~",
+"e": "~F~ est dirigée vers Neptune, donc de sens opposé à ~u~ : il faut un signe −."
+},
+{
+"r": "~F~ = − G {m × M_(N)|R²}",
+"e": "Un vecteur ne peut pas être égal à un nombre : il manque ~u~."
+},
+{
+"r": "~F~ = − G {m + M_(N)|R²} ~u~",
+"e": "On multiplie les masses, on ne les additionne pas."
+},
+{
+"r": "~F~ = − G {m × M_(N)|R} ~u~",
+"e": "La distance doit être au carré."
+}
+],
+"correction": "La force est attractive : elle est dirigée de Triton vers Neptune, donc de sens opposé à ~u~. D'où le signe −."
+}
+],
+"notion": "Expression vectorielle de la force"
+},
+{
+"id": "ch6-q205",
+"carte": "ch6-p1-kepler-05",
+"type": "calcul",
+"theme": "Télescope Hubble",
+"enonce": "Le télescope spatial Hubble, de masse m = 1,1 × 10⁴ kg, est en orbite circulaire à l'altitude h = 540 km.",
+"consigne": "Calculer la valeur de la force exercée par la Terre sur ce satellite.",
+"donnees": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(T) = 5,97 × 10²⁴ kg ; R_(T) = 6,37 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "F = 9,2 × 10⁴ N",
+"fautes": [
+{
+"r": "F = 1,5 × 10⁷ N",
+"e": "Tu as utilisé h seule. La distance se mesure depuis le centre de la Terre : R_(T) + h."
+},
+{
+"r": "F = 6,3 × 10¹¹ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 9,2 × 10¹⁰ N",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "F = G {m × M_(T)|(R_(T) + h)²} avec R_(T) + h = 6,37 × 10⁶ + 5,40 × 10⁵ = 6,91 × 10⁶ m. On trouve F = 9,2 × 10⁴ N.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Satellite SWOT",
+"enonce": "Le satellite SWOT, de masse m = 2,0 × 10³ kg, est en orbite circulaire à l'altitude h = 891 km.",
+"bonne": "F = 1,5 × 10⁴ N",
+"fautes": [
+{
+"r": "F = 1,0 × 10⁶ N",
+"e": "Tu as utilisé h seule. La distance se mesure depuis le centre de la Terre : R_(T) + h."
+},
+{
+"r": "F = 1,1 × 10¹¹ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 1,5 × 10¹⁰ N",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "F = G {m × M_(T)|(R_(T) + h)²} avec R_(T) + h = 6,37 × 10⁶ + 8,91 × 10⁵ = 7,26 × 10⁶ m. On trouve F = 1,5 × 10⁴ N."
+},
+{
+"theme": "Satellite Sentinel-2",
+"enonce": "Le satellite Sentinel-2, de masse m = 1,1 × 10³ kg, est en orbite circulaire à l'altitude h = 786 km.",
+"bonne": "F = 8,6 × 10³ N",
+"fautes": [
+{
+"r": "F = 7,1 × 10⁵ N",
+"e": "Tu as utilisé h seule. La distance se mesure depuis le centre de la Terre : R_(T) + h."
+},
+{
+"r": "F = 6,1 × 10¹⁰ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 8,6 × 10⁹ N",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "F = G {m × M_(T)|(R_(T) + h)²} avec R_(T) + h = 6,37 × 10⁶ + 7,86 × 10⁵ = 7,16 × 10⁶ m. On trouve F = 8,6 × 10³ N."
+},
+{
+"theme": "Satellite Swarm",
+"enonce": "Le satellite Swarm A, de masse m = 4,7 × 10² kg, est en orbite circulaire à l'altitude h = 460 km.",
+"bonne": "F = 4,0 × 10³ N",
+"fautes": [
+{
+"r": "F = 8,8 × 10⁵ N",
+"e": "Tu as utilisé h seule. La distance se mesure depuis le centre de la Terre : R_(T) + h."
+},
+{
+"r": "F = 2,7 × 10¹⁰ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 4,0 × 10⁹ N",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "F = G {m × M_(T)|(R_(T) + h)²} avec R_(T) + h = 6,37 × 10⁶ + 4,60 × 10⁵ = 6,83 × 10⁶ m. On trouve F = 4,0 × 10³ N."
+},
+{
+"theme": "Satellite Jason-3",
+"enonce": "Le satellite Jason-3, de masse m = 5,1 × 10² kg, est en orbite circulaire à l'altitude h = 1 336 km.",
+"bonne": "F = 3,4 × 10³ N",
+"fautes": [
+{
+"r": "F = 1,1 × 10⁵ N",
+"e": "Tu as utilisé h seule. La distance se mesure depuis le centre de la Terre : R_(T) + h."
+},
+{
+"r": "F = 2,6 × 10¹⁰ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 3,4 × 10⁹ N",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "F = G {m × M_(T)|(R_(T) + h)²} avec R_(T) + h = 6,37 × 10⁶ + 1,34 × 10⁶ = 7,71 × 10⁶ m. On trouve F = 3,4 × 10³ N."
+}
+],
+"notion": "Valeur de la force avec l'altitude"
+},
+{
+"id": "ch6-q212",
+"carte": "ch6-p1-kepler-05",
+"type": "calcul",
+"theme": "Planète Vénus",
+"enonce": "La planète Vénus tourne autour du Soleil sur une orbite supposée circulaire de rayon R = 1,08 × 10¹¹ m. Sa masse est m = 4,87 × 10²⁴ kg.",
+"consigne": "Calculer la valeur de la force exercée par le Soleil sur cette planète.",
+"donnees": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(S) = 1,99 × 10³⁰ kg",
+"fig": null,
+"tableau": null,
+"bonne": "F = 5,5 × 10²² N",
+"fautes": [
+{
+"r": "F = 6,0 × 10³³ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 5,5 × 10²⁸ N",
+"e": "La distance doit rester en mètres dans la formule."
+},
+{
+"r": "F = 1,1 × 10⁻² N",
+"e": "Tu as oublié la masse de la planète : la force dépend des deux masses."
+}
+],
+"correction": "F = G {m × M_(S)|R²} = 6,67 × 10⁻¹¹ × {4,87 × 10²⁴ × 1,99 × 10³⁰|(1,08 × 10¹¹)²} = 5,5 × 10²² N.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Planète Mars",
+"enonce": "La planète Mars tourne autour du Soleil sur une orbite supposée circulaire de rayon R = 2,28 × 10¹¹ m. Sa masse est m = 6,42 × 10²³ kg.",
+"bonne": "F = 1,6 × 10²¹ N",
+"fautes": [
+{
+"r": "F = 3,7 × 10³² N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 1,6 × 10²⁷ N",
+"e": "La distance doit rester en mètres dans la formule."
+},
+{
+"r": "F = 2,6 × 10⁻³ N",
+"e": "Tu as oublié la masse de la planète : la force dépend des deux masses."
+}
+],
+"correction": "F = G {m × M_(S)|R²} = 6,67 × 10⁻¹¹ × {6,42 × 10²³ × 1,99 × 10³⁰|(2,28 × 10¹¹)²} = 1,6 × 10²¹ N."
+},
+{
+"theme": "Planète Jupiter",
+"enonce": "La planète Jupiter tourne autour du Soleil sur une orbite supposée circulaire de rayon R = 7,78 × 10¹¹ m. Sa masse est m = 1,90 × 10²⁷ kg.",
+"bonne": "F = 4,2 × 10²³ N",
+"fautes": [
+{
+"r": "F = 3,2 × 10³⁵ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 4,2 × 10²⁹ N",
+"e": "La distance doit rester en mètres dans la formule."
+},
+{
+"r": "F = 2,2 × 10⁻⁴ N",
+"e": "Tu as oublié la masse de la planète : la force dépend des deux masses."
+}
+],
+"correction": "F = G {m × M_(S)|R²} = 6,67 × 10⁻¹¹ × {1,90 × 10²⁷ × 1,99 × 10³⁰|(7,78 × 10¹¹)²} = 4,2 × 10²³ N."
+},
+{
+"theme": "Planète Saturne",
+"enonce": "La planète Saturne tourne autour du Soleil sur une orbite supposée circulaire de rayon R = 1,43 × 10¹² m. Sa masse est m = 5,68 × 10²⁶ kg.",
+"bonne": "F = 3,7 × 10²² N",
+"fautes": [
+{
+"r": "F = 5,3 × 10³⁴ N",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "F = 3,7 × 10²⁸ N",
+"e": "La distance doit rester en mètres dans la formule."
+},
+{
+"r": "F = 6,5 × 10⁻⁵ N",
+"e": "Tu as oublié la masse de la planète : la force dépend des deux masses."
+}
+],
+"correction": "F = G {m × M_(S)|R²} = 6,67 × 10⁻¹¹ × {5,68 × 10²⁶ × 1,99 × 10³⁰|(1,43 × 10¹²)²} = 3,7 × 10²² N."
+}
+],
+"notion": "Valeur de la force de gravitation"
+},
+{
+"id": "ch6-q210",
+"carte": "ch6-p1-kepler-06",
+"type": "raison",
+"theme": "Interaction gravitationnelle",
+"enonce": "La Terre exerce une force de gravitation sur un satellite.",
+"consigne": "Comparer cette force à celle que le satellite exerce sur la Terre.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elles ont la même valeur et des sens opposés.",
+"fautes": [
+{
+"r": "Celle exercée par la Terre est plus grande, car la Terre est plus massive.",
+"e": "Les deux masses interviennent dans la même formule : les deux forces ont la même valeur."
+},
+{
+"r": "Elles ont la même valeur et le même sens.",
+"e": "Chaque corps attire l'autre vers lui : les sens sont opposés."
+},
+{
+"r": "Le satellite n'exerce aucune force sur la Terre.",
+"e": "Une interaction est toujours réciproque : troisième loi de Newton."
+}
+],
+"correction": "D'après la troisième loi de Newton, les deux forces ont la même direction, la même valeur et des sens opposés.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Le Soleil exerce une force de gravitation sur la Terre.",
+"consigne": "Comparer cette force à celle que la Terre exerce sur le Soleil.",
+"fautes": [
+{
+"r": "Celle exercée par le Soleil est plus grande, car le Soleil est plus massif.",
+"e": "Les deux masses interviennent dans la même formule : les deux forces ont la même valeur."
+},
+{
+"r": "Elles ont la même valeur et le même sens.",
+"e": "Chaque corps attire l'autre vers lui : les sens sont opposés."
+},
+{
+"r": "La Terre n'exerce aucune force sur le Soleil.",
+"e": "Une interaction est toujours réciproque : troisième loi de Newton."
+}
+]
+},
+{
+"enonce": "Jupiter exerce une force de gravitation sur Europe.",
+"consigne": "Comparer cette force à celle que Europe exerce sur Jupiter.",
+"fautes": [
+{
+"r": "Celle exercée par Jupiter est plus grande, car Jupiter est plus massif.",
+"e": "Les deux masses interviennent dans la même formule : les deux forces ont la même valeur."
+},
+{
+"r": "Elles ont la même valeur et le même sens.",
+"e": "Chaque corps attire l'autre vers lui : les sens sont opposés."
+},
+{
+"r": "Europe n'exerce aucune force sur Jupiter.",
+"e": "Une interaction est toujours réciproque : troisième loi de Newton."
+}
+]
+}
+],
+"notion": "Forces réciproques entre deux astres"
+},
+{
+"id": "ch6-q211",
+"carte": "ch6-p1-kepler-05",
+"type": "raison",
+"theme": "Une sonde s'éloigne",
+"enonce": "Une sonde s'éloigne d'une planète. Sa distance d au centre de la planète est multipliée par 2.",
+"consigne": "Déterminer comment évolue la valeur de la force exercée par la planète sur la sonde.",
+"donnees": "F = G {m × M|d²}",
+"fig": null,
+"tableau": null,
+"bonne": "Elle est divisée par 4.",
+"fautes": [
+{
+"r": "Elle est divisée par 2.",
+"e": "La distance est au carré dans l'expression de la force."
+},
+{
+"r": "Elle est multipliée par 4.",
+"e": "d est au dénominateur : si d augmente, la force diminue."
+},
+{
+"r": "Elle ne change pas, car les masses ne changent pas.",
+"e": "La force dépend des masses et aussi de la distance."
+}
+],
+"correction": "F' = G {m × M|(2d)²} = {1|4} G {m × M|d²} = {F|4}.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Une sonde s'éloigne d'une planète. Sa distance d au centre de la planète est multipliée par 3.",
+"bonne": "Elle est divisée par 9.",
+"fautes": [
+{
+"r": "Elle est divisée par 3.",
+"e": "La distance est au carré dans l'expression de la force."
+},
+{
+"r": "Elle est multipliée par 9.",
+"e": "d est au dénominateur : si d augmente, la force diminue."
+},
+{
+"r": "Elle ne change pas, car les masses ne changent pas.",
+"e": "La force dépend des masses et aussi de la distance."
+}
+],
+"correction": "F' = G {m × M|(3d)²} = {1|9} G {m × M|d²} = {F|9}."
+},
+{
+"enonce": "Une sonde s'éloigne d'une planète. Sa distance d au centre de la planète est multipliée par 10.",
+"bonne": "Elle est divisée par 100.",
+"fautes": [
+{
+"r": "Elle est divisée par 10.",
+"e": "La distance est au carré dans l'expression de la force."
+},
+{
+"r": "Elle est multipliée par 100.",
+"e": "d est au dénominateur : si d augmente, la force diminue."
+},
+{
+"r": "Elle ne change pas, car les masses ne changent pas.",
+"e": "La force dépend des masses et aussi de la distance."
+}
+],
+"correction": "F' = G {m × M|(10d)²} = {1|100} G {m × M|d²} = {F|100}."
+}
+],
+"notion": "Effet de la distance sur la force"
+},
+{
+"id": "ch6-q213",
+"carte": "ch6-p1-kepler-07",
+"type": "cours",
+"theme": "Force et accélération",
+"enonce": "Un satellite n'est soumis qu'à la force ~F~ exercée par la Terre. Le référentiel géocentrique est supposé galiléen.",
+"consigne": "À l'aide de la deuxième loi de Newton, déduire la direction et le sens de son accélération ~a~.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "~a~ a la même direction et le même sens que ~F~.",
+"fautes": [
+{
+"r": "~a~ a la même direction que ~F~, mais le sens opposé.",
+"e": "~F~ = m ~a~ et m est positive : les deux vecteurs ont le même sens."
+},
+{
+"r": "~a~ a la même direction et le même sens que la vitesse ~v~.",
+"e": "La deuxième loi de Newton relie ~a~ à ~F~, pas à ~v~."
+},
+{
+"r": "~a~ est nul, car la valeur de la vitesse est constante.",
+"e": "~F~ n'est pas nulle, donc ~a~ non plus : c'est la direction de ~v~ qui change."
+}
+],
+"correction": "~F~ = m ~a~ avec m > 0 : ~a~ est dirigé vers le centre de la Terre, comme ~F~.",
+"figCorr": null,
+"notion": "De la force à l'accélération",
+"autre": "ch6-q206"
+},
+{
+"id": "ch6-q206",
+"carte": "ch6-p1-kepler-07",
+"type": "expr",
+"theme": "Sonde martienne",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de Mars, à l'altitude h. Il n'est soumis qu'à la force exercée par Mars. Le référentiel d'étude est supposé galiléen.",
+"consigne": "À l'aide de la deuxième loi de Newton, établir l'expression de son vecteur accélération.",
+"donnees": null,
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Mars",
+"rh": [
+"R",
+"M"
+]
+},
+"tableau": null,
+"bonne": "~a~ = {G × M_(M)|(R_(M) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~a~ = {G × m × M_(M)|(R_(M) + h)²} ~u~_(n)",
+"e": "C'est l'expression de la force. Il faut la diviser par m."
+},
+{
+"r": "~a~ = − {G × M_(M)|(R_(M) + h)²} ~u~_(n)",
+"e": "~a~ a le même sens que ~F~, vers le centre, donc le même sens que ~u~_(n)."
+},
+{
+"r": "~a~ = ~0~, car le satellite n'accélère pas.",
+"e": "La direction du vecteur vitesse change : l'accélération n'est pas nulle."
+},
+{
+"r": "~a~ = {G × M_(M)|R_(M) + h} ~u~_(n)",
+"e": "La distance entre les centres est au carré."
+}
+],
+"correction": "m ~a~ = ~F~ = G {m × M_(M)|(R_(M) + h)²} ~u~_(n). On simplifie par m.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Satellite météo",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de la Terre, à l'altitude h. Il n'est soumis qu'à la force exercée par la Terre. Le référentiel d'étude est supposé galiléen.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Terre",
+"rh": [
+"R",
+"T"
+]
+},
+"bonne": "~a~ = {G × M_(T)|(R_(T) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~a~ = {G × m × M_(T)|(R_(T) + h)²} ~u~_(n)",
+"e": "C'est l'expression de la force. Il faut la diviser par m."
+},
+{
+"r": "~a~ = − {G × M_(T)|(R_(T) + h)²} ~u~_(n)",
+"e": "~a~ a le même sens que ~F~, vers le centre, donc le même sens que ~u~_(n)."
+},
+{
+"r": "~a~ = ~0~, car le satellite n'accélère pas.",
+"e": "La direction du vecteur vitesse change : l'accélération n'est pas nulle."
+},
+{
+"r": "~a~ = {G × M_(T)|R_(T) + h} ~u~_(n)",
+"e": "La distance entre les centres est au carré."
+}
+],
+"correction": "m ~a~ = ~F~ = G {m × M_(T)|(R_(T) + h)²} ~u~_(n). On simplifie par m."
+},
+{
+"theme": "Sonde lunaire",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de la Lune, à l'altitude h. Il n'est soumis qu'à la force exercée par la Lune. Le référentiel d'étude est supposé galiléen.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Lune",
+"rh": [
+"R",
+"L"
+]
+},
+"bonne": "~a~ = {G × M_(L)|(R_(L) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~a~ = {G × m × M_(L)|(R_(L) + h)²} ~u~_(n)",
+"e": "C'est l'expression de la force. Il faut la diviser par m."
+},
+{
+"r": "~a~ = − {G × M_(L)|(R_(L) + h)²} ~u~_(n)",
+"e": "~a~ a le même sens que ~F~, vers le centre, donc le même sens que ~u~_(n)."
+},
+{
+"r": "~a~ = ~0~, car le satellite n'accélère pas.",
+"e": "La direction du vecteur vitesse change : l'accélération n'est pas nulle."
+},
+{
+"r": "~a~ = {G × M_(L)|R_(L) + h} ~u~_(n)",
+"e": "La distance entre les centres est au carré."
+}
+],
+"correction": "m ~a~ = ~F~ = G {m × M_(L)|(R_(L) + h)²} ~u~_(n). On simplifie par m."
+},
+{
+"theme": "Sonde vers Vénus",
+"enonce": "Un engin spatial S, de masse m, est en orbite circulaire autour de Vénus, à l'altitude h. Il n'est soumis qu'à la force exercée par Vénus. Le référentiel d'étude est supposé galiléen.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Vénus",
+"rh": [
+"R",
+"V"
+]
+},
+"bonne": "~a~ = {G × M_(V)|(R_(V) + h)²} ~u~_(n)",
+"fautes": [
+{
+"r": "~a~ = {G × m × M_(V)|(R_(V) + h)²} ~u~_(n)",
+"e": "C'est l'expression de la force. Il faut la diviser par m."
+},
+{
+"r": "~a~ = − {G × M_(V)|(R_(V) + h)²} ~u~_(n)",
+"e": "~a~ a le même sens que ~F~, vers le centre, donc le même sens que ~u~_(n)."
+},
+{
+"r": "~a~ = ~0~, car le satellite n'accélère pas.",
+"e": "La direction du vecteur vitesse change : l'accélération n'est pas nulle."
+},
+{
+"r": "~a~ = {G × M_(V)|R_(V) + h} ~u~_(n)",
+"e": "La distance entre les centres est au carré."
+}
+],
+"correction": "m ~a~ = ~F~ = G {m × M_(V)|(R_(V) + h)²} ~u~_(n). On simplifie par m."
+}
+],
+"notion": "Expression de l'accélération"
+},
+{
+"id": "ch6-q207",
+"carte": "ch6-p1-kepler-18",
+"type": "raison",
+"theme": "Même orbite, masses différentes",
+"enonce": "Deux satellites A et B, de masses m et 2m, sont sur la même orbite circulaire de rayon R autour de la Terre.",
+"consigne": "Comparer les valeurs de leurs accélérations. Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elles sont égales, car a = {G × M_(T)|R²} ne dépend pas de la masse du satellite.",
+"fautes": [
+{
+"r": "Elles sont égales, car les deux satellites subissent la même force.",
+"e": "La force est 2 fois plus grande pour B. C'est l'accélération qui est la même."
+},
+{
+"r": "Celle de B est 2 fois plus grande, car la force est 2 fois plus grande.",
+"e": "La force est multipliée par 2, mais la masse aussi : a = {F|m} ne change pas."
+},
+{
+"r": "Celle de B est 2 fois plus petite, car a = {F|m}.",
+"e": "La masse est multipliée par 2, mais la force aussi : le rapport ne change pas."
+}
+],
+"correction": "Deuxième loi de Newton : m × a = G {m × M_(T)|R²}. La masse du satellite se simplifie.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Deux satellites A et B, de masses m et 3m, sont sur la même orbite circulaire de rayon R autour de la Terre.",
+"fautes": [
+{
+"r": "Elles sont égales, car les deux satellites subissent la même force.",
+"e": "La force est 3 fois plus grande pour B. C'est l'accélération qui est la même."
+},
+{
+"r": "Celle de B est 3 fois plus grande, car la force est 3 fois plus grande.",
+"e": "La force est multipliée par 3, mais la masse aussi : a = {F|m} ne change pas."
+},
+{
+"r": "Celle de B est 3 fois plus petite, car a = {F|m}.",
+"e": "La masse est multipliée par 3, mais la force aussi : le rapport ne change pas."
+}
+]
+},
+{
+"enonce": "Deux satellites A et B, de masses m et 5m, sont sur la même orbite circulaire de rayon R autour de la Terre.",
+"fautes": [
+{
+"r": "Elles sont égales, car les deux satellites subissent la même force.",
+"e": "La force est 5 fois plus grande pour B. C'est l'accélération qui est la même."
+},
+{
+"r": "Celle de B est 5 fois plus grande, car la force est 5 fois plus grande.",
+"e": "La force est multipliée par 5, mais la masse aussi : a = {F|m} ne change pas."
+},
+{
+"r": "Celle de B est 5 fois plus petite, car a = {F|m}.",
+"e": "La masse est multipliée par 5, mais la force aussi : le rapport ne change pas."
+}
+]
+}
+],
+"notion": "Accélération et masse du satellite"
+},
+{
+"id": "ch6-q208",
+"carte": "ch6-p1-kepler-17",
+"type": "calcul",
+"theme": "Sonde LRO",
+"enonce": "La sonde LRO cartographie la Lune. Elle est en orbite circulaire à l'altitude h = 50 km.",
+"consigne": "Calculer la valeur de son accélération dans le référentiel centré sur la Lune, supposé galiléen.",
+"donnees": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(L) = 7,35 × 10²² kg ; R_(L) = 1,74 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "a = 1,5 m·s⁻²",
+"fautes": [
+{
+"r": "a = 2,0 × 10³ m·s⁻²",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de l'astre : R_(L) + h."
+},
+{
+"r": "a = 2,7 × 10⁶ m·s⁻²",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "a = 9,8 m·s⁻²",
+"e": "C'est l'intensité de la pesanteur à la surface de la Terre."
+}
+],
+"correction": "a = {G × M_(L)|(R_(L) + h)²} avec R_(L) + h = 1,74 × 10⁶ + 5,00 × 10⁴ = 1,79 × 10⁶ m. On trouve a = 1,5 m·s⁻².",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Sonde MRO",
+"enonce": "La sonde MRO photographie la planète Mars. Elle est en orbite circulaire à l'altitude h = 300 km.",
+"consigne": "Calculer la valeur de son accélération dans le référentiel centré sur Mars, supposé galiléen.",
+"donnees": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(M) = 6,42 × 10²³ kg ; R_(M) = 3,39 × 10⁶ m",
+"bonne": "a = 3,1 m·s⁻²",
+"fautes": [
+{
+"r": "a = 4,8 × 10² m·s⁻²",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de l'astre : R_(M) + h."
+},
+{
+"r": "a = 1,2 × 10⁷ m·s⁻²",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "a = 9,8 m·s⁻²",
+"e": "C'est l'intensité de la pesanteur à la surface de la Terre."
+}
+],
+"correction": "a = {G × M_(M)|(R_(M) + h)²} avec R_(M) + h = 3,39 × 10⁶ + 3,00 × 10⁵ = 3,69 × 10⁶ m. On trouve a = 3,1 m·s⁻²."
+},
+{
+"theme": "Sonde Dawn",
+"enonce": "La sonde Dawn a exploré la planète naine Cérès. Elle est en orbite circulaire à l'altitude h = 375 km.",
+"consigne": "Calculer la valeur de son accélération dans le référentiel centré sur Cérès, supposé galiléen.",
+"donnees": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(C) = 9,40 × 10²⁰ kg ; R_(C) = 4,73 × 10⁵ m",
+"bonne": "a = 8,7 × 10⁻² m·s⁻²",
+"fautes": [
+{
+"r": "a = 0,45 m·s⁻²",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de l'astre : R_(C) + h."
+},
+{
+"r": "a = 7,4 × 10⁴ m·s⁻²",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "a = 9,8 m·s⁻²",
+"e": "C'est l'intensité de la pesanteur à la surface de la Terre."
+}
+],
+"correction": "a = {G × M_(C)|(R_(C) + h)²} avec R_(C) + h = 4,73 × 10⁵ + 3,75 × 10⁵ = 8,48 × 10⁵ m. On trouve a = 8,7 × 10⁻² m·s⁻²."
+},
+{
+"theme": "Sonde Magellan",
+"enonce": "La sonde Magellan a cartographié Vénus. Elle est en orbite circulaire à l'altitude h = 250 km.",
+"consigne": "Calculer la valeur de son accélération dans le référentiel centré sur Vénus, supposé galiléen.",
+"donnees": "G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(V) = 4,87 × 10²⁴ kg ; R_(V) = 6,05 × 10⁶ m",
+"bonne": "a = 8,2 m·s⁻²",
+"fautes": [
+{
+"r": "a = 5,2 × 10³ m·s⁻²",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de l'astre : R_(V) + h."
+},
+{
+"r": "a = 5,2 × 10⁷ m·s⁻²",
+"e": "Tu as oublié le carré de la distance."
+},
+{
+"r": "a = 9,8 m·s⁻²",
+"e": "C'est l'intensité de la pesanteur à la surface de la Terre."
+}
+],
+"correction": "a = {G × M_(V)|(R_(V) + h)²} avec R_(V) + h = 6,05 × 10⁶ + 2,50 × 10⁵ = 6,30 × 10⁶ m. On trouve a = 8,2 m·s⁻²."
+}
+],
+"notion": "Valeur de l'accélération"
+},
+{
+"id": "ch6-q214",
+"carte": "ch6-p1-kepler-17",
+"type": "calcul",
+"theme": "Champ de gravitation",
+"enonce": "Une station spatiale est en orbite à l'altitude h = 400 km.",
+"consigne": "Calculer la valeur g du champ de gravitation terrestre à cette altitude.",
+"donnees": "g = {G × M_(T)|(R_(T) + h)²}<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(T) = 5,97 × 10²⁴ kg ; R_(T) = 6,37 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "g = 8,7 N·kg⁻¹",
+"fautes": [
+{
+"r": "g = 9,8 N·kg⁻¹",
+"e": "C'est la valeur au niveau du sol. Le champ diminue quand l'altitude augmente."
+},
+{
+"r": "g = 2,5 × 10³ N·kg⁻¹",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de la Terre : R_(T) + h."
+},
+{
+"r": "g = 5,9 × 10⁷ N·kg⁻¹",
+"e": "Tu as oublié le carré de la distance."
+}
+],
+"correction": "R_(T) + h = 6,77 × 10⁶ m, donc g = {G × M_(T)|(R_(T) + h)²} = 8,7 N·kg⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Le satellite Jason-3 est en orbite à l'altitude h = 1 336 km.",
+"bonne": "g = 6,7 N·kg⁻¹",
+"fautes": [
+{
+"r": "g = 9,8 N·kg⁻¹",
+"e": "C'est la valeur au niveau du sol. Le champ diminue quand l'altitude augmente."
+},
+{
+"r": "g = 2,2 × 10² N·kg⁻¹",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de la Terre : R_(T) + h."
+},
+{
+"r": "g = 5,2 × 10⁷ N·kg⁻¹",
+"e": "Tu as oublié le carré de la distance."
+}
+],
+"correction": "R_(T) + h = 7,71 × 10⁶ m, donc g = {G × M_(T)|(R_(T) + h)²} = 6,7 N·kg⁻¹."
+},
+{
+"enonce": "Les satellites GPS sont en orbite à l'altitude h = 20 200 km.",
+"bonne": "g = 0,56 N·kg⁻¹",
+"fautes": [
+{
+"r": "g = 9,8 N·kg⁻¹",
+"e": "C'est la valeur au niveau du sol. Le champ diminue quand l'altitude augmente."
+},
+{
+"r": "g = 0,98 N·kg⁻¹",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de la Terre : R_(T) + h."
+},
+{
+"r": "g = 1,5 × 10⁷ N·kg⁻¹",
+"e": "Tu as oublié le carré de la distance."
+}
+],
+"correction": "R_(T) + h = 2,66 × 10⁷ m, donc g = {G × M_(T)|(R_(T) + h)²} = 0,56 N·kg⁻¹."
+},
+{
+"enonce": "Les satellites Galileo sont en orbite à l'altitude h = 23 200 km.",
+"bonne": "g = 0,46 N·kg⁻¹",
+"fautes": [
+{
+"r": "g = 9,8 N·kg⁻¹",
+"e": "C'est la valeur au niveau du sol. Le champ diminue quand l'altitude augmente."
+},
+{
+"r": "g = 0,74 N·kg⁻¹",
+"e": "Tu as utilisé h seule. Il faut la distance au centre de la Terre : R_(T) + h."
+},
+{
+"r": "g = 1,3 × 10⁷ N·kg⁻¹",
+"e": "Tu as oublié le carré de la distance."
+}
+],
+"correction": "R_(T) + h = 2,96 × 10⁷ m, donc g = {G × M_(T)|(R_(T) + h)²} = 0,46 N·kg⁻¹."
+}
+],
+"notion": "Champ de gravitation en altitude"
+}
+]
+},
+{
+"titre": "Mouvement uniforme et vitesse",
+"questions": [
+{
+"id": "ch6-q308",
+"carte": "ch6-p1-kepler-09",
+"type": "cours",
+"theme": "Mouvement circulaire uniforme",
+"enonce": "Un satellite a un mouvement circulaire uniforme dans le référentiel géocentrique.",
+"consigne": "Choisir l'affirmation correcte sur son vecteur vitesse.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Sa valeur est constante, mais sa direction change.",
+"fautes": [
+{
+"r": "Le vecteur vitesse est constant.",
+"e": "Il est tangent à la trajectoire : sa direction change à chaque instant."
+},
+{
+"r": "Sa valeur change, mais sa direction est constante.",
+"e": "C'est l'inverse : « uniforme » signifie que la valeur est constante."
+},
+{
+"r": "Il est dirigé vers le centre de la Terre.",
+"e": "C'est le vecteur accélération qui est dirigé vers le centre. La vitesse est tangente."
+}
+],
+"correction": "Uniforme : la valeur v est constante. Circulaire : la direction du vecteur vitesse change, il reste tangent au cercle.",
+"figCorr": null,
+"notion": "Vecteur vitesse d'un mouvement uniforme",
+"autre": "ch6-q315"
+},
+{
+"id": "ch6-q315",
+"carte": "ch6-p1-kepler-09",
+"type": "schema",
+"theme": "Positions successives",
+"enonce": "On a repéré les positions d'un satellite à des intervalles de temps égaux.",
+"consigne": "Choisir le schéma qui correspond à un mouvement circulaire uniforme.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "chrono",
+"petit": true,
+"mode": "ok"
+},
+"fautes": [
+{
+"r": {
+"type": "chrono",
+"petit": true,
+"mode": "accel"
+},
+"e": "Les positions sont de plus en plus écartées : la vitesse augmente."
+},
+{
+"r": {
+"type": "chrono",
+"petit": true,
+"mode": "irreg"
+},
+"e": "Les distances parcourues ne sont pas égales : la vitesse varie."
+},
+{
+"r": {
+"type": "chrono",
+"petit": true,
+"mode": "ellipse"
+},
+"e": "La trajectoire n'est pas un cercle, mais une ellipse."
+}
+],
+"correction": "Circulaire : la trajectoire est un cercle. Uniforme : les distances parcourues pendant des durées égales sont égales.",
+"figCorr": null,
+"notion": "Reconnaître un mouvement uniforme",
+"autre": "ch6-q308"
+},
+{
+"id": "ch6-q309",
+"carte": "ch6-p1-kepler-08",
+"type": "expr",
+"theme": "Accélération dans le repère de Frenet",
+"enonce": "Un point a un mouvement circulaire de rayon R. Sa vitesse a pour valeur v.",
+"consigne": "Donner l'expression de son vecteur accélération dans le repère de Frenet.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "~a~ = {dv|dt} ~u~_(t) + {v²|R} ~u~_(n)",
+"fautes": [
+{
+"r": "~a~ = {v²|R} ~u~_(t) + {dv|dt} ~u~_(n)",
+"e": "Tu as échangé les deux composantes : {dv|dt} est sur la tangente ~u~_(t)."
+},
+{
+"r": "~a~ = {dv|dt} ~u~_(t) − {v²|R} ~u~_(n)",
+"e": "~u~_(n) est déjà dirigé vers le centre : la composante {v²|R} est positive."
+},
+{
+"r": "~a~ = {dv|dt} ~u~_(t) + {v|R} ~u~_(n)",
+"e": "La vitesse est au carré dans la composante normale."
+},
+{
+"r": "~a~ = {dv|dt} ~u~_(t) + {v²|R²} ~u~_(n)",
+"e": "R n'est pas au carré dans la composante normale."
+}
+],
+"correction": "{dv|dt} traduit la variation de la valeur de la vitesse. {v²|R} traduit le changement de direction, vers le centre.",
+"figCorr": null,
+"notion": "Accélération dans le repère de Frenet",
+"autre": "ch6-q310"
+},
+{
+"id": "ch6-q301",
+"carte": "ch6-p1-kepler-15",
+"type": "schema",
+"theme": "Vitesse et accélération",
+"enonce": "Un satellite S a un mouvement circulaire uniforme autour de la Terre T. La flèche sur la trajectoire indique le sens du mouvement.",
+"consigne": "Choisir le schéma représentant correctement ~v~ et ~a~, sans souci d'échelle.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"ext"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "~a~ a le même sens que la force de gravitation : vers le centre."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"antitan"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "Une accélération opposée à ~v~ ferait diminuer la vitesse."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"centre"
+],
+[
+"a",
+"",
+"tan"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "Tu as échangé les deux : ~v~ est tangent, ~a~ est centripète."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"antitan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -0.72,
+"sens": 1
+},
+"e": "~v~ est dans le sens du mouvement, indiqué par la flèche."
+}
+],
+"correction": "~v~ est tangent à la trajectoire, dans le sens du mouvement. ~a~ est radial et centripète : dirigé vers le centre.",
+"figCorr": null,
+"variantes": [
+{
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"ext"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "~a~ a le même sens que la force de gravitation : vers le centre."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"antitan"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "Une accélération opposée à ~v~ ferait diminuer la vitesse."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"centre"
+],
+[
+"a",
+"",
+"tan"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "Tu as échangé les deux : ~v~ est tangent, ~a~ est centripète."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"antitan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -2.45,
+"sens": 1
+},
+"e": "~v~ est dans le sens du mouvement, indiqué par la flèche."
+}
+]
+},
+{
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"ext"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"e": "~a~ a le même sens que la force de gravitation : vers le centre."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"antitan"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"e": "Une accélération opposée à ~v~ ferait diminuer la vitesse."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"centre"
+],
+[
+"a",
+"",
+"tan"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"e": "Tu as échangé les deux : ~v~ est tangent, ~a~ est centripète."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"antitan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -0.72,
+"sens": -1
+},
+"e": "~v~ est dans le sens du mouvement, indiqué par la flèche."
+}
+]
+},
+{
+"bonne": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"fautes": [
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"ext"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "~a~ a le même sens que la force de gravitation : vers le centre."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"tan"
+],
+[
+"a",
+"",
+"antitan"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "Une accélération opposée à ~v~ ferait diminuer la vitesse."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"centre"
+],
+[
+"a",
+"",
+"tan"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "Tu as échangé les deux : ~v~ est tangent, ~a~ est centripète."
+},
+{
+"r": {
+"type": "orbite",
+"petit": true,
+"vec": [
+[
+"v",
+"",
+"antitan"
+],
+[
+"a",
+"",
+"centre"
+]
+],
+"a": -2.45,
+"sens": -1
+},
+"e": "~v~ est dans le sens du mouvement, indiqué par la flèche."
+}
+]
+}
+],
+"notion": "Schéma de la vitesse et de l'accélération"
+},
+{
+"id": "ch6-q302",
+"carte": "ch6-p1-kepler-10",
+"type": "expr",
+"theme": "Titania, satellite d'Uranus",
+"enonce": "Titania décrit une orbite circulaire de rayon R autour d'Uranus, de masse M_(U). La deuxième loi de Newton donne l'expression de ~a~ ci-dessous.",
+"consigne": "Montrer que le mouvement de Titania est uniforme.",
+"donnees": "~a~ = {G × M_(U)|R²} ~u~_(n)<br>repère de Frenet : ~a~ = {dv|dt} ~u~_(t) + {v²|R} ~u~_(n)",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Uranus",
+"S": "Titania",
+"R": true
+},
+"tableau": null,
+"bonne": "~a~ n'a pas de composante sur ~u~_(t), donc {dv|dt} = 0 : v est constante.",
+"fautes": [
+{
+"r": "~a~ n'a pas de composante sur ~u~_(n), donc {v²|R} = 0 : v est constante.",
+"e": "~a~ est justement porté par ~u~_(n). C'est la composante sur ~u~_(t) qui est nulle."
+},
+{
+"r": "~a~ est nul, donc le vecteur vitesse est constant.",
+"e": "~a~ n'est pas nul. C'est la valeur de la vitesse qui est constante, pas sa direction."
+},
+{
+"r": "La trajectoire est un cercle, donc v est constante.",
+"e": "Un mouvement circulaire peut être accéléré ou ralenti : il faut utiliser ~a~."
+}
+],
+"correction": "On compare les deux expressions de ~a~. Sur ~u~_(t) : {dv|dt} = 0, donc v est constante.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Dioné, satellite de Saturne",
+"enonce": "Dioné décrit une orbite circulaire de rayon R autour de Saturne, de masse M_(S). La deuxième loi de Newton donne l'expression de ~a~ ci-dessous.",
+"consigne": "Montrer que le mouvement de Dioné est uniforme.",
+"donnees": "~a~ = {G × M_(S)|R²} ~u~_(n)<br>repère de Frenet : ~a~ = {dv|dt} ~u~_(t) + {v²|R} ~u~_(n)",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Saturne",
+"S": "Dioné",
+"R": true
+}
+},
+{
+"theme": "Europe, satellite de Jupiter",
+"enonce": "Europe décrit une orbite circulaire de rayon R autour de Jupiter, de masse M_(J). La deuxième loi de Newton donne l'expression de ~a~ ci-dessous.",
+"consigne": "Montrer que le mouvement d'Europe est uniforme.",
+"donnees": "~a~ = {G × M_(J)|R²} ~u~_(n)<br>repère de Frenet : ~a~ = {dv|dt} ~u~_(t) + {v²|R} ~u~_(n)",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Jupiter",
+"S": "Europe",
+"R": true
+}
+}
+],
+"notion": "Montrer que le mouvement est uniforme"
+},
+{
+"id": "ch6-q316",
+"carte": "ch6-p1-kepler-11",
+"type": "expr",
+"theme": "Vers l'expression de la vitesse",
+"enonce": "Un satellite de masse m a un mouvement circulaire uniforme de rayon R autour de la Terre, dans le référentiel géocentrique supposé galiléen. Il n'est soumis qu'à la force F = G {m × M_(T)|R²}.",
+"consigne": "Écrire la relation donnée par la deuxième loi de Newton sur ~u~_(n).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "m {v²|R} = G {m × M_(T)|R²}",
+"fautes": [
+{
+"r": "{v²|R} = G {m × M_(T)|R²}",
+"e": "La masse m doit apparaître aussi à gauche : F = m × a."
+},
+{
+"r": "m {v|R} = G {m × M_(T)|R²}",
+"e": "L'accélération normale est {v²|R} : la vitesse est au carré."
+},
+{
+"r": "m {dv|dt} = G {m × M_(T)|R²}",
+"e": "{dv|dt} est la composante sur ~u~_(t). Sur ~u~_(n), c'est {v²|R}."
+},
+{
+"r": "m {v²|R} = 0",
+"e": "La force n'est pas nulle : elle est portée par ~u~_(n)."
+}
+],
+"correction": "Sur ~u~_(n) : m × a = F avec a = {v²|R}. On simplifie ensuite par m et par R pour obtenir v².",
+"figCorr": null,
+"notion": "Deuxième loi de Newton projetée",
+"autre": "ch6-q303"
+},
+{
+"id": "ch6-q303",
+"carte": "ch6-p1-kepler-11",
+"type": "expr",
+"theme": "Exoplanète Proxima b",
+"enonce": "L'exoplanète Proxima b, notée P, a un mouvement circulaire uniforme de rayon R autour de son étoile E, de masse M_(E).",
+"consigne": "Établir l'expression de la valeur v de sa vitesse.",
+"donnees": "~a~ = {G × M_(E)|R²} ~u~_(n) et ~a~ = {v²|R} ~u~_(n)",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "étoile",
+"S": "P",
+"R": true
+},
+"tableau": null,
+"bonne": "v = √[{G × M_(E)|R}]",
+"fautes": [
+{
+"r": "v = √[{G × M_(E)|R²}]",
+"e": "On égalise {v²|R} et {G × M_(E)|R²}, puis on multiplie par R : il reste R au dénominateur."
+},
+{
+"r": "v = {G × M_(E)|R}",
+"e": "C'est l'expression de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = √[{4π² × R³|G × M_(E)}]",
+"e": "C'est l'expression de la période de révolution T, pas de la vitesse."
+},
+{
+"r": "v = √[{G × m|R}]",
+"e": "La masse m du corps qui tourne se simplifie. C'est la masse de l'astre attracteur qui reste."
+}
+],
+"correction": "Sur ~u~_(n) : {v²|R} = {G × M_(E)|R²}, donc v² = {G × M_(E)|R}. Une vitesse est positive : on prend la racine carrée.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Deimos, satellite de Mars",
+"enonce": "Deimos, noté D et de masse m, a un mouvement circulaire uniforme de rayon R autour de Mars, de masse M_(M).",
+"donnees": "~a~ = {G × M_(M)|R²} ~u~_(n) et ~a~ = {v²|R} ~u~_(n)",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Mars",
+"S": "D",
+"R": true
+},
+"bonne": "v = √[{G × M_(M)|R}]",
+"fautes": [
+{
+"r": "v = √[{G × M_(M)|R²}]",
+"e": "On égalise {v²|R} et {G × M_(M)|R²}, puis on multiplie par R : il reste R au dénominateur."
+},
+{
+"r": "v = {G × M_(M)|R}",
+"e": "C'est l'expression de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = √[{4π² × R³|G × M_(M)}]",
+"e": "C'est l'expression de la période de révolution T, pas de la vitesse."
+},
+{
+"r": "v = √[{G × m|R}]",
+"e": "La masse m du corps qui tourne se simplifie. C'est la masse de l'astre attracteur qui reste."
+}
+],
+"correction": "Sur ~u~_(n) : {v²|R} = {G × M_(M)|R²}, donc v² = {G × M_(M)|R}. Une vitesse est positive : on prend la racine carrée."
+},
+{
+"theme": "Vitesse de la Lune",
+"enonce": "La Lune, notée L et de masse m, a un mouvement supposé circulaire uniforme de rayon R autour de la Terre, de masse M_(T).",
+"donnees": "~a~ = {G × M_(T)|R²} ~u~_(n) et ~a~ = {v²|R} ~u~_(n)",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"u",
+"t",
+"tan"
+],
+[
+"u",
+"n",
+"centre"
+]
+],
+"astre": "Terre",
+"S": "L",
+"R": true
+},
+"bonne": "v = √[{G × M_(T)|R}]",
+"fautes": [
+{
+"r": "v = √[{G × M_(T)|R²}]",
+"e": "On égalise {v²|R} et {G × M_(T)|R²}, puis on multiplie par R : il reste R au dénominateur."
+},
+{
+"r": "v = {G × M_(T)|R}",
+"e": "C'est l'expression de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = √[{4π² × R³|G × M_(T)}]",
+"e": "C'est l'expression de la période de révolution T, pas de la vitesse."
+},
+{
+"r": "v = √[{G × m|R}]",
+"e": "La masse m du corps qui tourne se simplifie. C'est la masse de l'astre attracteur qui reste."
+}
+],
+"correction": "Sur ~u~_(n) : {v²|R} = {G × M_(T)|R²}, donc v² = {G × M_(T)|R}. Une vitesse est positive : on prend la racine carrée."
+}
+],
+"notion": "Établir l'expression de la vitesse"
+},
+{
+"id": "ch6-q304",
+"carte": "ch6-p1-kepler-17",
+"type": "calcul",
+"theme": "Satellite Swarm",
+"enonce": "Le satellite Swarm A est en orbite circulaire autour de la Terre à l'altitude h = 460 km.",
+"consigne": "Calculer la valeur de sa vitesse dans le référentiel géocentrique.",
+"donnees": "v = √[{G × M_(T)|R_(T) + h}]<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(T) = 5,97 × 10²⁴ kg ; R_(T) = 6,37 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "v = 7,6 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 2,9 × 10⁴ m·s⁻¹",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "v = 5,8 × 10⁷ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 2,4 × 10⁵ m·s⁻¹",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 4,60 × 10⁵ = 6,83 × 10⁶ m, donc v = √[{6,67 × 10⁻¹¹ × 5,97 × 10²⁴|6,83 × 10⁶}] = 7,6 × 10³ m·s⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Satellite Sentinel-2",
+"enonce": "Le satellite Sentinel-2 est en orbite circulaire autour de la Terre à l'altitude h = 786 km.",
+"bonne": "v = 7,5 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 2,3 × 10⁴ m·s⁻¹",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "v = 5,6 × 10⁷ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 2,4 × 10⁵ m·s⁻¹",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 7,86 × 10⁵ = 7,16 × 10⁶ m, donc v = √[{6,67 × 10⁻¹¹ × 5,97 × 10²⁴|7,16 × 10⁶}] = 7,5 × 10³ m·s⁻¹."
+},
+{
+"theme": "Satellite Jason-3",
+"enonce": "Le satellite Jason-3 est en orbite circulaire autour de la Terre à l'altitude h = 1 336 km.",
+"bonne": "v = 7,2 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 1,7 × 10⁴ m·s⁻¹",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "v = 5,2 × 10⁷ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 2,3 × 10⁵ m·s⁻¹",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 1,34 × 10⁶ = 7,71 × 10⁶ m, donc v = √[{6,67 × 10⁻¹¹ × 5,97 × 10²⁴|7,71 × 10⁶}] = 7,2 × 10³ m·s⁻¹."
+},
+{
+"theme": "Satellite GPS",
+"enonce": "Un satellite GPS est en orbite circulaire autour de la Terre à l'altitude h = 20 200 km.",
+"bonne": "v = 3,9 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 4,4 × 10³ m·s⁻¹",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "v = 1,5 × 10⁷ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 1,2 × 10⁵ m·s⁻¹",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 2,02 × 10⁷ = 2,66 × 10⁷ m, donc v = √[{6,67 × 10⁻¹¹ × 5,97 × 10²⁴|2,66 × 10⁷}] = 3,9 × 10³ m·s⁻¹."
+},
+{
+"theme": "Satellite Météosat",
+"enonce": "Le satellite Météosat est en orbite circulaire autour de la Terre à l'altitude h = 35 800 km.",
+"bonne": "v = 3,1 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 3,3 × 10³ m·s⁻¹",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "v = 9,4 × 10⁶ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 9,7 × 10⁴ m·s⁻¹",
+"e": "Les distances doivent être en mètres, pas en kilomètres."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 3,58 × 10⁷ = 4,22 × 10⁷ m, donc v = √[{6,67 × 10⁻¹¹ × 5,97 × 10²⁴|4,22 × 10⁷}] = 3,1 × 10³ m·s⁻¹."
+}
+],
+"notion": "Calcul de la vitesse avec l'altitude"
+},
+{
+"id": "ch6-q311",
+"carte": "ch6-p1-kepler-11",
+"type": "calcul",
+"theme": "Vitesse de Vénus",
+"enonce": "Vénus tourne autour du Soleil. Son orbite est supposée circulaire, de rayon R = 1,08 × 10¹¹ m.",
+"consigne": "Calculer la valeur de sa vitesse dans le référentiel héliocentrique.",
+"donnees": "v = √[{G × M_(S)|R}]<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(S) = 1,99 × 10³⁰ kg",
+"fig": null,
+"tableau": null,
+"bonne": "v = 3,5 × 10⁴ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 1,2 × 10⁹ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 1,1 × 10⁶ m·s⁻¹",
+"e": "Le rayon doit être en mètres, pas en kilomètres."
+},
+{
+"r": "v = 0,11 m·s⁻¹",
+"e": "R n'est pas au carré sous la racine : v = √[{G × M_(S)|R}]."
+}
+],
+"correction": "v = √[{6,67 × 10⁻¹¹ × 1,99 × 10³⁰|1,08 × 10¹¹}] = 3,5 × 10⁴ m·s⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Vitesse de Mars",
+"enonce": "Mars tourne autour du Soleil. Son orbite est supposée circulaire, de rayon R = 2,28 × 10¹¹ m.",
+"bonne": "v = 2,4 × 10⁴ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 5,8 × 10⁸ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 7,6 × 10⁵ m·s⁻¹",
+"e": "Le rayon doit être en mètres, pas en kilomètres."
+},
+{
+"r": "v = 0,051 m·s⁻¹",
+"e": "R n'est pas au carré sous la racine : v = √[{G × M_(S)|R}]."
+}
+],
+"correction": "v = √[{6,67 × 10⁻¹¹ × 1,99 × 10³⁰|2,28 × 10¹¹}] = 2,4 × 10⁴ m·s⁻¹."
+},
+{
+"theme": "Vitesse de Jupiter",
+"enonce": "Jupiter tourne autour du Soleil. Son orbite est supposée circulaire, de rayon R = 7,78 × 10¹¹ m.",
+"bonne": "v = 1,3 × 10⁴ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 1,7 × 10⁸ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 4,1 × 10⁵ m·s⁻¹",
+"e": "Le rayon doit être en mètres, pas en kilomètres."
+},
+{
+"r": "v = 0,015 m·s⁻¹",
+"e": "R n'est pas au carré sous la racine : v = √[{G × M_(S)|R}]."
+}
+],
+"correction": "v = √[{6,67 × 10⁻¹¹ × 1,99 × 10³⁰|7,78 × 10¹¹}] = 1,3 × 10⁴ m·s⁻¹."
+},
+{
+"theme": "Vitesse de Mercure",
+"enonce": "Mercure tourne autour du Soleil. Son orbite est supposée circulaire, de rayon R = 5,79 × 10¹⁰ m.",
+"bonne": "v = 4,8 × 10⁴ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 2,3 × 10⁹ m·s⁻¹",
+"e": "C'est la valeur de v². Il reste à prendre la racine carrée."
+},
+{
+"r": "v = 1,5 × 10⁶ m·s⁻¹",
+"e": "Le rayon doit être en mètres, pas en kilomètres."
+},
+{
+"r": "v = 0,20 m·s⁻¹",
+"e": "R n'est pas au carré sous la racine : v = √[{G × M_(S)|R}]."
+}
+],
+"correction": "v = √[{6,67 × 10⁻¹¹ × 1,99 × 10³⁰|5,79 × 10¹⁰}] = 4,8 × 10⁴ m·s⁻¹."
+}
+],
+"notion": "Calcul de la vitesse"
+},
+{
+"id": "ch6-q310",
+"carte": "ch6-p1-kepler-09",
+"type": "calcul",
+"theme": "Télescope Hubble",
+"enonce": "Le télescope Hubble a un mouvement supposé circulaire uniforme de rayon R = 6,91 × 10⁶ m, à la vitesse v = 7,59 × 10³ m·s⁻¹.",
+"consigne": "Calculer la valeur de son accélération.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "a = 8,3 m·s⁻²",
+"fautes": [
+{
+"r": "a = 0 m·s⁻²",
+"e": "La valeur de la vitesse est constante, mais sa direction change : l'accélération n'est pas nulle."
+},
+{
+"r": "a = 1,1 × 10⁻³ m·s⁻²",
+"e": "Tu as oublié le carré de la vitesse : a = {v²|R}."
+},
+{
+"r": "a = 1,2 × 10⁻⁶ m·s⁻²",
+"e": "R n'est pas au carré dans a = {v²|R}."
+}
+],
+"correction": "En mouvement circulaire uniforme : a = {v²|R} = {(7,59 × 10³)²|6,91 × 10⁶} = 8,3 m·s⁻².",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Accélération de Titan",
+"enonce": "Titan, satellite de Saturne, a un mouvement supposé circulaire uniforme de rayon R = 1,22 × 10⁹ m, à la vitesse v = 5,57 × 10³ m·s⁻¹.",
+"bonne": "a = 2,5 × 10⁻² m·s⁻²",
+"fautes": [
+{
+"r": "a = 0 m·s⁻²",
+"e": "La valeur de la vitesse est constante, mais sa direction change : l'accélération n'est pas nulle."
+},
+{
+"r": "a = 4,6 × 10⁻⁶ m·s⁻²",
+"e": "Tu as oublié le carré de la vitesse : a = {v²|R}."
+},
+{
+"r": "a = 2,1 × 10⁻¹¹ m·s⁻²",
+"e": "R n'est pas au carré dans a = {v²|R}."
+}
+],
+"correction": "En mouvement circulaire uniforme : a = {v²|R} = {(5,57 × 10³)²|1,22 × 10⁹} = 2,5 × 10⁻² m·s⁻²."
+},
+{
+"theme": "Accélération de la Lune",
+"enonce": "La Lune a un mouvement supposé circulaire uniforme de rayon R = 3,84 × 10⁸ m, à la vitesse v = 1,02 × 10³ m·s⁻¹.",
+"bonne": "a = 2,7 × 10⁻³ m·s⁻²",
+"fautes": [
+{
+"r": "a = 0 m·s⁻²",
+"e": "La valeur de la vitesse est constante, mais sa direction change : l'accélération n'est pas nulle."
+},
+{
+"r": "a = 2,7 × 10⁻⁶ m·s⁻²",
+"e": "Tu as oublié le carré de la vitesse : a = {v²|R}."
+},
+{
+"r": "a = 7,1 × 10⁻¹² m·s⁻²",
+"e": "R n'est pas au carré dans a = {v²|R}."
+}
+],
+"correction": "En mouvement circulaire uniforme : a = {v²|R} = {(1,02 × 10³)²|3,84 × 10⁸} = 2,7 × 10⁻³ m·s⁻²."
+},
+{
+"theme": "Satellite GPS",
+"enonce": "Un satellite GPS a un mouvement supposé circulaire uniforme de rayon R = 2,66 × 10⁷ m, à la vitesse v = 3,87 × 10³ m·s⁻¹.",
+"bonne": "a = 0,56 m·s⁻²",
+"fautes": [
+{
+"r": "a = 0 m·s⁻²",
+"e": "La valeur de la vitesse est constante, mais sa direction change : l'accélération n'est pas nulle."
+},
+{
+"r": "a = 1,5 × 10⁻⁴ m·s⁻²",
+"e": "Tu as oublié le carré de la vitesse : a = {v²|R}."
+},
+{
+"r": "a = 2,1 × 10⁻⁸ m·s⁻²",
+"e": "R n'est pas au carré dans a = {v²|R}."
+}
+],
+"correction": "En mouvement circulaire uniforme : a = {v²|R} = {(3,87 × 10³)²|2,66 × 10⁷} = 0,56 m·s⁻²."
+}
+],
+"notion": "Accélération à partir de la vitesse"
+},
+{
+"id": "ch6-q307",
+"carte": "ch6-p1-kepler-13",
+"type": "calcul",
+"theme": "Vitesse de Triton",
+"enonce": "Triton a un mouvement supposé circulaire uniforme autour de Neptune. Le rayon de l'orbite est R = 3,55 × 10⁸ m. La période de révolution est 5,88 jours.",
+"consigne": "Calculer la valeur de la vitesse.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "v = 4,4 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 7,0 × 10² m·s⁻¹",
+"e": "Tu as oublié 2π : en un tour, la distance parcourue est 2πR."
+},
+{
+"r": "v = 2,2 × 10³ m·s⁻¹",
+"e": "Le périmètre du cercle est 2πR, pas πR."
+},
+{
+"r": "v = 3,8 × 10⁸ m·s⁻¹",
+"e": "La durée doit être convertie en secondes."
+}
+],
+"correction": "T = 5,88 × 24 × 3600 = 5,08 × 10⁵ s, donc v = {2πR|T} = {2π × 3,55 × 10⁸|5,08 × 10⁵} = 4,4 × 10³ m·s⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Vitesse de Titan",
+"enonce": "Titan a un mouvement supposé circulaire uniforme autour de Saturne. Le rayon de l'orbite est R = 1,22 × 10⁹ m. La période de révolution est 15,9 jours.",
+"bonne": "v = 5,6 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 8,9 × 10² m·s⁻¹",
+"e": "Tu as oublié 2π : en un tour, la distance parcourue est 2πR."
+},
+{
+"r": "v = 2,8 × 10³ m·s⁻¹",
+"e": "Le périmètre du cercle est 2πR, pas πR."
+},
+{
+"r": "v = 4,8 × 10⁸ m·s⁻¹",
+"e": "La durée doit être convertie en secondes."
+}
+],
+"correction": "T = 15,9 × 24 × 3600 = 1,37 × 10⁶ s, donc v = {2πR|T} = {2π × 1,22 × 10⁹|1,37 × 10⁶} = 5,6 × 10³ m·s⁻¹."
+},
+{
+"theme": "Vitesse d'Europe",
+"enonce": "Europe a un mouvement supposé circulaire uniforme autour de Jupiter. Le rayon de l'orbite est R = 6,71 × 10⁸ m. La période de révolution est 3,55 jours.",
+"bonne": "v = 1,4 × 10⁴ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 2,2 × 10³ m·s⁻¹",
+"e": "Tu as oublié 2π : en un tour, la distance parcourue est 2πR."
+},
+{
+"r": "v = 6,9 × 10³ m·s⁻¹",
+"e": "Le périmètre du cercle est 2πR, pas πR."
+},
+{
+"r": "v = 1,2 × 10⁹ m·s⁻¹",
+"e": "La durée doit être convertie en secondes."
+}
+],
+"correction": "T = 3,55 × 24 × 3600 = 3,07 × 10⁵ s, donc v = {2πR|T} = {2π × 6,71 × 10⁸|3,07 × 10⁵} = 1,4 × 10⁴ m·s⁻¹."
+},
+{
+"theme": "Vitesse de la Lune",
+"enonce": "La Lune a un mouvement supposé circulaire uniforme autour de la Terre. Le rayon de l'orbite est R = 3,84 × 10⁸ m. La période de révolution est 27,3 jours.",
+"bonne": "v = 1,0 × 10³ m·s⁻¹",
+"fautes": [
+{
+"r": "v = 1,6 × 10² m·s⁻¹",
+"e": "Tu as oublié 2π : en un tour, la distance parcourue est 2πR."
+},
+{
+"r": "v = 5,1 × 10² m·s⁻¹",
+"e": "Le périmètre du cercle est 2πR, pas πR."
+},
+{
+"r": "v = 8,8 × 10⁷ m·s⁻¹",
+"e": "La durée doit être convertie en secondes."
+}
+],
+"correction": "T = 27,3 × 24 × 3600 = 2,36 × 10⁶ s, donc v = {2πR|T} = {2π × 3,84 × 10⁸|2,36 × 10⁶} = 1,0 × 10³ m·s⁻¹."
+}
+],
+"notion": "Vitesse à partir de la période"
+},
+{
+"id": "ch6-q305",
+"carte": "ch6-p1-kepler-11",
+"type": "raison",
+"theme": "Deux altitudes",
+"enonce": "Sentinel-2 (altitude 786 km) et Météosat (altitude 35 800 km) sont deux satellites en orbite circulaire autour de la Terre.",
+"consigne": "Indiquer, en justifiant, lequel a la plus grande vitesse.",
+"donnees": "v = √[{G × M_(T)|R}]",
+"fig": {
+"type": "deuxorbites",
+"noms": [
+"Sentinel-2",
+"Météosat"
+]
+},
+"tableau": null,
+"bonne": "Sentinel-2, car v diminue quand le rayon de l'orbite augmente.",
+"fautes": [
+{
+"r": "Météosat, car il parcourt un cercle plus grand.",
+"e": "Son cercle est plus grand, mais sa période l'est encore plus : sa vitesse est plus petite."
+},
+{
+"r": "Sentinel-2, car il est moins massif que Météosat.",
+"e": "C'est bien Sentinel-2, mais la masse du satellite n'intervient pas dans v."
+},
+{
+"r": "Aucun : ils tournent autour du même astre, donc à la même vitesse.",
+"e": "v dépend de la masse de la Terre et aussi du rayon R de l'orbite."
+}
+],
+"correction": "v = √[{G × M_(T)|R}] : plus R est petit, plus v est grande. Sentinel-2 est sur l'orbite la plus basse.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Hubble (altitude 540 km) et Navstar (altitude 20 200 km) sont deux satellites en orbite circulaire autour de la Terre.",
+"fig": {
+"type": "deuxorbites",
+"noms": [
+"Hubble",
+"Navstar"
+]
+},
+"bonne": "Hubble, car v diminue quand le rayon de l'orbite augmente.",
+"fautes": [
+{
+"r": "Navstar, car il parcourt un cercle plus grand.",
+"e": "Son cercle est plus grand, mais sa période l'est encore plus : sa vitesse est plus petite."
+},
+{
+"r": "Hubble, car il est plus massif que Navstar.",
+"e": "C'est bien Hubble, mais la masse du satellite n'intervient pas dans v."
+},
+{
+"r": "Aucun : ils tournent autour du même astre, donc à la même vitesse.",
+"e": "v dépend de la masse de la Terre et aussi du rayon R de l'orbite."
+}
+],
+"correction": "v = √[{G × M_(T)|R}] : plus R est petit, plus v est grande. Hubble est sur l'orbite la plus basse."
+},
+{
+"enonce": "Swarm A (altitude 460 km) et Galileo 10 (altitude 23 200 km) sont deux satellites en orbite circulaire autour de la Terre.",
+"fig": {
+"type": "deuxorbites",
+"noms": [
+"Swarm A",
+"Galileo 10"
+]
+},
+"bonne": "Swarm A, car v diminue quand le rayon de l'orbite augmente.",
+"fautes": [
+{
+"r": "Galileo 10, car il parcourt un cercle plus grand.",
+"e": "Son cercle est plus grand, mais sa période l'est encore plus : sa vitesse est plus petite."
+},
+{
+"r": "Swarm A, car il est moins massif que Galileo 10.",
+"e": "C'est bien Swarm A, mais la masse du satellite n'intervient pas dans v."
+},
+{
+"r": "Aucun : ils tournent autour du même astre, donc à la même vitesse.",
+"e": "v dépend de la masse de la Terre et aussi du rayon R de l'orbite."
+}
+],
+"correction": "v = √[{G × M_(T)|R}] : plus R est petit, plus v est grande. Swarm A est sur l'orbite la plus basse."
+}
+],
+"notion": "Vitesse et altitude"
+},
+{
+"id": "ch6-q312",
+"carte": "ch6-p1-kepler-11",
+"type": "raison",
+"theme": "Satellite freiné",
+"enonce": "Un satellite en orbite basse est très légèrement freiné par l'atmosphère. Le rayon R de son orbite, presque circulaire, diminue peu à peu.",
+"consigne": "Déterminer comment évolue la valeur de sa vitesse.",
+"donnees": "v = √[{G × M_(T)|R}]",
+"fig": null,
+"tableau": null,
+"bonne": "Elle augmente, car R diminue.",
+"fautes": [
+{
+"r": "Elle diminue, car le satellite est freiné.",
+"e": "C'est surprenant, mais R diminue, donc v augmente : le satellite descend en gagnant de la vitesse."
+},
+{
+"r": "Elle diminue, car R diminue.",
+"e": "R est au dénominateur : si R diminue, v augmente."
+},
+{
+"r": "Elle ne change pas, car la masse de la Terre est constante.",
+"e": "v dépend aussi du rayon R de l'orbite."
+}
+],
+"correction": "v = √[{G × M_(T)|R}] : quand R diminue, v augmente.",
+"figCorr": null,
+"notion": "Vitesse d'un satellite freiné",
+"autre": "ch6-q305"
+},
+{
+"id": "ch6-q306",
+"carte": "ch6-p1-kepler-11",
+"type": "raison",
+"theme": "Changement d'orbite",
+"enonce": "Une sonde décrit une orbite circulaire de rayon R autour d'une planète de masse M. Elle passe ensuite sur une orbite circulaire de rayon 4R.",
+"consigne": "Déterminer comment évolue la valeur de sa vitesse.",
+"donnees": "v = √[{G × M|R}]",
+"fig": null,
+"tableau": null,
+"bonne": "Elle est divisée par 2.",
+"fautes": [
+{
+"r": "Elle est divisée par 4.",
+"e": "Tu as oublié la racine carrée : √[4] = 2."
+},
+{
+"r": "Elle est multipliée par 2.",
+"e": "R est au dénominateur : si R augmente, v diminue."
+},
+{
+"r": "Elle est divisée par 16.",
+"e": "C'est la force qui est divisée par 16, car elle dépend de R²."
+}
+],
+"correction": "Sur la nouvelle orbite : v' = √[{G × M|4R}] = {1|2} √[{G × M|R}] = {v|2}.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Une sonde décrit une orbite circulaire de rayon R autour d'une planète de masse M. Elle passe ensuite sur une orbite circulaire de rayon 9R.",
+"bonne": "Elle est divisée par 3.",
+"fautes": [
+{
+"r": "Elle est divisée par 9.",
+"e": "Tu as oublié la racine carrée : √[9] = 3."
+},
+{
+"r": "Elle est multipliée par 3.",
+"e": "R est au dénominateur : si R augmente, v diminue."
+},
+{
+"r": "Elle est divisée par 81.",
+"e": "C'est la force qui est divisée par 81, car elle dépend de R²."
+}
+],
+"correction": "Sur la nouvelle orbite : v' = √[{G × M|9R}] = {1|3} √[{G × M|R}] = {v|3}."
+},
+{
+"enonce": "Une sonde décrit une orbite circulaire de rayon R autour d'une planète de masse M. Elle passe ensuite sur une orbite circulaire de rayon 16R.",
+"bonne": "Elle est divisée par 4.",
+"fautes": [
+{
+"r": "Elle est divisée par 16.",
+"e": "Tu as oublié la racine carrée : √[16] = 4."
+},
+{
+"r": "Elle est multipliée par 4.",
+"e": "R est au dénominateur : si R augmente, v diminue."
+},
+{
+"r": "Elle est divisée par 256.",
+"e": "C'est la force qui est divisée par 256, car elle dépend de R²."
+}
+],
+"correction": "Sur la nouvelle orbite : v' = √[{G × M|16R}] = {1|4} √[{G × M|R}] = {v|4}."
+}
+],
+"notion": "Vitesse quand le rayon change"
+},
+{
+"id": "ch6-q313",
+"carte": "ch6-p1-kepler-18",
+"type": "raison",
+"theme": "Amarrage d'un cargo",
+"enonce": "Un vaisseau cargo s'amarre à une station spatiale. La masse de l'ensemble devient 2 fois plus grande. Le rayon de l'orbite ne change pas.",
+"consigne": "Déterminer comment évolue la valeur de la vitesse.",
+"donnees": "v = √[{G × M_(T)|R}]",
+"fig": null,
+"tableau": null,
+"bonne": "Elle ne change pas : v ne dépend pas de la masse du satellite.",
+"fautes": [
+{
+"r": "Elle est divisée par 2 : l'ensemble est plus lourd.",
+"e": "La force de gravitation est aussi multipliée : la masse du satellite se simplifie."
+},
+{
+"r": "Elle est divisée par √2 : la masse est sous la racine.",
+"e": "Sous la racine, c'est la masse de la Terre, pas celle du satellite."
+},
+{
+"r": "Elle est multipliée par 2 : la force est plus grande.",
+"e": "La force est plus grande, mais la masse à accélérer aussi."
+}
+],
+"correction": "v = √[{G × M_(T)|R}] : seule la masse de l'astre attracteur intervient.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Un vaisseau cargo s'amarre à une station spatiale. La masse de l'ensemble devient 3 fois plus grande. Le rayon de l'orbite ne change pas.",
+"fautes": [
+{
+"r": "Elle est divisée par 3 : l'ensemble est plus lourd.",
+"e": "La force de gravitation est aussi multipliée : la masse du satellite se simplifie."
+},
+{
+"r": "Elle est divisée par √3 : la masse est sous la racine.",
+"e": "Sous la racine, c'est la masse de la Terre, pas celle du satellite."
+},
+{
+"r": "Elle est multipliée par 3 : la force est plus grande.",
+"e": "La force est plus grande, mais la masse à accélérer aussi."
+}
+]
+}
+],
+"notion": "Vitesse et masse du satellite"
+},
+{
+"id": "ch6-q314",
+"carte": "ch6-p1-kepler-11",
+"type": "raison",
+"theme": "Terre et Jupiter",
+"enonce": "Deux satellites ont le même rayon d'orbite R. L'un tourne autour de la Terre, l'autre autour de Jupiter, dont la masse est 318 fois celle de la Terre.",
+"consigne": "Comparer la vitesse du satellite de Jupiter à celle du satellite de la Terre.",
+"donnees": "v = √[{G × M|R}]",
+"fig": null,
+"tableau": null,
+"bonne": "Elle est 18 fois plus grande.",
+"fautes": [
+{
+"r": "Elle est 318 fois plus grande.",
+"e": "La masse est sous la racine carrée."
+},
+{
+"r": "Elle est 18 fois plus petite.",
+"e": "La masse de l'astre est au numérateur : si elle augmente, v augmente."
+},
+{
+"r": "Elle est la même, car R est le même.",
+"e": "v dépend aussi de la masse de l'astre attracteur."
+}
+],
+"correction": "Pour un même rayon R, v est proportionnelle à √M : le rapport des vitesses est √[318] = 18.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Terre et Neptune",
+"enonce": "Deux satellites ont le même rayon d'orbite R. L'un tourne autour de la Terre, l'autre autour de Neptune, dont la masse est 17,1 fois celle de la Terre.",
+"consigne": "Comparer la vitesse du satellite de Neptune à celle du satellite de la Terre.",
+"bonne": "Elle est 4,1 fois plus grande.",
+"fautes": [
+{
+"r": "Elle est 17,1 fois plus grande.",
+"e": "La masse est sous la racine carrée."
+},
+{
+"r": "Elle est 4,1 fois plus petite.",
+"e": "La masse de l'astre est au numérateur : si elle augmente, v augmente."
+},
+{
+"r": "Elle est la même, car R est le même.",
+"e": "v dépend aussi de la masse de l'astre attracteur."
+}
+],
+"correction": "Pour un même rayon R, v est proportionnelle à √M : le rapport des vitesses est √[17,1] = 4,1."
+},
+{
+"theme": "Terre et Saturne",
+"enonce": "Deux satellites ont le même rayon d'orbite R. L'un tourne autour de la Terre, l'autre autour de Saturne, dont la masse est 95,2 fois celle de la Terre.",
+"consigne": "Comparer la vitesse du satellite de Saturne à celle du satellite de la Terre.",
+"bonne": "Elle est 9,8 fois plus grande.",
+"fautes": [
+{
+"r": "Elle est 95,2 fois plus grande.",
+"e": "La masse est sous la racine carrée."
+},
+{
+"r": "Elle est 9,8 fois plus petite.",
+"e": "La masse de l'astre est au numérateur : si elle augmente, v augmente."
+},
+{
+"r": "Elle est la même, car R est le même.",
+"e": "v dépend aussi de la masse de l'astre attracteur."
+}
+],
+"correction": "Pour un même rayon R, v est proportionnelle à √M : le rapport des vitesses est √[95,2] = 9,8."
+}
+],
+"notion": "Vitesse et astre attracteur"
+}
+]
+},
+{
+"titre": "Période, altitude et masse d'un astre",
+"questions": [
+{
+"id": "ch6-q409",
+"carte": "ch6-p1-kepler-13",
+"type": "cours",
+"theme": "Définition de la période",
+"enonce": "Un satellite est en orbite autour de la Terre. On étudie son mouvement dans le référentiel géocentrique.",
+"consigne": "Définir sa période de révolution T.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C'est la durée d'un tour complet autour de la Terre.",
+"fautes": [
+{
+"r": "C'est la durée d'un tour du satellite sur lui-même.",
+"e": "C'est la période de rotation. La révolution est le mouvement autour d'un autre astre."
+},
+{
+"r": "C'est le nombre de tours effectués en une journée.",
+"e": "Une période est une durée, pas un nombre de tours."
+},
+{
+"r": "C'est la distance parcourue en un tour.",
+"e": "Une période est une durée, en secondes, pas une distance."
+},
+{
+"r": "C'est toujours une durée de 24 heures.",
+"e": "24 h est la période d'un satellite géostationnaire. Les autres ont une période différente."
+}
+],
+"correction": "La période de révolution est la durée nécessaire pour faire un tour complet autour de l'astre attracteur.",
+"figCorr": null,
+"notion": "Définition de la période",
+"variantes": [
+{
+"theme": "Télescope Hubble",
+"enonce": "Le télescope spatial Hubble est en orbite autour de la Terre. Sa période de révolution est T = 95 min.",
+"consigne": "Donner la signification de cette valeur.",
+"bonne": "Hubble fait un tour complet autour de la Terre en 95 min.",
+"fautes": [
+{
+"r": "Hubble fait un tour sur lui-même en 95 min.",
+"e": "C'est la période de rotation. La révolution est le mouvement autour d'un autre astre."
+},
+{
+"r": "Hubble fait 95 tours autour de la Terre en une journée.",
+"e": "Une période est une durée, pas un nombre de tours."
+},
+{
+"r": "Hubble fait un demi-tour autour de la Terre en 95 min.",
+"e": "La période correspond à un tour complet."
+}
+],
+"correction": "La période de révolution est la durée nécessaire pour faire un tour complet autour de l'astre attracteur."
+}
+]
+},
+{
+"id": "ch6-q401",
+"carte": "ch6-p1-kepler-13",
+"type": "expr",
+"theme": "Période de révolution",
+"enonce": "Un engin spatial S a un mouvement circulaire uniforme de vitesse v autour de la Terre, à l'altitude h.",
+"consigne": "Exprimer sa période de révolution T en fonction de v, R_(T) et h.",
+"donnees": null,
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"v",
+"",
+"tan"
+]
+],
+"astre": "Terre",
+"rh": [
+"R",
+"T"
+]
+},
+"tableau": null,
+"bonne": "T = {2π (R_(T) + h)|v}",
+"fautes": [
+{
+"r": "T = {2π h|v}",
+"e": "Le rayon de l'orbite se mesure depuis le centre de l'astre : R_(T) + h."
+},
+{
+"r": "T = {R_(T) + h|v}",
+"e": "En un tour, le satellite parcourt le périmètre du cercle, pas son rayon."
+},
+{
+"r": "T = {v|2π (R_(T) + h)}",
+"e": "Rapport inversé : une durée est une distance divisée par une vitesse."
+},
+{
+"r": "T = {π (R_(T) + h)²|v}",
+"e": "π R² est l'aire du disque. La distance parcourue est le périmètre 2πR."
+}
+],
+"correction": "T est la durée d'un tour. Le satellite parcourt alors le périmètre 2π (R_(T) + h) à la vitesse v.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Un engin spatial S a un mouvement circulaire uniforme de vitesse v autour de la Lune, à l'altitude h.",
+"consigne": "Exprimer sa période de révolution T en fonction de v, R_(L) et h.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"v",
+"",
+"tan"
+]
+],
+"astre": "Lune",
+"rh": [
+"R",
+"L"
+]
+},
+"bonne": "T = {2π (R_(L) + h)|v}",
+"fautes": [
+{
+"r": "T = {2π h|v}",
+"e": "Le rayon de l'orbite se mesure depuis le centre de l'astre : R_(L) + h."
+},
+{
+"r": "T = {R_(L) + h|v}",
+"e": "En un tour, le satellite parcourt le périmètre du cercle, pas son rayon."
+},
+{
+"r": "T = {v|2π (R_(L) + h)}",
+"e": "Rapport inversé : une durée est une distance divisée par une vitesse."
+},
+{
+"r": "T = {π (R_(L) + h)²|v}",
+"e": "π R² est l'aire du disque. La distance parcourue est le périmètre 2πR."
+}
+],
+"correction": "T est la durée d'un tour. Le satellite parcourt alors le périmètre 2π (R_(L) + h) à la vitesse v."
+},
+{
+"enonce": "Un engin spatial S a un mouvement circulaire uniforme de vitesse v autour de Mars, à l'altitude h.",
+"consigne": "Exprimer sa période de révolution T en fonction de v, R_(M) et h.",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"v",
+"",
+"tan"
+]
+],
+"astre": "Mars",
+"rh": [
+"R",
+"M"
+]
+},
+"bonne": "T = {2π (R_(M) + h)|v}",
+"fautes": [
+{
+"r": "T = {2π h|v}",
+"e": "Le rayon de l'orbite se mesure depuis le centre de l'astre : R_(M) + h."
+},
+{
+"r": "T = {R_(M) + h|v}",
+"e": "En un tour, le satellite parcourt le périmètre du cercle, pas son rayon."
+},
+{
+"r": "T = {v|2π (R_(M) + h)}",
+"e": "Rapport inversé : une durée est une distance divisée par une vitesse."
+},
+{
+"r": "T = {π (R_(M) + h)²|v}",
+"e": "π R² est l'aire du disque. La distance parcourue est le périmètre 2πR."
+}
+],
+"correction": "T est la durée d'un tour. Le satellite parcourt alors le périmètre 2π (R_(M) + h) à la vitesse v."
+}
+],
+"notion": "Période à partir de la vitesse"
+},
+{
+"id": "ch6-q402",
+"carte": "ch6-p1-kepler-13",
+"type": "expr",
+"theme": "Expression de la période",
+"enonce": "Un engin spatial a un mouvement circulaire uniforme autour de la Terre, à l'altitude h.",
+"consigne": "Établir l'expression de sa période de révolution T en fonction de G, M_(T), R_(T) et h.",
+"donnees": "T = {2π (R_(T) + h)|v} et v = √[{G × M_(T)|R_(T) + h}]",
+"fig": null,
+"tableau": null,
+"bonne": "T = 2π √[{(R_(T) + h)³|G × M_(T)}]",
+"fautes": [
+{
+"r": "T = 2π √[{G × M_(T)|(R_(T) + h)³}]",
+"e": "Fraction inversée : quand l'altitude augmente, la période augmente."
+},
+{
+"r": "T = 2π √[{R_(T) + h|G × M_(T)}]",
+"e": "Il faut faire entrer (R_(T) + h) sous la racine : on obtient (R_(T) + h)³."
+},
+{
+"r": "T = √[{(R_(T) + h)³|G × M_(T)}]",
+"e": "Tu as oublié 2π : en un tour, la distance est 2π (R_(T) + h)."
+}
+],
+"correction": "T² = {4π² (R_(T) + h)²|v²} avec v² = {G × M_(T)|R_(T) + h}, donc T² = {4π² (R_(T) + h)³|G × M_(T)}. On prend la racine carrée.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Un engin spatial a un mouvement circulaire uniforme autour de la Lune, à l'altitude h.",
+"consigne": "Établir l'expression de sa période de révolution T en fonction de G, M_(L), R_(L) et h.",
+"donnees": "T = {2π (R_(L) + h)|v} et v = √[{G × M_(L)|R_(L) + h}]",
+"bonne": "T = 2π √[{(R_(L) + h)³|G × M_(L)}]",
+"fautes": [
+{
+"r": "T = 2π √[{G × M_(L)|(R_(L) + h)³}]",
+"e": "Fraction inversée : quand l'altitude augmente, la période augmente."
+},
+{
+"r": "T = 2π √[{R_(L) + h|G × M_(L)}]",
+"e": "Il faut faire entrer (R_(L) + h) sous la racine : on obtient (R_(L) + h)³."
+},
+{
+"r": "T = √[{(R_(L) + h)³|G × M_(L)}]",
+"e": "Tu as oublié 2π : en un tour, la distance est 2π (R_(L) + h)."
+}
+],
+"correction": "T² = {4π² (R_(L) + h)²|v²} avec v² = {G × M_(L)|R_(L) + h}, donc T² = {4π² (R_(L) + h)³|G × M_(L)}. On prend la racine carrée."
+},
+{
+"enonce": "Un engin spatial a un mouvement circulaire uniforme autour de Mars, à l'altitude h.",
+"consigne": "Établir l'expression de sa période de révolution T en fonction de G, M_(M), R_(M) et h.",
+"donnees": "T = {2π (R_(M) + h)|v} et v = √[{G × M_(M)|R_(M) + h}]",
+"bonne": "T = 2π √[{(R_(M) + h)³|G × M_(M)}]",
+"fautes": [
+{
+"r": "T = 2π √[{G × M_(M)|(R_(M) + h)³}]",
+"e": "Fraction inversée : quand l'altitude augmente, la période augmente."
+},
+{
+"r": "T = 2π √[{R_(M) + h|G × M_(M)}]",
+"e": "Il faut faire entrer (R_(M) + h) sous la racine : on obtient (R_(M) + h)³."
+},
+{
+"r": "T = √[{(R_(M) + h)³|G × M_(M)}]",
+"e": "Tu as oublié 2π : en un tour, la distance est 2π (R_(M) + h)."
+}
+],
+"correction": "T² = {4π² (R_(M) + h)²|v²} avec v² = {G × M_(M)|R_(M) + h}, donc T² = {4π² (R_(M) + h)³|G × M_(M)}. On prend la racine carrée."
+}
+],
+"notion": "Établir l'expression de la période"
+},
+{
+"id": "ch6-q403",
+"carte": "ch6-p1-kepler-14",
+"type": "expr",
+"theme": "Système Trappist-1",
+"enonce": "L'étoile Trappist-1, de masse M, possède sept planètes. Leurs orbites sont supposées circulaires.",
+"consigne": "Établir l'expression de {T²|R³} pour ces planètes.",
+"donnees": "T = {2πR|v} et v = √[{G × M|R}]",
+"fig": null,
+"tableau": null,
+"bonne": "{T²|R³} = {4π²|G × M}",
+"fautes": [
+{
+"r": "{T²|R³} = {G × M|4π²}",
+"e": "Rapport inversé : c'est l'expression de {R³|T²}."
+},
+{
+"r": "{T²|R³} = {2π|G × M}",
+"e": "On élève T au carré : 2π devient 4π²."
+},
+{
+"r": "{T²|R³} = {4π²|G × m × M}",
+"e": "La masse m de la planète n'apparaît ni dans v, ni dans T."
+},
+{
+"r": "{T²|R³} = {4π² R|G × M}",
+"e": "R se simplifie : le rapport ne dépend pas du rayon de l'orbite."
+}
+],
+"correction": "T² = {4π² R²|v²} avec v² = {G × M|R}, donc T² = {4π² R³|G × M}. C'est la troisième loi de Kepler.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Exoplanètes",
+"enonce": "Plusieurs exoplanètes, de masses différentes, tournent autour d'une étoile de masse M. Leurs orbites sont supposées circulaires."
+}
+],
+"notion": "Démontrer la troisième loi"
+},
+{
+"id": "ch6-q404",
+"carte": "ch6-p1-kepler-17",
+"type": "calcul",
+"theme": "Satellite SWOT",
+"enonce": "Le satellite SWOT est en orbite circulaire autour de la Terre à l'altitude h = 891 km.",
+"consigne": "Calculer sa période de révolution, en minutes.",
+"donnees": "T = 2π √[{(R_(T) + h)³|G × M_(T)}]<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(T) = 5,97 × 10²⁴ kg ; R_(T) = 6,37 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "T = 103 min",
+"fautes": [
+{
+"r": "T = 16 min",
+"e": "Tu as oublié le facteur 2π."
+},
+{
+"r": "T = 4,4 min",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "T = 6160 min",
+"e": "C'est la valeur en secondes. Il faut diviser par 60."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 8,91 × 10⁵ = 7,26 × 10⁶ m. On trouve T = 6,16 × 10³ s, soit 103 min.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Télescope Hubble",
+"enonce": "Le télescope spatial Hubble est en orbite circulaire autour de la Terre à l'altitude h = 540 km.",
+"bonne": "T = 95 min",
+"fautes": [
+{
+"r": "T = 15 min",
+"e": "Tu as oublié le facteur 2π."
+},
+{
+"r": "T = 2,1 min",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "T = 5720 min",
+"e": "C'est la valeur en secondes. Il faut diviser par 60."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 5,40 × 10⁵ = 6,91 × 10⁶ m. On trouve T = 5,72 × 10³ s, soit 95 min."
+},
+{
+"theme": "Satellite Sentinel-2",
+"enonce": "Le satellite Sentinel-2 est en orbite circulaire autour de la Terre à l'altitude h = 786 km.",
+"bonne": "T = 100 min",
+"fautes": [
+{
+"r": "T = 16 min",
+"e": "Tu as oublié le facteur 2π."
+},
+{
+"r": "T = 3,7 min",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "T = 6030 min",
+"e": "C'est la valeur en secondes. Il faut diviser par 60."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 7,86 × 10⁵ = 7,16 × 10⁶ m. On trouve T = 6,03 × 10³ s, soit 100 min."
+},
+{
+"theme": "Satellite Swarm",
+"enonce": "Le satellite Swarm A est en orbite circulaire autour de la Terre à l'altitude h = 460 km.",
+"bonne": "T = 94 min",
+"fautes": [
+{
+"r": "T = 15 min",
+"e": "Tu as oublié le facteur 2π."
+},
+{
+"r": "T = 1,6 min",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "T = 5620 min",
+"e": "C'est la valeur en secondes. Il faut diviser par 60."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 4,60 × 10⁵ = 6,83 × 10⁶ m. On trouve T = 5,62 × 10³ s, soit 94 min."
+},
+{
+"theme": "Satellite Jason-3",
+"enonce": "Le satellite Jason-3 est en orbite circulaire autour de la Terre à l'altitude h = 1 336 km.",
+"bonne": "T = 112 min",
+"fautes": [
+{
+"r": "T = 18 min",
+"e": "Tu as oublié le facteur 2π."
+},
+{
+"r": "T = 8,1 min",
+"e": "Tu as utilisé h seule. Le rayon de l'orbite est R_(T) + h."
+},
+{
+"r": "T = 6740 min",
+"e": "C'est la valeur en secondes. Il faut diviser par 60."
+}
+],
+"correction": "R_(T) + h = 6,37 × 10⁶ + 1,34 × 10⁶ = 7,71 × 10⁶ m. On trouve T = 6,74 × 10³ s, soit 112 min."
+}
+],
+"notion": "Calcul de la période"
+},
+{
+"id": "ch6-q405",
+"carte": "ch6-p1-kepler-13",
+"type": "calcul",
+"theme": "Tours de la Terre",
+"enonce": "Le télescope Hubble a une période de révolution de 95 minutes autour de la Terre.",
+"consigne": "Calculer le nombre de tours effectués en une journée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Environ 15 tours",
+"fautes": [
+{
+"r": "Environ 4,0 tours",
+"e": "Tu as divisé 95 par 24. Il faut diviser la durée d'une journée par la période."
+},
+{
+"r": "Environ 0,25 tour",
+"e": "Les deux durées doivent être dans la même unité : 24 h = 1440 min."
+},
+{
+"r": "Environ 909 tours",
+"e": "86400 est la durée d'une journée en secondes, alors que la période est en minutes."
+}
+],
+"correction": "Une journée dure 24 × 60 = 1440 min, donc N = {1440|95} ≈ 15 tours.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Le satellite SWOT a une période de révolution de 103 minutes autour de la Terre.",
+"bonne": "Environ 14 tours",
+"fautes": [
+{
+"r": "Environ 4,3 tours",
+"e": "Tu as divisé 103 par 24. Il faut diviser la durée d'une journée par la période."
+},
+{
+"r": "Environ 0,23 tour",
+"e": "Les deux durées doivent être dans la même unité : 24 h = 1440 min."
+},
+{
+"r": "Environ 839 tours",
+"e": "86400 est la durée d'une journée en secondes, alors que la période est en minutes."
+}
+],
+"correction": "Une journée dure 24 × 60 = 1440 min, donc N = {1440|103} ≈ 14 tours."
+},
+{
+"enonce": "Le satellite Jason-3 a une période de révolution de 112 minutes autour de la Terre.",
+"bonne": "Environ 13 tours",
+"fautes": [
+{
+"r": "Environ 4,7 tours",
+"e": "Tu as divisé 112 par 24. Il faut diviser la durée d'une journée par la période."
+},
+{
+"r": "Environ 0,21 tour",
+"e": "Les deux durées doivent être dans la même unité : 24 h = 1440 min."
+},
+{
+"r": "Environ 771 tours",
+"e": "86400 est la durée d'une journée en secondes, alors que la période est en minutes."
+}
+],
+"correction": "Une journée dure 24 × 60 = 1440 min, donc N = {1440|112} ≈ 13 tours."
+},
+{
+"enonce": "Une station spatiale a une période de révolution de 92 minutes autour de la Terre.",
+"bonne": "Environ 16 tours",
+"fautes": [
+{
+"r": "Environ 3,8 tours",
+"e": "Tu as divisé 92 par 24. Il faut diviser la durée d'une journée par la période."
+},
+{
+"r": "Environ 0,26 tour",
+"e": "Les deux durées doivent être dans la même unité : 24 h = 1440 min."
+},
+{
+"r": "Environ 939 tours",
+"e": "86400 est la durée d'une journée en secondes, alors que la période est en minutes."
+}
+],
+"correction": "Une journée dure 24 × 60 = 1440 min, donc N = {1440|92} ≈ 16 tours."
+}
+],
+"notion": "Nombre de tours par jour"
+},
+{
+"id": "ch6-q416",
+"carte": "ch6-p1-kepler-03",
+"type": "raison",
+"theme": "Orbite plus haute",
+"enonce": "Un satellite passe d'une orbite circulaire de rayon R à une orbite circulaire de rayon 4R, autour de la même planète.",
+"consigne": "Déterminer comment évolue sa période de révolution.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elle est multipliée par 8.",
+"fautes": [
+{
+"r": "Elle est multipliée par 4.",
+"e": "T n'est pas proportionnelle à R : c'est T² qui est proportionnel à R³."
+},
+{
+"r": "Elle est multipliée par 64.",
+"e": "C'est T² qui est multiplié par 64. Il reste à prendre la racine carrée."
+},
+{
+"r": "Elle est divisée par 8.",
+"e": "Plus l'orbite est grande, plus la période est grande."
+}
+],
+"correction": "{T²|R³} est constant. R³ est multiplié par 4³ = 64, donc T² aussi, et T est multipliée par √[64] = 8.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Un satellite passe d'une orbite circulaire de rayon R à une orbite circulaire de rayon 9R, autour de la même planète.",
+"bonne": "Elle est multipliée par 27.",
+"fautes": [
+{
+"r": "Elle est multipliée par 9.",
+"e": "T n'est pas proportionnelle à R : c'est T² qui est proportionnel à R³."
+},
+{
+"r": "Elle est multipliée par 729.",
+"e": "C'est T² qui est multiplié par 729. Il reste à prendre la racine carrée."
+},
+{
+"r": "Elle est divisée par 27.",
+"e": "Plus l'orbite est grande, plus la période est grande."
+}
+],
+"correction": "{T²|R³} est constant. R³ est multiplié par 9³ = 729, donc T² aussi, et T est multipliée par √[729] = 27."
+},
+{
+"enonce": "Un satellite passe d'une orbite circulaire de rayon R à une orbite circulaire de rayon 16R, autour de la même planète.",
+"bonne": "Elle est multipliée par 64.",
+"fautes": [
+{
+"r": "Elle est multipliée par 16.",
+"e": "T n'est pas proportionnelle à R : c'est T² qui est proportionnel à R³."
+},
+{
+"r": "Elle est multipliée par 4096.",
+"e": "C'est T² qui est multiplié par 4096. Il reste à prendre la racine carrée."
+},
+{
+"r": "Elle est divisée par 64.",
+"e": "Plus l'orbite est grande, plus la période est grande."
+}
+],
+"correction": "{T²|R³} est constant. R³ est multiplié par 16³ = 4096, donc T² aussi, et T est multipliée par √[4096] = 64."
+}
+],
+"notion": "Période quand le rayon change"
+},
+{
+"id": "ch6-q417",
+"carte": "ch6-p1-kepler-03",
+"type": "raison",
+"theme": "Comparer deux périodes",
+"enonce": "Sentinel-2 (altitude 786 km) et Navstar (altitude 20 200 km) sont deux satellites en orbite circulaire autour de la Terre.",
+"consigne": "Indiquer, en justifiant, lequel a la plus grande période de révolution.",
+"donnees": null,
+"fig": {
+"type": "deuxorbites",
+"noms": [
+"Sentinel-2",
+"Navstar"
+]
+},
+"tableau": null,
+"bonne": "Navstar, car {T²|R³} est le même pour les deux et son rayon R est plus grand.",
+"fautes": [
+{
+"r": "Sentinel-2, car il est plus rapide.",
+"e": "Sentinel-2 est plus rapide et parcourt un cercle plus petit : il met donc moins de temps."
+},
+{
+"r": "Sentinel-2, car il est plus proche de la Terre.",
+"e": "C'est l'inverse : plus R est petit, plus T est petite."
+},
+{
+"r": "Aucun : ils tournent autour du même astre, donc avec la même période.",
+"e": "C'est le rapport {T²|R³} qui est le même, pas la période."
+}
+],
+"correction": "Troisième loi de Kepler : si R augmente, R³ augmente, donc T² aussi. Navstar est sur l'orbite la plus haute.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Hubble (altitude 540 km) et Météosat (altitude 35 800 km) sont deux satellites en orbite circulaire autour de la Terre.",
+"fig": {
+"type": "deuxorbites",
+"noms": [
+"Hubble",
+"Météosat"
+]
+},
+"bonne": "Météosat, car {T²|R³} est le même pour les deux et son rayon R est plus grand.",
+"fautes": [
+{
+"r": "Hubble, car il est plus rapide.",
+"e": "Hubble est plus rapide et parcourt un cercle plus petit : il met donc moins de temps."
+},
+{
+"r": "Hubble, car il est plus proche de la Terre.",
+"e": "C'est l'inverse : plus R est petit, plus T est petite."
+},
+{
+"r": "Aucun : ils tournent autour du même astre, donc avec la même période.",
+"e": "C'est le rapport {T²|R³} qui est le même, pas la période."
+}
+],
+"correction": "Troisième loi de Kepler : si R augmente, R³ augmente, donc T² aussi. Météosat est sur l'orbite la plus haute."
+},
+{
+"enonce": "Jason-3 (altitude 1 336 km) et Galileo 10 (altitude 23 200 km) sont deux satellites en orbite circulaire autour de la Terre.",
+"fig": {
+"type": "deuxorbites",
+"noms": [
+"Jason-3",
+"Galileo 10"
+]
+},
+"bonne": "Galileo 10, car {T²|R³} est le même pour les deux et son rayon R est plus grand.",
+"fautes": [
+{
+"r": "Jason-3, car il est plus rapide.",
+"e": "Jason-3 est plus rapide et parcourt un cercle plus petit : il met donc moins de temps."
+},
+{
+"r": "Jason-3, car il est plus proche de la Terre.",
+"e": "C'est l'inverse : plus R est petit, plus T est petite."
+},
+{
+"r": "Aucun : ils tournent autour du même astre, donc avec la même période.",
+"e": "C'est le rapport {T²|R³} qui est le même, pas la période."
+}
+],
+"correction": "Troisième loi de Kepler : si R augmente, R³ augmente, donc T² aussi. Galileo 10 est sur l'orbite la plus haute."
+}
+],
+"notion": "Comparer deux périodes"
+},
+{
+"id": "ch6-q410",
+"carte": "ch6-p1-kepler-16",
+"type": "cours",
+"theme": "Satellite géostationnaire",
+"enonce": "Un satellite géostationnaire reste toujours à la verticale du même point du sol.",
+"consigne": "Choisir la description correcte de son mouvement dans le référentiel géocentrique.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Orbite dans le plan de l'équateur, période de 24 h, même sens que la rotation de la Terre.",
+"fautes": [
+{
+"r": "Orbite passant par les pôles, période de 24 h, même sens que la rotation de la Terre.",
+"e": "Il survolerait les pôles, puis l'équateur : il ne resterait pas au-dessus du même point."
+},
+{
+"r": "Orbite dans le plan de l'équateur, période de 12 h, même sens que la rotation de la Terre.",
+"e": "Sa période doit être égale à celle de la Terre sur elle-même : 24 h."
+},
+{
+"r": "Orbite dans le plan de l'équateur, période de 24 h, sens opposé à la rotation de la Terre.",
+"e": "Il doit tourner dans le même sens que la Terre pour rester au-dessus du même point."
+},
+{
+"r": "Le satellite est immobile dans ce référentiel.",
+"e": "Il est immobile dans le référentiel terrestre. Dans le référentiel géocentrique, il tourne avec la Terre."
+}
+],
+"correction": "Le satellite tourne à la même vitesse angulaire et dans le même sens que la Terre, au-dessus de l'équateur.",
+"figCorr": null,
+"notion": "Satellite géostationnaire",
+"autre": "ch6-q407"
+},
+{
+"id": "ch6-q407",
+"carte": "ch6-p1-kepler-16",
+"type": "raison",
+"theme": "Est-il géostationnaire ?",
+"enonce": "Un satellite décrit une orbite circulaire qui passe au-dessus des deux pôles. Sa période de révolution est 24 h.",
+"consigne": "Indiquer, en justifiant, si ce satellite est géostationnaire.",
+"donnees": null,
+"fig": {
+"type": "polaire"
+},
+"tableau": null,
+"bonne": "Non, car son orbite n'est pas dans le plan de l'équateur.",
+"fautes": [
+{
+"r": "Oui, car sa période est égale à celle de rotation de la Terre.",
+"e": "C'est nécessaire, mais cela ne suffit pas : l'orbite doit être dans le plan de l'équateur."
+},
+{
+"r": "Oui, car son orbite est circulaire.",
+"e": "Tous les satellites en orbite circulaire ne sont pas géostationnaires."
+},
+{
+"r": "Non, car un satellite géostationnaire a une vitesse nulle.",
+"e": "Il est immobile par rapport au sol, mais il se déplace dans le référentiel géocentrique."
+}
+],
+"correction": "Un satellite géostationnaire a une orbite circulaire dans le plan de l'équateur, une période de 24 h et tourne dans le même sens que la Terre.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Un satellite décrit une orbite circulaire dans le plan de l'équateur, dans le même sens que la Terre. Sa période de révolution est 12 h.",
+"fig": null,
+"bonne": "Non, car sa période n'est pas égale à celle de rotation de la Terre.",
+"fautes": [
+{
+"r": "Oui, car son orbite est dans le plan de l'équateur.",
+"e": "C'est nécessaire, mais cela ne suffit pas : la période doit être de 24 h."
+},
+{
+"r": "Oui, car il tourne dans le même sens que la Terre.",
+"e": "C'est nécessaire, mais cela ne suffit pas : la période doit être de 24 h."
+},
+{
+"r": "Non, car son orbite devrait passer par les pôles.",
+"e": "Au contraire, l'orbite doit être dans le plan de l'équateur."
+}
+]
+},
+{
+"enonce": "Un satellite décrit une orbite circulaire dans le plan de l'équateur, dans le sens opposé à la rotation de la Terre. Sa période de révolution est 24 h.",
+"fig": null,
+"bonne": "Non, car il ne tourne pas dans le même sens que la Terre.",
+"fautes": [
+{
+"r": "Oui, car sa période est égale à celle de rotation de la Terre.",
+"e": "C'est nécessaire, mais le sens de rotation compte aussi."
+},
+{
+"r": "Oui, car son orbite est dans le plan de l'équateur.",
+"e": "C'est nécessaire, mais le sens de rotation compte aussi."
+},
+{
+"r": "Non, car sa période devrait être plus petite que 24 h.",
+"e": "La période d'un satellite géostationnaire est bien de 24 h."
+}
+]
+}
+],
+"notion": "Conditions d'un satellite géostationnaire"
+},
+{
+"id": "ch6-q406",
+"carte": "ch6-p1-kepler-17",
+"type": "calcul",
+"theme": "Altitude de Météosat",
+"enonce": "Le satellite géostationnaire Météosat a une période de révolution T = 8,62 × 10⁴ s autour de la Terre. Son orbite est circulaire.",
+"consigne": "Déterminer son altitude h.",
+"donnees": "{T²|R³} = {4π²|G × M_(T)}<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(T) = 5,97 × 10²⁴ kg ; R_(T) = 6,37 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "h = 3,6 × 10⁴ km",
+"fautes": [
+{
+"r": "h = 4,2 × 10⁴ km",
+"e": "C'est le rayon de l'orbite. Il reste à soustraire le rayon de la Terre."
+},
+{
+"r": "h = 4,9 × 10⁴ km",
+"e": "Tu as ajouté R_(T) au lieu de le soustraire : h = R − R_(T)."
+},
+{
+"r": "h = 2,7 × 10⁸ km",
+"e": "Tu as pris une racine carrée au lieu d'une racine cubique."
+}
+],
+"correction": "R³ = {G × M_(T) × T²|4π²} = 7,49 × 10²² m³, donc R = 4,22 × 10⁷ m (racine cubique). Puis h = R − R_(T) = 3,6 × 10⁷ m, soit 3,6 × 10⁴ km.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Altitude des satellites GPS",
+"enonce": "Un satellite GPS a une période de révolution T = 4,31 × 10⁴ s autour de la Terre. Son orbite est circulaire.",
+"bonne": "h = 2,0 × 10⁴ km",
+"fautes": [
+{
+"r": "h = 2,7 × 10⁴ km",
+"e": "C'est le rayon de l'orbite. Il reste à soustraire le rayon de la Terre."
+},
+{
+"r": "h = 3,3 × 10⁴ km",
+"e": "Tu as ajouté R_(T) au lieu de le soustraire : h = R − R_(T)."
+},
+{
+"r": "h = 1,4 × 10⁸ km",
+"e": "Tu as pris une racine carrée au lieu d'une racine cubique."
+}
+],
+"correction": "R³ = {G × M_(T) × T²|4π²} = 1,87 × 10²² m³, donc R = 2,66 × 10⁷ m (racine cubique). Puis h = R − R_(T) = 2,0 × 10⁷ m, soit 2,0 × 10⁴ km."
+},
+{
+"theme": "Altitude des satellites Galileo",
+"enonce": "Un satellite Galileo a une période de révolution T = 5,07 × 10⁴ s autour de la Terre. Son orbite est circulaire.",
+"bonne": "h = 2,3 × 10⁴ km",
+"fautes": [
+{
+"r": "h = 3,0 × 10⁴ km",
+"e": "C'est le rayon de l'orbite. Il reste à soustraire le rayon de la Terre."
+},
+{
+"r": "h = 3,6 × 10⁴ km",
+"e": "Tu as ajouté R_(T) au lieu de le soustraire : h = R − R_(T)."
+},
+{
+"r": "h = 1,6 × 10⁸ km",
+"e": "Tu as pris une racine carrée au lieu d'une racine cubique."
+}
+],
+"correction": "R³ = {G × M_(T) × T²|4π²} = 2,59 × 10²² m³, donc R = 2,96 × 10⁷ m (racine cubique). Puis h = R − R_(T) = 2,3 × 10⁷ m, soit 2,3 × 10⁴ km."
+}
+],
+"notion": "Altitude à partir de la période"
+},
+{
+"id": "ch6-q414",
+"carte": "ch6-p1-kepler-17",
+"type": "expr",
+"theme": "Isoler l'altitude",
+"enonce": "Un satellite S est en orbite circulaire autour de la Terre, à l'altitude h. On connaît sa vitesse v.",
+"consigne": "Exprimer h en fonction de G, M_(T), v et R_(T).",
+"donnees": "v = √[{G × M_(T)|R_(T) + h}]",
+"fig": {
+"type": "orbite",
+"vec": [
+[
+"v",
+"",
+"tan"
+]
+],
+"astre": "Terre",
+"rh": [
+"R",
+"T"
+]
+},
+"tableau": null,
+"bonne": "h = {G × M_(T)|v²} − R_(T)",
+"fautes": [
+{
+"r": "h = {G × M_(T)|v²}",
+"e": "C'est l'expression de R_(T) + h. Il reste à soustraire R_(T)."
+},
+{
+"r": "h = {G × M_(T)|v²} + R_(T)",
+"e": "R_(T) passe de l'autre côté avec un signe −."
+},
+{
+"r": "h = {G × M_(T)|v} − R_(T)",
+"e": "On élève la relation au carré : c'est v², pas v."
+},
+{
+"r": "h = {v²|G × M_(T)} − R_(T)",
+"e": "Fraction inversée : R_(T) + h = {G × M_(T)|v²}."
+}
+],
+"correction": "On élève au carré : v² = {G × M_(T)|R_(T) + h}, donc R_(T) + h = {G × M_(T)|v²} et h = {G × M_(T)|v²} − R_(T).",
+"figCorr": null,
+"notion": "Isoler l'altitude",
+"autre": "ch6-q415"
+},
+{
+"id": "ch6-q415",
+"carte": "ch6-p1-kepler-17",
+"type": "calcul",
+"theme": "Altitude d'un satellite",
+"enonce": "Un satellite d'observation est en orbite circulaire autour de la Terre, à la vitesse v = 7,56 × 10³ m·s⁻¹.",
+"consigne": "Déterminer son altitude h.",
+"donnees": "v = √[{G × M_(T)|R}]<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>M_(T) = 5,97 × 10²⁴ kg ; R_(T) = 6,37 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "h = 6,0 × 10² km",
+"fautes": [
+{
+"r": "h = 7,0 × 10³ km",
+"e": "C'est le rayon de l'orbite. Il reste à soustraire le rayon de la Terre."
+},
+{
+"r": "h = 1,3 × 10⁴ km",
+"e": "Tu as ajouté R_(T) au lieu de le soustraire."
+},
+{
+"r": "h = 5,3 × 10⁷ km",
+"e": "Tu as oublié le carré de la vitesse : R = {G × M_(T)|v²}."
+}
+],
+"correction": "R = {G × M_(T)|v²} = 6,97 × 10⁶ m, donc h = R − R_(T) = 6,0 × 10⁵ m, soit 6,0 × 10² km.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Un satellite météo est en orbite circulaire autour de la Terre, à la vitesse v = 7,45 × 10³ m·s⁻¹.",
+"bonne": "h = 8,0 × 10² km",
+"fautes": [
+{
+"r": "h = 7,2 × 10³ km",
+"e": "C'est le rayon de l'orbite. Il reste à soustraire le rayon de la Terre."
+},
+{
+"r": "h = 1,4 × 10⁴ km",
+"e": "Tu as ajouté R_(T) au lieu de le soustraire."
+},
+{
+"r": "h = 5,3 × 10⁷ km",
+"e": "Tu as oublié le carré de la vitesse : R = {G × M_(T)|v²}."
+}
+],
+"correction": "R = {G × M_(T)|v²} = 7,17 × 10⁶ m, donc h = R − R_(T) = 8,0 × 10⁵ m, soit 8,0 × 10² km."
+},
+{
+"enonce": "Un satellite de navigation est en orbite circulaire autour de la Terre, à la vitesse v = 3,87 × 10³ m·s⁻¹.",
+"bonne": "h = 2,0 × 10⁴ km",
+"fautes": [
+{
+"r": "h = 2,7 × 10⁴ km",
+"e": "C'est le rayon de l'orbite. Il reste à soustraire le rayon de la Terre."
+},
+{
+"r": "h = 3,3 × 10⁴ km",
+"e": "Tu as ajouté R_(T) au lieu de le soustraire."
+},
+{
+"r": "h = 1,0 × 10⁸ km",
+"e": "Tu as oublié le carré de la vitesse : R = {G × M_(T)|v²}."
+}
+],
+"correction": "R = {G × M_(T)|v²} = 2,66 × 10⁷ m, donc h = R − R_(T) = 2,0 × 10⁷ m, soit 2,0 × 10⁴ km."
+},
+{
+"enonce": "Un satellite océanographique est en orbite circulaire autour de la Terre, à la vitesse v = 7,20 × 10³ m·s⁻¹.",
+"bonne": "h = 1,3 × 10³ km",
+"fautes": [
+{
+"r": "h = 7,7 × 10³ km",
+"e": "C'est le rayon de l'orbite. Il reste à soustraire le rayon de la Terre."
+},
+{
+"r": "h = 1,4 × 10⁴ km",
+"e": "Tu as ajouté R_(T) au lieu de le soustraire."
+},
+{
+"r": "h = 5,5 × 10⁷ km",
+"e": "Tu as oublié le carré de la vitesse : R = {G × M_(T)|v²}."
+}
+],
+"correction": "R = {G × M_(T)|v²} = 7,68 × 10⁶ m, donc h = R − R_(T) = 1,3 × 10⁶ m, soit 1,3 × 10³ km."
+}
+],
+"notion": "Altitude à partir de la vitesse"
+},
+{
+"id": "ch6-q411",
+"carte": "ch6-p1-kepler-14",
+"type": "calcul",
+"theme": "Masse de Mars",
+"enonce": "Phobos, satellite de Mars, décrit une orbite circulaire de rayon R = 9,38 × 10⁶ m. Sa période de révolution est T = 2,76 × 10⁴ s.",
+"consigne": "À l'aide de la troisième loi de Kepler, déterminer la masse M de Mars.",
+"donnees": "{T²|R³} = {4π²|G × M}<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²",
+"fig": null,
+"tableau": null,
+"bonne": "M = 6,4 × 10²³ kg",
+"fautes": [
+{
+"r": "M = 1,6 × 10²² kg",
+"e": "Tu as oublié le facteur 4π²."
+},
+{
+"r": "M = 6,8 × 10¹⁶ kg",
+"e": "Le rayon est au cube, pas au carré."
+},
+{
+"r": "M = 1,8 × 10²⁸ kg",
+"e": "La période est au carré dans la formule."
+}
+],
+"correction": "M = {4π² × R³|G × T²} = {4π² × (9,38 × 10⁶)³|6,67 × 10⁻¹¹ × (2,76 × 10⁴)²} = 6,4 × 10²³ kg.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Masse de Jupiter",
+"enonce": "Europe, satellite de Jupiter, décrit une orbite circulaire de rayon R = 6,71 × 10⁸ m. Sa période de révolution est T = 3,07 × 10⁵ s.",
+"consigne": "À l'aide de la troisième loi de Kepler, déterminer la masse M de Jupiter.",
+"bonne": "M = 1,9 × 10²⁷ kg",
+"fautes": [
+{
+"r": "M = 4,8 × 10²⁵ kg",
+"e": "Tu as oublié le facteur 4π²."
+},
+{
+"r": "M = 2,8 × 10¹⁸ kg",
+"e": "Le rayon est au cube, pas au carré."
+},
+{
+"r": "M = 5,8 × 10³² kg",
+"e": "La période est au carré dans la formule."
+}
+],
+"correction": "M = {4π² × R³|G × T²} = {4π² × (6,71 × 10⁸)³|6,67 × 10⁻¹¹ × (3,07 × 10⁵)²} = 1,9 × 10²⁷ kg."
+},
+{
+"theme": "Masse de Neptune",
+"enonce": "Triton, satellite de Neptune, décrit une orbite circulaire de rayon R = 3,55 × 10⁸ m. Sa période de révolution est T = 5,08 × 10⁵ s.",
+"consigne": "À l'aide de la troisième loi de Kepler, déterminer la masse M de Neptune.",
+"bonne": "M = 1,0 × 10²⁶ kg",
+"fautes": [
+{
+"r": "M = 2,6 × 10²⁴ kg",
+"e": "Tu as oublié le facteur 4π²."
+},
+{
+"r": "M = 2,9 × 10¹⁷ kg",
+"e": "Le rayon est au cube, pas au carré."
+},
+{
+"r": "M = 5,2 × 10³¹ kg",
+"e": "La période est au carré dans la formule."
+}
+],
+"correction": "M = {4π² × R³|G × T²} = {4π² × (3,55 × 10⁸)³|6,67 × 10⁻¹¹ × (5,08 × 10⁵)²} = 1,0 × 10²⁶ kg."
+},
+{
+"theme": "Masse de Saturne",
+"enonce": "Titan, satellite de Saturne, décrit une orbite circulaire de rayon R = 1,22 × 10⁹ m. Sa période de révolution est T = 1,38 × 10⁶ s.",
+"consigne": "À l'aide de la troisième loi de Kepler, déterminer la masse M de Saturne.",
+"bonne": "M = 5,6 × 10²⁶ kg",
+"fautes": [
+{
+"r": "M = 1,4 × 10²⁵ kg",
+"e": "Tu as oublié le facteur 4π²."
+},
+{
+"r": "M = 4,6 × 10¹⁷ kg",
+"e": "Le rayon est au cube, pas au carré."
+},
+{
+"r": "M = 7,8 × 10³² kg",
+"e": "La période est au carré dans la formule."
+}
+],
+"correction": "M = {4π² × R³|G × T²} = {4π² × (1,22 × 10⁹)³|6,67 × 10⁻¹¹ × (1,38 × 10⁶)²} = 5,6 × 10²⁶ kg."
+}
+],
+"notion": "Masse avec la troisième loi"
+},
+{
+"id": "ch6-q412",
+"carte": "ch6-p1-kepler-11",
+"type": "calcul",
+"theme": "Masse de Mars",
+"enonce": "Deimos tourne autour de Mars sur une orbite circulaire de rayon R = 2,35 × 10⁷ m, à la vitesse v = 1,35 × 10³ m·s⁻¹.",
+"consigne": "Déterminer la masse M de Mars.",
+"donnees": "v = √[{G × M|R}]<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²",
+"fig": null,
+"tableau": null,
+"bonne": "M = 6,4 × 10²³ kg",
+"fautes": [
+{
+"r": "M = 4,8 × 10²⁰ kg",
+"e": "Tu as oublié le carré de la vitesse : v² = {G × M|R}."
+},
+{
+"r": "M = 1,2 × 10⁹ kg",
+"e": "M = {v² × R|G} : on multiplie par R, on ne divise pas."
+},
+{
+"r": "M = 4,3 × 10¹³ kg",
+"e": "Tu as oublié de diviser par G."
+}
+],
+"correction": "v² = {G × M|R}, donc M = {v² × R|G} = {(1,35 × 10³)² × 2,35 × 10⁷|6,67 × 10⁻¹¹} = 6,4 × 10²³ kg.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Masse de Jupiter",
+"enonce": "Io tourne autour de Jupiter sur une orbite circulaire de rayon R = 4,22 × 10⁸ m, à la vitesse v = 1,73 × 10⁴ m·s⁻¹.",
+"consigne": "Déterminer la masse M de Jupiter.",
+"bonne": "M = 1,9 × 10²⁷ kg",
+"fautes": [
+{
+"r": "M = 1,1 × 10²³ kg",
+"e": "Tu as oublié le carré de la vitesse : v² = {G × M|R}."
+},
+{
+"r": "M = 1,1 × 10¹⁰ kg",
+"e": "M = {v² × R|G} : on multiplie par R, on ne divise pas."
+},
+{
+"r": "M = 1,3 × 10¹⁷ kg",
+"e": "Tu as oublié de diviser par G."
+}
+],
+"correction": "v² = {G × M|R}, donc M = {v² × R|G} = {(1,73 × 10⁴)² × 4,22 × 10⁸|6,67 × 10⁻¹¹} = 1,9 × 10²⁷ kg."
+},
+{
+"theme": "Masse du Soleil",
+"enonce": "La Terre tourne autour du Soleil sur une orbite circulaire de rayon R = 1,50 × 10¹¹ m, à la vitesse v = 2,98 × 10⁴ m·s⁻¹.",
+"consigne": "Déterminer la masse M du Soleil.",
+"bonne": "M = 2,0 × 10³⁰ kg",
+"fautes": [
+{
+"r": "M = 6,7 × 10²⁵ kg",
+"e": "Tu as oublié le carré de la vitesse : v² = {G × M|R}."
+},
+{
+"r": "M = 8,9 × 10⁷ kg",
+"e": "M = {v² × R|G} : on multiplie par R, on ne divise pas."
+},
+{
+"r": "M = 1,3 × 10²⁰ kg",
+"e": "Tu as oublié de diviser par G."
+}
+],
+"correction": "v² = {G × M|R}, donc M = {v² × R|G} = {(2,98 × 10⁴)² × 1,50 × 10¹¹|6,67 × 10⁻¹¹} = 2,0 × 10³⁰ kg."
+},
+{
+"theme": "Masse d'Uranus",
+"enonce": "Titania tourne autour d'Uranus sur une orbite circulaire de rayon R = 4,36 × 10⁸ m, à la vitesse v = 3,64 × 10³ m·s⁻¹.",
+"consigne": "Déterminer la masse M d'Uranus.",
+"bonne": "M = 8,7 × 10²⁵ kg",
+"fautes": [
+{
+"r": "M = 2,4 × 10²² kg",
+"e": "Tu as oublié le carré de la vitesse : v² = {G × M|R}."
+},
+{
+"r": "M = 4,6 × 10⁸ kg",
+"e": "M = {v² × R|G} : on multiplie par R, on ne divise pas."
+},
+{
+"r": "M = 5,8 × 10¹⁵ kg",
+"e": "Tu as oublié de diviser par G."
+}
+],
+"correction": "v² = {G × M|R}, donc M = {v² × R|G} = {(3,64 × 10³)² × 4,36 × 10⁸|6,67 × 10⁻¹¹} = 8,7 × 10²⁵ kg."
+}
+],
+"notion": "Masse à partir de la vitesse"
+},
+{
+"id": "ch6-q413",
+"carte": "ch6-p1-kepler-17",
+"type": "calcul",
+"theme": "Masse de Mercure",
+"enonce": "Une sonde tourne autour de Mercure à l'altitude h = 200 km, sur une orbite circulaire. Son accélération a pour valeur a = 3,16 m·s⁻².",
+"consigne": "Déterminer la masse M de Mercure.",
+"donnees": "a = {G × M|(R + h)²}<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>rayon de l'astre : R = 2,44 × 10⁶ m",
+"fig": null,
+"tableau": null,
+"bonne": "M = 3,3 × 10²³ kg",
+"fautes": [
+{
+"r": "M = 2,8 × 10²³ kg",
+"e": "Tu as oublié l'altitude : la distance au centre est R + h."
+},
+{
+"r": "M = 1,3 × 10¹⁷ kg",
+"e": "La distance (R + h) est au carré."
+},
+{
+"r": "M = 1,9 × 10²¹ kg",
+"e": "Tu as utilisé h seule. La distance au centre est R + h."
+}
+],
+"correction": "M = {a × (R + h)²|G} avec R + h = 2,64 × 10⁶ m. On trouve M = 3,3 × 10²³ kg.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Masse de la Lune",
+"enonce": "Une sonde tourne autour de la Lune à l'altitude h = 100 km, sur une orbite circulaire. Son accélération a pour valeur a = 1,45 m·s⁻².",
+"consigne": "Déterminer la masse M de la Lune.",
+"donnees": "a = {G × M|(R + h)²}<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>rayon de l'astre : R = 1,74 × 10⁶ m",
+"bonne": "M = 7,4 × 10²² kg",
+"fautes": [
+{
+"r": "M = 6,6 × 10²² kg",
+"e": "Tu as oublié l'altitude : la distance au centre est R + h."
+},
+{
+"r": "M = 4,0 × 10¹⁶ kg",
+"e": "La distance (R + h) est au carré."
+},
+{
+"r": "M = 2,2 × 10²⁰ kg",
+"e": "Tu as utilisé h seule. La distance au centre est R + h."
+}
+],
+"correction": "M = {a × (R + h)²|G} avec R + h = 1,84 × 10⁶ m. On trouve M = 7,4 × 10²² kg."
+},
+{
+"theme": "Masse de Mars",
+"enonce": "Une sonde tourne autour de Mars à l'altitude h = 300 km, sur une orbite circulaire. Son accélération a pour valeur a = 3,14 m·s⁻².",
+"consigne": "Déterminer la masse M de Mars.",
+"donnees": "a = {G × M|(R + h)²}<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²<br>rayon de l'astre : R = 3,39 × 10⁶ m",
+"bonne": "M = 6,4 × 10²³ kg",
+"fautes": [
+{
+"r": "M = 5,4 × 10²³ kg",
+"e": "Tu as oublié l'altitude : la distance au centre est R + h."
+},
+{
+"r": "M = 1,7 × 10¹⁷ kg",
+"e": "La distance (R + h) est au carré."
+},
+{
+"r": "M = 4,2 × 10²¹ kg",
+"e": "Tu as utilisé h seule. La distance au centre est R + h."
+}
+],
+"correction": "M = {a × (R + h)²|G} avec R + h = 3,69 × 10⁶ m. On trouve M = 6,4 × 10²³ kg."
+}
+],
+"notion": "Masse à partir de l'accélération"
+},
+{
+"id": "ch6-q408",
+"carte": "ch6-p1-kepler-14",
+"type": "calcul",
+"theme": "Masse d'Uranus",
+"enonce": "On a tracé T² en fonction de R³ pour cinq satellites d'Uranus. Le coefficient directeur de la droite est k = 6,8 × 10⁻¹⁵ s²·m⁻³.",
+"consigne": "Déterminer la masse M d'Uranus.",
+"donnees": "{T²|R³} = {4π²|G × M}<br>G = 6,67 × 10⁻¹¹ N·m²·kg⁻²",
+"fig": {
+"type": "droite",
+"x": [
+0,
+200
+],
+"y": [
+0,
+14
+],
+"px": 50,
+"py": 2,
+"xl": "R³ (10²⁴ m³)",
+"yl": "T² (10¹¹ s²)",
+"k": 0.0680926019124308,
+"pts": [
+[
+2.19,
+0.149,
+"Miranda",
+8,
+-48
+],
+[
+6.96,
+0.474,
+"",
+0,
+0
+],
+[
+18.8,
+1.28,
+"Umbriel",
+9,
+14
+],
+[
+83.1,
+5.66,
+"Titania",
+9,
+14
+],
+[
+198.7,
+13.53,
+"Obéron",
+-10,
+-2
+]
+]
+},
+"tableau": null,
+"bonne": "M = 8,7 × 10²⁵ kg",
+"fautes": [
+{
+"r": "M = 2,2 × 10²⁴ kg",
+"e": "Tu as oublié le facteur 4π²."
+},
+{
+"r": "M = 1,4 × 10²⁵ kg",
+"e": "Tu as utilisé 2π au lieu de 4π²."
+},
+{
+"r": "M = 1,1 × 10⁻²⁶ kg",
+"e": "Rapport inversé. Une planète ne peut pas avoir une masse aussi petite !"
+}
+],
+"correction": "k = {T²|R³} = {4π²|G × M}, donc M = {4π²|G × k} = {4π²|6,67 × 10⁻¹¹ × 6,8 × 10⁻¹⁵} = 8,7 × 10²⁵ kg.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Masse de Jupiter",
+"enonce": "On a tracé T² en fonction de R³ pour quatre satellites de Jupiter. Le coefficient directeur de la droite est k = 3,1 × 10⁻¹⁶ s²·m⁻³.",
+"consigne": "Déterminer la masse M de Jupiter.",
+"fig": {
+"type": "droite",
+"x": [
+0,
+70
+],
+"y": [
+0,
+22
+],
+"px": 10,
+"py": 2,
+"xl": "R³ (10²⁶ m³)",
+"yl": "T² (10¹¹ s²)",
+"k": 0.3132530120481928,
+"pts": [
+[
+0.75,
+0.234,
+"Io",
+6,
+-40
+],
+[
+3.02,
+0.942,
+"",
+0,
+0
+],
+[
+12.25,
+3.82,
+"Ganymède",
+9,
+14
+],
+[
+66.4,
+20.8,
+"Callisto",
+-10,
+-2
+]
+]
+},
+"bonne": "M = 1,9 × 10²⁷ kg",
+"fautes": [
+{
+"r": "M = 4,8 × 10²⁵ kg",
+"e": "Tu as oublié le facteur 4π²."
+},
+{
+"r": "M = 3,0 × 10²⁶ kg",
+"e": "Tu as utilisé 2π au lieu de 4π²."
+},
+{
+"r": "M = 5,2 × 10⁻²⁸ kg",
+"e": "Rapport inversé. Une planète ne peut pas avoir une masse aussi petite !"
+}
+],
+"correction": "k = {T²|R³} = {4π²|G × M}, donc M = {4π²|G × k} = {4π²|6,67 × 10⁻¹¹ × 3,1 × 10⁻¹⁶} = 1,9 × 10²⁷ kg."
+},
+{
+"theme": "Masse de Saturne",
+"enonce": "On a tracé T² en fonction de R³ pour trois satellites de Saturne. Le coefficient directeur de la droite est k = 1,04 × 10⁻¹⁵ s²·m⁻³.",
+"consigne": "Déterminer la masse M de Saturne.",
+"fig": {
+"type": "droite",
+"x": [
+0,
+20
+],
+"y": [
+0,
+20
+],
+"px": 5,
+"py": 5,
+"xl": "R³ (10²⁶ m³)",
+"yl": "T² (10¹¹ s²)",
+"k": 1.0451541850220265,
+"pts": [
+[
+0.536,
+0.557,
+"Dioné",
+8,
+-44
+],
+[
+1.464,
+1.521,
+"Rhéa",
+11,
+10
+],
+[
+18.16,
+18.98,
+"Titan",
+-10,
+-2
+]
+]
+},
+"bonne": "M = 5,7 × 10²⁶ kg",
+"fautes": [
+{
+"r": "M = 1,4 × 10²⁵ kg",
+"e": "Tu as oublié le facteur 4π²."
+},
+{
+"r": "M = 9,1 × 10²⁵ kg",
+"e": "Tu as utilisé 2π au lieu de 4π²."
+},
+{
+"r": "M = 1,8 × 10⁻²⁷ kg",
+"e": "Rapport inversé. Une planète ne peut pas avoir une masse aussi petite !"
+}
+],
+"correction": "k = {T²|R³} = {4π²|G × M}, donc M = {4π²|G × k} = {4π²|6,67 × 10⁻¹¹ × 1,04 × 10⁻¹⁵} = 5,7 × 10²⁶ kg."
+}
+],
+"notion": "Masse à partir d'un graphique"
+},
+{
+"id": "ch6-q418",
+"carte": "ch6-p1-kepler-13",
+"type": "raison",
+"theme": "Face cachée de la Lune",
+"enonce": "La Lune fait un tour autour de la Terre en 27,3 jours. Elle fait aussi un tour sur elle-même en 27,3 jours, dans le même sens.",
+"consigne": "En déduire ce qu'observe un habitant de la Terre.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il voit toujours la même face de la Lune.",
+"fautes": [
+{
+"r": "Il voit toutes les faces de la Lune en 27,3 jours.",
+"e": "Ce serait vrai si la Lune ne tournait pas sur elle-même. Ici, les deux rotations se compensent."
+},
+{
+"r": "Il voit la Lune immobile dans le ciel.",
+"e": "La Terre tourne sur elle-même en 24 h : la Lune se lève et se couche."
+},
+{
+"r": "Il voit toujours la Lune entièrement éclairée.",
+"e": "La partie éclairée visible change : ce sont les phases de la Lune."
+}
+],
+"correction": "Pendant que la Lune parcourt une partie de son orbite, elle tourne sur elle-même du même angle : elle présente toujours la même face à la Terre.",
+"figCorr": null,
+"notion": "Rotation et révolution",
+"variantes": [
+{
+"theme": "Phobos, satellite de Mars",
+"enonce": "Phobos fait un tour autour de Mars en 7,7 h. Il fait aussi un tour sur lui-même en 7,7 h, dans le même sens.",
+"consigne": "En déduire ce qu'observe un robot posé sur Mars.",
+"bonne": "Il voit toujours la même face de Phobos.",
+"fautes": [
+{
+"r": "Il voit toutes les faces de Phobos en 7,7 h.",
+"e": "Ce serait vrai si Phobos ne tournait pas sur lui-même. Ici, les deux rotations se compensent."
+},
+{
+"r": "Il voit Phobos immobile dans le ciel.",
+"e": "Mars tourne sur elle-même en 24,6 h, pas en 7,7 h : Phobos se déplace dans le ciel."
+},
+{
+"r": "Il voit toujours Phobos entièrement éclairé.",
+"e": "La partie éclairée visible change, comme pour les phases de la Lune."
+}
+],
+"correction": "Pendant que Phobos parcourt une partie de son orbite, il tourne sur lui-même du même angle : il présente toujours la même face à Mars."
+}
+]
+}
+]
+}
+]
+}

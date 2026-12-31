@@ -28,6 +28,11 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
     }
   });
   const moi = D.el[0];
+  // essais de QCM : la moitié des élèves, chapitre 6
+  const QCM_TEST = new URLSearchParams(location.search).get('qcm') || ''; window.PANNE = QCM_TEST === 'panne';
+  D.qcm = []; let gq = 7; const alq = () => (gq = (gq * 16807) % 2147483647) / 2147483647;
+  D.el.forEach((e, i) => { if (i % 2) return; for (let s = 1; s <= 4; s++) for (let a = Math.floor(alq() * 3.4); a > 0; a--) { const q = Array.from({ length: 6 }, (_, j) => [`ch6-q${s}${String(1 + (j * 2 + a) % 12).padStart(2, '0')}`, 0, alq() < .7 ? 1 : 0]); D.qcm.push({ id: `t-${i}-${s}-${a}`, eleve_id: e.id, slug: 'ch6-p1-kepler', serie: s, ok: q.filter(x => x[2]).length, n: 6, questions: q, fait_le: new Date(Date.now() - (a * 2 + s) * 864e5 - i * 37e5).toISOString() }); } });
+  D.qcm.sort((a, b) => a.fait_le < b.fait_le ? -1 : 1); window.TEST_D = D;
   // ---- requêtes « tables »
   function Q(t) { this.t = t; this.f = {}; }
   ['select', 'order', 'limit'].forEach(m => Q.prototype[m] = function () { return this; });
@@ -46,7 +51,9 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
   const filtre = (l, f) => l.filter(o => Object.entries(f).every(([k, v]) => v instanceof Set ? v.has(o[k]) : o[k] === v));
   Q.prototype.then = function (ok, ko) {
     let d = null; const t = this.t;
-    const table = { classes: D.classes, eleves: D.el, classe_chapitres: D.cc, classe_parties_masquees: D.masq, carte_suivi: D.suivi, carte_reponses: t === 'carte_reponses' ? lesReponses() : null }[t];
+    if (t === 'qcm_essais' && QCM_TEST === 'absent') return Promise.resolve({ data: null, error: { code: 'PGRST205', message: "Could not find the table 'public.qcm_essais' in the schema cache" } }).then(ok, ko);
+    if (t === 'qcm_essais' && window.PANNE) return Promise.resolve({ data: null, error: { code: '', message: 'TypeError: Failed to fetch' } }).then(ok, ko);
+    const table = { classes: D.classes, eleves: D.el, classe_chapitres: D.cc, classe_parties_masquees: D.masq, carte_suivi: D.suivi, qcm_essais: D.qcm, carte_reponses: t === 'carte_reponses' ? lesReponses() : null }[t];
     if (t === 'profs') d = ROLE === 'prof' ? { id: 'p', nom: 'Test' } : null;
     else if (this.w === 'insert') { const v = { ...this.v }; if (t === 'classes') v.id = 'c' + (D.classes.length + 1); if (t === 'eleves') { v.id = v.eleve_id = 'n' + D.el.length; v.actif = true; } table && table.push(v); d = v; }
     else if (this.w === 'update') { filtre(table, this.f).forEach(o => Object.assign(o, this.v)); }
@@ -68,6 +75,11 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
   function profCartes() { const g = {}; D.suivi.forEach(t => { const r = g[t.carte_id] = g[t.carte_id] || { carte_id: t.carte_id, reponses: 0, non: 0, consolider: 0 }; r.reponses += t.nb_reponses; r.non += t.boite <= 2 ? 1 : 0; r.consolider += t.a_consolider || t.boite <= 1 ? 1 : 0; }); return Object.values(g); }
   const reponse = d => ({ data: d, error: null });
   function rpc(n, a) {
+    if (n === 'enregistrer_qcm') {
+      if (window.PANNE || QCM_TEST === 'absent') return Promise.resolve({ data: null, error: { code: '', message: 'TypeError: Failed to fetch' } });
+      if (!D.qcm.some(x => x.id === a.p_id)) D.qcm.push({ id: a.p_id, eleve_id: moi.id, slug: a.p_slug, serie: a.p_serie, ok: a.p_questions.filter(x => x[2]).length, n: a.p_questions.length, questions: a.p_questions, fait_le: new Date(Date.now() - a.p_age * 1000).toISOString() });
+      return Promise.resolve({ data: null, error: null });
+    }
     if (n === 'prof_activite') { const l = D.act.slice(); const p = Promise.resolve(reponse(l)); p.range = (x, y) => Promise.resolve(reponse(l.slice(x, y + 1))); return p; }
     const r = {
       prof_eleves: () => profEleves(), prof_cartes: () => profCartes(), prof_nouveau_pin: () => '483920', initialiser_prof: () => true, maj_preferences: () => null,

@@ -78,8 +78,21 @@ async function charger(force) {
     if (error || !data) break; P.act.push(...data);
     if (data.length < 1000) break;
   }
+  P.qcm = await essaisClasse(ids);
+  // un QCM compte aussi comme dernière révision (sinon un élève qui ne fait que des QCM semblerait décroché)
+  (P.qcm || []).forEach(x => { const e = P.el.find(y => y.eleve_id === x.eleve_id); if (e && (!e.derniere || new Date(e.derniere) < x.t)) e.derniere = new Date(x.t).toISOString(); });
   P.charge = Date.now();
   return true;
+}
+/* essais de QCM de la classe ; null tant que la mise à jour 5 n'a pas été lancée dans Supabase */
+async function essaisClasse(ids) {
+  const l = [];
+  for (let i = 0; i < ids.length; i += 40) for (let from = 0; ; from += 1000) {
+    const { data, error } = await sb.from('qcm_essais').select('eleve_id,' + ESSAI_SQL).in('eleve_id', ids.slice(i, i + 40)).order('fait_le').range(from, from + 999);
+    if (error || !data) return null;
+    l.push(...data.map(x => ({ ...essaiDe(x), eleve_id: x.eleve_id }))); if (data.length < 1000) break;
+  }
+  return l;
 }
 const chapOuverts = () => S.idx.chapitres.filter(c => P.cc.has(c.num));
 const objectif = () => classe()?.objectif_seances || 3;
@@ -374,6 +387,7 @@ async function vProfEleve(id) {
   <section class="panel mx"><b class="ptitre">Chapitres</b>
     <p class="petit legende"><span class="l acq"></span>maîtrisées <span class="l cours"></span>en cours <span class="l cons"></span>à consolider</p>
     ${lignesChap || '<p class="petit">Aucun chapitre ouvert.</p>'}</section>
+  ${qcmFiche(id)}
   <section class="panel mx"><b class="ptitre">Ses cartes à consolider${aCons.length ? ` (${aCons.length})` : ''}</b>
     ${cartes.length ? cartes.filter(Boolean).map(c => `<div class="ligne-carte"><span class="chn-mini">Ch. ${chapDe(c.id).num}</span>${esc(c.titre)}</div>`).join('') : '<p class="petit">Aucune carte à consolider.</p>'}
     ${aCons.length > 40 ? `<p class="petit">… et ${aCons.length - 40} autres.</p>` : ''}</section>
@@ -456,7 +470,7 @@ async function vProfChapitre(num) {
   }
   pageProf(head('#/prof/chapitres', 'Les chapitres', `Ch. ${cc.num} · ${esc(cc.titre)}`, `${pluriel(idsChap(cc).length, 'carte')}`) + `
   <div class="mx ouvert-ligne panel">${inter(ouvert, 'id="ouv"', ouvert ? 'Ouvert aux élèves' : 'Fermé aux élèves')}</div>
-  ${haut}
+  ${haut}${qcmChapitre(cc)}
   <div class="grid2 mx">
     <section class="panel"><b class="ptitre">Les parties</b>${cc.parties.length > 1 ? '<p class="petit">Masquez une partie pour le moment : la progression des élèves est conservée.</p>' : ''}${avert}${parties}</section>
     ${bas}
@@ -471,6 +485,61 @@ async function vProfChapitre(num) {
     if (error) return toast('Enregistrement impossible.');
     masquer ? P.masq.add(slug) : P.masq.delete(slug); masquerParties(P.masq); surPlaceP(() => vProfChapitre(num));
   });
+}
+
+/* =====================================================================
+   LES QCM : meilleurs scores de la classe, tous les essais d'un élève, questions ratées
+   ===================================================================== */
+const partieQcm = c => c && c.parties.find(p => QCM_FICHIERS[p.slug]);
+const essaisDe = (id, slug, k) => (P.qcm || []).filter(x => x.eleve_id === id && x.cle === cleSerie(slug, k));
+const nomCourt = e => esc(e.prenom || e.identifiant);
+const parNom = l => l.slice().sort((x, y) => (x.prenom || x.identifiant).localeCompare(y.prenom || y.identifiant, 'fr', { numeric: true }));
+const cellule = l => { const m = meilleur(l); return m ? `${pastille(etatSerie(l), `${m.ok} / ${m.n}`)}<small>${pluriel(l.length, 'essai')}</small>` : '<span class="rien" aria-label="pas fait">–</span>'; };
+/* encadré sur la page d'un chapitre */
+function qcmChapitre(cc) {
+  const p = partieQcm(cc); if (!p) return '';
+  if (!P.qcm) return `<section class="panel mx"><b class="ptitre">QCM</b><p class="petit">Pour activer les QCM, collez une fois le script <b>mise_a_jour_5.sql</b> dans Supabase.</p></section>`;
+  const l = P.qcm.filter(x => x.cle.startsWith(p.slug + '/')), n = new Set(l.map(x => x.eleve_id)).size;
+  return `<section class="panel mx"><b class="ptitre">QCM</b><p class="petit">${n ? `<b>${n} / ${P.el.length}</b> ${n > 1 ? 'élèves ont' : 'élève a'} fait au moins une série · ${pluriel(l.length, 'essai')}` : 'Aucun essai pour le moment.'}</p>
+    <div class="btns"><a class="btn-sec plein" href="#/prof/qcm/${cc.num}">Voir les résultats</a><a class="btn-sec" href="#/prof/qcmquestions/${cc.num}/0">Questions et réponses</a></div></section>`;
+}
+/* section de la fiche élève : un chapitre par ligne */
+function qcmFiche(id) {
+  const ch = chapOuverts().filter(partieQcm); if (!P.qcm || !ch.length) return '';
+  return `<section class="panel mx sv"><b class="ptitre">QCM</b><div class="sv-d"><table class="sv-t"><thead><tr><th>Chapitre</th>${[1, 2, 3, 4].map(k => `<th>Série ${k}</th>`).join('')}</tr></thead><tbody>${ch.map(c => `<tr><td><a href="#/prof/qcmeleve/${id}/${c.num}">Ch. ${c.num}</a></td>${[0, 1, 2, 3].map(k => `<td>${cellule(essaisDe(id, partieQcm(c).slug, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="petit">Meilleur score et nombre d'essais. Touchez un chapitre pour voir tous les essais.</p></section>`;
+}
+async function vProfQcm(num, vue = 'classe') {
+  if (!frais()) attente('chapitres'); await charger();
+  const cc = chapComplet(num), p = partieQcm(cc); if (!p || !P.qcm) return vProfChapitre(num);
+  const d = await loadQcm(p.slug); let h;
+  if (vue === 'questions') { // un élève compte une seule fois par question
+    const t = {}; P.qcm.filter(x => x.cle.startsWith(p.slug + '/')).forEach(x => x.q.forEach(([q, , ok]) => { const o = t[q] = t[q] || { vus: new Set(), rates: new Set() }; o.vus.add(x.eleve_id); if (!ok) o.rates.add(x.eleve_id); }));
+    const l = d.series.flatMap((s, k) => s.questions.map(q => ({ q, k, ...t[q.id] }))).filter(o => o.rates && o.rates.size).sort((x, y) => y.rates.size - x.rates.size || y.rates.size / y.vus.size - x.rates.size / x.vus.size).slice(0, 10);
+    h = l.map(o => `<article class="panel mx sv"><h2>${math(esc(o.q.notion))}</h2><p>${math(o.q.consigne)}</p><small>Série ${o.k + 1} · ratée par ${pluriel(o.rates.size, 'élève')} sur ${o.vus.size}</small></article>`).join('') || '<p class="note">Aucune question ratée pour le moment.</p>';
+  } else h = `<p class="note" style="margin:0 20px">Meilleur score et nombre d'essais. Touchez un élève pour voir tous ses essais.</p>
+    <div class="panel mx sv" style="padding:6px 12px"><div class="sv-d"><table class="sv-t"><thead><tr><th>Élève</th>${d.series.map((s, k) => `<th>Série ${k + 1}</th>`).join('')}</tr></thead><tbody>${parNom(P.el).map(e => `<tr><td><a href="#/prof/qcmeleve/${e.eleve_id}/${cc.num}">${nomCourt(e)}</a></td>${d.series.map((s, k) => `<td>${cellule(essaisDe(e.eleve_id, p.slug, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
+    <p class="note">${d.series.map((s, k) => `Série ${k + 1} : ${math(esc(s.titre))}`).join('<br>')}</p>`;
+  pageProf(head(`#/prof/chapitre/${cc.num}`, `Chapitre ${cc.num}`, 'QCM', `Ch. ${cc.num} · ${esc(classe().nom)}`) + `<div class="chips mx" style="margin-top:4px">${[['classe', 'Ma classe'], ['questions', 'Questions ratées']].map(([v, t]) => `<a class="chip lien-chip ${v === vue ? 'on' : ''}" href="#/prof/qcm/${cc.num}/${v}">${t}</a>`).join('')}</div>${h}`, 'chapitres');
+}
+/* tous les essais d'un élève, dans l'ordre, avec score, date et heure */
+async function vProfQcmEleve(id, num) {
+  if (!frais()) attente('chapitres'); await charger();
+  const e = P.el.find(x => x.eleve_id === id), cc = chapComplet(num), p = partieQcm(cc); if (!e || !p || !P.qcm) return vProfEleves();
+  const d = await loadQcm(p.slug);
+  pageProf(head(`#/prof/eleve/${id}`, 'Fiche élève', nomCourt(e), `QCM · Ch. ${cc.num} ${esc(cc.titre)}`) + `<div style="height:4px"></div>` + d.series.map((s, k) => { const l = essaisDe(id, p.slug, k), m = meilleur(l);
+    return `<section class="panel mx ess"><h2>Série ${k + 1} · ${math(esc(s.titre))}</h2>${l.length ? `<ul>${l.map(x => `<li>${pastille(reussi(x) ? 'reussi' : 'arefaire', `${x.ok} / ${x.n}`)}<span>${quandEssai(x.t)}</span>${x === m && l.length > 1 ? '<b>Meilleur score</b>' : ''}</li>`).join('')}</ul>` : `<p style="margin:0">${pastille('pasfait')}</p>`}</section>`; }).join('')
+    + `<div class="btns mx"><a class="btn-sec" href="#/prof/qcm/${cc.num}">Voir toute la classe</a></div>`, 'eleves');
+}
+/* toutes les questions d'une série, avec réponses, erreurs expliquées et autres versions */
+async function vProfQcmQuestions(num, k = 0) {
+  const cc = chapComplet(num), p = partieQcm(cc); if (!p) return vProfChapitre(num);
+  const d = await loadQcm(p.slug); k = d.series[+k] ? +k : 0;
+  const s = d.series[k], TY = { cours: 'Cours', schema: 'Schéma', expr: 'Expression', calcul: 'Calcul', raison: 'Raisonnement' };
+  const rep = q => `<div class="rl-ok">${choix(q.bonne)}</div>${q.fautes.map(f => `<div class="rl-ko"><div>${choix(f.r)}</div><small>${math(f.e)}</small></div>`).join('')}`;
+  const corps = q => `${enonce(q)}<div class="q-co">${math(q.consigne)}</div>${rep(q)}<p class="rl-co"><b>Correction.</b> ${math(q.correction)}</p>${FIG(q.figCorr)}`;
+  pageProf(head(`#/prof/chapitre/${cc.num}`, `Chapitre ${cc.num}`, 'Questions et réponses', `${math(esc(s.titre))} · ${pluriel(s.questions.length, 'question')}`) + `<div class="chips mx" style="margin-top:4px">${d.series.map((x, i) => `<a class="chip lien-chip ${i === k ? 'on' : ''}" href="#/prof/qcmquestions/${cc.num}/${i}">Série ${i + 1}</a>`).join('')}</div>
+  <div class="rl-l">${s.questions.map((q, i) => `<article class="panel mx rl"><p class="tag">Question ${i + 1}${TY[q.type] ? ` · ${TY[q.type]}` : ''} · ${math(esc(q.notion))}</p>${corps(q)}
+  ${nbVersions(q) > 1 ? `<details><summary>${pluriel(nbVersions(q) - 1, 'autre version', 'autres versions')}</summary>${q.variantes.map((_, j) => `<div class="rl-v">${corps(version(q, j + 1))}</div>`).join('')}</details>` : ''}</article>`).join('')}</div>`, 'chapitres');
 }
 
 /* ---------- projection en classe ---------- */
@@ -610,6 +679,9 @@ ROUTES.prof = async (sous, a, b) => {
     case 'chapitres': return vProfChapitres();
     case 'chapitre': return vProfChapitre(a);
     case 'projection': return vProfProjection(a, b);
+    case 'qcm': return vProfQcm(a, b);
+    case 'qcmeleve': return vProfQcmEleve(a, b);
+    case 'qcmquestions': return vProfQcmQuestions(a, b);
     case 'reglages': return vProfReglages(a);
     default: return vProfAccueil();
   }

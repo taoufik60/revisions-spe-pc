@@ -1,0 +1,6493 @@
+{
+"chapitre": 8,
+"partie": "ch8-p1-force-acides-bases",
+"tirage": 6,
+"series": [
+{
+"titre": "Acide fort ou acide faible",
+"questions": [
+{
+"id": "ch8-q107",
+"carte": "ch8-p1-force-acides-bases-07",
+"type": "cours",
+"theme": "Vitamine C",
+"enonce": "L'acide ascorbique, ou vitamine C, est un acide faible.",
+"consigne": "Donner la définition d'un acide faible.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Un acide dont la réaction avec l'eau est limitée.",
+"fautes": [
+{
+"r": "Un acide dont la solution aqueuse est diluée.",
+"e": "Tu confonds la force d'un acide et sa concentration."
+},
+{
+"r": "Un acide dont la solution a un pH proche de 7.",
+"e": "Le pH dépend aussi de la concentration de la solution."
+},
+{
+"r": "Un acide qui ne réagit pas avec l'eau.",
+"e": "Il réagit avec l'eau, mais pas totalement."
+},
+{
+"r": "Un acide dont la réaction avec l'eau est lente.",
+"e": "La force ne dépend pas de la vitesse, mais du taux d'avancement final."
+}
+],
+"correction": "La réaction avec l'eau conduit à un équilibre : son taux d'avancement final τ est inférieur à 1.",
+"figCorr": null,
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-09",
+"theme": "Ammoniac",
+"enonce": "L'ammoniac NH₃ est une base faible.",
+"consigne": "Donner la définition d'une base faible.",
+"bonne": "Une base dont la réaction avec l'eau est limitée.",
+"fautes": [
+{
+"r": "Une base dont la solution aqueuse est diluée.",
+"e": "Tu confonds la force d'une base et sa concentration."
+},
+{
+"r": "Une base dont la solution a un pH proche de 7.",
+"e": "Le pH dépend aussi de la concentration de la solution."
+},
+{
+"r": "Une base qui ne réagit pas avec l'eau.",
+"e": "Elle réagit avec l'eau, mais pas totalement."
+},
+{
+"r": "Une base dont la réaction avec l'eau est lente.",
+"e": "La force ne dépend pas de la vitesse, mais du taux d'avancement final."
+}
+]
+},
+{
+"carte": "ch8-p1-force-acides-bases-06",
+"theme": "Acide nitrique",
+"enonce": "L'acide nitrique HNO₃ est un acide fort.",
+"consigne": "Donner la définition d'un acide fort.",
+"bonne": "Un acide dont la réaction avec l'eau est totale.",
+"fautes": [
+{
+"r": "Un acide dont la solution aqueuse est concentrée.",
+"e": "Tu confonds la force d'un acide et sa concentration."
+},
+{
+"r": "Un acide dont la solution a un pH proche de 0.",
+"e": "Le pH dépend aussi de la concentration de la solution."
+},
+{
+"r": "Un acide dont la réaction avec l'eau est rapide.",
+"e": "La force ne dépend pas de la vitesse, mais du taux d'avancement final."
+},
+{
+"r": "Un acide dont la réaction avec l'eau est un équilibre.",
+"e": "C'est le cas d'un acide faible."
+}
+],
+"correction": "Son taux d'avancement final τ est égal à 1 : il ne reste plus d'acide AH dans la solution."
+}
+],
+"notion": "Définition : fort ou faible"
+},
+{
+"id": "ch8-q101",
+"carte": "ch8-p1-force-acides-bases-06",
+"type": "cours",
+"theme": "Acide nitrique",
+"enonce": "L'acide nitrique HNO₃ est un acide fort dans l'eau.",
+"consigne": "Indiquer l'équation de sa réaction avec l'eau.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HNO₃_((ℓ)) + H₂O_((ℓ)) → NO₃⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "HNO₃_((ℓ)) + H₂O_((ℓ)) ⇄ NO₃⁻_((aq)) + H₃O⁺_((aq))",
+"e": "La double flèche traduit une réaction limitée : c'est le cas d'un acide faible."
+},
+{
+"r": "HNO₃_((ℓ)) + H₂O_((ℓ)) → H₂NO₃⁺_((aq)) + HO⁻_((aq))",
+"e": "Un acide cède un ion H⁺, il ne le capte pas."
+},
+{
+"r": "HNO₃_((ℓ)) + HO⁻_((aq)) → NO₃⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction avec l'ion HO⁻, pas avec l'eau."
+}
+],
+"correction": "HNO₃ cède un ion H⁺ à l'eau. L'acide est fort : la réaction est totale, on écrit une simple flèche.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Chlorure d'hydrogène",
+"enonce": "Le chlorure d'hydrogène HCl est un gaz. C'est un acide fort dans l'eau.",
+"bonne": "HCl_((g)) + H₂O_((ℓ)) → Cl⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "HCl_((g)) + H₂O_((ℓ)) ⇄ Cl⁻_((aq)) + H₃O⁺_((aq))",
+"e": "La double flèche traduit une réaction limitée : c'est le cas d'un acide faible."
+},
+{
+"r": "HCl_((g)) + H₂O_((ℓ)) → H₂Cl⁺_((aq)) + HO⁻_((aq))",
+"e": "Un acide cède un ion H⁺, il ne le capte pas."
+},
+{
+"r": "HCl_((g)) + HO⁻_((aq)) → Cl⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction avec l'ion HO⁻, pas avec l'eau."
+}
+],
+"correction": "HCl cède un ion H⁺ à l'eau. L'acide est fort : la réaction est totale, on écrit une simple flèche."
+},
+{
+"theme": "Acide perchlorique",
+"enonce": "L'acide perchlorique HClO₄ est un acide fort dans l'eau.",
+"bonne": "HClO₄_((ℓ)) + H₂O_((ℓ)) → ClO₄⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "HClO₄_((ℓ)) + H₂O_((ℓ)) ⇄ ClO₄⁻_((aq)) + H₃O⁺_((aq))",
+"e": "La double flèche traduit une réaction limitée : c'est le cas d'un acide faible."
+},
+{
+"r": "HClO₄_((ℓ)) + H₂O_((ℓ)) → H₂ClO₄⁺_((aq)) + HO⁻_((aq))",
+"e": "Un acide cède un ion H⁺, il ne le capte pas."
+},
+{
+"r": "HClO₄_((ℓ)) + HO⁻_((aq)) → ClO₄⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction avec l'ion HO⁻, pas avec l'eau."
+}
+],
+"correction": "HClO₄ cède un ion H⁺ à l'eau. L'acide est fort : la réaction est totale, on écrit une simple flèche."
+}
+],
+"notion": "Équation de la réaction avec l'eau"
+},
+{
+"id": "ch8-q118",
+"carte": "ch8-p1-force-acides-bases-10",
+"type": "cours",
+"theme": "Acide chlorhydrique",
+"enonce": "On dissout du chlorure d'hydrogène HCl dans l'eau. HCl est un acide fort. On néglige l'autoprotolyse de l'eau.",
+"consigne": "Indiquer les espèces présentes dans la solution, en plus de l'eau.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "H₃O⁺ et Cl⁻",
+"fautes": [
+{
+"r": "HCl, H₃O⁺ et Cl⁻",
+"e": "La réaction est totale : il ne reste plus de HCl."
+},
+{
+"r": "HCl uniquement",
+"e": "HCl cède un ion H⁺ à l'eau : il se forme des ions."
+},
+{
+"r": "HO⁻ et Cl⁻",
+"e": "L'eau capte l'ion H⁺ : il se forme H₃O⁺, pas HO⁻."
+}
+],
+"correction": "HCl + H₂O → Cl⁻ + H₃O⁺. La réaction est totale : il ne reste plus de HCl.",
+"figCorr": null,
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-11",
+"theme": "Acide nitrique",
+"enonce": "On dissout de l'acide nitrique HNO₃ dans l'eau. HNO₃ est un acide fort. On néglige l'autoprotolyse de l'eau.",
+"bonne": "H₃O⁺ et NO₃⁻",
+"fautes": [
+{
+"r": "HNO₃, H₃O⁺ et NO₃⁻",
+"e": "La réaction est totale : il ne reste plus de HNO₃."
+},
+{
+"r": "HNO₃ uniquement",
+"e": "HNO₃ cède un ion H⁺ à l'eau : il se forme des ions."
+},
+{
+"r": "HO⁻ et NO₃⁻",
+"e": "L'eau capte l'ion H⁺ : il se forme H₃O⁺, pas HO⁻."
+}
+],
+"correction": "HNO₃ + H₂O → NO₃⁻ + H₃O⁺. La réaction est totale : il ne reste plus de HNO₃."
+},
+{
+"carte": "ch8-p1-force-acides-bases-13",
+"theme": "Soude",
+"enonce": "On dissout de l'hydroxyde de sodium NaOH solide dans l'eau. On néglige l'autoprotolyse de l'eau.",
+"bonne": "Na⁺ et HO⁻",
+"fautes": [
+{
+"r": "NaOH uniquement",
+"e": "Ce solide ionique se dissocie dans l'eau."
+},
+{
+"r": "NaOH, Na⁺ et HO⁻",
+"e": "La dissolution est totale : il ne reste pas de NaOH."
+},
+{
+"r": "Na⁺ et H₃O⁺",
+"e": "Le solide contient des ions HO⁻ : la solution est basique."
+}
+],
+"correction": "NaOH → Na⁺ + HO⁻. La dissolution est totale."
+},
+{
+"carte": "ch8-p1-force-acides-bases-12",
+"theme": "Acide éthanoïque",
+"enonce": "On dissout de l'acide éthanoïque CH₃COOH dans l'eau. C'est un acide faible. On néglige l'autoprotolyse de l'eau.",
+"bonne": "CH₃COOH, CH₃COO⁻ et H₃O⁺",
+"fautes": [
+{
+"r": "CH₃COO⁻ et H₃O⁺ uniquement",
+"e": "Ce serait vrai pour un acide fort. Ici, il reste de l'acide CH₃COOH."
+},
+{
+"r": "CH₃COOH uniquement",
+"e": "Une partie de l'acide réagit avec l'eau : il se forme des ions."
+},
+{
+"r": "CH₃COOH, CH₃COO⁻ et HO⁻",
+"e": "L'eau capte l'ion H⁺ : il se forme H₃O⁺, pas HO⁻."
+}
+],
+"correction": "CH₃COOH + H₂O ⇄ CH₃COO⁻ + H₃O⁺. La réaction est limitée : les trois espèces coexistent."
+}
+],
+"notion": "Espèces présentes dans la solution"
+},
+{
+"id": "ch8-q116",
+"carte": "ch8-p1-force-acides-bases-07",
+"type": "schema",
+"theme": "État final",
+"enonce": "On introduit quatre molécules d'un acide AH dans l'eau. Les molécules d'eau ne sont pas représentées.",
+"consigne": "Choisir le schéma de l'état final si AH est un acide faible.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "becher",
+"petit": true,
+"n": [
+3,
+1,
+1
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+0,
+4,
+4
+]
+},
+"e": "Ici, toutes les molécules AH ont réagi : c'est un acide fort."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+4,
+0,
+0
+]
+},
+"e": "Aucune molécule n'a réagi. Un acide cède au moins une partie de ses ions H⁺ à l'eau."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+3,
+1,
+0
+]
+},
+"e": "L'ion H⁺ cédé par AH est capté par l'eau : il se forme aussi un ion H₃O⁺."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+3,
+0,
+1
+]
+},
+"e": "Chaque molécule AH qui réagit donne un ion A⁻ et un ion H₃O⁺."
+}
+],
+"correction": "Réaction limitée : il reste surtout des molécules AH, avec autant d'ions A⁻ que d'ions H₃O⁺.",
+"figCorr": null,
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-06",
+"consigne": "Choisir le schéma de l'état final si AH est un acide fort.",
+"bonne": {
+"type": "becher",
+"petit": true,
+"n": [
+0,
+4,
+4
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+3,
+1,
+1
+]
+},
+"e": "Il reste des molécules AH : la réaction est limitée, c'est un acide faible."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+4,
+0,
+0
+]
+},
+"e": "Aucune molécule n'a réagi. Un acide cède au moins une partie de ses ions H⁺ à l'eau."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+0,
+4,
+0
+]
+},
+"e": "Les ions H⁺ cédés par AH sont captés par l'eau : il se forme aussi des ions H₃O⁺."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"n": [
+0,
+0,
+4
+]
+},
+"e": "Chaque molécule AH qui réagit donne aussi un ion A⁻."
+}
+],
+"correction": "Réaction totale : il ne reste plus de molécules AH. Il s'est formé autant d'ions A⁻ que d'ions H₃O⁺."
+}
+],
+"notion": "Schéma de l'état final"
+},
+{
+"id": "ch8-q108",
+"carte": "ch8-p1-force-acides-bases-16",
+"type": "raison",
+"theme": "pH d'un acide fort",
+"enonce": "Un acide AH est fort dans l'eau. On note C sa concentration apportée.",
+"consigne": "Justifier la relation pH = −log {C|c°}.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La réaction avec l'eau est totale, donc [H₃O⁺]_(éq) = C.",
+"fautes": [
+{
+"r": "La réaction avec l'eau est limitée, donc [H₃O⁺]_(éq) = C.",
+"e": "Si la réaction était limitée, on aurait [H₃O⁺]_(éq) < C."
+},
+{
+"r": "La réaction avec l'eau est totale, donc [AH]_(éq) = C.",
+"e": "Si la réaction est totale, il ne reste plus d'acide : [AH]_(éq) = 0."
+},
+{
+"r": "À l'équilibre, [AH]_(éq) = [A⁻]_(éq) = C.",
+"e": "Pour un acide fort, il ne reste plus d'acide AH."
+}
+],
+"correction": "AH + H₂O → A⁻ + H₃O⁺. Tout l'acide réagit, donc [H₃O⁺]_(éq) = C. On remplace dans pH = −log {[H₃O⁺]_(éq)|c°}.",
+"figCorr": null,
+"notion": "Relation entre pH et concentration",
+"autre": "ch8-q111"
+},
+{
+"id": "ch8-q102",
+"carte": "ch8-p1-force-acides-bases-07",
+"type": "raison",
+"theme": "Lotion exfoliante",
+"enonce": "Une lotion contient de l'acide glycolique. Une solution aqueuse de cet acide, de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹, a un pH égal à 2,9.",
+"consigne": "Justifier que l'acide glycolique est un acide faible dans l'eau.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[H₃O⁺] = 1,3 × 10⁻³ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"fautes": [
+{
+"r": "Le pH est inférieur à 7 : la solution est acide, donc l'acide est faible.",
+"e": "pH < 7 montre que la solution est acide. Un acide fort donne aussi un pH inférieur à 7."
+},
+{
+"r": "C est très inférieure à 1 mol·L⁻¹ : l'acide est donc faible.",
+"e": "Tu confonds acide faible et solution diluée."
+},
+{
+"r": "[H₃O⁺] = 1,0 × 10⁻² mol·L⁻¹ est égale à C : la réaction est limitée.",
+"e": "[H₃O⁺] se calcule avec le pH. Et si elle était égale à C, la réaction serait totale."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 10^(−2,9) = 1,3 × 10⁻³ mol·L⁻¹. Avec un acide fort, on aurait [H₃O⁺] = C.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Désinfectant",
+"enonce": "Un désinfectant contient de l'acide lactique. Une solution aqueuse de cet acide, de concentration apportée C = 2,0 × 10⁻² mol·L⁻¹, a un pH égal à 2,8.",
+"consigne": "Justifier que l'acide lactique est un acide faible dans l'eau.",
+"bonne": "[H₃O⁺] = 1,6 × 10⁻³ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"fautes": [
+{
+"r": "Le pH est inférieur à 7 : la solution est acide, donc l'acide est faible.",
+"e": "pH < 7 montre que la solution est acide. Un acide fort donne aussi un pH inférieur à 7."
+},
+{
+"r": "C est très inférieure à 1 mol·L⁻¹ : l'acide est donc faible.",
+"e": "Tu confonds acide faible et solution diluée."
+},
+{
+"r": "[H₃O⁺] = 2,0 × 10⁻² mol·L⁻¹ est égale à C : la réaction est limitée.",
+"e": "[H₃O⁺] se calcule avec le pH. Et si elle était égale à C, la réaction serait totale."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 10^(−2,8) = 1,6 × 10⁻³ mol·L⁻¹. Avec un acide fort, on aurait [H₃O⁺] = C."
+},
+{
+"theme": "Vitamine C",
+"enonce": "Le kiwi contient de l'acide ascorbique, ou vitamine C. Une solution aqueuse de cet acide, de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹, a un pH égal à 3,1.",
+"consigne": "Justifier que l'acide ascorbique est un acide faible dans l'eau.",
+"bonne": "[H₃O⁺] = 7,9 × 10⁻⁴ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 10^(−3,1) = 7,9 × 10⁻⁴ mol·L⁻¹. Avec un acide fort, on aurait [H₃O⁺] = C."
+},
+{
+"theme": "Soin de la peau",
+"enonce": "Un soin de la peau contient de l'acide salicylique. Une solution aqueuse de cet acide, de concentration apportée C = 5,0 × 10⁻³ mol·L⁻¹, a un pH égal à 2,7.",
+"consigne": "Justifier que l'acide salicylique est un acide faible dans l'eau.",
+"bonne": "[H₃O⁺] = 2,0 × 10⁻³ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"fautes": [
+{
+"r": "Le pH est inférieur à 7 : la solution est acide, donc l'acide est faible.",
+"e": "pH < 7 montre que la solution est acide. Un acide fort donne aussi un pH inférieur à 7."
+},
+{
+"r": "C est très inférieure à 1 mol·L⁻¹ : l'acide est donc faible.",
+"e": "Tu confonds acide faible et solution diluée."
+},
+{
+"r": "[H₃O⁺] = 5,0 × 10⁻³ mol·L⁻¹ est égale à C : la réaction est limitée.",
+"e": "[H₃O⁺] se calcule avec le pH. Et si elle était égale à C, la réaction serait totale."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 10^(−2,7) = 2,0 × 10⁻³ mol·L⁻¹. Avec un acide fort, on aurait [H₃O⁺] = C."
+}
+],
+"notion": "Justifier qu'un acide est faible"
+},
+{
+"id": "ch8-q111",
+"carte": "ch8-p1-force-acides-bases-16",
+"type": "raison",
+"theme": "Contrôle d'un flacon",
+"enonce": "L'étiquette d'un flacon indique : acide nitrique, C = 5,0 × 10⁻³ mol·L⁻¹. On mesure un pH égal à 2,3.",
+"consigne": "Vérifier que cette mesure est cohérente avec un acide fort dans l'eau.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "10^(−2,3) = 5,0 × 10⁻³ : [H₃O⁺] = C, la réaction est totale.",
+"fautes": [
+{
+"r": "Le pH est inférieur à 7 : la solution est acide, donc l'acide est fort.",
+"e": "Un acide faible donne aussi un pH inférieur à 7."
+},
+{
+"r": "Le pH est inférieur à 3 : l'acide est donc fort.",
+"e": "Un acide faible assez concentré peut aussi donner un pH inférieur à 3. Il faut comparer [H₃O⁺] à C."
+},
+{
+"r": "[H₃O⁺] est inférieure à C : la réaction est totale.",
+"e": "Ici, [H₃O⁺] = C. Si elle était inférieure à C, la réaction serait limitée."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 10^(−2,3) = 5,0 × 10⁻³ mol·L⁻¹. Cette valeur est égale à C : tout l'acide a réagi avec l'eau.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "L'étiquette d'un flacon indique : acide méthanesulfonique, C = 2,0 × 10⁻² mol·L⁻¹. On mesure un pH égal à 1,7.",
+"bonne": "10^(−1,7) = 2,0 × 10⁻² : [H₃O⁺] = C, la réaction est totale.",
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 10^(−1,7) = 2,0 × 10⁻² mol·L⁻¹. Cette valeur est égale à C : tout l'acide a réagi avec l'eau."
+},
+{
+"enonce": "L'étiquette d'un flacon indique : acide sulfamique, C = 1,0 × 10⁻² mol·L⁻¹. On mesure un pH égal à 2,0.",
+"bonne": "10^(−2,0) = 1,0 × 10⁻² : [H₃O⁺] = C, la réaction est totale.",
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 10^(−2,0) = 1,0 × 10⁻² mol·L⁻¹. Cette valeur est égale à C : tout l'acide a réagi avec l'eau."
+}
+],
+"notion": "Vérifier qu'un acide est fort"
+},
+{
+"id": "ch8-q115",
+"carte": "ch8-p1-force-acides-bases-06",
+"type": "raison",
+"theme": "Deux flacons d'acide",
+"enonce": "Deux solutions contiennent chacune un acide différent.",
+"consigne": "Indiquer, en justifiant, celle qui contient un acide fort.",
+"donnees": "solution 1 : C₁ = 1,0 × 10⁻⁴ mol·L⁻¹ ; pH = 4,0<br>solution 2 : C₂ = 1,0 × 10⁻¹ mol·L⁻¹ ; pH = 2,9",
+"fig": null,
+"tableau": null,
+"bonne": "La solution 1, car [H₃O⁺] = C₁.",
+"fautes": [
+{
+"r": "La solution 2, car son pH est le plus petit.",
+"e": "Son acide est plus concentré, mais il n'a pas réagi totalement avec l'eau."
+},
+{
+"r": "La solution 2, car sa concentration est la plus grande.",
+"e": "La force d'un acide ne dépend pas de sa concentration."
+},
+{
+"r": "Les deux, car leurs pH sont inférieurs à 7.",
+"e": "Un acide faible donne aussi un pH inférieur à 7."
+}
+],
+"correction": "Solution 1 : [H₃O⁺] = 10^(−4,0) = 1,0 × 10⁻⁴ mol·L⁻¹ = C₁, la réaction est totale. Solution 2 : [H₃O⁺] = 10^(−2,9) = 1,3 × 10⁻³ mol·L⁻¹ < C₂, la réaction est limitée.",
+"figCorr": null,
+"variantes": [
+{
+"donnees": "solution 1 : C₁ = 5,0 × 10⁻² mol·L⁻¹ ; pH = 2,6<br>solution 2 : C₂ = 5,0 × 10⁻⁴ mol·L⁻¹ ; pH = 3,3",
+"bonne": "La solution 2, car [H₃O⁺] = C₂.",
+"fautes": [
+{
+"r": "La solution 1, car son pH est le plus petit.",
+"e": "Son acide est plus concentré, mais il n'a pas réagi totalement avec l'eau."
+},
+{
+"r": "La solution 1, car sa concentration est la plus grande.",
+"e": "La force d'un acide ne dépend pas de sa concentration."
+},
+{
+"r": "Les deux, car leurs pH sont inférieurs à 7.",
+"e": "Un acide faible donne aussi un pH inférieur à 7."
+}
+],
+"correction": "Solution 2 : [H₃O⁺] = 10^(−3,3) = 5,0 × 10⁻⁴ mol·L⁻¹ = C₂, la réaction est totale. Solution 1 : [H₃O⁺] = 10^(−2,6) = 2,5 × 10⁻³ mol·L⁻¹ < C₁, la réaction est limitée."
+}
+],
+"notion": "Reconnaître l'acide fort"
+},
+{
+"id": "ch8-q114",
+"carte": "ch8-p1-force-acides-bases-28",
+"type": "raison",
+"theme": "Même concentration",
+"enonce": "Une solution d'acide chlorhydrique (acide fort) et une solution d'acide éthanoïque (acide faible) ont la même concentration apportée C.",
+"consigne": "Comparer leurs pH. Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Le pH de l'acide chlorhydrique est le plus petit : sa réaction avec l'eau est totale.",
+"fautes": [
+{
+"r": "Les pH sont égaux : les concentrations apportées sont égales.",
+"e": "Le pH dépend de [H₃O⁺]. L'acide faible forme moins d'ions H₃O⁺."
+},
+{
+"r": "Le pH de l'acide éthanoïque est le plus petit : sa réaction avec l'eau est limitée.",
+"e": "Réaction limitée : il y a moins d'ions H₃O⁺, donc un pH plus grand."
+},
+{
+"r": "Le pH de l'acide chlorhydrique est le plus grand : il forme plus d'ions H₃O⁺.",
+"e": "Plus [H₃O⁺] est grande, plus le pH est petit."
+}
+],
+"correction": "Acide fort : [H₃O⁺] = C. Acide faible : [H₃O⁺] < C. L'acide chlorhydrique a la plus grande concentration en ions H₃O⁺, donc le pH le plus petit.",
+"figCorr": null,
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-08",
+"enonce": "Une solution d'hydroxyde de sodium (base forte) et une solution d'ammoniac (base faible) ont la même concentration apportée C.",
+"bonne": "Le pH de l'hydroxyde de sodium est le plus grand : [HO⁻] = C dans cette solution.",
+"fautes": [
+{
+"r": "Les pH sont égaux : les concentrations apportées sont égales.",
+"e": "La base faible forme moins d'ions HO⁻ : [HO⁻] < C."
+},
+{
+"r": "Le pH de l'ammoniac est le plus grand : sa réaction avec l'eau est limitée.",
+"e": "Réaction limitée : il y a moins d'ions HO⁻, donc un pH plus petit."
+},
+{
+"r": "Le pH de l'hydroxyde de sodium est le plus petit : il y a plus d'ions HO⁻.",
+"e": "Plus [HO⁻] est grande, plus [H₃O⁺] est petite et plus le pH est grand."
+}
+],
+"correction": "Base forte : [HO⁻] = C. Base faible : [HO⁻] < C. La solution qui contient le plus d'ions HO⁻ a le pH le plus grand."
+}
+],
+"notion": "Comparer deux pH"
+},
+{
+"id": "ch8-q103",
+"carte": "ch8-p1-force-acides-bases-16",
+"type": "calcul",
+"theme": "Détartrant",
+"enonce": "Un détartrant est une solution d'acide chlorhydrique, que l'on dilue. La concentration apportée en acide est C = 2,0 × 10⁻² mol·L⁻¹. Cet acide est fort dans l'eau.",
+"consigne": "Calculer le pH de la solution.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "pH = 1,7",
+"fautes": [
+{
+"r": "pH = 2,0",
+"e": "Tu as oublié le facteur 2,0 : c'est le pH pour C = 1,0 × 10⁻² mol·L⁻¹."
+},
+{
+"r": "pH = 2,3",
+"e": "Erreur sur le log : −log(2,0 × 10⁻²) = 2 − 0,3, et non 2 + 0,3."
+},
+{
+"r": "pH = 12,3",
+"e": "Tu as utilisé la formule d'une base forte : pH = pKe + log {C|c°}."
+}
+],
+"correction": "L'acide est fort, donc [H₃O⁺] = C et pH = −log {C|c°} = −log(2,0 × 10⁻²) = 1,7.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Gravure",
+"enonce": "Un graveur prépare une solution diluée d'acide nitrique. La concentration apportée en acide est C = 5,0 × 10⁻³ mol·L⁻¹. Cet acide est fort dans l'eau.",
+"bonne": "pH = 2,3",
+"fautes": [
+{
+"r": "pH = 3,0",
+"e": "Tu as oublié le facteur 5,0 : c'est le pH pour C = 1,0 × 10⁻³ mol·L⁻¹."
+},
+{
+"r": "pH = 3,7",
+"e": "Erreur sur le log : −log(5,0 × 10⁻³) = 3 − 0,7, et non 3 + 0,7."
+},
+{
+"r": "pH = 11,7",
+"e": "Tu as utilisé la formule d'une base forte : pH = pKe + log {C|c°}."
+}
+],
+"correction": "L'acide est fort, donc [H₃O⁺] = C et pH = −log {C|c°} = −log(5,0 × 10⁻³) = 2,3."
+},
+{
+"theme": "Nettoyage de la verrerie",
+"enonce": "On nettoie la verrerie avec une solution d'acide chlorhydrique. La concentration apportée en acide est C = 4,0 × 10⁻³ mol·L⁻¹. Cet acide est fort dans l'eau.",
+"bonne": "pH = 2,4",
+"fautes": [
+{
+"r": "pH = 3,0",
+"e": "Tu as oublié le facteur 4,0 : c'est le pH pour C = 1,0 × 10⁻³ mol·L⁻¹."
+},
+{
+"r": "pH = 3,6",
+"e": "Erreur sur le log : −log(4,0 × 10⁻³) = 3 − 0,6, et non 3 + 0,6."
+},
+{
+"r": "pH = 11,6",
+"e": "Tu as utilisé la formule d'une base forte : pH = pKe + log {C|c°}."
+}
+],
+"correction": "L'acide est fort, donc [H₃O⁺] = C et pH = −log {C|c°} = −log(4,0 × 10⁻³) = 2,4."
+},
+{
+"theme": "Pluie acide",
+"enonce": "Une eau de pluie contient de l'acide nitrique. La concentration apportée en acide est C = 4,0 × 10⁻⁵ mol·L⁻¹. Cet acide est fort dans l'eau.",
+"bonne": "pH = 4,4",
+"fautes": [
+{
+"r": "pH = 5,0",
+"e": "Tu as oublié le facteur 4,0 : c'est le pH pour C = 1,0 × 10⁻⁵ mol·L⁻¹."
+},
+{
+"r": "pH = 5,6",
+"e": "Erreur sur le log : −log(4,0 × 10⁻⁵) = 5 − 0,6, et non 5 + 0,6."
+},
+{
+"r": "pH = 9,6",
+"e": "Tu as utilisé la formule d'une base forte : pH = pKe + log {C|c°}."
+}
+],
+"correction": "L'acide est fort, donc [H₃O⁺] = C et pH = −log {C|c°} = −log(4,0 × 10⁻⁵) = 4,4."
+}
+],
+"notion": "pH d'un acide fort"
+},
+{
+"id": "ch8-q110",
+"carte": "ch8-p1-force-acides-bases-16",
+"type": "calcul",
+"theme": "Acide nitrique",
+"enonce": "On dispose d'une solution d'acide nitrique. Son pH est égal à 2,3. Cet acide est fort dans l'eau.",
+"consigne": "Calculer la concentration apportée C en acide.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C = 5,0 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 2,0 × 10² mol·L⁻¹",
+"e": "Tu as oublié le signe − : C = c° × 10^(−pH)."
+},
+{
+"r": "C = 2,0 × 10⁻¹² mol·L⁻¹",
+"e": "C'est la concentration en ions HO⁻."
+},
+{
+"r": "C = 0,36 mol·L⁻¹",
+"e": "Tu as calculé log(2,3). Pour revenir à la concentration, on calcule 10^(−pH)."
+}
+],
+"correction": "L'acide est fort, donc C = [H₃O⁺] = c° × 10^(−pH) = 10^(−2,3) = 5,0 × 10⁻³ mol·L⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Suc gastrique",
+"enonce": "On prépare un suc gastrique artificiel avec de l'acide chlorhydrique. Son pH est égal à 1,7. Cet acide est fort dans l'eau.",
+"bonne": "C = 2,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 50 mol·L⁻¹",
+"e": "Tu as oublié le signe − : C = c° × 10^(−pH)."
+},
+{
+"r": "C = 5,0 × 10⁻¹³ mol·L⁻¹",
+"e": "C'est la concentration en ions HO⁻."
+},
+{
+"r": "C = 0,23 mol·L⁻¹",
+"e": "Tu as calculé log(1,7). Pour revenir à la concentration, on calcule 10^(−pH)."
+}
+],
+"correction": "L'acide est fort, donc C = [H₃O⁺] = c° × 10^(−pH) = 10^(−1,7) = 2,0 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Acide perchlorique",
+"enonce": "On dispose d'une solution d'acide perchlorique. Son pH est égal à 3,4. Cet acide est fort dans l'eau.",
+"bonne": "C = 4,0 × 10⁻⁴ mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 2,5 × 10³ mol·L⁻¹",
+"e": "Tu as oublié le signe − : C = c° × 10^(−pH)."
+},
+{
+"r": "C = 2,5 × 10⁻¹¹ mol·L⁻¹",
+"e": "C'est la concentration en ions HO⁻."
+},
+{
+"r": "C = 0,53 mol·L⁻¹",
+"e": "Tu as calculé log(3,4). Pour revenir à la concentration, on calcule 10^(−pH)."
+}
+],
+"correction": "L'acide est fort, donc C = [H₃O⁺] = c° × 10^(−pH) = 10^(−3,4) = 4,0 × 10⁻⁴ mol·L⁻¹."
+},
+{
+"theme": "Rinçage",
+"enonce": "Un acide chlorhydrique dilué sert à rincer un évier. Son pH est égal à 2,6. Cet acide est fort dans l'eau.",
+"bonne": "C = 2,5 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 4,0 × 10² mol·L⁻¹",
+"e": "Tu as oublié le signe − : C = c° × 10^(−pH)."
+},
+{
+"r": "C = 4,0 × 10⁻¹² mol·L⁻¹",
+"e": "C'est la concentration en ions HO⁻."
+},
+{
+"r": "C = 0,41 mol·L⁻¹",
+"e": "Tu as calculé log(2,6). Pour revenir à la concentration, on calcule 10^(−pH)."
+}
+],
+"correction": "L'acide est fort, donc C = [H₃O⁺] = c° × 10^(−pH) = 10^(−2,6) = 2,5 × 10⁻³ mol·L⁻¹."
+}
+],
+"notion": "Concentration à partir du pH"
+},
+{
+"id": "ch8-q109",
+"carte": "ch8-p1-force-acides-bases-17",
+"type": "calcul",
+"theme": "Déboucheur",
+"enonce": "Un déboucheur est une solution de soude, que l'on dilue. La concentration apportée en ions HO⁻ est C = 2,0 × 10⁻² mol·L⁻¹. HO⁻ est une base forte.",
+"consigne": "Calculer le pH de la solution à 25 °C.",
+"donnees": "Ke = 1,0 × 10⁻¹⁴ à 25 °C",
+"fig": null,
+"tableau": null,
+"bonne": "pH = 12,3",
+"fautes": [
+{
+"r": "pH = 1,7",
+"e": "C'est la formule d'un acide fort. Une solution basique a un pH supérieur à 7."
+},
+{
+"r": "pH = 12,0",
+"e": "Tu as oublié le facteur 2,0 : c'est le pH pour C = 1,0 × 10⁻² mol·L⁻¹."
+},
+{
+"r": "pH = 11,7",
+"e": "Erreur sur le log : log(2,0 × 10⁻²) = −2 + 0,3, et non −2 − 0,3."
+}
+],
+"correction": "[HO⁻] = C, donc [H₃O⁺] = {Ke × c°²|[HO⁻]} = {1,0 × 10⁻¹⁴|2,0 × 10⁻²} = 5,0 × 10⁻¹³ mol·L⁻¹ et pH = 12,3. On peut aussi utiliser pH = pKe + log {C|c°}.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Fabrication de savon",
+"enonce": "Un artisan prépare une solution de soude pour fabriquer du savon. La concentration apportée en ions HO⁻ est C = 4,0 × 10⁻² mol·L⁻¹. HO⁻ est une base forte.",
+"bonne": "pH = 12,6",
+"fautes": [
+{
+"r": "pH = 1,4",
+"e": "C'est la formule d'un acide fort. Une solution basique a un pH supérieur à 7."
+},
+{
+"r": "pH = 12,0",
+"e": "Tu as oublié le facteur 4,0 : c'est le pH pour C = 1,0 × 10⁻² mol·L⁻¹."
+},
+{
+"r": "pH = 11,4",
+"e": "Erreur sur le log : log(4,0 × 10⁻²) = −2 + 0,6, et non −2 − 0,6."
+}
+],
+"correction": "[HO⁻] = C, donc [H₃O⁺] = {Ke × c°²|[HO⁻]} = {1,0 × 10⁻¹⁴|4,0 × 10⁻²} = 2,5 × 10⁻¹³ mol·L⁻¹ et pH = 12,6. On peut aussi utiliser pH = pKe + log {C|c°}."
+},
+{
+"theme": "Nettoyage d'une cuve",
+"enonce": "On nettoie une cuve avec une solution diluée de soude. La concentration apportée en ions HO⁻ est C = 5,0 × 10⁻³ mol·L⁻¹. HO⁻ est une base forte.",
+"bonne": "pH = 11,7",
+"fautes": [
+{
+"r": "pH = 2,3",
+"e": "C'est la formule d'un acide fort. Une solution basique a un pH supérieur à 7."
+},
+{
+"r": "pH = 11,0",
+"e": "Tu as oublié le facteur 5,0 : c'est le pH pour C = 1,0 × 10⁻³ mol·L⁻¹."
+},
+{
+"r": "pH = 10,3",
+"e": "Erreur sur le log : log(5,0 × 10⁻³) = −3 + 0,7, et non −3 − 0,7."
+}
+],
+"correction": "[HO⁻] = C, donc [H₃O⁺] = {Ke × c°²|[HO⁻]} = {1,0 × 10⁻¹⁴|5,0 × 10⁻³} = 2,0 × 10⁻¹² mol·L⁻¹ et pH = 11,7. On peut aussi utiliser pH = pKe + log {C|c°}."
+}
+],
+"notion": "pH d'une base forte"
+},
+{
+"id": "ch8-q119",
+"carte": "ch8-p1-force-acides-bases-02",
+"type": "calcul",
+"theme": "Eau de mer",
+"enonce": "L'eau de mer a un pH égal à 8,1 à 25 °C.",
+"consigne": "Calculer la concentration en ions HO⁻.",
+"donnees": "Ke = 1,0 × 10⁻¹⁴ à 25 °C",
+"fig": null,
+"tableau": null,
+"bonne": "[HO⁻] = 1,3 × 10⁻⁶ mol·L⁻¹",
+"fautes": [
+{
+"r": "[HO⁻] = 7,9 × 10⁻⁹ mol·L⁻¹",
+"e": "C'est la concentration en ions H₃O⁺."
+},
+{
+"r": "[HO⁻] = 5,9 mol·L⁻¹",
+"e": "5,9 est la valeur de pKe − pH. Il reste à calculer 10^(−5,9)."
+},
+{
+"r": "[HO⁻] = 7,9 × 10⁵ mol·L⁻¹",
+"e": "Tu as inversé le rapport : [HO⁻] = {Ke × c°²|[H₃O⁺]}."
+}
+],
+"correction": "[H₃O⁺] × [HO⁻] = Ke × c°², donc [HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−8,1)} = 1,3 × 10⁻⁶ mol·L⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Savon liquide",
+"enonce": "Une solution de savon a un pH égal à 9,4 à 25 °C.",
+"bonne": "[HO⁻] = 2,5 × 10⁻⁵ mol·L⁻¹",
+"fautes": [
+{
+"r": "[HO⁻] = 4,0 × 10⁻¹⁰ mol·L⁻¹",
+"e": "C'est la concentration en ions H₃O⁺."
+},
+{
+"r": "[HO⁻] = 4,6 mol·L⁻¹",
+"e": "4,6 est la valeur de pKe − pH. Il reste à calculer 10^(−4,6)."
+},
+{
+"r": "[HO⁻] = 4,0 × 10⁴ mol·L⁻¹",
+"e": "Tu as inversé le rapport : [HO⁻] = {Ke × c°²|[H₃O⁺]}."
+}
+],
+"correction": "[H₃O⁺] × [HO⁻] = Ke × c°², donc [HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−9,4)} = 2,5 × 10⁻⁵ mol·L⁻¹."
+},
+{
+"theme": "Eau de Javel",
+"enonce": "Une eau de Javel diluée a un pH égal à 11,3 à 25 °C.",
+"bonne": "[HO⁻] = 2,0 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "[HO⁻] = 5,0 × 10⁻¹² mol·L⁻¹",
+"e": "C'est la concentration en ions H₃O⁺."
+},
+{
+"r": "[HO⁻] = 2,7 mol·L⁻¹",
+"e": "2,7 est la valeur de pKe − pH. Il reste à calculer 10^(−2,7)."
+},
+{
+"r": "[HO⁻] = 5,0 × 10² mol·L⁻¹",
+"e": "Tu as inversé le rapport : [HO⁻] = {Ke × c°²|[H₃O⁺]}."
+}
+],
+"correction": "[H₃O⁺] × [HO⁻] = Ke × c°², donc [HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−11,3)} = 2,0 × 10⁻³ mol·L⁻¹."
+}
+],
+"notion": "Produit ionique de l'eau"
+},
+{
+"id": "ch8-q104",
+"carte": "ch8-p1-force-acides-bases-16",
+"type": "raison",
+"theme": "Étude de deux acides",
+"enonce": "On mesure le pH de solutions de deux acides, notés 1 et 2, pour différentes concentrations apportées C.",
+"consigne": "À l'aide de la figure, identifier l'acide fort. Justifier.",
+"donnees": null,
+"fig": {
+"type": "ostwald",
+"pKA": 4.2,
+"noms": [
+"acide 1",
+"acide 2"
+]
+},
+"tableau": null,
+"bonne": "L'acide 1, car pH = −log {C|c°} pour toutes les solutions.",
+"fautes": [
+{
+"r": "L'acide 2, car son pH est toujours le plus élevé.",
+"e": "À même concentration, c'est l'acide le plus fort qui donne le pH le plus petit."
+},
+{
+"r": "L'acide 2, car son pH varie le moins avec la concentration.",
+"e": "Pour un acide fort, le pH augmente de 1 quand C est divisée par 10. C'est le cas de l'acide 1."
+},
+{
+"r": "Aucun des deux, car le pH augmente quand C diminue.",
+"e": "Le pH augmente par dilution pour tous les acides, forts ou faibles."
+}
+],
+"correction": "Pour l'acide 1, on lit pH = 2 quand −log {C|c°} = 2, pH = 3 quand −log {C|c°} = 3… Donc [H₃O⁺] = C : la réaction est totale.",
+"figCorr": null,
+"variantes": [
+{
+"fig": {
+"type": "ostwald",
+"pKA": 3.4,
+"noms": [
+"acide 2",
+"acide 1"
+]
+},
+"bonne": "L'acide 2, car pH = −log {C|c°} pour toutes les solutions.",
+"fautes": [
+{
+"r": "L'acide 1, car son pH est toujours le plus élevé.",
+"e": "À même concentration, c'est l'acide le plus fort qui donne le pH le plus petit."
+},
+{
+"r": "L'acide 1, car son pH varie le moins avec la concentration.",
+"e": "Pour un acide fort, le pH augmente de 1 quand C est divisée par 10. C'est le cas de l'acide 2."
+},
+{
+"r": "Aucun des deux, car le pH augmente quand C diminue.",
+"e": "Le pH augmente par dilution pour tous les acides, forts ou faibles."
+}
+],
+"correction": "Pour l'acide 2, on lit pH = 2 quand −log {C|c°} = 2, pH = 3 quand −log {C|c°} = 3… Donc [H₃O⁺] = C : la réaction est totale."
+}
+],
+"notion": "Acide fort ou faible sur un graphique"
+},
+{
+"id": "ch8-q112",
+"carte": "ch8-p1-force-acides-bases-15",
+"type": "expr",
+"theme": "Taux d'avancement final",
+"enonce": "Un acide faible AH a une concentration apportée C. La mesure du pH permet de calculer [H₃O⁺]_(éq).",
+"consigne": "Exprimer le taux d'avancement final τ de sa réaction avec l'eau.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "τ = {[H₃O⁺]_(éq)|C}",
+"fautes": [
+{
+"r": "τ = {C|[H₃O⁺]_(éq)}",
+"e": "Rapport inversé : un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = {C − [H₃O⁺]_(éq)|C}",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+},
+{
+"r": "τ = {[H₃O⁺]_(éq)²|C × c°}",
+"e": "Tu confonds avec l'expression d'une constante d'équilibre."
+}
+],
+"correction": "τ = {x_(f)|x_(max)}. Dans un volume V de solution, x_(f) = [H₃O⁺]_(éq) × V et x_(max) = C × V. On simplifie par V.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Une base faible B a une concentration apportée C. La mesure du pH permet de calculer [HO⁻]_(éq).",
+"bonne": "τ = {[HO⁻]_(éq)|C}",
+"fautes": [
+{
+"r": "τ = {C|[HO⁻]_(éq)}",
+"e": "Rapport inversé : un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = {C − [HO⁻]_(éq)|C}",
+"e": "C'est la proportion de base qui n'a pas réagi : 1 − τ."
+},
+{
+"r": "τ = {[HO⁻]_(éq)²|C × c°}",
+"e": "Tu confonds avec l'expression d'une constante d'équilibre."
+},
+{
+"r": "τ = {[H₃O⁺]_(éq)|C}",
+"e": "La réaction d'une base avec l'eau forme des ions HO⁻, pas des ions H₃O⁺."
+}
+],
+"correction": "τ = {x_(f)|x_(max)}. Dans un volume V de solution, x_(f) = [HO⁻]_(éq) × V et x_(max) = C × V. On simplifie par V."
+}
+],
+"notion": "Expression du taux d'avancement"
+},
+{
+"id": "ch8-q105",
+"carte": "ch8-p1-force-acides-bases-15",
+"type": "calcul",
+"theme": "Conservateur du pain",
+"enonce": "L'acide propanoïque (E280) protège le pain des moisissures. Une solution de cet acide, de concentration apportée C = 5,0 × 10⁻² mol·L⁻¹, a un pH égal à 3,1.",
+"consigne": "Calculer le taux d'avancement final τ de sa réaction avec l'eau.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "τ = 1,6 × 10⁻²",
+"fautes": [
+{
+"r": "τ = 7,9 × 10⁻⁴",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 63",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,98",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "τ = {[H₃O⁺]|C} = {10^(−3,1)|5,0 × 10⁻²} = 1,6 × 10⁻², soit 1,6 %. L'acide est faible.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Venin de fourmi",
+"enonce": "L'acide méthanoïque est présent dans le venin des fourmis. Une solution de cet acide, de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹, a un pH égal à 2,9.",
+"bonne": "τ = 0,13",
+"fautes": [
+{
+"r": "τ = 1,3 × 10⁻³",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 7,9",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,87",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "τ = {[H₃O⁺]|C} = {10^(−2,9)|1,0 × 10⁻²} = 0,13, soit 13 %. L'acide est faible."
+},
+{
+"theme": "Vinaigre",
+"enonce": "L'acide éthanoïque est l'acide du vinaigre. Une solution de cet acide, de concentration apportée C = 2,0 × 10⁻² mol·L⁻¹, a un pH égal à 3,3.",
+"bonne": "τ = 2,5 × 10⁻²",
+"fautes": [
+{
+"r": "τ = 5,0 × 10⁻⁴",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 40",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,97",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "τ = {[H₃O⁺]|C} = {10^(−3,3)|2,0 × 10⁻²} = 2,5 × 10⁻², soit 2,5 %. L'acide est faible."
+},
+{
+"theme": "Lait fermenté",
+"enonce": "L'acide lactique se forme dans le lait fermenté. Une solution de cet acide, de concentration apportée C = 5,0 × 10⁻³ mol·L⁻¹, a un pH égal à 3,1.",
+"bonne": "τ = 0,16",
+"fautes": [
+{
+"r": "τ = 7,9 × 10⁻⁴",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 6,3",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,84",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "τ = {[H₃O⁺]|C} = {10^(−3,1)|5,0 × 10⁻³} = 0,16, soit 16 %. L'acide est faible."
+},
+{
+"theme": "Beurre rance",
+"enonce": "L'acide butanoïque donne son odeur au beurre rance. Une solution de cet acide, de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹, a un pH égal à 3,4.",
+"bonne": "τ = 4,0 × 10⁻²",
+"fautes": [
+{
+"r": "τ = 4,0 × 10⁻⁴",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 25",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,96",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "τ = {[H₃O⁺]|C} = {10^(−3,4)|1,0 × 10⁻²} = 4,0 × 10⁻², soit 4,0 %. L'acide est faible."
+}
+],
+"notion": "Calcul du taux d'avancement"
+},
+{
+"id": "ch8-q106",
+"carte": "ch8-p1-force-acides-bases-09",
+"type": "calcul",
+"theme": "Éthylamine",
+"enonce": "L'éthylamine C₂H₅NH₂ est une base utilisée en synthèse organique. Une solution de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹ a un pH égal à 11,3 à 25 °C.",
+"consigne": "Calculer le taux d'avancement final τ de sa réaction avec l'eau, puis conclure sur la force de la base.",
+"donnees": "Ke = 1,0 × 10⁻¹⁴ à 25 °C",
+"fig": null,
+"tableau": null,
+"bonne": "τ = 0,20 : la base est faible.",
+"fautes": [
+{
+"r": "τ = 0,20 : la base est forte.",
+"e": "Le calcul est juste, mais une base est forte seulement si τ = 1."
+},
+{
+"r": "τ = 5,0 × 10⁻¹⁰ : la base est faible.",
+"e": "Tu as utilisé [H₃O⁺]. Pour une base, τ = {[HO⁻]|C}."
+},
+{
+"r": "τ = 1,0 : la base est forte.",
+"e": "Un pH élevé ne suffit pas pour conclure : il faut comparer [HO⁻] à C."
+}
+],
+"correction": "[HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−11,3)} = 2,0 × 10⁻³ mol·L⁻¹ et τ = {[HO⁻]|C} = 0,20 < 1.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Coloration capillaire",
+"enonce": "L'ammoniac NH₃ est une base utilisée en coloration capillaire. Une solution de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹ a un pH égal à 10,6 à 25 °C.",
+"bonne": "τ = 4,0 × 10⁻² : la base est faible.",
+"fautes": [
+{
+"r": "τ = 4,0 × 10⁻² : la base est forte.",
+"e": "Le calcul est juste, mais une base est forte seulement si τ = 1."
+},
+{
+"r": "τ = 2,5 × 10⁻⁹ : la base est faible.",
+"e": "Tu as utilisé [H₃O⁺]. Pour une base, τ = {[HO⁻]|C}."
+},
+{
+"r": "τ = 1,0 : la base est forte.",
+"e": "Un pH élevé ne suffit pas pour conclure : il faut comparer [HO⁻] à C."
+}
+],
+"correction": "[HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−10,6)} = 4,0 × 10⁻⁴ mol·L⁻¹ et τ = {[HO⁻]|C} = 4,0 × 10⁻² < 1."
+},
+{
+"theme": "Captage du CO₂",
+"enonce": "L'éthanolamine est une base qui capte le CO₂ des fumées d'usine. Une solution de concentration apportée C = 5,0 × 10⁻² mol·L⁻¹ a un pH égal à 11,1 à 25 °C.",
+"bonne": "τ = 2,5 × 10⁻² : la base est faible.",
+"fautes": [
+{
+"r": "τ = 2,5 × 10⁻² : la base est forte.",
+"e": "Le calcul est juste, mais une base est forte seulement si τ = 1."
+},
+{
+"r": "τ = 1,6 × 10⁻¹⁰ : la base est faible.",
+"e": "Tu as utilisé [H₃O⁺]. Pour une base, τ = {[HO⁻]|C}."
+},
+{
+"r": "τ = 1,0 : la base est forte.",
+"e": "Un pH élevé ne suffit pas pour conclure : il faut comparer [HO⁻] à C."
+}
+],
+"correction": "[HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−11,1)} = 1,3 × 10⁻³ mol·L⁻¹ et τ = {[HO⁻]|C} = 2,5 × 10⁻² < 1."
+},
+{
+"theme": "Odeur de poisson",
+"enonce": "La triméthylamine est la base qui donne son odeur au poisson. Une solution de concentration apportée C = 2,0 × 10⁻² mol·L⁻¹ a un pH égal à 11,0 à 25 °C.",
+"bonne": "τ = 5,0 × 10⁻² : la base est faible.",
+"fautes": [
+{
+"r": "τ = 5,0 × 10⁻² : la base est forte.",
+"e": "Le calcul est juste, mais une base est forte seulement si τ = 1."
+},
+{
+"r": "τ = 5,0 × 10⁻¹⁰ : la base est faible.",
+"e": "Tu as utilisé [H₃O⁺]. Pour une base, τ = {[HO⁻]|C}."
+},
+{
+"r": "τ = 1,0 : la base est forte.",
+"e": "Un pH élevé ne suffit pas pour conclure : il faut comparer [HO⁻] à C."
+}
+],
+"correction": "[HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−11,0)} = 1,0 × 10⁻³ mol·L⁻¹ et τ = {[HO⁻]|C} = 5,0 × 10⁻² < 1."
+}
+],
+"notion": "Taux d'avancement d'une base"
+},
+{
+"id": "ch8-q117",
+"carte": "ch8-p1-force-acides-bases-09",
+"type": "raison",
+"theme": "Lessive de cendre",
+"enonce": "La lessive de cendre contient des ions carbonate CO₃²⁻. La concentration apportée en ces ions est C = 1,0 × 10⁻² mol·L⁻¹. Le pH est égal à 11,1 à 25 °C.",
+"consigne": "Montrer que l'ion carbonate est une base faible dans l'eau.",
+"donnees": "Ke = 1,0 × 10⁻¹⁴ à 25 °C",
+"fig": null,
+"tableau": null,
+"bonne": "[HO⁻] = 1,3 × 10⁻³ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"fautes": [
+{
+"r": "[H₃O⁺] = 7,9 × 10⁻¹² mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"e": "Pour une base, on compare [HO⁻] à C, pas [H₃O⁺]."
+},
+{
+"r": "Le pH est supérieur à 7 : la solution est basique, donc la base est faible.",
+"e": "pH > 7 montre que la solution est basique. Une base forte donne aussi un pH supérieur à 7."
+},
+{
+"r": "[HO⁻] = 1,3 × 10⁻³ mol·L⁻¹ est inférieure à C : la réaction est totale.",
+"e": "Si la réaction était totale, on aurait [HO⁻] = C."
+}
+],
+"correction": "[HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−11,1)} = 1,3 × 10⁻³ mol·L⁻¹, inférieure à C = 1,0 × 10⁻² mol·L⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Éthanoate de sodium",
+"enonce": "On prépare une solution d'éthanoate de sodium, qui contient des ions CH₃COO⁻. La concentration apportée en ces ions est C = 1,0 × 10⁻² mol·L⁻¹. Le pH est égal à 8,4 à 25 °C.",
+"consigne": "Montrer que l'ion éthanoate est une base faible dans l'eau.",
+"bonne": "[HO⁻] = 2,5 × 10⁻⁶ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"fautes": [
+{
+"r": "[H₃O⁺] = 4,0 × 10⁻⁹ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"e": "Pour une base, on compare [HO⁻] à C, pas [H₃O⁺]."
+},
+{
+"r": "Le pH est supérieur à 7 : la solution est basique, donc la base est faible.",
+"e": "pH > 7 montre que la solution est basique. Une base forte donne aussi un pH supérieur à 7."
+},
+{
+"r": "[HO⁻] = 2,5 × 10⁻⁶ mol·L⁻¹ est inférieure à C : la réaction est totale.",
+"e": "Si la réaction était totale, on aurait [HO⁻] = C."
+}
+],
+"correction": "[HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−8,4)} = 2,5 × 10⁻⁶ mol·L⁻¹, inférieure à C = 1,0 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Eau de Javel",
+"enonce": "Une eau de Javel diluée contient des ions hypochlorite ClO⁻. La concentration apportée en ces ions est C = 5,0 × 10⁻³ mol·L⁻¹. Le pH est égal à 9,6 à 25 °C.",
+"consigne": "Montrer que l'ion hypochlorite est une base faible dans l'eau.",
+"bonne": "[HO⁻] = 4,0 × 10⁻⁵ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"fautes": [
+{
+"r": "[H₃O⁺] = 2,5 × 10⁻¹⁰ mol·L⁻¹ est inférieure à C : la réaction est limitée.",
+"e": "Pour une base, on compare [HO⁻] à C, pas [H₃O⁺]."
+},
+{
+"r": "Le pH est supérieur à 7 : la solution est basique, donc la base est faible.",
+"e": "pH > 7 montre que la solution est basique. Une base forte donne aussi un pH supérieur à 7."
+},
+{
+"r": "[HO⁻] = 4,0 × 10⁻⁵ mol·L⁻¹ est inférieure à C : la réaction est totale.",
+"e": "Si la réaction était totale, on aurait [HO⁻] = C."
+}
+],
+"correction": "[HO⁻] = {Ke × c°²|[H₃O⁺]} = {1,0 × 10⁻¹⁴|10^(−9,6)} = 4,0 × 10⁻⁵ mol·L⁻¹, inférieure à C = 5,0 × 10⁻³ mol·L⁻¹."
+}
+],
+"notion": "Justifier qu'une base est faible"
+},
+{
+"id": "ch8-q113",
+"carte": "ch8-p1-force-acides-bases-15",
+"type": "raison",
+"theme": "Acide méthanoïque",
+"enonce": "On prépare trois solutions d'acide méthanoïque par dilutions successives. On détermine le taux d'avancement final τ de la réaction de l'acide avec l'eau.",
+"consigne": "À l'aide du tableau, indiquer l'effet de la dilution sur cette réaction.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"C (mol·L⁻¹)",
+"τ"
+],
+"lignes": [
+[
+"1,0 × 10⁻²",
+"0,12"
+],
+[
+"1,0 × 10⁻³",
+"0,33"
+],
+[
+"1,0 × 10⁻⁴",
+"0,70"
+]
+]
+},
+"bonne": "τ augmente : une plus grande proportion d'acide réagit avec l'eau.",
+"fautes": [
+{
+"r": "τ augmente : l'acide faible devient un acide fort.",
+"e": "La force d'un acide dépend de son pKA, qui ne change pas par dilution."
+},
+{
+"r": "τ diminue : la solution est moins concentrée.",
+"e": "Lis le tableau : quand C diminue, τ augmente."
+},
+{
+"r": "τ ne change pas : il ne dépend que de l'acide choisi.",
+"e": "C'est KA qui ne change pas. τ dépend aussi de la concentration C."
+}
+],
+"correction": "Quand C est divisée par 100, τ passe de 0,12 à 0,70 : l'acide réagit davantage avec l'eau, en proportion. Sa constante KA reste la même.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "On prépare trois solutions d'acide éthanoïque par dilutions successives. On détermine le taux d'avancement final τ de la réaction de l'acide avec l'eau.",
+"tableau": {
+"tete": [
+"C (mol·L⁻¹)",
+"τ"
+],
+"lignes": [
+[
+"1,0 × 10⁻²",
+"0,039"
+],
+[
+"1,0 × 10⁻³",
+"0,12"
+],
+[
+"1,0 × 10⁻⁴",
+"0,33"
+]
+]
+},
+"correction": "Quand C est divisée par 100, τ passe de 0,039 à 0,33 : l'acide réagit davantage avec l'eau, en proportion. Sa constante KA reste la même."
+},
+{
+"theme": "Acide benzoïque",
+"enonce": "On prépare trois solutions d'acide benzoïque par dilutions successives. On détermine le taux d'avancement final τ de la réaction de l'acide avec l'eau.",
+"tableau": {
+"tete": [
+"C (mol·L⁻¹)",
+"τ"
+],
+"lignes": [
+[
+"1,0 × 10⁻²",
+"0,076"
+],
+[
+"1,0 × 10⁻³",
+"0,22"
+],
+[
+"1,0 × 10⁻⁴",
+"0,54"
+]
+]
+},
+"correction": "Quand C est divisée par 100, τ passe de 0,076 à 0,54 : l'acide réagit davantage avec l'eau, en proportion. Sa constante KA reste la même."
+}
+],
+"notion": "Effet de la dilution"
+}
+]
+},
+{
+"titre": "Constante d'acidité KA et pKA",
+"questions": [
+{
+"id": "ch8-q215",
+"carte": "ch8-p1-force-acides-bases-18",
+"type": "cours",
+"theme": "Eau de piscine",
+"enonce": "On étudie le couple HClO / ClO⁻.",
+"consigne": "Écrire l'équation de la réaction dont la constante d'équilibre est KA.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HClO_((aq)) + H₂O_((ℓ)) ⇄ ClO⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "ClO⁻_((aq)) + H₂O_((ℓ)) ⇄ HClO_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction de la base ClO⁻ avec l'eau."
+},
+{
+"r": "HClO_((aq)) + HO⁻_((aq)) ⇄ ClO⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction de l'acide avec l'ion HO⁻, pas avec l'eau."
+},
+{
+"r": "ClO⁻_((aq)) + H₃O⁺_((aq)) ⇄ HClO_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : sa constante est {1|KA}."
+}
+],
+"correction": "KA est associée à la réaction de l'acide du couple avec l'eau : HClO cède un ion H⁺ à H₂O.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Ion ammonium",
+"enonce": "On étudie le couple NH₄⁺ / NH₃.",
+"bonne": "NH₄⁺_((aq)) + H₂O_((ℓ)) ⇄ NH₃_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "NH₃_((aq)) + H₂O_((ℓ)) ⇄ NH₄⁺_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction de la base NH₃ avec l'eau."
+},
+{
+"r": "NH₄⁺_((aq)) + HO⁻_((aq)) ⇄ NH₃_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction de l'acide avec l'ion HO⁻, pas avec l'eau."
+},
+{
+"r": "NH₃_((aq)) + H₃O⁺_((aq)) ⇄ NH₄⁺_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : sa constante est {1|KA}."
+}
+],
+"correction": "KA est associée à la réaction de l'acide du couple avec l'eau : NH₄⁺ cède un ion H⁺ à H₂O."
+},
+{
+"theme": "Vinaigre",
+"enonce": "On étudie le couple CH₃COOH / CH₃COO⁻.",
+"bonne": "CH₃COOH_((aq)) + H₂O_((ℓ)) ⇄ CH₃COO⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "CH₃COO⁻_((aq)) + H₂O_((ℓ)) ⇄ CH₃COOH_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction de la base CH₃COO⁻ avec l'eau."
+},
+{
+"r": "CH₃COOH_((aq)) + HO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction de l'acide avec l'ion HO⁻, pas avec l'eau."
+},
+{
+"r": "CH₃COO⁻_((aq)) + H₃O⁺_((aq)) ⇄ CH₃COOH_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : sa constante est {1|KA}."
+}
+],
+"correction": "KA est associée à la réaction de l'acide du couple avec l'eau : CH₃COOH cède un ion H⁺ à H₂O."
+},
+{
+"theme": "Ion hydrogénocarbonate",
+"enonce": "On étudie le couple HCO₃⁻ / CO₃²⁻.",
+"bonne": "HCO₃⁻_((aq)) + H₂O_((ℓ)) ⇄ CO₃²⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "CO₃²⁻_((aq)) + H₂O_((ℓ)) ⇄ HCO₃⁻_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction de la base CO₃²⁻ avec l'eau."
+},
+{
+"r": "HCO₃⁻_((aq)) + HO⁻_((aq)) ⇄ CO₃²⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction de l'acide avec l'ion HO⁻, pas avec l'eau."
+},
+{
+"r": "CO₃²⁻_((aq)) + H₃O⁺_((aq)) ⇄ HCO₃⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : sa constante est {1|KA}."
+}
+],
+"correction": "KA est associée à la réaction de l'acide du couple avec l'eau : HCO₃⁻ cède un ion H⁺ à H₂O."
+}
+],
+"notion": "Équation associée à KA"
+},
+{
+"id": "ch8-q201",
+"carte": "ch8-p1-force-acides-bases-18",
+"type": "expr",
+"theme": "Engrais azoté",
+"enonce": "Un engrais azoté libère dans le sol des ions ammonium. On considère le couple NH₄⁺ / NH₃.",
+"consigne": "Donner l'expression de la constante d'acidité KA de ce couple.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "KA = {[NH₃]_(éq) × [H₃O⁺]_(éq)|[NH₄⁺]_(éq) × c°}",
+"fautes": [
+{
+"r": "KA = {[NH₄⁺]_(éq) × [H₃O⁺]_(éq)|[NH₃]_(éq) × c°}",
+"e": "Tu as échangé l'acide et la base : l'acide du couple est NH₄⁺, il va au dénominateur."
+},
+{
+"r": "KA = {[NH₄⁺]_(éq) × c°|[NH₃]_(éq) × [H₃O⁺]_(éq)}",
+"e": "Rapport inversé : les produits de la réaction vont au numérateur."
+},
+{
+"r": "KA = {[NH₄⁺]_(éq) × [HO⁻]_(éq)|[NH₃]_(éq) × c°}",
+"e": "C'est la constante de la réaction de la base NH₃ avec l'eau."
+}
+],
+"correction": "KA est la constante d'équilibre de la réaction de l'acide avec l'eau :<br>NH₄⁺ + H₂O ⇄ NH₃ + H₃O⁺.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Vinaigre",
+"enonce": "Le vinaigre contient de l'acide éthanoïque. On considère le couple CH₃COOH / CH₃COO⁻.",
+"bonne": "KA = {[CH₃COO⁻]_(éq) × [H₃O⁺]_(éq)|[CH₃COOH]_(éq) × c°}",
+"fautes": [
+{
+"r": "KA = {[CH₃COOH]_(éq) × [H₃O⁺]_(éq)|[CH₃COO⁻]_(éq) × c°}",
+"e": "Tu as échangé l'acide et la base : l'acide du couple est CH₃COOH, il va au dénominateur."
+},
+{
+"r": "KA = {[CH₃COOH]_(éq) × c°|[CH₃COO⁻]_(éq) × [H₃O⁺]_(éq)}",
+"e": "Rapport inversé : les produits de la réaction vont au numérateur."
+},
+{
+"r": "KA = {[CH₃COOH]_(éq) × [HO⁻]_(éq)|[CH₃COO⁻]_(éq) × c°}",
+"e": "C'est la constante de la réaction de la base CH₃COO⁻ avec l'eau."
+}
+],
+"correction": "KA est la constante d'équilibre de la réaction de l'acide avec l'eau :<br>CH₃COOH + H₂O ⇄ CH₃COO⁻ + H₃O⁺."
+},
+{
+"theme": "Eau de piscine",
+"enonce": "L'eau d'une piscine contient de l'acide hypochloreux. On considère le couple HClO / ClO⁻.",
+"bonne": "KA = {[ClO⁻]_(éq) × [H₃O⁺]_(éq)|[HClO]_(éq) × c°}",
+"fautes": [
+{
+"r": "KA = {[HClO]_(éq) × [H₃O⁺]_(éq)|[ClO⁻]_(éq) × c°}",
+"e": "Tu as échangé l'acide et la base : l'acide du couple est HClO, il va au dénominateur."
+},
+{
+"r": "KA = {[HClO]_(éq) × c°|[ClO⁻]_(éq) × [H₃O⁺]_(éq)}",
+"e": "Rapport inversé : les produits de la réaction vont au numérateur."
+},
+{
+"r": "KA = {[HClO]_(éq) × [HO⁻]_(éq)|[ClO⁻]_(éq) × c°}",
+"e": "C'est la constante de la réaction de la base ClO⁻ avec l'eau."
+}
+],
+"correction": "KA est la constante d'équilibre de la réaction de l'acide avec l'eau :<br>HClO + H₂O ⇄ ClO⁻ + H₃O⁺."
+},
+{
+"theme": "Acidité d'un sol",
+"enonce": "Le CO₂ dissous rend un sol acide. On considère le couple H₂CO₃ / HCO₃⁻.",
+"bonne": "KA = {[HCO₃⁻]_(éq) × [H₃O⁺]_(éq)|[H₂CO₃]_(éq) × c°}",
+"fautes": [
+{
+"r": "KA = {[H₂CO₃]_(éq) × [H₃O⁺]_(éq)|[HCO₃⁻]_(éq) × c°}",
+"e": "Tu as échangé l'acide et la base : l'acide du couple est H₂CO₃, il va au dénominateur."
+},
+{
+"r": "KA = {[H₂CO₃]_(éq) × c°|[HCO₃⁻]_(éq) × [H₃O⁺]_(éq)}",
+"e": "Rapport inversé : les produits de la réaction vont au numérateur."
+},
+{
+"r": "KA = {[H₂CO₃]_(éq) × [HO⁻]_(éq)|[HCO₃⁻]_(éq) × c°}",
+"e": "C'est la constante de la réaction de la base HCO₃⁻ avec l'eau."
+}
+],
+"correction": "KA est la constante d'équilibre de la réaction de l'acide avec l'eau :<br>H₂CO₃ + H₂O ⇄ HCO₃⁻ + H₃O⁺."
+}
+],
+"notion": "Expression de KA"
+},
+{
+"id": "ch8-q213",
+"carte": "ch8-p1-force-acides-bases-18",
+"type": "cours",
+"theme": "Dilution",
+"enonce": "On dilue 10 fois une solution d'acide éthanoïque, à température constante.",
+"consigne": "Indiquer l'évolution de la constante d'acidité KA du couple.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "KA ne change pas : elle ne dépend que de la température.",
+"fautes": [
+{
+"r": "KA est divisée par 10, comme la concentration.",
+"e": "Les concentrations changent, mais pas la constante d'équilibre."
+},
+{
+"r": "KA augmente, car le taux d'avancement τ augmente.",
+"e": "τ augmente bien par dilution, mais KA reste la même."
+},
+{
+"r": "KA diminue, car le pH augmente.",
+"e": "KA ne dépend pas du pH de la solution."
+}
+],
+"correction": "KA est une constante d'équilibre. À température constante, elle garde la même valeur, quelles que soient les concentrations.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Ajout de soude",
+"enonce": "On ajoute un peu de soude à une solution d'acide benzoïque, à température constante.",
+"fautes": [
+{
+"r": "KA augmente, car [A⁻] augmente.",
+"e": "[A⁻] augmente et [H₃O⁺] diminue : KA garde la même valeur."
+},
+{
+"r": "KA diminue, car [H₃O⁺] diminue.",
+"e": "[H₃O⁺] diminue et {[A⁻]|[AH]} augmente : KA garde la même valeur."
+},
+{
+"r": "KA diminue, car une partie de l'acide est consommée.",
+"e": "Les concentrations changent, mais pas la constante d'équilibre."
+}
+]
+}
+],
+"notion": "Ce dont dépend KA"
+},
+{
+"id": "ch8-q212",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "expr",
+"theme": "Bleu de bromophénol",
+"enonce": "Le bleu de bromophénol est un indicateur coloré. On étudie son couple BH₂ / BH⁻.",
+"consigne": "À partir de l'expression de KA, établir la relation entre le pH et le pKA.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "pH = pKA + log {[BH⁻]_(éq)|[BH₂]_(éq)}",
+"fautes": [
+{
+"r": "pH = pKA + log {[BH₂]_(éq)|[BH⁻]_(éq)}",
+"e": "Rapport inversé : la base BH⁻ est au numérateur."
+},
+{
+"r": "pH = −pKA + log {[BH⁻]_(éq)|[BH₂]_(éq)}",
+"e": "Erreur de signe : pKA = −log KA."
+},
+{
+"r": "pH = pKA + {[BH⁻]_(éq)|[BH₂]_(éq)}",
+"e": "Tu as oublié le log."
+}
+],
+"correction": "KA = {[BH⁻]_(éq) × [H₃O⁺]_(éq)|[BH₂]_(éq) × c°}. On applique −log : pKA = pH − log {[BH⁻]_(éq)|[BH₂]_(éq)}. On isole ensuite le pH.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acidité d'un sol",
+"enonce": "On étudie le couple H₂CO₃ / HCO₃⁻, présent dans un sol.",
+"bonne": "pH = pKA + log {[HCO₃⁻]_(éq)|[H₂CO₃]_(éq)}",
+"fautes": [
+{
+"r": "pH = pKA + log {[H₂CO₃]_(éq)|[HCO₃⁻]_(éq)}",
+"e": "Rapport inversé : la base HCO₃⁻ est au numérateur."
+},
+{
+"r": "pH = −pKA + log {[HCO₃⁻]_(éq)|[H₂CO₃]_(éq)}",
+"e": "Erreur de signe : pKA = −log KA."
+},
+{
+"r": "pH = pKA + {[HCO₃⁻]_(éq)|[H₂CO₃]_(éq)}",
+"e": "Tu as oublié le log."
+}
+],
+"correction": "KA = {[HCO₃⁻]_(éq) × [H₃O⁺]_(éq)|[H₂CO₃]_(éq) × c°}. On applique −log : pKA = pH − log {[HCO₃⁻]_(éq)|[H₂CO₃]_(éq)}. On isole ensuite le pH."
+},
+{
+"theme": "Lait",
+"enonce": "On étudie le couple de l'acide lactique, noté HA / A⁻, présent dans le lait.",
+"bonne": "pH = pKA + log {[A⁻]_(éq)|[HA]_(éq)}",
+"fautes": [
+{
+"r": "pH = pKA + log {[HA]_(éq)|[A⁻]_(éq)}",
+"e": "Rapport inversé : la base A⁻ est au numérateur."
+},
+{
+"r": "pH = −pKA + log {[A⁻]_(éq)|[HA]_(éq)}",
+"e": "Erreur de signe : pKA = −log KA."
+},
+{
+"r": "pH = pKA + {[A⁻]_(éq)|[HA]_(éq)}",
+"e": "Tu as oublié le log."
+}
+],
+"correction": "KA = {[A⁻]_(éq) × [H₃O⁺]_(éq)|[HA]_(éq) × c°}. On applique −log : pKA = pH − log {[A⁻]_(éq)|[HA]_(éq)}. On isole ensuite le pH."
+}
+],
+"notion": "Relation entre pH et pKA"
+},
+{
+"id": "ch8-q210",
+"carte": "ch8-p1-force-acides-bases-19",
+"type": "calcul",
+"theme": "Conservateur E200",
+"enonce": "L'acide sorbique (E200) a un pKA égal à 4,8.",
+"consigne": "Calculer la constante d'acidité KA.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "KA = 1,6 × 10⁻⁵",
+"fautes": [
+{
+"r": "KA = 6,3 × 10⁴",
+"e": "Tu as oublié le signe − : KA = 10^(−pKA)."
+},
+{
+"r": "KA = 6,3 × 10⁻¹⁰",
+"e": "C'est la valeur de {Ke|KA}, la constante de la réaction de la base avec l'eau."
+},
+{
+"r": "KA = 8,2 × 10⁻³",
+"e": "Tu as utilisé la touche e^(x) de la calculatrice, au lieu de 10^(x)."
+}
+],
+"correction": "KA = 10^(−pKA) = 10^(−4,8) = 1,6 × 10⁻⁵.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide benzoïque",
+"enonce": "L'acide benzoïque a une constante d'acidité KA égale à 6,3 × 10⁻⁵.",
+"consigne": "Calculer le pKA.",
+"bonne": "pKA = 4,2",
+"fautes": [
+{
+"r": "pKA = −4,2",
+"e": "Tu as oublié le signe − : pKA = −log KA."
+},
+{
+"r": "pKA = 9,7",
+"e": "Tu as utilisé la touche ln de la calculatrice, au lieu de log."
+},
+{
+"r": "pKA = 5,0",
+"e": "Tu as gardé seulement la puissance de 10. Il faut aussi tenir compte du facteur 6,3."
+}
+],
+"correction": "pKA = −log KA = −log(6,3 × 10⁻⁵) = 4,2."
+},
+{
+"theme": "Ion ammonium",
+"enonce": "L'ion ammonium NH₄⁺ a un pKA égal à 9,2.",
+"bonne": "KA = 6,3 × 10⁻¹⁰",
+"fautes": [
+{
+"r": "KA = 1,6 × 10⁹",
+"e": "Tu as oublié le signe − : KA = 10^(−pKA)."
+},
+{
+"r": "KA = 1,6 × 10⁻⁵",
+"e": "C'est la valeur de {Ke|KA}, la constante de la réaction de la base avec l'eau."
+},
+{
+"r": "KA = 1,0 × 10⁻⁴",
+"e": "Tu as utilisé la touche e^(x) de la calculatrice, au lieu de 10^(x)."
+}
+],
+"correction": "KA = 10^(−pKA) = 10^(−9,2) = 6,3 × 10⁻¹⁰."
+},
+{
+"theme": "Acide hypochloreux",
+"enonce": "L'acide hypochloreux HClO a une constante d'acidité KA égale à 3,2 × 10⁻⁸.",
+"consigne": "Calculer le pKA.",
+"bonne": "pKA = 7,5",
+"fautes": [
+{
+"r": "pKA = −7,5",
+"e": "Tu as oublié le signe − : pKA = −log KA."
+},
+{
+"r": "pKA = 17,3",
+"e": "Tu as utilisé la touche ln de la calculatrice, au lieu de log."
+},
+{
+"r": "pKA = 8,0",
+"e": "Tu as gardé seulement la puissance de 10. Il faut aussi tenir compte du facteur 3,2."
+}
+],
+"correction": "pKA = −log KA = −log(3,2 × 10⁻⁸) = 7,5."
+}
+],
+"notion": "Passer du pKA à KA"
+},
+{
+"id": "ch8-q202",
+"carte": "ch8-p1-force-acides-bases-28",
+"type": "raison",
+"theme": "Comparer trois acides",
+"enonce": "On étudie trois acides à 25 °C.",
+"consigne": "Classer ces trois acides par force croissante.",
+"donnees": "acide benzoïque : KA = 6,3 × 10⁻⁵<br>acide méthanoïque : pKA = 3,8<br>acide hypochloreux : pKA = 7,5",
+"fig": null,
+"tableau": null,
+"bonne": "hypochloreux < benzoïque < méthanoïque",
+"fautes": [
+{
+"r": "hypochloreux < méthanoïque < benzoïque",
+"e": "pKA(méthanoïque) = 3,8 et pKA(benzoïque) = −log(6,3 × 10⁻⁵) = 4,2 : l'acide méthanoïque est donc plus fort que l'acide benzoïque."
+},
+{
+"r": "benzoïque < hypochloreux < méthanoïque",
+"e": "pKA(benzoïque) = −log(6,3 × 10⁻⁵) = 4,2 et pKA(hypochloreux) = 7,5 : l'acide benzoïque est donc plus fort que l'acide hypochloreux."
+},
+{
+"r": "benzoïque < méthanoïque < hypochloreux",
+"e": "pKA(méthanoïque) = 3,8 et pKA(hypochloreux) = 7,5 : l'acide méthanoïque est donc plus fort que l'acide hypochloreux."
+},
+{
+"r": "méthanoïque < hypochloreux < benzoïque",
+"e": "pKA(méthanoïque) = 3,8 et pKA(hypochloreux) = 7,5 : l'acide méthanoïque est donc plus fort que l'acide hypochloreux."
+},
+{
+"r": "méthanoïque < benzoïque < hypochloreux",
+"e": "Ordre inversé : plus le pKA est petit, plus l'acide est fort."
+}
+],
+"correction": "Acide benzoïque : pKA = −log(6,3 × 10⁻⁵) = 4,2. Plus le pKA est petit, plus l'acide est fort, et 7,5 > 4,2 > 3,8.",
+"figCorr": null,
+"variantes": [
+{
+"donnees": "acide éthanoïque : pKA = 4,8<br>acide lactique : KA = 1,3 × 10⁻⁴<br>acide salicylique : pKA = 3,0",
+"bonne": "éthanoïque < lactique < salicylique",
+"fautes": [
+{
+"r": "éthanoïque < salicylique < lactique",
+"e": "pKA(salicylique) = 3,0 et pKA(lactique) = −log(1,3 × 10⁻⁴) = 3,9 : l'acide salicylique est donc plus fort que l'acide lactique."
+},
+{
+"r": "lactique < éthanoïque < salicylique",
+"e": "pKA(lactique) = −log(1,3 × 10⁻⁴) = 3,9 et pKA(éthanoïque) = 4,8 : l'acide lactique est donc plus fort que l'acide éthanoïque."
+},
+{
+"r": "lactique < salicylique < éthanoïque",
+"e": "pKA(salicylique) = 3,0 et pKA(éthanoïque) = 4,8 : l'acide salicylique est donc plus fort que l'acide éthanoïque."
+},
+{
+"r": "salicylique < éthanoïque < lactique",
+"e": "pKA(salicylique) = 3,0 et pKA(éthanoïque) = 4,8 : l'acide salicylique est donc plus fort que l'acide éthanoïque."
+},
+{
+"r": "salicylique < lactique < éthanoïque",
+"e": "Ordre inversé : plus le pKA est petit, plus l'acide est fort."
+}
+],
+"correction": "Acide lactique : pKA = −log(1,3 × 10⁻⁴) = 3,9. Plus le pKA est petit, plus l'acide est fort, et 4,8 > 3,9 > 3,0."
+},
+{
+"donnees": "acide ascorbique : KA = 6,3 × 10⁻⁵<br>acide mandélique : pKA = 3,4<br>acide propanoïque : pKA = 4,9",
+"bonne": "propanoïque < ascorbique < mandélique",
+"fautes": [
+{
+"r": "propanoïque < mandélique < ascorbique",
+"e": "pKA(mandélique) = 3,4 et pKA(ascorbique) = −log(6,3 × 10⁻⁵) = 4,2 : l'acide mandélique est donc plus fort que l'acide ascorbique."
+},
+{
+"r": "ascorbique < propanoïque < mandélique",
+"e": "pKA(ascorbique) = −log(6,3 × 10⁻⁵) = 4,2 et pKA(propanoïque) = 4,9 : l'acide ascorbique est donc plus fort que l'acide propanoïque."
+},
+{
+"r": "ascorbique < mandélique < propanoïque",
+"e": "pKA(mandélique) = 3,4 et pKA(propanoïque) = 4,9 : l'acide mandélique est donc plus fort que l'acide propanoïque."
+},
+{
+"r": "mandélique < propanoïque < ascorbique",
+"e": "pKA(mandélique) = 3,4 et pKA(propanoïque) = 4,9 : l'acide mandélique est donc plus fort que l'acide propanoïque."
+},
+{
+"r": "mandélique < ascorbique < propanoïque",
+"e": "Ordre inversé : plus le pKA est petit, plus l'acide est fort."
+}
+],
+"correction": "Acide ascorbique : pKA = −log(6,3 × 10⁻⁵) = 4,2. Plus le pKA est petit, plus l'acide est fort, et 4,9 > 4,2 > 3,4."
+}
+],
+"notion": "Classer des acides avec le pKA"
+},
+{
+"id": "ch8-q203",
+"carte": "ch8-p1-force-acides-bases-28",
+"type": "raison",
+"theme": "Deux solutions d'acides",
+"enonce": "Deux solutions ont la même concentration apportée C = 1,0 × 10⁻² mol·L⁻¹. La solution d'acide méthanoïque a un pH de 2,9. La solution d'acide éthanoïque a un pH de 3,4.",
+"consigne": "Comparer la force de ces deux acides.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "L'acide méthanoïque est le plus fort : son pKA est le plus petit.",
+"fautes": [
+{
+"r": "L'acide éthanoïque est le plus fort : son pH est le plus grand.",
+"e": "Un pH plus grand signifie moins d'ions H₃O⁺, donc un acide qui réagit moins avec l'eau."
+},
+{
+"r": "L'acide méthanoïque est le plus fort : son pKA est le plus grand.",
+"e": "Le début est juste, mais l'acide le plus fort a le pKA le plus petit."
+},
+{
+"r": "Les deux acides ont la même force, car C est la même.",
+"e": "La force dépend du pKA, pas de la concentration."
+}
+],
+"correction": "À même concentration, le pH le plus petit correspond à la plus grande [H₃O⁺] : l'acide méthanoïque réagit davantage avec l'eau.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Deux solutions ont la même concentration apportée C = 5,0 × 10⁻² mol·L⁻¹. La solution d'acide propanoïque a un pH de 3,1. La solution d'acide lactique a un pH de 2,6.",
+"bonne": "L'acide lactique est le plus fort : son pKA est le plus petit.",
+"fautes": [
+{
+"r": "L'acide propanoïque est le plus fort : son pH est le plus grand.",
+"e": "Un pH plus grand signifie moins d'ions H₃O⁺, donc un acide qui réagit moins avec l'eau."
+},
+{
+"r": "L'acide lactique est le plus fort : son pKA est le plus grand.",
+"e": "Le début est juste, mais l'acide le plus fort a le pKA le plus petit."
+},
+{
+"r": "Les deux acides ont la même force, car C est la même.",
+"e": "La force dépend du pKA, pas de la concentration."
+}
+],
+"correction": "À même concentration, le pH le plus petit correspond à la plus grande [H₃O⁺] : l'acide lactique réagit davantage avec l'eau."
+},
+{
+"enonce": "Deux solutions ont la même concentration apportée C = 5,0 × 10⁻³ mol·L⁻¹. La solution d'acide salicylique a un pH de 2,7. La solution d'acide benzoïque a un pH de 3,3.",
+"bonne": "L'acide salicylique est le plus fort : son pKA est le plus petit.",
+"fautes": [
+{
+"r": "L'acide benzoïque est le plus fort : son pH est le plus grand.",
+"e": "Un pH plus grand signifie moins d'ions H₃O⁺, donc un acide qui réagit moins avec l'eau."
+},
+{
+"r": "L'acide salicylique est le plus fort : son pKA est le plus grand.",
+"e": "Le début est juste, mais l'acide le plus fort a le pKA le plus petit."
+},
+{
+"r": "Les deux acides ont la même force, car C est la même.",
+"e": "La force dépend du pKA, pas de la concentration."
+}
+],
+"correction": "À même concentration, le pH le plus petit correspond à la plus grande [H₃O⁺] : l'acide salicylique réagit davantage avec l'eau."
+}
+],
+"notion": "Comparer deux acides"
+},
+{
+"id": "ch8-q211",
+"carte": "ch8-p1-force-acides-bases-28",
+"type": "raison",
+"theme": "Comparer deux bases",
+"enonce": "On compare la méthylamine CH₃NH₂ et l'ammoniac NH₃, deux bases faibles.",
+"consigne": "Indiquer, en justifiant, la base la plus forte.",
+"donnees": "pKA du couple de la méthylamine : 10,6<br>pKA du couple de l'ammoniac : 9,2",
+"fig": null,
+"tableau": null,
+"bonne": "La méthylamine : le pKA de son couple est le plus grand.",
+"fautes": [
+{
+"r": "L'ammoniac : le pKA de son couple est le plus petit.",
+"e": "Un pKA plus petit correspond à un acide plus fort, donc à une base plus faible."
+},
+{
+"r": "La méthylamine : son acide conjugué est le plus fort.",
+"e": "C'est l'inverse : la base la plus forte a l'acide conjugué le plus faible."
+},
+{
+"r": "Aucune : deux bases faibles ont la même force.",
+"e": "Deux bases faibles peuvent avoir des pKA différents."
+}
+],
+"correction": "Plus le pKA du couple est grand, plus la base est forte, et 10,6 > 9,2.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "On compare l'éthylamine C₂H₅NH₂ et la triméthylamine (CH₃)₃N, deux bases faibles.",
+"donnees": "pKA du couple de l'éthylamine : 10,7<br>pKA du couple de la triméthylamine : 9,8",
+"bonne": "L'éthylamine : le pKA de son couple est le plus grand.",
+"fautes": [
+{
+"r": "La triméthylamine : le pKA de son couple est le plus petit.",
+"e": "Un pKA plus petit correspond à un acide plus fort, donc à une base plus faible."
+},
+{
+"r": "L'éthylamine : son acide conjugué est le plus fort.",
+"e": "C'est l'inverse : la base la plus forte a l'acide conjugué le plus faible."
+},
+{
+"r": "Aucune : deux bases faibles ont la même force.",
+"e": "Deux bases faibles peuvent avoir des pKA différents."
+}
+],
+"correction": "Plus le pKA du couple est grand, plus la base est forte, et 10,7 > 9,8."
+},
+{
+"enonce": "On compare l'ion carbonate CO₃²⁻ et l'ion hypochlorite ClO⁻, deux bases faibles.",
+"donnees": "pKA du couple de l'ion carbonate : 10,3<br>pKA du couple de l'ion hypochlorite : 7,5",
+"bonne": "L'ion carbonate : le pKA de son couple est le plus grand.",
+"fautes": [
+{
+"r": "L'ion hypochlorite : le pKA de son couple est le plus petit.",
+"e": "Un pKA plus petit correspond à un acide plus fort, donc à une base plus faible."
+},
+{
+"r": "L'ion carbonate : son acide conjugué est le plus fort.",
+"e": "C'est l'inverse : la base la plus forte a l'acide conjugué le plus faible."
+},
+{
+"r": "Aucune : deux bases faibles ont la même force.",
+"e": "Deux bases faibles peuvent avoir des pKA différents."
+}
+],
+"correction": "Plus le pKA du couple est grand, plus la base est forte, et 10,3 > 7,5."
+}
+],
+"notion": "Comparer deux bases"
+},
+{
+"id": "ch8-q209",
+"carte": "ch8-p1-force-acides-bases-18",
+"type": "expr",
+"theme": "Tableau d'avancement",
+"enonce": "Un acide faible AH, de concentration apportée C, réagit avec l'eau :<br>AH + H₂O ⇄ A⁻ + H₃O⁺.",
+"consigne": "Exprimer [AH]_(éq) en fonction de C et de [H₃O⁺]_(éq).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[AH]_(éq) = C − [H₃O⁺]_(éq)",
+"fautes": [
+{
+"r": "[AH]_(éq) = C + [H₃O⁺]_(éq)",
+"e": "AH est un réactif : il est consommé, sa concentration diminue."
+},
+{
+"r": "[AH]_(éq) = C",
+"e": "Une partie de AH a réagi avec l'eau."
+},
+{
+"r": "[AH]_(éq) = [H₃O⁺]_(éq)",
+"e": "C'est [A⁻]_(éq) qui est égale à [H₃O⁺]_(éq)."
+}
+],
+"correction": "Chaque molécule AH qui réagit forme un ion H₃O⁺. La concentration de AH qui a réagi est donc [H₃O⁺]_(éq).",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "Une base faible B, de concentration apportée C, réagit avec l'eau :<br>B + H₂O ⇄ BH⁺ + HO⁻.",
+"consigne": "Exprimer [B]_(éq) en fonction de C et de [HO⁻]_(éq).",
+"bonne": "[B]_(éq) = C − [HO⁻]_(éq)",
+"fautes": [
+{
+"r": "[B]_(éq) = C + [HO⁻]_(éq)",
+"e": "B est un réactif : il est consommé, sa concentration diminue."
+},
+{
+"r": "[B]_(éq) = C",
+"e": "Une partie de B a réagi avec l'eau."
+},
+{
+"r": "[B]_(éq) = [HO⁻]_(éq)",
+"e": "C'est [BH⁺]_(éq) qui est égale à [HO⁻]_(éq)."
+}
+],
+"correction": "Chaque base B qui réagit forme un ion HO⁻. La concentration de B qui a réagi est donc [HO⁻]_(éq)."
+}
+],
+"notion": "Concentration à l'équilibre : expression"
+},
+{
+"id": "ch8-q216",
+"carte": "ch8-p1-force-acides-bases-18",
+"type": "calcul",
+"theme": "Acide méthanoïque",
+"enonce": "L'acide méthanoïque, noté AH, est un acide faible. Une solution de concentration apportée C = 2,0 × 10⁻³ mol·L⁻¹ a un pH égal à 3,3.",
+"consigne": "Calculer la concentration [AH]_(éq) de l'acide à l'équilibre.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[AH]_(éq) = 1,5 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "[AH]_(éq) = 2,0 × 10⁻³ mol·L⁻¹",
+"e": "C'est la concentration apportée. Une partie de l'acide a réagi avec l'eau."
+},
+{
+"r": "[AH]_(éq) = 5,0 × 10⁻⁴ mol·L⁻¹",
+"e": "C'est la valeur de [H₃O⁺]_(éq), égale à [A⁻]_(éq)."
+},
+{
+"r": "[AH]_(éq) = 2,5 × 10⁻³ mol·L⁻¹",
+"e": "AH est consommé : il faut soustraire, pas ajouter."
+}
+],
+"correction": "[H₃O⁺]_(éq) = 10^(−3,3) = 5,0 × 10⁻⁴ mol·L⁻¹ et [AH]_(éq) = C − [H₃O⁺]_(éq) = 2,0 × 10⁻³ − 5,0 × 10⁻⁴ = 1,5 × 10⁻³ mol·L⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide lactique",
+"enonce": "L'acide lactique, noté AH, est un acide faible. Une solution de concentration apportée C = 1,0 × 10⁻³ mol·L⁻¹ a un pH égal à 3,5.",
+"bonne": "[AH]_(éq) = 6,8 × 10⁻⁴ mol·L⁻¹",
+"fautes": [
+{
+"r": "[AH]_(éq) = 1,0 × 10⁻³ mol·L⁻¹",
+"e": "C'est la concentration apportée. Une partie de l'acide a réagi avec l'eau."
+},
+{
+"r": "[AH]_(éq) = 3,2 × 10⁻⁴ mol·L⁻¹",
+"e": "C'est la valeur de [H₃O⁺]_(éq), égale à [A⁻]_(éq)."
+},
+{
+"r": "[AH]_(éq) = 1,3 × 10⁻³ mol·L⁻¹",
+"e": "AH est consommé : il faut soustraire, pas ajouter."
+}
+],
+"correction": "[H₃O⁺]_(éq) = 10^(−3,5) = 3,2 × 10⁻⁴ mol·L⁻¹ et [AH]_(éq) = C − [H₃O⁺]_(éq) = 1,0 × 10⁻³ − 3,2 × 10⁻⁴ = 6,8 × 10⁻⁴ mol·L⁻¹."
+},
+{
+"theme": "Acide salicylique",
+"enonce": "L'acide salicylique, noté AH, est un acide faible. Une solution de concentration apportée C = 5,0 × 10⁻³ mol·L⁻¹ a un pH égal à 2,7.",
+"bonne": "[AH]_(éq) = 3,0 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "[AH]_(éq) = 5,0 × 10⁻³ mol·L⁻¹",
+"e": "C'est la concentration apportée. Une partie de l'acide a réagi avec l'eau."
+},
+{
+"r": "[AH]_(éq) = 2,0 × 10⁻³ mol·L⁻¹",
+"e": "C'est la valeur de [H₃O⁺]_(éq), égale à [A⁻]_(éq)."
+},
+{
+"r": "[AH]_(éq) = 7,0 × 10⁻³ mol·L⁻¹",
+"e": "AH est consommé : il faut soustraire, pas ajouter."
+}
+],
+"correction": "[H₃O⁺]_(éq) = 10^(−2,7) = 2,0 × 10⁻³ mol·L⁻¹ et [AH]_(éq) = C − [H₃O⁺]_(éq) = 5,0 × 10⁻³ − 2,0 × 10⁻³ = 3,0 × 10⁻³ mol·L⁻¹."
+}
+],
+"notion": "Concentration à l'équilibre : calcul"
+},
+{
+"id": "ch8-q204",
+"carte": "ch8-p1-force-acides-bases-18",
+"type": "expr",
+"theme": "Extrait de valériane",
+"enonce": "L'acide valérique, noté AH, est extrait de la valériane. C'est un acide faible. On prépare une solution de concentration apportée C.",
+"consigne": "Exprimer KA en fonction de [H₃O⁺]_(éq), C et c°.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "KA = {[H₃O⁺]_(éq)²|(C − [H₃O⁺]_(éq)) × c°}",
+"fautes": [
+{
+"r": "KA = {[H₃O⁺]_(éq)²|(C + [H₃O⁺]_(éq)) × c°}",
+"e": "L'acide AH est consommé : [AH]_(éq) = C − [H₃O⁺]_(éq)."
+},
+{
+"r": "KA = {C × [H₃O⁺]_(éq)|(C − [H₃O⁺]_(éq)) × c°}",
+"e": "Tu as pris [A⁻]_(éq) = C, comme pour un acide fort. Ici [A⁻]_(éq) = [H₃O⁺]_(éq)."
+},
+{
+"r": "KA = {(C − [H₃O⁺]_(éq)) × c°|[H₃O⁺]_(éq)²}",
+"e": "Rapport inversé : les produits de la réaction vont au numérateur."
+},
+{
+"r": "KA = {[H₃O⁺]_(éq)²|C × c°}",
+"e": "Tu as pris [AH]_(éq) = C, mais une partie de l'acide a réagi."
+}
+],
+"correction": "Le tableau d'avancement donne [A⁻]_(éq) = [H₃O⁺]_(éq) et [AH]_(éq) = C − [H₃O⁺]_(éq). On remplace dans l'expression de KA.",
+"figCorr": null,
+"notion": "KA en fonction de [H₃O⁺]",
+"autre": "ch8-q205"
+},
+{
+"id": "ch8-q205",
+"carte": "ch8-p1-force-acides-bases-19",
+"type": "calcul",
+"theme": "Amande amère",
+"enonce": "L'acide mandélique, noté AH, est extrait de l'amande amère. Une solution de concentration apportée C = 2,0 × 10⁻² mol·L⁻¹ a un pH égal à 2,6.",
+"consigne": "Déterminer la valeur du pKA du couple AH / A⁻.",
+"donnees": "KA = {[H₃O⁺]_(éq)²|(C − [H₃O⁺]_(éq)) × c°}",
+"fig": null,
+"tableau": null,
+"bonne": "pKA = 3,4",
+"fautes": [
+{
+"r": "pKA = 2,6",
+"e": "C'est le pH de la solution. pH = pKA seulement si [AH] = [A⁻]."
+},
+{
+"r": "pKA = 0,9",
+"e": "Tu as calculé −log {[H₃O⁺]|C}, c'est-à-dire −log τ."
+},
+{
+"r": "pKA = 5,2",
+"e": "Tu as oublié de diviser [H₃O⁺]² par (C − [H₃O⁺])."
+}
+],
+"correction": "[H₃O⁺] = 10^(−2,6) = 2,5 × 10⁻³ mol·L⁻¹, puis KA = {(2,5 × 10⁻³)²|2,0 × 10⁻² − 2,5 × 10⁻³} = 3,6 × 10⁻⁴ et pKA = −log KA = 3,4.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Vitamine C",
+"enonce": "L'acide ascorbique, noté AH, est la vitamine C. Une solution de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹ a un pH égal à 3,1.",
+"bonne": "pKA = 4,2",
+"fautes": [
+{
+"r": "pKA = 3,1",
+"e": "C'est le pH de la solution. pH = pKA seulement si [AH] = [A⁻]."
+},
+{
+"r": "pKA = 1,1",
+"e": "Tu as calculé −log {[H₃O⁺]|C}, c'est-à-dire −log τ."
+},
+{
+"r": "pKA = 6,2",
+"e": "Tu as oublié de diviser [H₃O⁺]² par (C − [H₃O⁺])."
+}
+],
+"correction": "[H₃O⁺] = 10^(−3,1) = 7,9 × 10⁻⁴ mol·L⁻¹, puis KA = {(7,9 × 10⁻⁴)²|1,0 × 10⁻² − 7,9 × 10⁻⁴} = 6,9 × 10⁻⁵ et pKA = −log KA = 4,2."
+},
+{
+"theme": "Acide lactique",
+"enonce": "L'acide lactique, noté AH, se forme dans le lait. Une solution de concentration apportée C = 2,0 × 10⁻² mol·L⁻¹ a un pH égal à 2,8.",
+"bonne": "pKA = 3,9",
+"fautes": [
+{
+"r": "pKA = 2,8",
+"e": "C'est le pH de la solution. pH = pKA seulement si [AH] = [A⁻]."
+},
+{
+"r": "pKA = 1,1",
+"e": "Tu as calculé −log {[H₃O⁺]|C}, c'est-à-dire −log τ."
+},
+{
+"r": "pKA = 5,6",
+"e": "Tu as oublié de diviser [H₃O⁺]² par (C − [H₃O⁺])."
+}
+],
+"correction": "[H₃O⁺] = 10^(−2,8) = 1,6 × 10⁻³ mol·L⁻¹, puis KA = {(1,6 × 10⁻³)²|2,0 × 10⁻² − 1,6 × 10⁻³} = 1,4 × 10⁻⁴ et pKA = −log KA = 3,9."
+},
+{
+"theme": "Valériane",
+"enonce": "L'acide valérique, noté AH, est extrait de la valériane. Une solution de concentration apportée C = 1,0 × 10⁻² mol·L⁻¹ a un pH égal à 3,4.",
+"bonne": "pKA = 4,8",
+"fautes": [
+{
+"r": "pKA = 3,4",
+"e": "C'est le pH de la solution. pH = pKA seulement si [AH] = [A⁻]."
+},
+{
+"r": "pKA = 1,4",
+"e": "Tu as calculé −log {[H₃O⁺]|C}, c'est-à-dire −log τ."
+},
+{
+"r": "pKA = 6,8",
+"e": "Tu as oublié de diviser [H₃O⁺]² par (C − [H₃O⁺])."
+}
+],
+"correction": "[H₃O⁺] = 10^(−3,4) = 4,0 × 10⁻⁴ mol·L⁻¹, puis KA = {(4,0 × 10⁻⁴)²|1,0 × 10⁻² − 4,0 × 10⁻⁴} = 1,7 × 10⁻⁵ et pKA = −log KA = 4,8."
+}
+],
+"notion": "Déterminer un pKA à partir du pH"
+},
+{
+"id": "ch8-q206",
+"carte": "ch8-p1-force-acides-bases-15",
+"type": "expr",
+"theme": "Mesure de conductivité",
+"enonce": "Une mesure de conductivité donne le taux d'avancement final τ de la réaction d'un acide faible AH avec l'eau. La concentration apportée est C.",
+"consigne": "Exprimer KA en fonction de τ, C et c°.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "KA = {τ² × C|(1 − τ) × c°}",
+"fautes": [
+{
+"r": "KA = {τ × C|(1 − τ) × c°}",
+"e": "[H₃O⁺] et [A⁻] valent chacune τ × C : leur produit fait apparaître τ²."
+},
+{
+"r": "KA = {τ² × C|(1 + τ) × c°}",
+"e": "L'acide AH est consommé : [AH] = (1 − τ) × C."
+},
+{
+"r": "KA = {τ² × C|c°}",
+"e": "Tu as pris [AH] = C, mais une partie de l'acide a réagi."
+},
+{
+"r": "KA = {(1 − τ) × c°|τ² × C}",
+"e": "Rapport inversé : les produits de la réaction vont au numérateur."
+}
+],
+"correction": "[H₃O⁺] = [A⁻] = τ × C et [AH] = (1 − τ) × C, donc KA = {(τ × C)²|(1 − τ) × C × c°}. On simplifie par C.",
+"figCorr": null,
+"notion": "KA en fonction de τ",
+"autre": "ch8-q214"
+},
+{
+"id": "ch8-q214",
+"carte": "ch8-p1-force-acides-bases-15",
+"type": "calcul",
+"theme": "Acide benzoïque",
+"enonce": "Une mesure de conductivité donne le taux d'avancement final de la réaction de l'acide benzoïque avec l'eau : τ = 0,16 pour C = 2,0 × 10⁻³ mol·L⁻¹.",
+"consigne": "Calculer le pKA de l'acide.",
+"donnees": "KA = {τ² × C|(1 − τ) × c°}",
+"fig": null,
+"tableau": null,
+"bonne": "pKA = 4,2",
+"fautes": [
+{
+"r": "pKA = 3,4",
+"e": "Tu as oublié le carré : c'est τ² au numérateur."
+},
+{
+"r": "pKA = 1,5",
+"e": "Tu as oublié de multiplier par C."
+},
+{
+"r": "pKA = 0,8",
+"e": "Tu as calculé −log τ. Il faut d'abord calculer KA."
+}
+],
+"correction": "KA = {0,16² × 2,0 × 10⁻³|1 − 0,16} = 6,1 × 10⁻⁵, donc pKA = −log KA = 4,2.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "Une mesure de conductivité donne le taux d'avancement final de la réaction de l'acide éthanoïque avec l'eau : τ = 0,039 pour C = 1,0 × 10⁻² mol·L⁻¹.",
+"bonne": "pKA = 4,8",
+"fautes": [
+{
+"r": "pKA = 3,4",
+"e": "Tu as oublié le carré : c'est τ² au numérateur."
+},
+{
+"r": "pKA = 2,8",
+"e": "Tu as oublié de multiplier par C."
+},
+{
+"r": "pKA = 1,4",
+"e": "Tu as calculé −log τ. Il faut d'abord calculer KA."
+}
+],
+"correction": "KA = {0,039² × 1,0 × 10⁻²|1 − 0,039} = 1,6 × 10⁻⁵, donc pKA = −log KA = 4,8."
+},
+{
+"theme": "Acide méthanoïque",
+"enonce": "Une mesure de conductivité donne le taux d'avancement final de la réaction de l'acide méthanoïque avec l'eau : τ = 0,33 pour C = 1,0 × 10⁻³ mol·L⁻¹.",
+"bonne": "pKA = 3,8",
+"fautes": [
+{
+"r": "pKA = 3,3",
+"e": "Tu as oublié le carré : c'est τ² au numérateur."
+},
+{
+"r": "pKA = 0,8",
+"e": "Tu as oublié de multiplier par C."
+},
+{
+"r": "pKA = 0,5",
+"e": "Tu as calculé −log τ. Il faut d'abord calculer KA."
+}
+],
+"correction": "KA = {0,33² × 1,0 × 10⁻³|1 − 0,33} = 1,6 × 10⁻⁴, donc pKA = −log KA = 3,8."
+}
+],
+"notion": "pKA à partir de τ"
+},
+{
+"id": "ch8-q218",
+"carte": "ch8-p1-force-acides-bases-15",
+"type": "raison",
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque, noté AH, est un acide faible. On étudie sa réaction avec l'eau. Le taux d'avancement final τ est solution d'une équation du second degré. On trouve τ₁ = 0,085 et τ₂ = −0,093.",
+"consigne": "Choisir, en justifiant, la valeur du taux d'avancement final.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "τ₁, car τ₂ est négatif.",
+"fautes": [
+{
+"r": "τ₂, car c'est la plus petite valeur.",
+"e": "Un taux d'avancement est compris entre 0 et 1 : il ne peut pas être négatif."
+},
+{
+"r": "τ₁, car la transformation est totale.",
+"e": "Le choix est juste, mais pas l'argument : τ₁ = 0,085 est inférieur à 1, la transformation n'est pas totale."
+},
+{
+"r": "Les deux, car l'équation a deux solutions.",
+"e": "Le système n'a qu'un seul état final : une seule des deux valeurs est possible."
+}
+],
+"correction": "Le taux d'avancement final est compris entre 0 et 1. Seule la solution positive convient : τ = 0,085.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide benzoïque",
+"enonce": "L'acide benzoïque, noté AH, est un acide faible. On étudie sa réaction avec l'eau. Le taux d'avancement final τ est solution d'une équation du second degré. On trouve τ₁ = 0,22 et τ₂ = −0,28.",
+"fautes": [
+{
+"r": "τ₂, car c'est la plus petite valeur.",
+"e": "Un taux d'avancement est compris entre 0 et 1 : il ne peut pas être négatif."
+},
+{
+"r": "τ₁, car la transformation est totale.",
+"e": "Le choix est juste, mais pas l'argument : τ₁ = 0,22 est inférieur à 1, la transformation n'est pas totale."
+},
+{
+"r": "Les deux, car l'équation a deux solutions.",
+"e": "Le système n'a qu'un seul état final : une seule des deux valeurs est possible."
+}
+],
+"correction": "Le taux d'avancement final est compris entre 0 et 1. Seule la solution positive convient : τ = 0,22."
+},
+{
+"theme": "Acide méthanoïque",
+"enonce": "L'acide méthanoïque, noté AH, est un acide faible. On étudie sa réaction avec l'eau. Le taux d'avancement final τ est solution d'une équation du second degré. On trouve τ₁ = 0,16 et τ₂ = −0,19.",
+"fautes": [
+{
+"r": "τ₂, car c'est la plus petite valeur.",
+"e": "Un taux d'avancement est compris entre 0 et 1 : il ne peut pas être négatif."
+},
+{
+"r": "τ₁, car la transformation est totale.",
+"e": "Le choix est juste, mais pas l'argument : τ₁ = 0,16 est inférieur à 1, la transformation n'est pas totale."
+},
+{
+"r": "Les deux, car l'équation a deux solutions.",
+"e": "Le système n'a qu'un seul état final : une seule des deux valeurs est possible."
+}
+],
+"correction": "Le taux d'avancement final est compris entre 0 et 1. Seule la solution positive convient : τ = 0,16."
+}
+],
+"notion": "Choisir entre deux valeurs de τ"
+},
+{
+"id": "ch8-q207",
+"carte": "ch8-p1-force-acides-bases-18",
+"type": "calcul",
+"theme": "Conservateur E210",
+"enonce": "L'acide benzoïque (E210) est un conservateur. On étudie une solution de concentration apportée C = 1,0 × 10⁻³ mol·L⁻¹. La valeur h de [H₃O⁺], en mol·L⁻¹, vérifie :<br>h² + KA × h − KA × C = 0.",
+"consigne": "Calculer le pH de la solution.",
+"donnees": "KA = 6,3 × 10⁻⁵",
+"fig": null,
+"tableau": null,
+"bonne": "pH = 3,7",
+"fautes": [
+{
+"r": "pH = 3,0",
+"e": "C'est le pH d'un acide fort. Ici, la réaction avec l'eau est limitée."
+},
+{
+"r": "pH = 4,2",
+"e": "C'est le pKA du couple, pas le pH de la solution."
+},
+{
+"r": "pH = 3,5",
+"e": "Erreur de signe : la racine positive est h = {−KA + √Δ|2}."
+}
+],
+"correction": "Δ = KA² + 4 KA × C = 2,6 × 10⁻⁷. La racine positive est h = {−KA + √Δ|2} = 2,2 × 10⁻⁴, donc pH = −log h = 3,7.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Venin de fourmi",
+"enonce": "L'acide méthanoïque est présent dans le venin des fourmis. On étudie une solution de concentration apportée C = 1,0 × 10⁻³ mol·L⁻¹. La valeur h de [H₃O⁺], en mol·L⁻¹, vérifie :<br>h² + KA × h − KA × C = 0.",
+"donnees": "KA = 1,6 × 10⁻⁴",
+"bonne": "pH = 3,5",
+"fautes": [
+{
+"r": "pH = 3,0",
+"e": "C'est le pH d'un acide fort. Ici, la réaction avec l'eau est limitée."
+},
+{
+"r": "pH = 3,8",
+"e": "C'est le pKA du couple, pas le pH de la solution."
+},
+{
+"r": "pH = 3,3",
+"e": "Erreur de signe : la racine positive est h = {−KA + √Δ|2}."
+}
+],
+"correction": "Δ = KA² + 4 KA × C = 6,7 × 10⁻⁷. La racine positive est h = {−KA + √Δ|2} = 3,3 × 10⁻⁴, donc pH = −log h = 3,5."
+},
+{
+"theme": "Lait fermenté",
+"enonce": "L'acide lactique se forme dans le lait fermenté. On étudie une solution de concentration apportée C = 5,0 × 10⁻⁴ mol·L⁻¹. La valeur h de [H₃O⁺], en mol·L⁻¹, vérifie :<br>h² + KA × h − KA × C = 0.",
+"donnees": "KA = 1,3 × 10⁻⁴",
+"fautes": [
+{
+"r": "pH = 3,3",
+"e": "C'est le pH d'un acide fort. Ici, la réaction avec l'eau est limitée."
+},
+{
+"r": "pH = 3,9",
+"e": "C'est le pKA du couple, pas le pH de la solution."
+},
+{
+"r": "pH = 3,5",
+"e": "Erreur de signe : la racine positive est h = {−KA + √Δ|2}."
+}
+],
+"correction": "Δ = KA² + 4 KA × C = 2,8 × 10⁻⁷. La racine positive est h = {−KA + √Δ|2} = 2,0 × 10⁻⁴, donc pH = −log h = 3,7."
+},
+{
+"theme": "Vinaigre très dilué",
+"enonce": "L'acide éthanoïque est l'acide du vinaigre. On étudie une solution de concentration apportée C = 1,0 × 10⁻⁴ mol·L⁻¹. La valeur h de [H₃O⁺], en mol·L⁻¹, vérifie :<br>h² + KA × h − KA × C = 0.",
+"donnees": "KA = 1,6 × 10⁻⁵",
+"bonne": "pH = 4,5",
+"fautes": [
+{
+"r": "pH = 4,0",
+"e": "C'est le pH d'un acide fort. Ici, la réaction avec l'eau est limitée."
+},
+{
+"r": "pH = 4,8",
+"e": "C'est le pKA du couple, pas le pH de la solution."
+},
+{
+"r": "pH = 4,3",
+"e": "Erreur de signe : la racine positive est h = {−KA + √Δ|2}."
+}
+],
+"correction": "Δ = KA² + 4 KA × C = 6,7 × 10⁻⁹. La racine positive est h = {−KA + √Δ|2} = 3,3 × 10⁻⁵, donc pH = −log h = 4,5."
+}
+],
+"notion": "pH d'un acide faible"
+},
+{
+"id": "ch8-q208",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "schema",
+"theme": "Acide de la betterave",
+"enonce": "L'acide malonique, noté H₂A, est présent dans la betterave. On donne son diagramme de distribution à 25 °C.",
+"consigne": "Déterminer la valeur du pKA du couple HA⁻ / A²⁻. Justifier.",
+"donnees": null,
+"fig": {
+"type": "distribution",
+"pKA": [
+2.8,
+5.7
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+0,
+9
+],
+"et": [
+1.4,
+4.25,
+7.35
+],
+"pas": 0.5
+},
+"tableau": null,
+"bonne": "5,7, car [HA⁻] = [A²⁻] à ce pH.",
+"fautes": [
+{
+"r": "2,8, car deux courbes se croisent à ce pH.",
+"e": "C'est le croisement de H₂A et HA⁻ : le pKA de l'autre couple."
+},
+{
+"r": "4,2, car HA⁻ est maximale à ce pH.",
+"e": "Le pKA se lit au croisement des courbes de HA⁻ et A²⁻, pas à un maximum."
+},
+{
+"r": "7,2, car A²⁻ est presque seule à ce pH.",
+"e": "Le pKA se lit là où les deux espèces du couple sont en quantités égales."
+}
+],
+"correction": "Quand [A²⁻] = [HA⁻], pH = pKA + log 1 = pKA. Les deux courbes se croisent à pH = 5,7.",
+"figCorr": {
+"type": "distribution",
+"pKA": [
+2.8,
+5.7
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+0,
+9
+],
+"et": [
+1.4,
+4.25,
+7.35
+],
+"pas": 0.5,
+"repere": {
+"x": 5.7,
+"y": 49.9685466634075,
+"t": "pKA = 5,7"
+}
+},
+"variantes": [
+{
+"theme": "Acide de l'oseille",
+"enonce": "L'acide oxalique, noté H₂A, est présent dans l'oseille. On donne son diagramme de distribution à 25 °C.",
+"fig": {
+"type": "distribution",
+"pKA": [
+1.3,
+4.3
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+0,
+7
+],
+"et": [
+0.65,
+2.8,
+5.65
+],
+"pas": 0.5
+},
+"bonne": "4,3, car [HA⁻] = [A²⁻] à ce pH.",
+"fautes": [
+{
+"r": "1,3, car deux courbes se croisent à ce pH.",
+"e": "C'est le croisement de H₂A et HA⁻ : le pKA de l'autre couple."
+},
+{
+"r": "2,8, car HA⁻ est maximale à ce pH.",
+"e": "Le pKA se lit au croisement des courbes de HA⁻ et A²⁻, pas à un maximum."
+},
+{
+"r": "5,8, car A²⁻ est presque seule à ce pH.",
+"e": "Le pKA se lit là où les deux espèces du couple sont en quantités égales."
+}
+],
+"correction": "Quand [A²⁻] = [HA⁻], pH = pKA + log 1 = pKA. Les deux courbes se croisent à pH = 4,3.",
+"figCorr": {
+"type": "distribution",
+"pKA": [
+1.3,
+4.3
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+0,
+7
+],
+"et": [
+0.65,
+2.8,
+5.65
+],
+"pas": 0.5,
+"repere": {
+"x": 4.3,
+"y": 49.97501249375313,
+"t": "pKA = 4,3"
+}
+}
+},
+{
+"theme": "Acide succinique",
+"enonce": "L'acide succinique, noté H₂A, se forme dans la pâte à pizza. On donne son diagramme de distribution à 25 °C.",
+"consigne": "Déterminer la valeur du pKA du couple H₂A / HA⁻. Justifier.",
+"fig": {
+"type": "distribution",
+"pKA": [
+4.2,
+5.6
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+2,
+8
+],
+"et": [
+3.1,
+4.9,
+6.8
+],
+"pas": 0.5
+},
+"bonne": "4,2, car [H₂A] = [HA⁻] à ce pH.",
+"fautes": [
+{
+"r": "5,6, car deux courbes se croisent à ce pH.",
+"e": "C'est le croisement de HA⁻ et A²⁻ : le pKA de l'autre couple."
+},
+{
+"r": "4,9, car HA⁻ est maximale à ce pH.",
+"e": "Le pKA se lit au croisement des courbes de H₂A et HA⁻, pas à un maximum."
+},
+{
+"r": "3,2, car H₂A est presque seule à ce pH.",
+"e": "Le pKA se lit là où les deux espèces du couple sont en quantités égales."
+}
+],
+"correction": "Quand [HA⁻] = [H₂A], pH = pKA + log 1 = pKA. Les deux courbes se croisent à pH = 4,2.",
+"figCorr": {
+"type": "distribution",
+"pKA": [
+4.2,
+5.6
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+2,
+8
+],
+"et": [
+3.1,
+4.9,
+6.8
+],
+"pas": 0.5,
+"repere": {
+"x": 4.2,
+"y": 49.024156586626326,
+"t": "pKA = 4,2",
+"g": 1
+}
+}
+},
+{
+"theme": "Acide de la pomme",
+"enonce": "L'acide malique, noté H₂A, est présent dans la pomme. On donne son diagramme de distribution à 25 °C.",
+"consigne": "Déterminer la valeur du pKA du couple H₂A / HA⁻. Justifier.",
+"fig": {
+"type": "distribution",
+"pKA": [
+3.4,
+5.1
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+1,
+8
+],
+"et": [
+2.2,
+4.25,
+6.55
+],
+"pas": 0.5
+},
+"bonne": "3,4, car [H₂A] = [HA⁻] à ce pH.",
+"fautes": [
+{
+"r": "5,1, car deux courbes se croisent à ce pH.",
+"e": "C'est le croisement de HA⁻ et A²⁻ : le pKA de l'autre couple."
+},
+{
+"r": "4,2, car HA⁻ est maximale à ce pH.",
+"e": "Le pKA se lit au croisement des courbes de H₂A et HA⁻, pas à un maximum."
+},
+{
+"r": "2,4, car H₂A est presque seule à ce pH.",
+"e": "Le pKA se lit là où les deux espèces du couple sont en quantités égales."
+}
+],
+"correction": "Quand [HA⁻] = [H₂A], pH = pKA + log 1 = pKA. Les deux courbes se croisent à pH = 3,4.",
+"figCorr": {
+"type": "distribution",
+"pKA": [
+3.4,
+5.1
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"x": [
+1,
+8
+],
+"et": [
+2.2,
+4.25,
+6.55
+],
+"pas": 0.5,
+"repere": {
+"x": 3.4,
+"y": 49.5061116057619,
+"t": "pKA = 3,4",
+"g": 1
+}
+}
+}
+],
+"notion": "pKA sur un diagramme de distribution"
+},
+{
+"id": "ch8-q217",
+"carte": "ch8-p1-force-acides-bases-19",
+"type": "raison",
+"theme": "Acide lactique",
+"enonce": "Un titrage donne pKA = 3,8 pour l'acide lactique, avec une incertitude-type u(pKA) = 0,1. La valeur de référence est pKA(réf) = 3,9.",
+"consigne": "Indiquer, en justifiant, si le résultat est compatible avec la valeur de référence.",
+"donnees": "z = {∣pKA − pKA(réf)∣|u(pKA)}<br>Compatible si z ≤ 2",
+"fig": null,
+"tableau": null,
+"bonne": "Oui, car z = 1,0 est inférieur à 2.",
+"fautes": [
+{
+"r": "Non, car z = 1,0 n'est pas égal à 0.",
+"e": "Un petit écart est normal : il faut le comparer à l'incertitude-type."
+},
+{
+"r": "Non, car les deux valeurs sont différentes.",
+"e": "Deux valeurs différentes peuvent être compatibles : on calcule z."
+},
+{
+"r": "Oui, car les deux valeurs sont presque égales.",
+"e": "La conclusion est juste, mais il faut un argument chiffré : on calcule z."
+}
+],
+"correction": "z = {3,9 − 3,8|0,1} = 1,0. z ≤ 2 : l'écart s'explique par les incertitudes de mesure.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "Un titrage donne pKA = 4,4 pour l'acide éthanoïque, avec une incertitude-type u(pKA) = 0,1. La valeur de référence est pKA(réf) = 4,8.",
+"bonne": "Non, car z = 4,0 est supérieur à 2.",
+"fautes": [
+{
+"r": "Oui, car z = 4,0 est supérieur à 2.",
+"e": "Le calcul est juste, mais z doit être inférieur à 2 pour conclure à la compatibilité."
+},
+{
+"r": "Oui, car les deux valeurs sont presque égales.",
+"e": "L'écart vaut 4,0 fois l'incertitude-type : c'est trop."
+},
+{
+"r": "Non, car les deux valeurs sont différentes.",
+"e": "La conclusion est juste, mais il faut un argument chiffré : on calcule z."
+}
+],
+"correction": "z = {4,8 − 4,4|0,1} = 4,0. z > 2 : l'écart est trop grand pour s'expliquer par les incertitudes de mesure."
+},
+{
+"theme": "Acide ascorbique",
+"enonce": "Un titrage donne pKA = 4,3 pour l'acide ascorbique, avec une incertitude-type u(pKA) = 0,2. La valeur de référence est pKA(réf) = 4,2.",
+"bonne": "Oui, car z = 0,5 est inférieur à 2.",
+"fautes": [
+{
+"r": "Non, car z = 0,5 n'est pas égal à 0.",
+"e": "Un petit écart est normal : il faut le comparer à l'incertitude-type."
+},
+{
+"r": "Non, car les deux valeurs sont différentes.",
+"e": "Deux valeurs différentes peuvent être compatibles : on calcule z."
+},
+{
+"r": "Oui, car les deux valeurs sont presque égales.",
+"e": "La conclusion est juste, mais il faut un argument chiffré : on calcule z."
+}
+],
+"correction": "z = {4,3 − 4,2|0,2} = 0,5. z ≤ 2 : l'écart s'explique par les incertitudes de mesure."
+}
+],
+"notion": "Comparer à une valeur de référence"
+}
+]
+},
+{
+"titre": "Prédominance et distribution",
+"questions": [
+{
+"id": "ch8-q301",
+"carte": "ch8-p1-force-acides-bases-22",
+"type": "schema",
+"theme": "Odeur de poisson",
+"enonce": "L'odeur du poisson est due à la triméthylamine. On étudie le couple (CH₃)₃NH⁺ / (CH₃)₃N.",
+"consigne": "Choisir le diagramme de prédominance de ce couple.",
+"donnees": "pKA = 9,8 à 25 °C",
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "predominance",
+"pKA": [
+9.8
+],
+"noms": [
+"(CH₃)₃NH⁺",
+"(CH₃)₃N"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "predominance",
+"pKA": [
+9.8
+],
+"noms": [
+"(CH₃)₃N",
+"(CH₃)₃NH⁺"
+]
+},
+"e": "Espèces inversées : aux petits pH, c'est la forme acide qui prédomine."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+7.0
+],
+"noms": [
+"(CH₃)₃NH⁺",
+"(CH₃)₃N"
+]
+},
+"e": "La frontière est le pKA du couple, pas pH = 7."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+4.2
+],
+"noms": [
+"(CH₃)₃NH⁺",
+"(CH₃)₃N"
+]
+},
+"e": "Tu as calculé 14 − 9,8. La frontière est directement le pKA."
+}
+],
+"correction": "La frontière est à pH = pKA = 9,8. La forme acide prédomine à gauche, la forme basique à droite.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Pollution d'une rivière",
+"enonce": "Une rivière est polluée par de l'ammoniac. On étudie le couple NH₄⁺ / NH₃.",
+"donnees": "pKA = 9,2 à 25 °C",
+"bonne": {
+"type": "predominance",
+"pKA": [
+9.2
+],
+"noms": [
+"NH₄⁺",
+"NH₃"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "predominance",
+"pKA": [
+9.2
+],
+"noms": [
+"NH₃",
+"NH₄⁺"
+]
+},
+"e": "Espèces inversées : aux petits pH, c'est la forme acide qui prédomine."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+7.0
+],
+"noms": [
+"NH₄⁺",
+"NH₃"
+]
+},
+"e": "La frontière est le pKA du couple, pas pH = 7."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+4.8
+],
+"noms": [
+"NH₄⁺",
+"NH₃"
+]
+},
+"e": "Tu as calculé 14 − 9,2. La frontière est directement le pKA."
+}
+],
+"correction": "La frontière est à pH = pKA = 9,2. La forme acide prédomine à gauche, la forme basique à droite."
+},
+{
+"theme": "Vinaigre",
+"enonce": "Le vinaigre contient de l'acide éthanoïque. On étudie le couple CH₃COOH / CH₃COO⁻.",
+"donnees": "pKA = 4,8 à 25 °C",
+"bonne": {
+"type": "predominance",
+"pKA": [
+4.8
+],
+"noms": [
+"CH₃COOH",
+"CH₃COO⁻"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "predominance",
+"pKA": [
+4.8
+],
+"noms": [
+"CH₃COO⁻",
+"CH₃COOH"
+]
+},
+"e": "Espèces inversées : aux petits pH, c'est la forme acide qui prédomine."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+7.0
+],
+"noms": [
+"CH₃COOH",
+"CH₃COO⁻"
+]
+},
+"e": "La frontière est le pKA du couple, pas pH = 7."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+9.2
+],
+"noms": [
+"CH₃COOH",
+"CH₃COO⁻"
+]
+},
+"e": "Tu as calculé 14 − 4,8. La frontière est directement le pKA."
+}
+],
+"correction": "La frontière est à pH = pKA = 4,8. La forme acide prédomine à gauche, la forme basique à droite."
+},
+{
+"theme": "Traitement des ruches",
+"enonce": "L'acide méthanoïque est utilisé pour traiter les ruches. On étudie le couple HCOOH / HCOO⁻.",
+"donnees": "pKA = 3,8 à 25 °C",
+"bonne": {
+"type": "predominance",
+"pKA": [
+3.8
+],
+"noms": [
+"HCOOH",
+"HCOO⁻"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "predominance",
+"pKA": [
+3.8
+],
+"noms": [
+"HCOO⁻",
+"HCOOH"
+]
+},
+"e": "Espèces inversées : aux petits pH, c'est la forme acide qui prédomine."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+7.0
+],
+"noms": [
+"HCOOH",
+"HCOO⁻"
+]
+},
+"e": "La frontière est le pKA du couple, pas pH = 7."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+10.2
+],
+"noms": [
+"HCOOH",
+"HCOO⁻"
+]
+},
+"e": "Tu as calculé 14 − 3,8. La frontière est directement le pKA."
+}
+],
+"correction": "La frontière est à pH = pKA = 3,8. La forme acide prédomine à gauche, la forme basique à droite."
+}
+],
+"notion": "Diagramme de prédominance"
+},
+{
+"id": "ch8-q312",
+"carte": "ch8-p1-force-acides-bases-23",
+"type": "schema",
+"theme": "Eau gazeuse",
+"enonce": "Le dioxyde de carbone dissous dans l'eau est associé à deux couples acide-base.",
+"consigne": "Choisir le diagramme de prédominance de ces trois espèces.",
+"donnees": "pKA(CO₂,H₂O / HCO₃⁻) = 6,4<br>pKA(HCO₃⁻ / CO₃²⁻) = 10,3",
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "predominance",
+"pKA": [
+6.4,
+10.3
+],
+"noms": [
+"CO₂,H₂O",
+"HCO₃⁻",
+"CO₃²⁻"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "predominance",
+"pKA": [
+6.4,
+10.3
+],
+"noms": [
+"CO₃²⁻",
+"HCO₃⁻",
+"CO₂,H₂O"
+]
+},
+"e": "Ordre inversé : aux petits pH, c'est l'espèce la plus acide, CO₂,H₂O, qui prédomine."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+6.4,
+10.3
+],
+"noms": [
+"HCO₃⁻",
+"CO₂,H₂O",
+"CO₃²⁻"
+]
+},
+"e": "HCO₃⁻ appartient aux deux couples : son domaine est entre les deux pKA."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+3.7,
+7.6
+],
+"noms": [
+"CO₂,H₂O",
+"HCO₃⁻",
+"CO₃²⁻"
+]
+},
+"e": "Tu as calculé 14 − pKA. Les frontières sont directement les pKA : 6,4 et 10,3."
+}
+],
+"correction": "De gauche à droite, on place les espèces de la plus acide à la plus basique. Les frontières sont les deux pKA : 6,4 et 10,3.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide malonique",
+"enonce": "L'acide malonique, noté H₂A, est associé à deux couples acide-base.",
+"donnees": "pKA(H₂A / HA⁻) = 2,8<br>pKA(HA⁻ / A²⁻) = 5,7",
+"bonne": {
+"type": "predominance",
+"pKA": [
+2.8,
+5.7
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "predominance",
+"pKA": [
+2.8,
+5.7
+],
+"noms": [
+"A²⁻",
+"HA⁻",
+"H₂A"
+]
+},
+"e": "Ordre inversé : aux petits pH, c'est l'espèce la plus acide, H₂A, qui prédomine."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+2.8,
+5.7
+],
+"noms": [
+"HA⁻",
+"H₂A",
+"A²⁻"
+]
+},
+"e": "HA⁻ appartient aux deux couples : son domaine est entre les deux pKA."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+8.3,
+11.2
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+]
+},
+"e": "Tu as calculé 14 − pKA. Les frontières sont directement les pKA : 2,8 et 5,7."
+}
+],
+"correction": "De gauche à droite, on place les espèces de la plus acide à la plus basique. Les frontières sont les deux pKA : 2,8 et 5,7."
+},
+{
+"theme": "Vitamine C",
+"enonce": "La vitamine C, notée H₂A, est associée à deux couples acide-base.",
+"donnees": "pKA(H₂A / HA⁻) = 4,2<br>pKA(HA⁻ / A²⁻) = 11,6",
+"bonne": {
+"type": "predominance",
+"pKA": [
+4.2,
+11.6
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "predominance",
+"pKA": [
+4.2,
+11.6
+],
+"noms": [
+"A²⁻",
+"HA⁻",
+"H₂A"
+]
+},
+"e": "Ordre inversé : aux petits pH, c'est l'espèce la plus acide, H₂A, qui prédomine."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+4.2,
+11.6
+],
+"noms": [
+"HA⁻",
+"H₂A",
+"A²⁻"
+]
+},
+"e": "HA⁻ appartient aux deux couples : son domaine est entre les deux pKA."
+},
+{
+"r": {
+"type": "predominance",
+"pKA": [
+2.4,
+9.8
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+]
+},
+"e": "Tu as calculé 14 − pKA. Les frontières sont directement les pKA : 4,2 et 11,6."
+}
+],
+"correction": "De gauche à droite, on place les espèces de la plus acide à la plus basique. Les frontières sont les deux pKA : 4,2 et 11,6."
+}
+],
+"notion": "Prédominance de trois espèces"
+},
+{
+"id": "ch8-q302",
+"carte": "ch8-p1-force-acides-bases-22",
+"type": "raison",
+"theme": "Anesthésie locale",
+"enonce": "La lidocaïne, notée B, est un anesthésique local. Elle est injectée dans des tissus dont le pH est égal à 7,4.",
+"consigne": "Indiquer, en justifiant, la forme prédominante de la lidocaïne dans ces tissus.",
+"donnees": "pKA(BH⁺ / B) = 7,9",
+"fig": null,
+"tableau": null,
+"bonne": "BH⁺, car pH < pKA.",
+"fautes": [
+{
+"r": "B, car pH < pKA.",
+"e": "La comparaison est juste, mais si pH < pKA, c'est la forme acide qui prédomine."
+},
+{
+"r": "BH⁺, car pH > pKA.",
+"e": "La forme est juste, mais 7,4 est inférieur à 7,9."
+},
+{
+"r": "B, car pH > 7.",
+"e": "On compare le pH au pKA du couple, pas à 7."
+}
+],
+"correction": "pH = 7,4 < pKA = 7,9 : la forme acide BH⁺ prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+7.9
+],
+"noms": [
+"BH⁺",
+"B"
+],
+"pH": [
+7.4
+]
+},
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-23",
+"theme": "Lait",
+"enonce": "Le lait contient de l'acide lactique, noté AH. Le pH d'un lait frais est égal à 6,6.",
+"consigne": "Indiquer, en justifiant, la forme prédominante de l'acide lactique dans ce lait.",
+"donnees": "pKA(AH / A⁻) = 3,9",
+"bonne": "A⁻, car pH > pKA.",
+"fautes": [
+{
+"r": "AH, car pH > pKA.",
+"e": "La comparaison est juste, mais si pH > pKA, c'est la forme basique qui prédomine."
+},
+{
+"r": "A⁻, car pH < pKA.",
+"e": "La forme est juste, mais 6,6 est supérieur à 3,9."
+},
+{
+"r": "AH, car pH < 7.",
+"e": "On compare le pH au pKA du couple, pas à 7."
+}
+],
+"correction": "pH = 6,6 > pKA = 3,9 : la forme basique A⁻ prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+3.9
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"pH": [
+6.6
+]
+}
+},
+{
+"theme": "Jus de kiwi",
+"enonce": "Le kiwi contient de l'acide ascorbique, noté AH. Le pH d'un jus de kiwi est égal à 3,3.",
+"consigne": "Indiquer, en justifiant, la forme prédominante de l'acide ascorbique dans ce jus.",
+"donnees": "pKA(AH / A⁻) = 4,2",
+"bonne": "AH, car pH < pKA.",
+"fautes": [
+{
+"r": "A⁻, car pH < pKA.",
+"e": "La comparaison est juste, mais si pH < pKA, c'est la forme acide qui prédomine."
+},
+{
+"r": "AH, car pH > pKA.",
+"e": "La forme est juste, mais 3,3 est inférieur à 4,2."
+},
+{
+"r": "AH, car pH < 7.",
+"e": "La forme est juste, mais on compare le pH au pKA du couple, pas à 7."
+}
+],
+"correction": "pH = 3,3 < pKA = 4,2 : la forme acide AH prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+4.2
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"pH": [
+3.3
+]
+}
+},
+{
+"carte": "ch8-p1-force-acides-bases-23",
+"theme": "Crème pour le visage",
+"enonce": "Une crème contient de l'acide sorbique, noté AH. Son pH est égal à 5,5.",
+"consigne": "Indiquer, en justifiant, la forme prédominante de l'acide sorbique dans cette crème.",
+"donnees": "pKA(AH / A⁻) = 4,8",
+"bonne": "A⁻, car pH > pKA.",
+"fautes": [
+{
+"r": "AH, car pH > pKA.",
+"e": "La comparaison est juste, mais si pH > pKA, c'est la forme basique qui prédomine."
+},
+{
+"r": "A⁻, car pH < pKA.",
+"e": "La forme est juste, mais 5,5 est supérieur à 4,8."
+},
+{
+"r": "AH, car pH < 7.",
+"e": "On compare le pH au pKA du couple, pas à 7."
+}
+],
+"correction": "pH = 5,5 > pKA = 4,8 : la forme basique A⁻ prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+4.8
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"pH": [
+5.5
+]
+}
+},
+{
+"carte": "ch8-p1-force-acides-bases-23",
+"theme": "Captage du CO₂",
+"enonce": "L'éthanolamine, notée B, sert à capter le CO₂. On prépare une solution de pH égal à 11,1.",
+"consigne": "Indiquer, en justifiant, la forme prédominante de l'éthanolamine dans cette solution.",
+"donnees": "pKA(BH⁺ / B) = 9,5",
+"bonne": "B, car pH > pKA.",
+"fautes": [
+{
+"r": "BH⁺, car pH > pKA.",
+"e": "La comparaison est juste, mais si pH > pKA, c'est la forme basique qui prédomine."
+},
+{
+"r": "B, car pH < pKA.",
+"e": "La forme est juste, mais 11,1 est supérieur à 9,5."
+},
+{
+"r": "B, car pH > 7.",
+"e": "La forme est juste, mais on compare le pH au pKA du couple, pas à 7."
+}
+],
+"correction": "pH = 11,1 > pKA = 9,5 : la forme basique B prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+9.5
+],
+"noms": [
+"BH⁺",
+"B"
+],
+"pH": [
+11.1
+]
+}
+}
+],
+"notion": "Espèce prédominante dans un milieu"
+},
+{
+"id": "ch8-q303",
+"carte": "ch8-p1-force-acides-bases-23",
+"type": "raison",
+"theme": "Kétoprofène",
+"enonce": "Le kétoprofène, noté AH, est un anti-inflammatoire pris par voie orale. Le pH vaut 1,5 dans l'estomac et 7,0 dans l'intestin.",
+"consigne": "Déterminer la forme prédominante dans chacun de ces milieux.",
+"donnees": "pKA(AH / A⁻) = 4,5",
+"fig": null,
+"tableau": null,
+"bonne": "AH dans l'estomac, A⁻ dans l'intestin",
+"fautes": [
+{
+"r": "A⁻ dans l'estomac, AH dans l'intestin",
+"e": "Règle inversée : la forme acide prédomine quand pH < pKA."
+},
+{
+"r": "AH dans l'estomac et dans l'intestin",
+"e": "Dans l'intestin, pH = 7,0 est supérieur au pKA : A⁻ prédomine."
+},
+{
+"r": "A⁻ dans l'estomac et dans l'intestin",
+"e": "Dans l'estomac, pH = 1,5 est inférieur au pKA : AH prédomine."
+}
+],
+"correction": "Estomac : 1,5 < 4,5, la forme acide AH prédomine. Intestin : 7,0 > 4,5, la forme basique A⁻ prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+4.5
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"pH": [
+1.5,
+7.0
+]
+},
+"variantes": [
+{
+"theme": "Aspirine",
+"enonce": "L'acide acétylsalicylique, noté AH, est un anti-inflammatoire pris par voie orale. Le pH vaut 2,0 dans l'estomac et 6,5 dans l'intestin.",
+"donnees": "pKA(AH / A⁻) = 3,5",
+"fautes": [
+{
+"r": "A⁻ dans l'estomac, AH dans l'intestin",
+"e": "Règle inversée : la forme acide prédomine quand pH < pKA."
+},
+{
+"r": "AH dans l'estomac et dans l'intestin",
+"e": "Dans l'intestin, pH = 6,5 est supérieur au pKA : A⁻ prédomine."
+},
+{
+"r": "A⁻ dans l'estomac et dans l'intestin",
+"e": "Dans l'estomac, pH = 2,0 est inférieur au pKA : AH prédomine."
+}
+],
+"correction": "Estomac : 2,0 < 3,5, la forme acide AH prédomine. Intestin : 6,5 > 3,5, la forme basique A⁻ prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+3.5
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"pH": [
+2.0,
+6.5
+]
+}
+},
+{
+"theme": "Naproxène",
+"enonce": "Le naproxène, noté AH, est un anti-inflammatoire pris par voie orale. Le pH vaut 1,8 dans l'estomac et 7,4 dans l'intestin.",
+"donnees": "pKA(AH / A⁻) = 4,2",
+"fautes": [
+{
+"r": "A⁻ dans l'estomac, AH dans l'intestin",
+"e": "Règle inversée : la forme acide prédomine quand pH < pKA."
+},
+{
+"r": "AH dans l'estomac et dans l'intestin",
+"e": "Dans l'intestin, pH = 7,4 est supérieur au pKA : A⁻ prédomine."
+},
+{
+"r": "A⁻ dans l'estomac et dans l'intestin",
+"e": "Dans l'estomac, pH = 1,8 est inférieur au pKA : AH prédomine."
+}
+],
+"correction": "Estomac : 1,8 < 4,2, la forme acide AH prédomine. Intestin : 7,4 > 4,2, la forme basique A⁻ prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+4.2
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"pH": [
+1.8,
+7.4
+]
+}
+}
+],
+"notion": "Espèce prédominante selon le milieu"
+},
+{
+"id": "ch8-q304",
+"carte": "ch8-p1-force-acides-bases-23",
+"type": "raison",
+"theme": "Acidifiant d'un soda",
+"enonce": "L'acide phosphorique H₃PO₄ (E338) acidifie certains sodas. On étudie un soda de pH égal à 2,6.",
+"consigne": "Déterminer, en justifiant, l'espèce prédominante dans ce soda.",
+"donnees": "pKA(H₃PO₄ / H₂PO₄⁻) = 2,1<br>pKA(H₂PO₄⁻ / HPO₄²⁻) = 7,2<br>pKA(HPO₄²⁻ / PO₄³⁻) = 12,3",
+"fig": null,
+"tableau": null,
+"bonne": "H₂PO₄⁻, car 2,1 < pH < 7,2.",
+"fautes": [
+{
+"r": "HPO₄²⁻, car 2,1 < pH < 7,2.",
+"e": "L'encadrement est juste, mais entre ces deux pKA, c'est l'espèce commune aux deux couples, H₂PO₄⁻, qui prédomine."
+},
+{
+"r": "H₃PO₄, car pH < 7,2.",
+"e": "Il faut aussi comparer le pH au premier pKA : 2,6 > 2,1."
+},
+{
+"r": "H₃PO₄, car pH < 7 : le milieu est acide.",
+"e": "Il faut comparer le pH aux pKA, pas à 7 : 2,6 est supérieur à 2,1."
+}
+],
+"correction": "Le pH est compris entre les deux premiers pKA : c'est l'espèce commune aux deux couples, H₂PO₄⁻, qui prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+2.1,
+7.2,
+12.3
+],
+"noms": [
+"H₃PO₄",
+"H₂PO₄⁻",
+"HPO₄²⁻",
+"PO₄³⁻"
+],
+"pH": [
+2.6
+],
+"x": [
+-1.2,
+15.2
+]
+},
+"variantes": [
+{
+"theme": "Soufre dans le vin",
+"enonce": "Le dioxyde de soufre SO₂ protège le vin de l'oxydation. On étudie un vin de pH égal à 3,4.",
+"consigne": "Déterminer, en justifiant, l'espèce prédominante dans ce vin.",
+"donnees": "pKA(SO₂,H₂O / HSO₃⁻) = 1,8<br>pKA(HSO₃⁻ / SO₃²⁻) = 7,2",
+"bonne": "HSO₃⁻, car 1,8 < pH < 7,2.",
+"fautes": [
+{
+"r": "SO₃²⁻, car 1,8 < pH < 7,2.",
+"e": "L'encadrement est juste, mais entre ces deux pKA, c'est l'espèce commune aux deux couples, HSO₃⁻, qui prédomine."
+},
+{
+"r": "SO₂,H₂O, car pH < 7,2.",
+"e": "Il faut aussi comparer le pH au premier pKA : 3,4 > 1,8."
+},
+{
+"r": "SO₂,H₂O, car pH < 7 : le milieu est acide.",
+"e": "Il faut comparer le pH aux pKA, pas à 7 : 3,4 est supérieur à 1,8."
+}
+],
+"correction": "Le pH est compris entre les deux pKA : c'est l'espèce commune aux deux couples, HSO₃⁻, qui prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+1.8,
+7.2
+],
+"noms": [
+"SO₂,H₂O",
+"HSO₃⁻",
+"SO₃²⁻"
+],
+"pH": [
+3.4
+],
+"x": [
+-3,
+14
+]
+}
+},
+{
+"theme": "Eau minérale",
+"enonce": "Une eau minérale contient du dioxyde de carbone dissous. Son pH est égal à 8,1.",
+"consigne": "Déterminer, en justifiant, l'espèce prédominante dans cette eau.",
+"donnees": "pKA(CO₂,H₂O / HCO₃⁻) = 6,4<br>pKA(HCO₃⁻ / CO₃²⁻) = 10,3",
+"bonne": "HCO₃⁻, car 6,4 < pH < 10,3.",
+"fautes": [
+{
+"r": "CO₃²⁻, car 6,4 < pH < 10,3.",
+"e": "L'encadrement est juste, mais entre ces deux pKA, c'est l'espèce commune aux deux couples, HCO₃⁻, qui prédomine."
+},
+{
+"r": "CO₂,H₂O, car pH < 10,3.",
+"e": "Il faut aussi comparer le pH au premier pKA : 8,1 > 6,4."
+},
+{
+"r": "CO₃²⁻, car pH > 7 : le milieu est basique.",
+"e": "Il faut comparer le pH aux pKA, pas à 7 : 8,1 est inférieur à 10,3."
+}
+],
+"correction": "Le pH est compris entre les deux pKA : c'est l'espèce commune aux deux couples, HCO₃⁻, qui prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+6.4,
+10.3
+],
+"noms": [
+"CO₂,H₂O",
+"HCO₃⁻",
+"CO₃²⁻"
+],
+"pH": [
+8.1
+]
+}
+},
+{
+"theme": "Jus de pomme",
+"enonce": "L'acide malique, noté H₂A, est présent dans la pomme. On étudie un jus de pH égal à 3,9.",
+"consigne": "Déterminer, en justifiant, l'espèce prédominante dans ce jus.",
+"donnees": "pKA(H₂A / HA⁻) = 3,4<br>pKA(HA⁻ / A²⁻) = 5,1",
+"bonne": "HA⁻, car 3,4 < pH < 5,1.",
+"fautes": [
+{
+"r": "A²⁻, car 3,4 < pH < 5,1.",
+"e": "L'encadrement est juste, mais entre ces deux pKA, c'est l'espèce commune aux deux couples, HA⁻, qui prédomine."
+},
+{
+"r": "H₂A, car pH < 5,1.",
+"e": "Il faut aussi comparer le pH au premier pKA : 3,9 > 3,4."
+},
+{
+"r": "H₂A, car pH < 7 : le milieu est acide.",
+"e": "Il faut comparer le pH aux pKA, pas à 7 : 3,9 est supérieur à 3,4."
+}
+],
+"correction": "Le pH est compris entre les deux pKA : c'est l'espèce commune aux deux couples, HA⁻, qui prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+3.4,
+5.1
+],
+"noms": [
+"H₂A",
+"HA⁻",
+"A²⁻"
+],
+"pH": [
+3.9
+]
+}
+}
+],
+"notion": "Espèce prédominante avec deux pKA"
+},
+{
+"id": "ch8-q311",
+"carte": "ch8-p1-force-acides-bases-22",
+"type": "raison",
+"theme": "Bleu de bromothymol",
+"enonce": "Le bleu de bromothymol est un indicateur coloré. En solution, sa forme acide HIn est jaune et sa forme basique In⁻ est bleue. On en verse quelques gouttes dans une solution de pH égal à 4,5.",
+"consigne": "Indiquer, en justifiant, la couleur de la solution.",
+"donnees": "pKA(HIn / In⁻) = 7,1",
+"fig": null,
+"tableau": null,
+"bonne": "Jaune, car la forme HIn prédomine.",
+"fautes": [
+{
+"r": "Bleue, car la forme In⁻ prédomine.",
+"e": "pH = 4,5 est inférieur au pKA : c'est la forme acide HIn qui prédomine."
+},
+{
+"r": "Verte, car HIn et In⁻ sont en quantités égales.",
+"e": "Ce serait vrai seulement à pH = pKA = 7,1."
+},
+{
+"r": "Bleue, car la forme HIn prédomine.",
+"e": "La forme HIn prédomine bien, mais elle est jaune."
+}
+],
+"correction": "pH = 4,5 < pKA = 7,1 : la forme HIn prédomine, la solution est jaune.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+7.1
+],
+"noms": [
+"HIn",
+"In⁻"
+],
+"pH": [
+4.5
+]
+},
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-23",
+"theme": "Rouge de phénol",
+"enonce": "Le rouge de phénol est un indicateur coloré. En solution, sa forme acide HIn est jaune et sa forme basique In⁻ est rouge. On en verse quelques gouttes dans une solution de pH égal à 10,2.",
+"donnees": "pKA(HIn / In⁻) = 7,9",
+"bonne": "Rouge, car la forme In⁻ prédomine.",
+"fautes": [
+{
+"r": "Jaune, car la forme HIn prédomine.",
+"e": "pH = 10,2 est supérieur au pKA : c'est la forme basique In⁻ qui prédomine."
+},
+{
+"r": "Orange, car HIn et In⁻ sont en quantités égales.",
+"e": "Ce serait vrai seulement à pH = pKA = 7,9."
+},
+{
+"r": "Jaune, car la forme In⁻ prédomine.",
+"e": "La forme In⁻ prédomine bien, mais elle est rouge."
+}
+],
+"correction": "pH = 10,2 > pKA = 7,9 : la forme In⁻ prédomine, la solution est rouge.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+7.9
+],
+"noms": [
+"HIn",
+"In⁻"
+],
+"pH": [
+10.2
+]
+}
+},
+{
+"carte": "ch8-p1-force-acides-bases-23",
+"theme": "Vert de bromocrésol",
+"enonce": "Le vert de bromocrésol est un indicateur coloré. En solution, sa forme acide HIn est jaune et sa forme basique In⁻ est bleue. On en verse quelques gouttes dans une solution de pH égal à 6,8.",
+"donnees": "pKA(HIn / In⁻) = 4,7",
+"bonne": "Bleue, car la forme In⁻ prédomine.",
+"fautes": [
+{
+"r": "Jaune, car la forme HIn prédomine.",
+"e": "pH = 6,8 est supérieur au pKA : c'est la forme basique In⁻ qui prédomine."
+},
+{
+"r": "Verte, car HIn et In⁻ sont en quantités égales.",
+"e": "Ce serait vrai seulement à pH = pKA = 4,7."
+},
+{
+"r": "Jaune, car la forme In⁻ prédomine.",
+"e": "La forme In⁻ prédomine bien, mais elle est bleue."
+}
+],
+"correction": "pH = 6,8 > pKA = 4,7 : la forme In⁻ prédomine, la solution est bleue.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+4.7
+],
+"noms": [
+"HIn",
+"In⁻"
+],
+"pH": [
+6.8
+]
+}
+}
+],
+"notion": "Couleur d'un indicateur coloré"
+},
+{
+"id": "ch8-q317",
+"carte": "ch8-p1-force-acides-bases-26",
+"type": "cours",
+"theme": "L'alanine",
+"enonce": "L'alanine a pour formule semi-développée H₂N–CH(CH₃)–COOH.",
+"consigne": "Justifier que cette molécule est un acide α-aminé.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Les groupes –COOH et –NH₂ sont portés par le même atome de carbone.",
+"fautes": [
+{
+"r": "Les groupes –COOH et –NH₂ sont portés par deux atomes de carbone voisins.",
+"e": "Dans un acide α-aminé, les deux groupes sont sur le même atome de carbone."
+},
+{
+"r": "La molécule possède un groupe amide –CO–NH–.",
+"e": "Ce groupe se trouve entre deux acides aminés liés, dans une protéine."
+},
+{
+"r": "La molécule possède un groupe –COOH, ce qui suffit.",
+"e": "C'est vrai pour tout acide carboxylique. Il faut aussi un groupe –NH₂."
+}
+],
+"correction": "Le groupe carboxyle –COOH et le groupe amine –NH₂ sont fixés sur le même atome de carbone, appelé carbone α.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "La sérine",
+"enonce": "La sérine a pour formule semi-développée H₂N–CH(CH₂OH)–COOH."
+}
+],
+"notion": "Reconnaître un acide α-aminé"
+},
+{
+"id": "ch8-q305",
+"carte": "ch8-p1-force-acides-bases-29",
+"type": "raison",
+"theme": "Glycine",
+"enonce": "La glycine est un acide α-aminé présent dans les protéines. On étudie une solution de pH égal à 6,0.",
+"consigne": "Donner la formule de la forme prédominante de la glycine.",
+"donnees": "pKA1 = 2,3 et pKA2 = 9,6",
+"fig": null,
+"tableau": null,
+"bonne": "⁺H₃N–CH₂–COO⁻",
+"fautes": [
+{
+"r": "H₂N–CH₂–COOH",
+"e": "Cette forme ne prédomine jamais : dans l'eau, l'ion H⁺ passe du groupe –COOH au groupe –NH₂."
+},
+{
+"r": "⁺H₃N–CH₂–COOH",
+"e": "C'est la forme prédominante pour pH < 2,3."
+},
+{
+"r": "H₂N–CH₂–COO⁻",
+"e": "C'est la forme prédominante pour pH > 9,6."
+}
+],
+"correction": "2,3 < pH < 9,6 : l'amphion prédomine.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+2.3,
+9.6
+],
+"noms": [
+"cation",
+"amphion",
+"anion"
+],
+"pH": [
+6.0
+]
+},
+"variantes": [
+{
+"theme": "Alanine",
+"enonce": "L'alanine est un acide α-aminé présent dans les protéines. On étudie une solution de pH égal à 1,2.",
+"consigne": "Donner la formule de la forme prédominante de l'alanine.",
+"donnees": "pKA1 = 2,3 et pKA2 = 9,7",
+"bonne": "⁺H₃N–CH(CH₃)–COOH",
+"fautes": [
+{
+"r": "H₂N–CH(CH₃)–COOH",
+"e": "Cette forme ne prédomine jamais : dans l'eau, l'ion H⁺ passe du groupe –COOH au groupe –NH₂."
+},
+{
+"r": "⁺H₃N–CH(CH₃)–COO⁻",
+"e": "C'est la forme prédominante pour 2,3 < pH < 9,7."
+},
+{
+"r": "H₂N–CH(CH₃)–COO⁻",
+"e": "C'est la forme prédominante pour pH > 9,7."
+}
+],
+"correction": "pH = 1,2 < 2,3 : la forme la plus acide prédomine, les deux groupes portent leur ion H⁺.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+2.3,
+9.7
+],
+"noms": [
+"cation",
+"amphion",
+"anion"
+],
+"pH": [
+1.2
+]
+}
+},
+{
+"theme": "Sérine",
+"enonce": "La sérine est un acide α-aminé présent dans les protéines. On étudie une solution de pH égal à 11,5.",
+"consigne": "Donner la formule de la forme prédominante de la sérine.",
+"donnees": "pKA1 = 2,2 et pKA2 = 9,2",
+"bonne": "H₂N–CH(CH₂OH)–COO⁻",
+"fautes": [
+{
+"r": "H₂N–CH(CH₂OH)–COOH",
+"e": "Cette forme ne prédomine jamais : dans l'eau, l'ion H⁺ passe du groupe –COOH au groupe –NH₂."
+},
+{
+"r": "⁺H₃N–CH(CH₂OH)–COOH",
+"e": "C'est la forme prédominante pour pH < 2,2."
+},
+{
+"r": "⁺H₃N–CH(CH₂OH)–COO⁻",
+"e": "C'est la forme prédominante pour 2,2 < pH < 9,2."
+}
+],
+"correction": "pH = 11,5 > 9,2 : la forme la plus basique prédomine, les deux groupes ont perdu leur ion H⁺.",
+"figCorr": {
+"type": "predominance",
+"pKA": [
+2.2,
+9.2
+],
+"noms": [
+"cation",
+"amphion",
+"anion"
+],
+"pH": [
+11.5
+]
+}
+}
+],
+"notion": "Prédominance d'un acide α-aminé"
+},
+{
+"id": "ch8-q309",
+"carte": "ch8-p1-force-acides-bases-23",
+"type": "schema",
+"theme": "Acidité de l'océan",
+"enonce": "Le dioxyde de carbone se dissout dans l'océan. On donne le diagramme de distribution des trois espèces associées.",
+"consigne": "Attribuer chaque courbe à l'espèce correspondante.",
+"donnees": "pKA(CO₂,H₂O / HCO₃⁻) = 6,4<br>pKA(HCO₃⁻ / CO₃²⁻) = 10,3",
+"fig": {
+"type": "distribution",
+"pKA": [
+6.4,
+10.3
+],
+"noms": [
+"2",
+"3",
+"1"
+],
+"x": [
+3,
+14
+],
+"et": [
+4.7,
+8.350000000000001,
+12.15
+],
+"rond": true
+},
+"tableau": null,
+"bonne": "1 : CO₃²⁻ ; 2 : CO₂,H₂O ; 3 : HCO₃⁻",
+"fautes": [
+{
+"r": "1 : CO₂,H₂O ; 2 : HCO₃⁻ ; 3 : CO₃²⁻",
+"e": "CO₂,H₂O est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : CO₂,H₂O ; 2 : CO₃²⁻ ; 3 : HCO₃⁻",
+"e": "CO₂,H₂O est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : HCO₃⁻ ; 2 : CO₂,H₂O ; 3 : CO₃²⁻",
+"e": "CO₃²⁻ est l'espèce la plus basique : elle prédomine aux plus grands pH."
+},
+{
+"r": "1 : HCO₃⁻ ; 2 : CO₃²⁻ ; 3 : CO₂,H₂O",
+"e": "CO₂,H₂O est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : CO₃²⁻ ; 2 : HCO₃⁻ ; 3 : CO₂,H₂O",
+"e": "CO₂,H₂O est l'espèce la plus acide : elle prédomine aux plus petits pH."
+}
+],
+"correction": "Aux petits pH, l'espèce la plus acide prédomine : CO₂,H₂O (2). Aux grands pH, la plus basique : CO₃²⁻ (1). Entre les deux pKA, l'espèce commune aux deux couples : HCO₃⁻ (3).",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide de l'oseille",
+"enonce": "L'acide oxalique est présent dans l'oseille. On donne le diagramme de distribution des trois espèces associées.",
+"donnees": "pKA(H₂C₂O₄ / HC₂O₄⁻) = 1,3<br>pKA(HC₂O₄⁻ / C₂O₄²⁻) = 4,3",
+"fig": {
+"type": "distribution",
+"pKA": [
+1.3,
+4.3
+],
+"noms": [
+"3",
+"1",
+"2"
+],
+"x": [
+0,
+7
+],
+"et": [
+0.65,
+2.8,
+5.65
+],
+"rond": true
+},
+"bonne": "1 : HC₂O₄⁻ ; 2 : C₂O₄²⁻ ; 3 : H₂C₂O₄",
+"fautes": [
+{
+"r": "1 : H₂C₂O₄ ; 2 : HC₂O₄⁻ ; 3 : C₂O₄²⁻",
+"e": "H₂C₂O₄ est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : H₂C₂O₄ ; 2 : C₂O₄²⁻ ; 3 : HC₂O₄⁻",
+"e": "H₂C₂O₄ est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : HC₂O₄⁻ ; 2 : H₂C₂O₄ ; 3 : C₂O₄²⁻",
+"e": "H₂C₂O₄ est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : C₂O₄²⁻ ; 2 : H₂C₂O₄ ; 3 : HC₂O₄⁻",
+"e": "H₂C₂O₄ est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : C₂O₄²⁻ ; 2 : HC₂O₄⁻ ; 3 : H₂C₂O₄",
+"e": "C₂O₄²⁻ est l'espèce la plus basique : elle prédomine aux plus grands pH."
+}
+],
+"correction": "Aux petits pH, l'espèce la plus acide prédomine : H₂C₂O₄ (3). Aux grands pH, la plus basique : C₂O₄²⁻ (2). Entre les deux pKA, l'espèce commune aux deux couples : HC₂O₄⁻ (1)."
+},
+{
+"theme": "Acide malonique",
+"enonce": "On donne le diagramme de distribution des trois espèces associées à l'acide malonique.",
+"donnees": "pKA(H₂A / HA⁻) = 2,8<br>pKA(HA⁻ / A²⁻) = 5,7",
+"fig": {
+"type": "distribution",
+"pKA": [
+2.8,
+5.7
+],
+"noms": [
+"3",
+"2",
+"1"
+],
+"x": [
+0,
+9
+],
+"et": [
+1.4,
+4.25,
+7.35
+],
+"rond": true
+},
+"bonne": "1 : A²⁻ ; 2 : HA⁻ ; 3 : H₂A",
+"fautes": [
+{
+"r": "1 : H₂A ; 2 : HA⁻ ; 3 : A²⁻",
+"e": "H₂A est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : H₂A ; 2 : A²⁻ ; 3 : HA⁻",
+"e": "H₂A est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : HA⁻ ; 2 : H₂A ; 3 : A²⁻",
+"e": "H₂A est l'espèce la plus acide : elle prédomine aux plus petits pH."
+},
+{
+"r": "1 : HA⁻ ; 2 : A²⁻ ; 3 : H₂A",
+"e": "A²⁻ est l'espèce la plus basique : elle prédomine aux plus grands pH."
+},
+{
+"r": "1 : A²⁻ ; 2 : H₂A ; 3 : HA⁻",
+"e": "H₂A est l'espèce la plus acide : elle prédomine aux plus petits pH."
+}
+],
+"correction": "Aux petits pH, l'espèce la plus acide prédomine : H₂A (3). Aux grands pH, la plus basique : A²⁻ (1). Entre les deux pKA, l'espèce commune aux deux couples : HA⁻ (2)."
+}
+],
+"notion": "Attribuer les courbes de distribution"
+},
+{
+"id": "ch8-q310",
+"carte": "ch8-p1-force-acides-bases-22",
+"type": "schema",
+"theme": "Désinfection d'une piscine",
+"enonce": "L'acide hypochloreux HClO désinfecte l'eau d'une piscine. Il doit représenter au moins 75 % du couple HClO / ClO⁻.",
+"consigne": "À l'aide du diagramme de distribution, déterminer le pH maximal du milieu.",
+"donnees": null,
+"fig": {
+"type": "distribution",
+"pKA": [
+7.5
+],
+"noms": [
+"HClO",
+"ClO⁻"
+],
+"x": [
+5,
+10
+],
+"et": [
+5.95,
+9.05
+],
+"pas": 0.5,
+"pasY": 25
+},
+"tableau": null,
+"bonne": "pH = 7,0",
+"fautes": [
+{
+"r": "pH = 8,0",
+"e": "Tu as lu la courbe de l'ion ClO⁻."
+},
+{
+"r": "pH = 7,5",
+"e": "C'est le pKA : HClO ne représente que 50 %."
+},
+{
+"r": "pH = 6,0",
+"e": "HClO dépasse bien 75 %, mais ce n'est pas le pH maximal."
+}
+],
+"correction": "On cherche le point de la courbe de HClO d'ordonnée 75 % : son abscisse est pH = 7,0. Au-delà, il reste moins de 75 % de HClO.",
+"figCorr": {
+"type": "distribution",
+"pKA": [
+7.5
+],
+"noms": [
+"HClO",
+"ClO⁻"
+],
+"x": [
+5,
+10
+],
+"et": [
+5.95,
+9.05
+],
+"pas": 0.5,
+"pasY": 25,
+"repere": {
+"x": 7.022878745280337,
+"y": 75,
+"t": "",
+"h": true
+}
+},
+"variantes": [
+{
+"theme": "Conservateur E210",
+"enonce": "L'acide benzoïque, noté AH, conserve une boisson. Il doit représenter au moins 75 % du couple AH / A⁻.",
+"fig": {
+"type": "distribution",
+"pKA": [
+4.2
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"x": [
+2,
+7
+],
+"et": [
+2.8000000000000003,
+5.8999999999999995
+],
+"pas": 0.5,
+"pasY": 25
+},
+"bonne": "pH = 3,7",
+"fautes": [
+{
+"r": "pH = 4,7",
+"e": "Tu as lu la courbe de l'ion A⁻."
+},
+{
+"r": "pH = 4,2",
+"e": "C'est le pKA : AH ne représente que 50 %."
+},
+{
+"r": "pH = 2,7",
+"e": "AH dépasse bien 75 %, mais ce n'est pas le pH maximal."
+}
+],
+"correction": "On cherche le point de la courbe de AH d'ordonnée 75 % : son abscisse est pH = 3,7. Au-delà, il reste moins de 75 % de AH.",
+"figCorr": {
+"type": "distribution",
+"pKA": [
+4.2
+],
+"noms": [
+"AH",
+"A⁻"
+],
+"x": [
+2,
+7
+],
+"et": [
+2.8000000000000003,
+5.8999999999999995
+],
+"pas": 0.5,
+"pasY": 25,
+"repere": {
+"x": 3.7228787452803376,
+"y": 75,
+"t": "",
+"h": true
+}
+}
+}
+],
+"notion": "Lire un diagramme de distribution"
+},
+{
+"id": "ch8-q306",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "calcul",
+"theme": "Yaourt",
+"enonce": "La fermentation du lait produit de l'acide lactique, noté AH. Le pH d'un yaourt est égal à 4,5.",
+"consigne": "Calculer le rapport {[A⁻]_(éq)|[AH]_(éq)}.",
+"donnees": "pKA(AH / A⁻) = 3,9",
+"fig": null,
+"tableau": null,
+"bonne": "4,0",
+"fautes": [
+{
+"r": "0,25",
+"e": "Tu as calculé le rapport inverse, {[AH]|[A⁻]}."
+},
+{
+"r": "0,60",
+"e": "C'est la valeur du log. Il reste à calculer 10^(0,6)."
+},
+{
+"r": "1,2",
+"e": "Tu as divisé le pH par le pKA. Il faut utiliser pH = pKA + log {[A⁻]|[AH]}."
+}
+],
+"correction": "pH = pKA + log {[A⁻]|[AH]}, donc {[A⁻]|[AH]} = 10^(pH − pKA) = 10^(0,6) = 4,0.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Lait frais",
+"enonce": "Le lait contient un peu d'acide lactique, noté AH. Le pH d'un lait frais est égal à 6,6.",
+"bonne": "5,0 × 10²",
+"fautes": [
+{
+"r": "2,0 × 10⁻³",
+"e": "Tu as calculé le rapport inverse, {[AH]|[A⁻]}."
+},
+{
+"r": "2,7",
+"e": "C'est la valeur du log. Il reste à calculer 10^(2,7)."
+},
+{
+"r": "1,7",
+"e": "Tu as divisé le pH par le pKA. Il faut utiliser pH = pKA + log {[A⁻]|[AH]}."
+}
+],
+"correction": "pH = pKA + log {[A⁻]|[AH]}, donc {[A⁻]|[AH]} = 10^(pH − pKA) = 10^(2,7) = 5,0 × 10²."
+},
+{
+"theme": "Eau de piscine",
+"enonce": "L'eau d'une piscine contient de l'acide hypochloreux HClO. Le pH de cette eau est égal à 7,8.",
+"consigne": "Calculer le rapport {[ClO⁻]_(éq)|[HClO]_(éq)}.",
+"donnees": "pKA(HClO / ClO⁻) = 7,5",
+"bonne": "2,0",
+"fautes": [
+{
+"r": "0,50",
+"e": "Tu as calculé le rapport inverse, {[HClO]|[ClO⁻]}."
+},
+{
+"r": "0,30",
+"e": "C'est la valeur du log. Il reste à calculer 10^(0,3)."
+},
+{
+"r": "1,0",
+"e": "Tu as divisé le pH par le pKA. Il faut utiliser pH = pKA + log {[ClO⁻]|[HClO]}."
+}
+],
+"correction": "pH = pKA + log {[ClO⁻]|[HClO]}, donc {[ClO⁻]|[HClO]} = 10^(pH − pKA) = 10^(0,3) = 2,0."
+},
+{
+"theme": "Jus de kiwi",
+"enonce": "Le kiwi contient de l'acide ascorbique, noté AH. Le pH d'un jus de kiwi est égal à 3,6.",
+"donnees": "pKA(AH / A⁻) = 4,2",
+"bonne": "0,25",
+"fautes": [
+{
+"r": "4,0",
+"e": "Tu as calculé le rapport inverse, {[AH]|[A⁻]}."
+},
+{
+"r": "−0,60",
+"e": "C'est la valeur du log. Il reste à calculer 10^(−0,6)."
+},
+{
+"r": "0,86",
+"e": "Tu as divisé le pH par le pKA. Il faut utiliser pH = pKA + log {[A⁻]|[AH]}."
+}
+],
+"correction": "pH = pKA + log {[A⁻]|[AH]}, donc {[A⁻]|[AH]} = 10^(pH − pKA) = 10^(−0,6) = 0,25."
+}
+],
+"notion": "Rapport des concentrations"
+},
+{
+"id": "ch8-q307",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "calcul",
+"theme": "Eau d'un aquarium",
+"enonce": "Dans un aquarium, l'ammoniac NH₃ est toxique pour les poissons. L'ion ammonium NH₄⁺ l'est beaucoup moins.",
+"consigne": "Déterminer le pH pour lequel [NH₄⁺] = 100 × [NH₃].",
+"donnees": "pKA(NH₄⁺ / NH₃) = 9,2",
+"fig": null,
+"tableau": null,
+"bonne": "pH = 7,2",
+"fautes": [
+{
+"r": "pH = 11,2",
+"e": "Erreur de signe : la forme acide est majoritaire, donc pH < pKA."
+},
+{
+"r": "pH = 8,2",
+"e": "À ce pH, [NH₄⁺] = 10 × [NH₃]."
+},
+{
+"r": "pH = 9,2",
+"e": "À pH = pKA, les deux concentrations sont égales."
+}
+],
+"correction": "pH = pKA + log {[NH₃]|[NH₄⁺]} = 9,2 + log {1|100} = 9,2 − 2,0 = 7,2.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Conservateur E210",
+"enonce": "L'acide benzoïque, noté AH, conserve une boisson sous sa forme acide.",
+"consigne": "Déterminer le pH pour lequel [AH] = 10 × [A⁻].",
+"donnees": "pKA(AH / A⁻) = 4,2",
+"bonne": "pH = 3,2",
+"fautes": [
+{
+"r": "pH = 5,2",
+"e": "Erreur de signe : la forme acide est majoritaire, donc pH < pKA."
+},
+{
+"r": "pH = 2,2",
+"e": "À ce pH, [AH] = 100 × [A⁻]."
+},
+{
+"r": "pH = 4,2",
+"e": "À pH = pKA, les deux concentrations sont égales."
+}
+],
+"correction": "pH = pKA + log {[A⁻]|[AH]} = 4,2 + log {1|10} = 4,2 − 1,0 = 3,2."
+},
+{
+"theme": "Lait pour bébé",
+"enonce": "Un lait pour bébé contient de l'acide lactique, noté AH, et surtout sa base conjuguée A⁻.",
+"consigne": "Déterminer le pH pour lequel [A⁻] = 1 000 × [AH].",
+"donnees": "pKA(AH / A⁻) = 3,9",
+"bonne": "pH = 6,9",
+"fautes": [
+{
+"r": "pH = 0,9",
+"e": "Erreur de signe : la forme basique est majoritaire, donc pH > pKA."
+},
+{
+"r": "pH = 5,9",
+"e": "À ce pH, [A⁻] = 100 × [AH]."
+},
+{
+"r": "pH = 3,9",
+"e": "À pH = pKA, les deux concentrations sont égales."
+}
+],
+"correction": "pH = pKA + log {[A⁻]|[AH]} = 3,9 + log 1 000 = 3,9 + 3,0 = 6,9."
+}
+],
+"notion": "pH pour un rapport donné"
+},
+{
+"id": "ch8-q308",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "calcul",
+"theme": "Fromage et moisissures",
+"enonce": "L'acide sorbique, noté AH (E200), empêche les moisissures d'un fromage sous sa forme acide. Le pH de ce fromage est égal à 5,1.",
+"consigne": "Calculer le pourcentage de la forme acide AH.",
+"donnees": "pKA(AH / A⁻) = 4,8",
+"fig": null,
+"tableau": null,
+"bonne": "33 %",
+"fautes": [
+{
+"r": "67 %",
+"e": "C'est le pourcentage de la forme basique A⁻."
+},
+{
+"r": "50 %",
+"e": "Tu as calculé {[AH]|[A⁻]} = 0,50. Il faut diviser [AH] par la somme [AH] + [A⁻]."
+},
+{
+"r": "2,0 %",
+"e": "2,0 est le rapport {[A⁻]|[AH]}, pas un pourcentage."
+}
+],
+"correction": "{[A⁻]|[AH]} = 10^(5,1 − 4,8) = 2,0. Donc {[AH]|[AH] + [A⁻]} = {1|1 + 2,0} = 0,33.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Boisson gazeuse",
+"enonce": "L'acide benzoïque, noté AH (E210), conserve une boisson sous sa forme acide. Le pH de cette boisson est égal à 3,6.",
+"donnees": "pKA(AH / A⁻) = 4,2",
+"bonne": "80 %",
+"fautes": [
+{
+"r": "20 %",
+"e": "C'est le pourcentage de la forme basique A⁻."
+},
+{
+"r": "25 %",
+"e": "Tu as calculé {[A⁻]|[AH]} = 0,25. Il faut diviser [AH] par la somme [AH] + [A⁻]."
+},
+{
+"r": "4,0 %",
+"e": "4,0 est le rapport {[AH]|[A⁻]}, pas un pourcentage."
+}
+],
+"correction": "{[A⁻]|[AH]} = 10^(3,6 − 4,2) = 0,25. Donc {[AH]|[AH] + [A⁻]} = {1|1 + 0,25} = 0,80."
+},
+{
+"theme": "Pain de mie",
+"enonce": "L'acide propanoïque, noté AH (E280), conserve le pain sous sa forme acide. Le pH de ce pain est égal à 5,4.",
+"donnees": "pKA(AH / A⁻) = 4,9",
+"bonne": "24 %",
+"fautes": [
+{
+"r": "76 %",
+"e": "C'est le pourcentage de la forme basique A⁻."
+},
+{
+"r": "32 %",
+"e": "Tu as calculé {[AH]|[A⁻]} = 0,32. Il faut diviser [AH] par la somme [AH] + [A⁻]."
+},
+{
+"r": "3,2 %",
+"e": "3,2 est le rapport {[A⁻]|[AH]}, pas un pourcentage."
+}
+],
+"correction": "{[A⁻]|[AH]} = 10^(5,4 − 4,9) = 3,2. Donc {[AH]|[AH] + [A⁻]} = {1|1 + 3,2} = 0,24."
+},
+{
+"theme": "Eau de piscine",
+"enonce": "L'acide hypochloreux HClO désinfecte l'eau d'une piscine. Le pH de cette eau est égal à 7,2.",
+"consigne": "Calculer le pourcentage de la forme acide HClO.",
+"donnees": "pKA(HClO / ClO⁻) = 7,5",
+"bonne": "67 %",
+"fautes": [
+{
+"r": "33 %",
+"e": "C'est le pourcentage de la forme basique ClO⁻."
+},
+{
+"r": "50 %",
+"e": "Tu as calculé {[ClO⁻]|[HClO]} = 0,50. Il faut diviser [HClO] par la somme [HClO] + [ClO⁻]."
+},
+{
+"r": "2,0 %",
+"e": "2,0 est le rapport {[HClO]|[ClO⁻]}, pas un pourcentage."
+}
+],
+"correction": "{[ClO⁻]|[HClO]} = 10^(7,2 − 7,5) = 0,50. Donc {[HClO]|[HClO] + [ClO⁻]} = {1|1 + 0,50} = 0,67."
+}
+],
+"notion": "Calcul du pourcentage d'une espèce"
+},
+{
+"id": "ch8-q313",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "calcul",
+"theme": "Acide citrique ménager",
+"enonce": "L'acide citrique, noté H₃A, est un détartrant. On étudie le couple H₃A / H₂A⁻. La concentration totale de ces deux espèces est C = 2,0 × 10⁻² mol·L⁻¹. Au pH de la solution, le diagramme de distribution donne 76 % de H₃A et 24 % de H₂A⁻.",
+"consigne": "Calculer la concentration [H₂A⁻]_(éq).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[H₂A⁻]_(éq) = 4,8 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "[H₂A⁻]_(éq) = 1,5 × 10⁻² mol·L⁻¹",
+"e": "C'est la concentration de H₃A."
+},
+{
+"r": "[H₂A⁻]_(éq) = 8,3 × 10⁻² mol·L⁻¹",
+"e": "Il faut multiplier C par 0,24, pas la diviser."
+},
+{
+"r": "[H₂A⁻]_(éq) = 0,48 mol·L⁻¹",
+"e": "24 % correspond à 0,24, pas à 24."
+}
+],
+"correction": "[H₂A⁻]_(éq) = {24|100} × C = 0,24 × 2,0 × 10⁻² = 4,8 × 10⁻³ mol·L⁻¹.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Eau gazeuse",
+"enonce": "Une eau gazeuse contient les espèces CO₂,H₂O et HCO₃⁻. La concentration totale de ces deux espèces est C = 5,0 × 10⁻² mol·L⁻¹. Au pH de cette eau, le diagramme de distribution donne 72 % de CO₂,H₂O et 28 % de HCO₃⁻.",
+"consigne": "Calculer la concentration [CO₂,H₂O]_(éq).",
+"bonne": "[CO₂,H₂O]_(éq) = 3,6 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "[CO₂,H₂O]_(éq) = 1,4 × 10⁻² mol·L⁻¹",
+"e": "C'est la concentration de HCO₃⁻."
+},
+{
+"r": "[CO₂,H₂O]_(éq) = 6,9 × 10⁻² mol·L⁻¹",
+"e": "Il faut multiplier C par 0,72, pas la diviser."
+},
+{
+"r": "[CO₂,H₂O]_(éq) = 3,6 mol·L⁻¹",
+"e": "72 % correspond à 0,72, pas à 72."
+}
+],
+"correction": "[CO₂,H₂O]_(éq) = {72|100} × C = 0,72 × 5,0 × 10⁻² = 3,6 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Eau de piscine",
+"enonce": "L'eau d'une piscine contient les espèces HClO et ClO⁻. La concentration totale de ces deux espèces est C = 4,0 × 10⁻⁵ mol·L⁻¹. Au pH de cette eau, le diagramme de distribution donne 67 % de HClO et 33 % de ClO⁻.",
+"consigne": "Calculer la concentration [HClO]_(éq).",
+"bonne": "[HClO]_(éq) = 2,7 × 10⁻⁵ mol·L⁻¹",
+"fautes": [
+{
+"r": "[HClO]_(éq) = 1,3 × 10⁻⁵ mol·L⁻¹",
+"e": "C'est la concentration de ClO⁻."
+},
+{
+"r": "[HClO]_(éq) = 6,0 × 10⁻⁵ mol·L⁻¹",
+"e": "Il faut multiplier C par 0,67, pas la diviser."
+},
+{
+"r": "[HClO]_(éq) = 2,7 × 10⁻³ mol·L⁻¹",
+"e": "67 % correspond à 0,67, pas à 67."
+}
+],
+"correction": "[HClO]_(éq) = {67|100} × C = 0,67 × 4,0 × 10⁻⁵ = 2,7 × 10⁻⁵ mol·L⁻¹."
+}
+],
+"notion": "Concentration d'une espèce"
+},
+{
+"id": "ch8-q314",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "expr",
+"theme": "Pourcentage d'une espèce",
+"enonce": "Une solution contient un acide faible AH et sa base conjuguée A⁻. On connaît la relation pH = pKA + log {[A⁻]|[AH]}.",
+"consigne": "Exprimer le pourcentage de AH dans la solution, en fonction du pH et du pKA.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "{100|1 + 10^(pH − pKA)}",
+"fautes": [
+{
+"r": "{100|1 + 10^(pKA − pH)}",
+"e": "C'est le pourcentage de A⁻. Vérifie avec un pH très grand."
+},
+{
+"r": "100 × 10^(pH − pKA)",
+"e": "10^(pH − pKA) est le rapport {[A⁻]|[AH]}, pas une proportion."
+},
+{
+"r": "{100|10^(pH − pKA)}",
+"e": "Il faut diviser par la somme [AH] + [A⁻], pas par [A⁻] seule."
+}
+],
+"correction": "{[AH]|[AH] + [A⁻]} = {1|1 + [A⁻]/[AH]}, avec [A⁻]/[AH] = 10^(pH − pKA). On multiplie par 100.",
+"figCorr": null,
+"variantes": [
+{
+"consigne": "Exprimer le pourcentage de A⁻ dans la solution, en fonction du pH et du pKA.",
+"bonne": "{100|1 + 10^(pKA − pH)}",
+"fautes": [
+{
+"r": "{100|1 + 10^(pH − pKA)}",
+"e": "C'est le pourcentage de AH. Vérifie avec un pH très grand."
+},
+{
+"r": "100 × 10^(pH − pKA)",
+"e": "10^(pH − pKA) est le rapport {[A⁻]|[AH]}, pas une proportion."
+},
+{
+"r": "{100|10^(pKA − pH)}",
+"e": "Il faut diviser par la somme [AH] + [A⁻], pas par [AH] seule."
+}
+],
+"correction": "{[A⁻]|[AH] + [A⁻]} = {1|1 + [AH]/[A⁻]}, avec [AH]/[A⁻] = 10^(pKA − pH). On multiplie par 100."
+}
+],
+"notion": "Expression du pourcentage d'une espèce"
+},
+{
+"id": "ch8-q316",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "raison",
+"theme": "Eau de Javel",
+"enonce": "On ajoute un acide à de l'eau de Javel, qui contient des ions ClO⁻. Le pH final est égal à 5,0.",
+"consigne": "Justifier que ClO⁻ a presque entièrement été transformé en HClO.",
+"donnees": "pKA(HClO / ClO⁻) = 7,5",
+"fig": null,
+"tableau": null,
+"bonne": "{[ClO⁻]|[HClO]} = 10^(−2,5) = 3,2 × 10⁻³ : il reste très peu de ClO⁻.",
+"fautes": [
+{
+"r": "{[ClO⁻]|[HClO]} = 10^(2,5) = 3,2 × 10² : il reste très peu de ClO⁻.",
+"e": "Erreur de signe : {[ClO⁻]|[HClO]} = 10^(pH − pKA) = 10^(5,0 − 7,5)."
+},
+{
+"r": "pH < 7 : en milieu acide, il ne reste jamais de ClO⁻.",
+"e": "Il faut comparer le pH au pKA du couple, pas à 7."
+},
+{
+"r": "pH ≠ pKA : une seule des deux espèces est présente.",
+"e": "Les deux espèces coexistent toujours. Il faut calculer leur rapport."
+}
+],
+"correction": "pH = pKA + log {[ClO⁻]|[HClO]}, donc {[ClO⁻]|[HClO]} = 10^(pH − pKA) = 10^(5,0 − 7,5) = 3,2 × 10⁻³. HClO est très majoritaire.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Ammoniac",
+"enonce": "On ajoute un acide à une solution d'ammoniac NH₃. Le pH final est égal à 6,2.",
+"consigne": "Justifier que NH₃ a presque entièrement été transformé en NH₄⁺.",
+"donnees": "pKA(NH₄⁺ / NH₃) = 9,2",
+"bonne": "{[NH₃]|[NH₄⁺]} = 10^(−3,0) = 1,0 × 10⁻³ : il reste très peu de NH₃.",
+"fautes": [
+{
+"r": "{[NH₃]|[NH₄⁺]} = 10^(3,0) = 1,0 × 10³ : il reste très peu de NH₃.",
+"e": "Erreur de signe : {[NH₃]|[NH₄⁺]} = 10^(pH − pKA) = 10^(6,2 − 9,2)."
+},
+{
+"r": "pH < 7 : en milieu acide, il ne reste jamais de NH₃.",
+"e": "Il faut comparer le pH au pKA du couple, pas à 7."
+},
+{
+"r": "pH ≠ pKA : une seule des deux espèces est présente.",
+"e": "Les deux espèces coexistent toujours. Il faut calculer leur rapport."
+}
+],
+"correction": "pH = pKA + log {[NH₃]|[NH₄⁺]}, donc {[NH₃]|[NH₄⁺]} = 10^(pH − pKA) = 10^(6,2 − 9,2) = 1,0 × 10⁻³. NH₄⁺ est très majoritaire."
+}
+],
+"notion": "Espèce très minoritaire"
+},
+{
+"id": "ch8-q315",
+"carte": "ch8-p1-force-acides-bases-22",
+"type": "raison",
+"theme": "Synthèse de l'acide benzoïque",
+"enonce": "À la fin d'une synthèse, on obtient des ions benzoate en solution. On ajoute de l'acide chlorhydrique jusqu'à pH = 2,0 pour récupérer l'acide benzoïque solide.",
+"consigne": "Justifier le choix de ce pH.",
+"donnees": "pKA(acide benzoïque / ion benzoate) = 4,2<br>Solubilité dans l'eau à 25 °C : acide benzoïque, 3,4 g·L⁻¹ ; ion benzoate, très grande",
+"fig": null,
+"tableau": null,
+"bonne": "pH < pKA : l'acide benzoïque, peu soluble, prédomine et précipite.",
+"fautes": [
+{
+"r": "pH < pKA : l'ion benzoate prédomine et précipite.",
+"e": "Si pH < pKA, c'est la forme acide qui prédomine. L'ion est très soluble dans l'eau."
+},
+{
+"r": "pH > pKA : l'acide benzoïque prédomine et précipite.",
+"e": "2,0 est inférieur à 4,2."
+},
+{
+"r": "pH < 7 : tout milieu acide fait précipiter l'acide benzoïque.",
+"e": "À pH = 6,0, l'ion benzoate prédomine encore : il faut comparer le pH au pKA."
+}
+],
+"correction": "pH = 2,0 < pKA = 4,2 : presque tous les ions benzoate sont transformés en acide benzoïque, peu soluble dans l'eau : il précipite.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Synthèse de l'acide salicylique",
+"enonce": "À la fin d'une synthèse, on obtient des ions salicylate en solution. On ajoute de l'acide chlorhydrique jusqu'à pH = 1,0 pour récupérer l'acide salicylique solide.",
+"donnees": "pKA(acide salicylique / ion salicylate) = 3,0<br>Solubilité dans l'eau à 25 °C : acide salicylique, 2,2 g·L⁻¹ ; ion salicylate, très grande",
+"bonne": "pH < pKA : l'acide salicylique, peu soluble, prédomine et précipite.",
+"fautes": [
+{
+"r": "pH < pKA : l'ion salicylate prédomine et précipite.",
+"e": "Si pH < pKA, c'est la forme acide qui prédomine. L'ion est très soluble dans l'eau."
+},
+{
+"r": "pH > pKA : l'acide salicylique prédomine et précipite.",
+"e": "1,0 est inférieur à 3,0."
+},
+{
+"r": "pH < 7 : tout milieu acide fait précipiter l'acide salicylique.",
+"e": "À pH = 6,0, l'ion salicylate prédomine encore : il faut comparer le pH au pKA."
+}
+],
+"correction": "pH = 1,0 < pKA = 3,0 : presque tous les ions salicylate sont transformés en acide salicylique, peu soluble dans l'eau : il précipite."
+}
+],
+"notion": "Choisir le pH d'un milieu"
+}
+]
+},
+{
+"titre": "Titrage, indicateur et tampon",
+"questions": [
+{
+"id": "ch8-q417",
+"carte": "ch8-p1-force-acides-bases-12",
+"type": "cours",
+"theme": "Titrage d'un vinaigre",
+"enonce": "On titre l'acide éthanoïque CH₃COOH d'un vinaigre dilué par une solution d'hydroxyde de sodium.",
+"consigne": "Écrire l'équation de la réaction support du titrage.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "CH₃COOH_((aq)) + H₂O_((ℓ)) ⇄ CH₃COO⁻_((aq)) + H₃O⁺_((aq))",
+"e": "C'est la réaction de l'acide avec l'eau, pas avec l'ion HO⁻ versé."
+},
+{
+"r": "CH₃COO⁻_((aq)) + H₂O_((ℓ)) → CH₃COOH_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction inverse."
+},
+{
+"r": "H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))",
+"e": "C'est le titrage d'un acide fort. Un acide faible reste surtout sous la forme CH₃COOH."
+}
+],
+"correction": "L'ion HO⁻ de la soude capte l'ion H⁺ cédé par CH₃COOH. La réaction support d'un titrage est totale : on écrit une simple flèche.",
+"figCorr": null,
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-07",
+"theme": "Conservateur E210",
+"enonce": "On titre l'acide benzoïque C₆H₅COOH d'une boisson par une solution d'hydroxyde de sodium.",
+"bonne": "C₆H₅COOH_((aq)) + HO⁻_((aq)) → C₆H₅COO⁻_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "C₆H₅COOH_((aq)) + H₂O_((ℓ)) ⇄ C₆H₅COO⁻_((aq)) + H₃O⁺_((aq))",
+"e": "C'est la réaction de l'acide avec l'eau, pas avec l'ion HO⁻ versé."
+},
+{
+"r": "C₆H₅COO⁻_((aq)) + H₂O_((ℓ)) → C₆H₅COOH_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction inverse."
+},
+{
+"r": "H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))",
+"e": "C'est le titrage d'un acide fort. Un acide faible reste surtout sous la forme C₆H₅COOH."
+}
+],
+"correction": "L'ion HO⁻ de la soude capte l'ion H⁺ cédé par C₆H₅COOH. La réaction support d'un titrage est totale : on écrit une simple flèche."
+},
+{
+"carte": "ch8-p1-force-acides-bases-14",
+"theme": "Titrage de l'ammoniac",
+"enonce": "On titre l'ammoniac NH₃ d'un produit ménager dilué par une solution d'acide chlorhydrique.",
+"bonne": "NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "NH₃_((aq)) + H₂O_((ℓ)) ⇄ NH₄⁺_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction de la base avec l'eau, pas avec l'ion H₃O⁺ versé."
+},
+{
+"r": "NH₄⁺_((aq)) + H₂O_((ℓ)) → NH₃_((aq)) + H₃O⁺_((aq))",
+"e": "C'est la réaction inverse."
+},
+{
+"r": "H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))",
+"e": "C'est le titrage d'une base forte. Ici, l'espèce titrée est NH₃."
+}
+],
+"correction": "L'ammoniac NH₃ capte un ion H⁺ cédé par H₃O⁺. La réaction support d'un titrage est totale : on écrit une simple flèche."
+}
+],
+"notion": "Équation du titrage"
+},
+{
+"id": "ch8-q412",
+"carte": "ch8-p1-force-acides-bases-07",
+"type": "schema",
+"theme": "Allure d'une courbe",
+"enonce": "On suit un titrage en mesurant le pH en fonction du volume V versé. E est le point d'équivalence.",
+"consigne": "Choisir la courbe du titrage d'un acide faible par une base forte.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "allure",
+"petit": true,
+"mode": "faible"
+},
+"fautes": [
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "fort"
+},
+"e": "Ici, pH = 7 à l'équivalence et le pH initial est très bas : c'est un acide fort."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "basefaible"
+},
+"e": "Quand on verse une base, le pH augmente."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "baseforte"
+},
+"e": "Quand on verse une base, le pH augmente."
+}
+],
+"correction": "On verse une base dans un acide : le pH augmente. À l'équivalence, il ne reste que la base faible A⁻ : pH > 7.",
+"figCorr": null,
+"variantes": [
+{
+"carte": "ch8-p1-force-acides-bases-06",
+"consigne": "Choisir la courbe du titrage d'un acide fort par une base forte.",
+"bonne": {
+"type": "allure",
+"petit": true,
+"mode": "fort"
+},
+"fautes": [
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "faible"
+},
+"e": "Ici, pH > 7 à l'équivalence : c'est un acide faible."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "basefaible"
+},
+"e": "Quand on verse une base, le pH augmente."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "baseforte"
+},
+"e": "Quand on verse une base, le pH augmente."
+}
+],
+"correction": "On verse une base dans un acide : le pH augmente. À l'équivalence d'un titrage acide fort – base forte, pH = 7."
+},
+{
+"carte": "ch8-p1-force-acides-bases-09",
+"consigne": "Choisir la courbe du titrage d'une base faible par un acide fort.",
+"bonne": {
+"type": "allure",
+"petit": true,
+"mode": "basefaible"
+},
+"fautes": [
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "faible"
+},
+"e": "Quand on verse un acide, le pH diminue."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "fort"
+},
+"e": "Quand on verse un acide, le pH diminue."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "baseforte"
+},
+"e": "Ici, pH = 7 à l'équivalence : c'est une base forte."
+}
+],
+"correction": "On verse un acide dans une base : le pH diminue. À l'équivalence, il ne reste que l'acide faible BH⁺ : pH < 7."
+}
+],
+"notion": "Allure de la courbe de titrage"
+},
+{
+"id": "ch8-q411",
+"carte": "ch8-p1-force-acides-bases-28",
+"type": "raison",
+"theme": "pH à l'équivalence",
+"enonce": "On titre un acide faible AH par une solution d'hydroxyde de sodium.",
+"consigne": "Justifier que le pH à l'équivalence est supérieur à 7.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La solution contient la base faible A⁻, qui réagit avec l'eau.",
+"fautes": [
+{
+"r": "La solution contient un excès d'ions HO⁻.",
+"e": "À l'équivalence, les réactifs ont été introduits en proportions stœchiométriques : il n'y a pas d'excès."
+},
+{
+"r": "La solution contient encore l'acide AH.",
+"e": "À l'équivalence, tout l'acide AH a été consommé."
+},
+{
+"r": "La réaction de titrage n'est pas terminée.",
+"e": "La réaction support du titrage est totale et rapide."
+}
+],
+"correction": "À l'équivalence, AH a été transformé en A⁻. C'est une base faible : A⁻ + H₂O ⇄ AH + HO⁻. La solution est basique.",
+"figCorr": null,
+"variantes": [
+{
+"enonce": "On titre une solution d'ammoniac NH₃, une base faible, par une solution d'acide chlorhydrique.",
+"consigne": "Justifier que le pH à l'équivalence est inférieur à 7.",
+"bonne": "La solution contient l'acide faible NH₄⁺, qui réagit avec l'eau.",
+"fautes": [
+{
+"r": "La solution contient un excès d'acide chlorhydrique.",
+"e": "À l'équivalence, les réactifs ont été introduits en proportions stœchiométriques : il n'y a pas d'excès."
+},
+{
+"r": "La solution contient encore de l'ammoniac NH₃.",
+"e": "À l'équivalence, tout l'ammoniac a été consommé. De plus, NH₃ est une base."
+},
+{
+"r": "La réaction de titrage n'est pas terminée.",
+"e": "La réaction support du titrage est totale et rapide."
+}
+],
+"correction": "À l'équivalence, NH₃ a été transformé en NH₄⁺. C'est un acide faible : NH₄⁺ + H₂O ⇄ NH₃ + H₃O⁺. La solution est acide."
+}
+],
+"notion": "pH à l'équivalence"
+},
+{
+"id": "ch8-q410",
+"carte": "ch8-p1-force-acides-bases-25",
+"type": "cours",
+"theme": "Rôle d'un indicateur",
+"enonce": "Pour titrer l'acide d'un comprimé d'ibuprofène, on ajoute quelques gouttes de rouge de crésol, un indicateur coloré.",
+"consigne": "Expliquer le rôle du rouge de crésol lors du titrage.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il change de couleur à l'équivalence, ce qui permet de la repérer.",
+"fautes": [
+{
+"r": "Il change de couleur à la demi-équivalence, ce qui donne le pKA.",
+"e": "Un indicateur coloré sert à repérer l'équivalence, pas la demi-équivalence."
+},
+{
+"r": "Il accélère la réaction de titrage.",
+"e": "C'est le rôle d'un catalyseur."
+},
+{
+"r": "Il maintient le pH constant pendant le titrage.",
+"e": "C'est le rôle d'une solution tampon."
+}
+],
+"correction": "Les deux formes de l'indicateur ont des couleurs différentes. Le saut de pH à l'équivalence fait passer de l'une à l'autre.",
+"figCorr": null,
+"notion": "Rôle d'un indicateur coloré",
+"variantes": [
+{
+"theme": "Rôle d'un indicateur",
+"enonce": "Lors du titrage d'un vinaigre par la soude, on ajoute de la phénolphtaléine. La solution est incolore, puis elle devient rose.",
+"consigne": "Indiquer ce que l'on repère grâce à ce changement de couleur.",
+"bonne": "L'équivalence du titrage.",
+"fautes": [
+{
+"r": "La demi-équivalence du titrage.",
+"e": "Un indicateur coloré sert à repérer l'équivalence, pas la demi-équivalence."
+},
+{
+"r": "Le moment où le pH de la solution vaut 7.",
+"e": "À l'équivalence du titrage d'un acide faible par une base forte, le pH est supérieur à 7."
+},
+{
+"r": "La valeur du pKA de l'acide titré.",
+"e": "Le pKA se lit sur la courbe de titrage, à la demi-équivalence."
+}
+],
+"correction": "Le saut de pH à l'équivalence fait passer l'indicateur d'une forme à l'autre. Ses deux formes ont des couleurs différentes."
+}
+]
+},
+{
+"id": "ch8-q401",
+"carte": "ch8-p1-force-acides-bases-25",
+"type": "schema",
+"theme": "Titrage d'un vinaigre",
+"enonce": "On titre l'acide éthanoïque d'un vinaigre dilué par une solution d'hydroxyde de sodium. E est le point d'équivalence.",
+"consigne": "Choisir, en justifiant, l'indicateur coloré adapté à ce titrage.",
+"donnees": null,
+"fig": {
+"type": "titrage",
+"pKA": 4.8,
+"Ca": 0.075,
+"Va": 20,
+"Cb": 0.1,
+"x": 25,
+"E": 15
+},
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Hélianthine",
+"rouge",
+"3,1 – 4,4",
+"jaune"
+],
+[
+"Rouge de méthyle",
+"rouge",
+"4,2 – 6,2",
+"jaune"
+],
+[
+"Bleu de bromothymol",
+"jaune",
+"6,0 – 7,6",
+"bleu"
+],
+[
+"Phénolphtaléine",
+"incolore",
+"8,2 – 10,0",
+"rose"
+]
+]
+},
+"bonne": "La phénolphtaléine, car sa zone de virage contient le pH à l'équivalence.",
+"fautes": [
+{
+"r": "Le bleu de bromothymol, car sa zone de virage contient pH = 7.",
+"e": "À l'équivalence du titrage d'un acide faible, le pH n'est pas égal à 7. On lit ici pH ≈ 8,7."
+},
+{
+"r": "Le rouge de méthyle, car sa zone de virage contient le pKA.",
+"e": "pH = pKA à la demi-équivalence. Ici, on veut repérer l'équivalence."
+},
+{
+"r": "L'hélianthine, car on titre un acide.",
+"e": "On ne regarde pas l'espèce titrée, mais le pH à l'équivalence."
+}
+],
+"correction": "On lit pH ≈ 8,7 au point E. Cette valeur appartient à la zone de virage 8,2 – 10,0 de la phénolphtaléine.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Conservateur E280",
+"enonce": "On titre une solution d'acide propanoïque par une solution d'hydroxyde de sodium. E est le point d'équivalence.",
+"fig": {
+"type": "titrage",
+"pKA": 4.9,
+"Ca": 0.06,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 12
+}
+},
+{
+"theme": "Beurre rance",
+"enonce": "On titre une solution d'acide butanoïque par une solution d'hydroxyde de sodium. E est le point d'équivalence.",
+"fig": {
+"type": "titrage",
+"pKA": 4.8,
+"Ca": 0.05,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 10
+}
+}
+],
+"notion": "Choisir un indicateur coloré"
+},
+{
+"id": "ch8-q407",
+"carte": "ch8-p1-force-acides-bases-25",
+"type": "raison",
+"theme": "Titrage de l'ammoniac",
+"enonce": "On titre une solution d'ammoniac par de l'acide chlorhydrique. Le pH à l'équivalence est égal à 5,3.",
+"consigne": "Choisir l'indicateur coloré le plus adapté à ce titrage.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Hélianthine",
+"rouge",
+"3,1 – 4,4",
+"jaune"
+],
+[
+"Rouge de méthyle",
+"rouge",
+"4,2 – 6,2",
+"jaune"
+],
+[
+"Bleu de bromothymol",
+"jaune",
+"6,0 – 7,6",
+"bleu"
+],
+[
+"Phénolphtaléine",
+"incolore",
+"8,2 – 10,0",
+"rose"
+]
+]
+},
+"bonne": "Le rouge de méthyle",
+"fautes": [
+{
+"r": "L'hélianthine",
+"e": "5,3 n'appartient pas à sa zone de virage, 3,1 – 4,4."
+},
+{
+"r": "Le bleu de bromothymol",
+"e": "5,3 n'appartient pas à sa zone de virage, 6,0 – 7,6."
+},
+{
+"r": "La phénolphtaléine",
+"e": "5,3 n'appartient pas à sa zone de virage, 8,2 – 10,0."
+}
+],
+"correction": "Le pH à l'équivalence, 5,3, doit appartenir à la zone de virage : c'est le cas du rouge de méthyle (4,2 – 6,2).",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Titrage d'un détartrant",
+"enonce": "On titre un détartrant, à base d'acide chlorhydrique, par une solution de soude. Le pH à l'équivalence est égal à 7,0.",
+"bonne": "Le bleu de bromothymol",
+"fautes": [
+{
+"r": "L'hélianthine",
+"e": "7,0 n'appartient pas à sa zone de virage, 3,1 – 4,4."
+},
+{
+"r": "Le rouge de méthyle",
+"e": "7,0 n'appartient pas à sa zone de virage, 4,2 – 6,2."
+},
+{
+"r": "La phénolphtaléine",
+"e": "7,0 n'appartient pas à sa zone de virage, 8,2 – 10,0."
+}
+],
+"correction": "Le pH à l'équivalence, 7,0, doit appartenir à la zone de virage : c'est le cas du bleu de bromothymol (6,0 – 7,6)."
+},
+{
+"theme": "Titrage d'un lait",
+"enonce": "On titre l'acide lactique d'un lait par une solution de soude. Le pH à l'équivalence est égal à 8,5.",
+"bonne": "La phénolphtaléine",
+"fautes": [
+{
+"r": "L'hélianthine",
+"e": "8,5 n'appartient pas à sa zone de virage, 3,1 – 4,4."
+},
+{
+"r": "Le rouge de méthyle",
+"e": "8,5 n'appartient pas à sa zone de virage, 4,2 – 6,2."
+},
+{
+"r": "Le bleu de bromothymol",
+"e": "8,5 n'appartient pas à sa zone de virage, 6,0 – 7,6."
+}
+],
+"correction": "Le pH à l'équivalence, 8,5, doit appartenir à la zone de virage : c'est le cas de la phénolphtaléine (8,2 – 10,0)."
+}
+],
+"notion": "Indicateur pour le titrage d'une base"
+},
+{
+"id": "ch8-q402",
+"carte": "ch8-p1-force-acides-bases-25",
+"type": "raison",
+"theme": "Eau minérale",
+"enonce": "On titre les ions HCO₃⁻ d'une eau minérale par de l'acide chlorhydrique placé dans la burette. Le pH initial est 8,1. Le pH à l'équivalence est 4,6. On ajoute du vert de bromocrésol.",
+"consigne": "Préciser le changement de couleur observé à l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Vert de bromocrésol",
+"jaune",
+"3,8 – 5,4",
+"bleu"
+]
+]
+},
+"bonne": "La solution passe du bleu au jaune.",
+"fautes": [
+{
+"r": "La solution passe du jaune au bleu.",
+"e": "On verse un acide : le pH diminue, on part donc de la teinte basique."
+},
+{
+"r": "La solution passe du bleu à l'incolore.",
+"e": "La teinte acide du vert de bromocrésol est jaune."
+},
+{
+"r": "La solution passe du rose à l'incolore.",
+"e": "Ce sont les couleurs de la phénolphtaléine."
+}
+],
+"correction": "Avant l'équivalence, pH > 5,4 : teinte basique, bleu. Après l'équivalence, pH < 3,8 : teinte acide, jaune.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Jus de fruit",
+"enonce": "On titre l'acide citrique d'un jus de fruit par une solution de soude placée dans la burette. Le pH initial est 2,9. Le pH à l'équivalence est 8,6. On ajoute de la phénolphtaléine.",
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Phénolphtaléine",
+"incolore",
+"8,2 – 10,0",
+"rose"
+]
+]
+},
+"bonne": "La solution passe de l'incolore au rose.",
+"fautes": [
+{
+"r": "La solution passe du rose à l'incolore.",
+"e": "On verse une base : le pH augmente, on part donc de la teinte acide."
+},
+{
+"r": "La solution passe du rouge au jaune.",
+"e": "Ce sont les couleurs de l'hélianthine."
+},
+{
+"r": "La solution passe du jaune au bleu.",
+"e": "Ce sont les couleurs du bleu de bromothymol."
+}
+],
+"correction": "Avant l'équivalence, pH < 8,2 : teinte acide, incolore. Après l'équivalence, pH > 10,0 : teinte basique, rose."
+},
+{
+"theme": "Produit ménager",
+"enonce": "On titre l'ammoniac d'un produit ménager par de l'acide chlorhydrique placé dans la burette. Le pH initial est 10,8. Le pH à l'équivalence est 5,3. On ajoute du rouge de méthyle.",
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Rouge de méthyle",
+"rouge",
+"4,2 – 6,2",
+"jaune"
+]
+]
+},
+"bonne": "La solution passe du jaune au rouge.",
+"fautes": [
+{
+"r": "La solution passe du rouge au jaune.",
+"e": "On verse un acide : le pH diminue, on part donc de la teinte basique."
+},
+{
+"r": "La solution passe du bleu au jaune.",
+"e": "Ce sont les couleurs du bleu de bromothymol."
+},
+{
+"r": "La solution passe du rose à l'incolore.",
+"e": "Ce sont les couleurs de la phénolphtaléine."
+}
+],
+"correction": "Avant l'équivalence, pH > 6,2 : teinte basique, jaune. Après l'équivalence, pH < 4,2 : teinte acide, rouge."
+},
+{
+"theme": "Détartrant",
+"enonce": "On titre l'acide chlorhydrique d'un détartrant par une solution de soude placée dans la burette. Le pH initial est 1,3. Le pH à l'équivalence est 7,0. On ajoute du bleu de bromothymol.",
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Bleu de bromothymol",
+"jaune",
+"6,0 – 7,6",
+"bleu"
+]
+]
+},
+"bonne": "La solution passe du jaune au bleu.",
+"fautes": [
+{
+"r": "La solution passe du bleu au jaune.",
+"e": "On verse une base : le pH augmente, on part donc de la teinte acide."
+},
+{
+"r": "La solution passe de l'incolore au rose.",
+"e": "Ce sont les couleurs de la phénolphtaléine."
+},
+{
+"r": "La solution passe du rouge au jaune.",
+"e": "Ce sont les couleurs de l'hélianthine."
+}
+],
+"correction": "Avant l'équivalence, pH < 6,0 : teinte acide, jaune. Après l'équivalence, pH > 7,6 : teinte basique, bleu."
+}
+],
+"notion": "Changement de couleur à l'équivalence"
+},
+{
+"id": "ch8-q415",
+"carte": "ch8-p1-force-acides-bases-25",
+"type": "raison",
+"theme": "Remplacer la phénolphtaléine",
+"enonce": "On titre un acide faible par une solution de soude. Le pH à l'équivalence est égal à 8,7.",
+"consigne": "Indiquer si le bleu de thymol convient pour ce titrage. Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Bleu de thymol",
+"jaune",
+"8,0 – 9,6",
+"bleu"
+]
+]
+},
+"bonne": "Oui, car sa zone de virage contient le pH à l'équivalence.",
+"fautes": [
+{
+"r": "Oui, car sa zone de virage contient le pKA de l'acide titré.",
+"e": "pH = pKA à la demi-équivalence. Ici, on veut repérer l'équivalence."
+},
+{
+"r": "Non, car sa zone de virage ne contient pas pH = 7.",
+"e": "À l'équivalence du titrage d'un acide faible, le pH n'est pas égal à 7."
+},
+{
+"r": "Non, car l'acide titré n'est pas coloré.",
+"e": "C'est l'indicateur qui change de couleur, pas l'acide titré."
+}
+],
+"correction": "La zone de virage est 8,0 – 9,6. Le pH à l'équivalence, 8,7, lui appartient : le changement de couleur repère l'équivalence.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Titrage d'un vinaigre",
+"enonce": "On titre l'acide éthanoïque d'un vinaigre par une solution de soude. Le pH à l'équivalence est égal à 8,7.",
+"consigne": "Indiquer si l'hélianthine convient pour ce titrage. Justifier.",
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Hélianthine",
+"rouge",
+"3,1 – 4,4",
+"jaune"
+]
+]
+},
+"bonne": "Non, car sa zone de virage ne contient pas le pH à l'équivalence.",
+"fautes": [
+{
+"r": "Oui, car on titre un acide et sa zone de virage est acide.",
+"e": "On ne regarde pas l'espèce titrée, mais le pH à l'équivalence."
+},
+{
+"r": "Oui, car elle change de couleur au cours du titrage.",
+"e": "Elle change bien de couleur, mais bien avant l'équivalence."
+},
+{
+"r": "Non, car sa zone de virage ne contient pas pH = 7.",
+"e": "La conclusion est juste, mais on compare la zone de virage au pH à l'équivalence."
+}
+],
+"correction": "La zone de virage est 3,1 – 4,4. Le pH à l'équivalence, 8,7, ne lui appartient pas : le changement de couleur a lieu avant l'équivalence."
+},
+{
+"theme": "Comprimé d'ibuprofène",
+"enonce": "On titre l'ibuprofène d'un comprimé, un acide faible, par une solution de soude. Le pH à l'équivalence est égal à 8,3.",
+"consigne": "Indiquer si le rouge de crésol convient pour ce titrage. Justifier.",
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Rouge de crésol",
+"jaune",
+"7,2 – 8,8",
+"rouge"
+]
+]
+},
+"correction": "La zone de virage est 7,2 – 8,8. Le pH à l'équivalence, 8,3, lui appartient : le changement de couleur repère l'équivalence."
+}
+],
+"notion": "Remplacer un indicateur coloré"
+},
+{
+"id": "ch8-q416",
+"carte": "ch8-p1-force-acides-bases-25",
+"type": "raison",
+"theme": "Hélianthine",
+"enonce": "On ajoute quelques gouttes d'hélianthine à une solution de pH égal à 5,4.",
+"consigne": "Indiquer, en justifiant, la couleur de la solution.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Hélianthine",
+"rouge",
+"3,1 – 4,4",
+"jaune"
+]
+]
+},
+"bonne": "Jaune, car pH > 4,4.",
+"fautes": [
+{
+"r": "Rouge, car pH < 7.",
+"e": "On compare le pH à la zone de virage, pas à 7."
+},
+{
+"r": "Orange, car le pH est dans la zone de virage.",
+"e": "5,4 n'est pas compris entre 3,1 et 4,4."
+},
+{
+"r": "Rouge, car pH > 4,4.",
+"e": "La comparaison est juste, mais au-dessus de la zone de virage, on observe la teinte basique."
+}
+],
+"correction": "Le pH est au-dessus de la zone de virage 3,1 – 4,4 : on observe la teinte basique, jaune. La solution est pourtant acide.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Phénolphtaléine",
+"enonce": "On ajoute quelques gouttes de phénolphtaléine à une solution de pH égal à 7,7.",
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Phénolphtaléine",
+"incolore",
+"8,2 – 10,0",
+"rose"
+]
+]
+},
+"bonne": "Incolore, car pH < 8,2.",
+"fautes": [
+{
+"r": "Rose, car pH > 7.",
+"e": "On compare le pH à la zone de virage, pas à 7."
+},
+{
+"r": "Rose pâle, car le pH est dans la zone de virage.",
+"e": "7,7 n'est pas compris entre 8,2 et 10,0."
+},
+{
+"r": "Rose, car pH < 8,2.",
+"e": "La comparaison est juste, mais au-dessous de la zone de virage, on observe la teinte acide."
+}
+],
+"correction": "Le pH est au-dessous de la zone de virage 8,2 – 10,0 : on observe la teinte acide, incolore. La solution est pourtant basique."
+},
+{
+"theme": "Bleu de bromothymol",
+"enonce": "On ajoute quelques gouttes de bleu de bromothymol à une solution de pH égal à 6,8.",
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Bleu de bromothymol",
+"jaune",
+"6,0 – 7,6",
+"bleu"
+]
+]
+},
+"bonne": "Verte, car le pH est dans la zone de virage.",
+"fautes": [
+{
+"r": "Jaune, car pH < 7.",
+"e": "On compare le pH à la zone de virage, pas à 7."
+},
+{
+"r": "Bleue, car pH > 6,0.",
+"e": "Pour observer la teinte basique, il faut pH > 7,6."
+},
+{
+"r": "Jaune, car pH < 7,6.",
+"e": "Pour observer la teinte acide, il faut pH < 6,0."
+}
+],
+"correction": "6,0 < 6,8 < 7,6 : les deux teintes, jaune et bleue, se superposent. On observe du vert, la teinte sensible."
+}
+],
+"notion": "Couleur de l'indicateur selon le pH"
+},
+{
+"id": "ch8-q404",
+"carte": "ch8-p1-force-acides-bases-21",
+"type": "raison",
+"theme": "Demi-équivalence",
+"enonce": "On titre un acide faible AH par une solution d'hydroxyde de sodium. La réaction support du titrage est :<br>AH + HO⁻ → A⁻ + H₂O.",
+"consigne": "Justifier qu'à la demi-équivalence [AH] = [A⁻].",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La moitié de l'acide AH initial a été transformée en A⁻.",
+"fautes": [
+{
+"r": "Le volume de base versé est égal au volume d'acide titré.",
+"e": "À la demi-équivalence, le volume versé est la moitié du volume à l'équivalence."
+},
+{
+"r": "Les ions HO⁻ versés sont encore présents dans la solution.",
+"e": "Avant l'équivalence, HO⁻ est le réactif limitant : il est totalement consommé."
+},
+{
+"r": "La réaction s'arrête quand la moitié de AH a réagi.",
+"e": "La réaction est totale. Il reste de l'acide AH car on n'a pas versé assez de base."
+}
+],
+"correction": "On a versé la moitié de la quantité de HO⁻ nécessaire pour consommer tout l'acide : une moitié de AH est devenue A⁻, l'autre moitié est restée AH.",
+"figCorr": null,
+"notion": "Composition à la demi-équivalence",
+"autre": "ch8-q413"
+},
+{
+"id": "ch8-q403",
+"carte": "ch8-p1-force-acides-bases-21",
+"type": "schema",
+"theme": "Traitement des ruches",
+"enonce": "Un apiculteur traite ses ruches avec de l'acide méthanoïque HCOOH. On titre une solution de cet acide par une solution d'hydroxyde de sodium. Le volume à l'équivalence est 12,0 mL.",
+"consigne": "À l'aide de la figure, déterminer la valeur du pKA du couple HCOOH / HCOO⁻.",
+"donnees": null,
+"fig": {
+"type": "titrage",
+"pKA": 3.8,
+"Ca": 0.06,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 12
+},
+"tableau": null,
+"bonne": "pKA = 3,8",
+"fautes": [
+{
+"r": "pKA = 8,2",
+"e": "C'est le pH à l'équivalence. Le pKA se lit à la demi-équivalence."
+},
+{
+"r": "pKA = 2,5",
+"e": "C'est le pH initial, pour V = 0 mL."
+},
+{
+"r": "pKA = 6,0",
+"e": "6,0 mL est le volume à la demi-équivalence. Il reste à lire le pH pour ce volume."
+}
+],
+"correction": "À la demi-équivalence, V = {12,0|2} = 6,0 mL et [HCOOH] = [HCOO⁻], donc pH = pKA. On lit pH = 3,8.",
+"figCorr": {
+"type": "titrage",
+"pKA": 3.8,
+"Ca": 0.06,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"demi": true
+},
+"variantes": [
+{
+"theme": "Vitamine C",
+"enonce": "On titre une solution de vitamine C, notée AH, par une solution d'hydroxyde de sodium. Le volume à l'équivalence est 14,0 mL.",
+"consigne": "À l'aide de la figure, déterminer la valeur du pKA du couple AH / A⁻.",
+"fig": {
+"type": "titrage",
+"pKA": 4.2,
+"Ca": 0.07,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 14
+},
+"bonne": "pKA = 4,2",
+"fautes": [
+{
+"r": "pKA = 8,4",
+"e": "C'est le pH à l'équivalence. Le pKA se lit à la demi-équivalence."
+},
+{
+"r": "pKA = 2,7",
+"e": "C'est le pH initial, pour V = 0 mL."
+},
+{
+"r": "pKA = 7,0",
+"e": "7,0 mL est le volume à la demi-équivalence. Il reste à lire le pH pour ce volume."
+}
+],
+"correction": "À la demi-équivalence, V = {14,0|2} = 7,0 mL et [AH] = [A⁻], donc pH = pKA. On lit pH = 4,2.",
+"figCorr": {
+"type": "titrage",
+"pKA": 4.2,
+"Ca": 0.07,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 14,
+"demi": true
+}
+},
+{
+"theme": "Lait fermenté",
+"enonce": "On titre une solution d'acide lactique, noté AH, par une solution d'hydroxyde de sodium. Le volume à l'équivalence est 10,0 mL.",
+"consigne": "À l'aide de la figure, déterminer la valeur du pKA du couple AH / A⁻.",
+"fig": {
+"type": "titrage",
+"pKA": 3.9,
+"Ca": 0.05,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 10
+},
+"bonne": "pKA = 3,9",
+"fautes": [
+{
+"r": "pKA = 8,2",
+"e": "C'est le pH à l'équivalence. Le pKA se lit à la demi-équivalence."
+},
+{
+"r": "pKA = 2,6",
+"e": "C'est le pH initial, pour V = 0 mL."
+},
+{
+"r": "pKA = 5,0",
+"e": "5,0 mL est le volume à la demi-équivalence. Il reste à lire le pH pour ce volume."
+}
+],
+"correction": "À la demi-équivalence, V = {10,0|2} = 5,0 mL et [AH] = [A⁻], donc pH = pKA. On lit pH = 3,9.",
+"figCorr": {
+"type": "titrage",
+"pKA": 3.9,
+"Ca": 0.05,
+"Va": 20,
+"Cb": 0.1,
+"x": 20,
+"E": 10,
+"demi": true
+}
+}
+],
+"notion": "pKA sur une courbe de titrage"
+},
+{
+"id": "ch8-q413",
+"carte": "ch8-p1-force-acides-bases-21",
+"type": "raison",
+"theme": "Acide éthanoïque",
+"enonce": "On titre un acide faible AH, l'acide éthanoïque, par une solution d'hydroxyde de sodium. Le volume à l'équivalence est V_(E) = 16,0 mL.",
+"consigne": "À l'aide du tableau, déterminer la valeur du pKA du couple AH / A⁻.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"V versé (mL)",
+"pH"
+],
+"lignes": [
+[
+"0,0",
+"3,0"
+],
+[
+"4,0",
+"4,3"
+],
+[
+"8,0",
+"4,8"
+],
+[
+"12,0",
+"5,3"
+],
+[
+"16,0",
+"8,7"
+]
+]
+},
+"bonne": "pKA = 4,8",
+"fautes": [
+{
+"r": "pKA = 8,7",
+"e": "C'est le pH à l'équivalence. Le pKA se lit à la demi-équivalence."
+},
+{
+"r": "pKA = 3,0",
+"e": "C'est le pH initial, avant l'ajout de soude."
+},
+{
+"r": "pKA = 5,3",
+"e": "12,0 mL n'est pas la moitié de 16,0 mL."
+},
+{
+"r": "pKA = 4,3",
+"e": "4,0 mL n'est pas la moitié de 16,0 mL."
+}
+],
+"correction": "À la demi-équivalence, V = {V_(E)|2} = 8,0 mL et [AH] = [A⁻], donc pH = pKA = 4,8.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Acide benzoïque",
+"enonce": "On titre un acide faible AH, l'acide benzoïque, par une solution d'hydroxyde de sodium. Le volume à l'équivalence est V_(E) = 10,0 mL.",
+"tableau": {
+"tete": [
+"V versé (mL)",
+"pH"
+],
+"lignes": [
+[
+"0,0",
+"3,0"
+],
+[
+"2,5",
+"3,7"
+],
+[
+"5,0",
+"4,2"
+],
+[
+"7,5",
+"4,7"
+],
+[
+"10,0",
+"8,2"
+]
+]
+},
+"bonne": "pKA = 4,2",
+"fautes": [
+{
+"r": "pKA = 8,2",
+"e": "C'est le pH à l'équivalence. Le pKA se lit à la demi-équivalence."
+},
+{
+"r": "pKA = 3,0",
+"e": "C'est le pH initial, avant l'ajout de soude."
+},
+{
+"r": "pKA = 4,7",
+"e": "7,5 mL n'est pas la moitié de 10,0 mL."
+},
+{
+"r": "pKA = 3,7",
+"e": "2,5 mL n'est pas la moitié de 10,0 mL."
+}
+],
+"correction": "À la demi-équivalence, V = {V_(E)|2} = 5,0 mL et [AH] = [A⁻], donc pH = pKA = 4,2."
+},
+{
+"theme": "Acide propanoïque",
+"enonce": "On titre un acide faible AH, l'acide propanoïque, par une solution d'hydroxyde de sodium. Le volume à l'équivalence est V_(E) = 12,0 mL.",
+"tableau": {
+"tete": [
+"V versé (mL)",
+"pH"
+],
+"lignes": [
+[
+"0,0",
+"3,1"
+],
+[
+"3,0",
+"4,4"
+],
+[
+"6,0",
+"4,9"
+],
+[
+"9,0",
+"5,4"
+],
+[
+"12,0",
+"8,7"
+]
+]
+},
+"bonne": "pKA = 4,9",
+"fautes": [
+{
+"r": "pKA = 8,7",
+"e": "C'est le pH à l'équivalence. Le pKA se lit à la demi-équivalence."
+},
+{
+"r": "pKA = 3,1",
+"e": "C'est le pH initial, avant l'ajout de soude."
+},
+{
+"r": "pKA = 5,4",
+"e": "9,0 mL n'est pas la moitié de 12,0 mL."
+},
+{
+"r": "pKA = 4,4",
+"e": "3,0 mL n'est pas la moitié de 12,0 mL."
+}
+],
+"correction": "À la demi-équivalence, V = {V_(E)|2} = 6,0 mL et [AH] = [A⁻], donc pH = pKA = 4,9."
+}
+],
+"notion": "pKA dans un tableau de mesures"
+},
+{
+"id": "ch8-q408",
+"carte": "ch8-p1-force-acides-bases-24",
+"type": "cours",
+"theme": "Solution tampon",
+"enonce": "On étalonne un pH-mètre avec deux solutions tampons.",
+"consigne": "Citer la propriété d'une solution tampon.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Son pH varie peu lors d'un ajout modéré d'acide ou de base.",
+"fautes": [
+{
+"r": "Son pH ne varie jamais, même si on ajoute beaucoup d'acide.",
+"e": "Le pH varie peu, et seulement pour un ajout modéré."
+},
+{
+"r": "Son pH est toujours égal à 7.",
+"e": "Il existe des solutions tampons acides ou basiques."
+},
+{
+"r": "Elle ne contient ni acide ni base.",
+"e": "C'est l'inverse : elle contient un acide faible et sa base conjuguée."
+}
+],
+"correction": "Une solution tampon a un pH qui varie peu lors d'un ajout modéré d'acide ou de base, ou d'une dilution modérée.",
+"figCorr": null,
+"notion": "Propriété d'une solution tampon",
+"autre": "ch8-q418"
+},
+{
+"id": "ch8-q406",
+"carte": "ch8-p1-force-acides-bases-24",
+"type": "schema",
+"theme": "Ajout d'acide",
+"enonce": "On verse la même solution d'acide chlorhydrique dans deux solutions A et B, de même volume et de même pH initial.",
+"consigne": "À l'aide de la figure, indiquer laquelle est une solution tampon. Justifier.",
+"donnees": null,
+"fig": {
+"type": "tampon"
+},
+"tableau": null,
+"bonne": "La solution B, car son pH varie peu lors de l'ajout d'acide.",
+"fautes": [
+{
+"r": "La solution A, car son pH diminue fortement lors de l'ajout d'acide.",
+"e": "C'est l'inverse : une solution tampon limite les variations de pH."
+},
+{
+"r": "La solution B, car son pH reste constant quel que soit le volume d'acide.",
+"e": "Le pH varie peu, mais il varie, et seulement pour un ajout modéré."
+},
+{
+"r": "Aucune des deux, car leurs pH diminuent.",
+"e": "Le pH d'une solution tampon peut varier, mais il varie peu."
+}
+],
+"correction": "Une solution tampon a un pH qui varie peu lors d'un ajout modéré d'acide ou de base, ou d'une dilution modérée.",
+"figCorr": null,
+"variantes": [
+{
+"fig": {
+"type": "tampon",
+"inv": true
+},
+"bonne": "La solution A, car son pH varie peu lors de l'ajout d'acide.",
+"fautes": [
+{
+"r": "La solution B, car son pH diminue fortement lors de l'ajout d'acide.",
+"e": "C'est l'inverse : une solution tampon limite les variations de pH."
+},
+{
+"r": "La solution A, car son pH reste constant quel que soit le volume d'acide.",
+"e": "Le pH varie peu, mais il varie, et seulement pour un ajout modéré."
+},
+{
+"r": "Aucune des deux, car leurs pH diminuent.",
+"e": "Le pH d'une solution tampon peut varier, mais il varie peu."
+}
+]
+}
+],
+"notion": "Reconnaître une solution tampon"
+},
+{
+"id": "ch8-q418",
+"carte": "ch8-p1-force-acides-bases-24",
+"type": "raison",
+"theme": "Tampon pour une enzyme",
+"enonce": "Une enzyme agit seulement si le pH est voisin de 7,4. La réaction étudiée forme des ions H₃O⁺.",
+"consigne": "Justifier l'utilisation d'une solution tampon.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elle limite la variation du pH quand des ions H₃O⁺ se forment.",
+"fautes": [
+{
+"r": "Elle maintient toujours le pH à 7.",
+"e": "Une solution tampon peut avoir un autre pH que 7 : il dépend du couple choisi."
+},
+{
+"r": "Elle accélère la réaction.",
+"e": "C'est le rôle d'un catalyseur."
+},
+{
+"r": "Elle empêche la formation d'ions H₃O⁺.",
+"e": "Les ions H₃O⁺ se forment, mais la base du tampon en consomme la plus grande partie."
+}
+],
+"correction": "Les ions H₃O⁺ formés réagissent avec la base A⁻ du tampon : le rapport {[A⁻]|[AH]} change peu, donc le pH aussi.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Aquarium récifal",
+"enonce": "Dans un aquarium récifal, le pH doit rester voisin de 8,2. La respiration des animaux acidifie l'eau."
+}
+],
+"notion": "Utilité d'une solution tampon"
+},
+{
+"id": "ch8-q409",
+"carte": "ch8-p1-force-acides-bases-24",
+"type": "raison",
+"theme": "Tampon pour une enzyme",
+"enonce": "On étudie une enzyme active en milieu neutre. On veut une solution tampon de pH égal à 7,0, avec un acide et sa base conjuguée en quantités voisines.",
+"consigne": "Choisir le couple acide-base le plus adapté.",
+"donnees": "pKA(CH₃COOH / CH₃COO⁻) = 4,8<br>pKA(H₂PO₄⁻ / HPO₄²⁻) = 7,2<br>pKA(NH₄⁺ / NH₃) = 9,2<br>pKA(HCO₃⁻ / CO₃²⁻) = 10,3",
+"fig": null,
+"tableau": null,
+"bonne": "H₂PO₄⁻ / HPO₄²⁻",
+"fautes": [
+{
+"r": "CH₃COOH / CH₃COO⁻",
+"e": "Avec des quantités voisines, le pH serait proche de 4,8."
+},
+{
+"r": "NH₄⁺ / NH₃",
+"e": "Avec des quantités voisines, le pH serait proche de 9,2."
+},
+{
+"r": "HCO₃⁻ / CO₃²⁻",
+"e": "Avec des quantités voisines, le pH serait proche de 10,3."
+}
+],
+"correction": "Si [A⁻] et [AH] sont voisines, le pH est proche du pKA. On choisit le couple de pKA le plus proche de 7,0 : H₂PO₄⁻ / HPO₄²⁻.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Étalonnage",
+"enonce": "On veut étalonner un pH-mètre en milieu acide. On veut une solution tampon de pH égal à 4,6, avec un acide et sa base conjuguée en quantités voisines.",
+"bonne": "CH₃COOH / CH₃COO⁻",
+"fautes": [
+{
+"r": "H₂PO₄⁻ / HPO₄²⁻",
+"e": "Avec des quantités voisines, le pH serait proche de 7,2."
+},
+{
+"r": "NH₄⁺ / NH₃",
+"e": "Avec des quantités voisines, le pH serait proche de 9,2."
+},
+{
+"r": "HCO₃⁻ / CO₃²⁻",
+"e": "Avec des quantités voisines, le pH serait proche de 10,3."
+}
+],
+"correction": "Si [A⁻] et [AH] sont voisines, le pH est proche du pKA. On choisit le couple de pKA le plus proche de 4,6 : CH₃COOH / CH₃COO⁻."
+},
+{
+"theme": "Titrage du calcium",
+"enonce": "On titre les ions calcium d'une eau en milieu basique. On veut une solution tampon de pH égal à 9,4, avec un acide et sa base conjuguée en quantités voisines.",
+"bonne": "NH₄⁺ / NH₃",
+"fautes": [
+{
+"r": "CH₃COOH / CH₃COO⁻",
+"e": "Avec des quantités voisines, le pH serait proche de 4,8."
+},
+{
+"r": "H₂PO₄⁻ / HPO₄²⁻",
+"e": "Avec des quantités voisines, le pH serait proche de 7,2."
+},
+{
+"r": "HCO₃⁻ / CO₃²⁻",
+"e": "Avec des quantités voisines, le pH serait proche de 10,3."
+}
+],
+"correction": "Si [A⁻] et [AH] sont voisines, le pH est proche du pKA. On choisit le couple de pKA le plus proche de 9,4 : NH₄⁺ / NH₃."
+}
+],
+"notion": "Choisir un couple tampon"
+},
+{
+"id": "ch8-q405",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "calcul",
+"theme": "Tampon pour une enzyme",
+"enonce": "Une enzyme agit à un pH bien précis. On prépare une solution tampon de pH égal à 7,5 avec le couple H₂PO₄⁻ / HPO₄²⁻.",
+"consigne": "Calculer le rapport {[HPO₄²⁻]_(éq)|[H₂PO₄⁻]_(éq)} dans cette solution.",
+"donnees": "pKA(H₂PO₄⁻ / HPO₄²⁻) = 7,2",
+"fig": null,
+"tableau": null,
+"bonne": "2,0",
+"fautes": [
+{
+"r": "0,50",
+"e": "Tu as inversé le rapport : pH > pKA, donc la forme basique est majoritaire."
+},
+{
+"r": "0,30",
+"e": "C'est la valeur du log. Il reste à calculer 10^(0,3)."
+},
+{
+"r": "1,0",
+"e": "Des concentrations égales donneraient pH = pKA = 7,2, et non 7,5."
+}
+],
+"correction": "pH = pKA + log {[HPO₄²⁻]|[H₂PO₄⁻]}, donc le rapport vaut 10^(7,5 − 7,2) = 10^(0,3) = 2,0.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Tampon acide",
+"enonce": "On étudie une réaction en milieu acide. On prépare une solution tampon de pH égal à 4,5 avec le couple CH₃COOH / CH₃COO⁻.",
+"consigne": "Calculer le rapport {[CH₃COO⁻]_(éq)|[CH₃COOH]_(éq)} dans cette solution.",
+"donnees": "pKA(CH₃COOH / CH₃COO⁻) = 4,8",
+"bonne": "0,50",
+"fautes": [
+{
+"r": "2,0",
+"e": "Tu as inversé le rapport : pH < pKA, donc la forme acide est majoritaire."
+},
+{
+"r": "−0,30",
+"e": "C'est la valeur du log. Il reste à calculer 10^(−0,3)."
+},
+{
+"r": "1,0",
+"e": "Des concentrations égales donneraient pH = pKA = 4,8, et non 4,5."
+}
+],
+"correction": "pH = pKA + log {[CH₃COO⁻]|[CH₃COOH]}, donc le rapport vaut 10^(4,5 − 4,8) = 10^(−0,3) = 0,50."
+},
+{
+"theme": "Tampon basique",
+"enonce": "On étudie une réaction en milieu basique. On prépare une solution tampon de pH égal à 9,8 avec le couple NH₄⁺ / NH₃.",
+"consigne": "Calculer le rapport {[NH₃]_(éq)|[NH₄⁺]_(éq)} dans cette solution.",
+"donnees": "pKA(NH₄⁺ / NH₃) = 9,2",
+"bonne": "4,0",
+"fautes": [
+{
+"r": "0,25",
+"e": "Tu as inversé le rapport : pH > pKA, donc la forme basique est majoritaire."
+},
+{
+"r": "0,60",
+"e": "C'est la valeur du log. Il reste à calculer 10^(0,6)."
+},
+{
+"r": "1,0",
+"e": "Des concentrations égales donneraient pH = pKA = 9,2, et non 9,8."
+}
+],
+"correction": "pH = pKA + log {[NH₃]|[NH₄⁺]}, donc le rapport vaut 10^(9,8 − 9,2) = 10^(0,6) = 4,0."
+}
+],
+"notion": "Rapport dans une solution tampon"
+},
+{
+"id": "ch8-q414",
+"carte": "ch8-p1-force-acides-bases-20",
+"type": "calcul",
+"theme": "Tampon ammoniacal",
+"enonce": "On prépare une solution tampon en mélangeant 10 mmol de NH₄⁺ et 20 mmol de NH₃.",
+"consigne": "Calculer le pH de cette solution.",
+"donnees": "pKA(NH₄⁺ / NH₃) = 9,2",
+"fig": null,
+"tableau": null,
+"bonne": "pH = 9,5",
+"fautes": [
+{
+"r": "pH = 8,9",
+"e": "Tu as inversé le rapport : la base NH₃ est au numérateur."
+},
+{
+"r": "pH = 9,2",
+"e": "Ce serait vrai pour des quantités égales d'acide et de base."
+},
+{
+"r": "pH = 11,2",
+"e": "Tu as oublié le log."
+}
+],
+"correction": "Les deux espèces sont dans le même volume, donc {[NH₃]|[NH₄⁺]} = {20|10} = 2,0. pH = pKA + log 2,0 = 9,2 + 0,3 = 9,5.",
+"figCorr": null,
+"variantes": [
+{
+"theme": "Tampon éthanoïque",
+"enonce": "On prépare une solution tampon en mélangeant 20 mmol de CH₃COOH et 10 mmol de CH₃COO⁻.",
+"donnees": "pKA(CH₃COOH / CH₃COO⁻) = 4,8",
+"bonne": "pH = 4,5",
+"fautes": [
+{
+"r": "pH = 5,1",
+"e": "Tu as inversé le rapport : la base CH₃COO⁻ est au numérateur."
+},
+{
+"r": "pH = 4,8",
+"e": "Ce serait vrai pour des quantités égales d'acide et de base."
+},
+{
+"r": "pH = 5,3",
+"e": "Tu as oublié le log."
+}
+],
+"correction": "Les deux espèces sont dans le même volume, donc {[CH₃COO⁻]|[CH₃COOH]} = {10|20} = 0,50. pH = pKA + log 0,50 = 4,8 − 0,3 = 4,5."
+},
+{
+"theme": "Tampon phosphate",
+"enonce": "On prépare une solution tampon en mélangeant 10 mmol de H₂PO₄⁻ et 40 mmol de HPO₄²⁻.",
+"donnees": "pKA(H₂PO₄⁻ / HPO₄²⁻) = 7,2",
+"bonne": "pH = 7,8",
+"fautes": [
+{
+"r": "pH = 6,6",
+"e": "Tu as inversé le rapport : la base HPO₄²⁻ est au numérateur."
+},
+{
+"r": "pH = 7,2",
+"e": "Ce serait vrai pour des quantités égales d'acide et de base."
+},
+{
+"r": "pH = 11,2",
+"e": "Tu as oublié le log."
+}
+],
+"correction": "Les deux espèces sont dans le même volume, donc {[HPO₄²⁻]|[H₂PO₄⁻]} = {40|10} = 4,0. pH = pKA + log 4,0 = 7,2 + 0,6 = 7,8."
+}
+],
+"notion": "pH d'une solution tampon"
+}
+]
+}
+]
+}

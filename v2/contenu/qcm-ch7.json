@@ -1,0 +1,4793 @@
+{
+"chapitre": 7,
+"partie": "ch7-p1-evolution-spontanee",
+"tirage": 6,
+"series": [
+{
+"titre": "Transformation totale ou non totale",
+"questions": [
+{
+"id": "ch7-q101",
+"carte": "ch7-p1-evolution-spontanee-04",
+"type": "cours",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Au départ, le système contient seulement des ions Fe²⁺ et Ag⁺. On ne tient pas compte des ions spectateurs.",
+"consigne": "Indiquer les espèces présentes à l'état final, en plus de l'eau.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Fe²⁺, Ag⁺, Fe³⁺ et Ag",
+"fautes": [
+{
+"r": "Fe³⁺ et Ag uniquement",
+"e": "Ce serait vrai pour une transformation totale, dans les proportions stœchiométriques."
+},
+{
+"r": "Fe²⁺ et Ag⁺ uniquement",
+"e": "Une partie des réactifs a réagi : il s'est formé des produits."
+},
+{
+"r": "Fe²⁺, Fe³⁺ et Ag",
+"e": "Il reste aussi Ag⁺ : à l'équilibre, aucun réactif n'est épuisé."
+}
+],
+"correction": "La double flèche indique une transformation non totale : à l'état final, réactifs et produits coexistent.",
+"figCorr": null,
+"notion": "Espèces présentes à l'état final",
+"variantes": [
+{
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>La transformation est totale et les ions I⁻ sont en excès. On ne tient pas compte des ions spectateurs.",
+"bonne": "I⁻, SO₄²⁻ et I₂",
+"fautes": [
+{
+"r": "SO₄²⁻ et I₂ uniquement",
+"e": "I⁻ est en excès : il en reste à l'état final."
+},
+{
+"r": "S₂O₈²⁻, I⁻, SO₄²⁻ et I₂",
+"e": "La transformation est totale : le réactif limitant S₂O₈²⁻ a disparu."
+},
+{
+"r": "S₂O₈²⁻, SO₄²⁻ et I₂",
+"e": "C'est I⁻ qui est en excès, pas S₂O₈²⁻."
+}
+],
+"correction": "Le réactif limitant S₂O₈²⁻ est entièrement consommé. Il reste le réactif en excès I⁻ et les produits."
+},
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Au départ, le système contient seulement CH₃COOH et HCOO⁻. On ne tient pas compte des ions spectateurs.",
+"bonne": "CH₃COOH, HCOO⁻, CH₃COO⁻ et HCOOH",
+"fautes": [
+{
+"r": "CH₃COO⁻ et HCOOH uniquement",
+"e": "Ce serait vrai pour une transformation totale, dans les proportions stœchiométriques."
+},
+{
+"r": "CH₃COOH et HCOO⁻ uniquement",
+"e": "Une partie des réactifs a réagi : il s'est formé des produits."
+},
+{
+"r": "CH₃COOH, CH₃COO⁻ et HCOOH",
+"e": "Il reste aussi HCOO⁻ : à l'équilibre, aucun réactif n'est épuisé."
+}
+]
+}
+]
+},
+{
+"id": "ch7-q102",
+"carte": "ch7-p1-evolution-spontanee-10",
+"type": "cours",
+"theme": "Équilibre chimique",
+"enonce": "Une transformation non totale a conduit à un état d'équilibre.",
+"consigne": "Décrire ce qui se passe à l'échelle microscopique.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Les réactions se poursuivent dans les deux sens, à la même vitesse.",
+"fautes": [
+{
+"r": "Plus aucune réaction n'a lieu.",
+"e": "Rien ne varie à notre échelle, mais les chocs entre les entités continuent."
+},
+{
+"r": "Seule la réaction dans le sens direct se poursuit.",
+"e": "Les quantités de produits augmenteraient encore."
+},
+{
+"r": "Les réactions se poursuivent, plus vite dans le sens direct.",
+"e": "Les quantités varieraient encore. À l'équilibre, les deux vitesses sont égales."
+}
+],
+"correction": "L'équilibre est dynamique : ce qui se forme dans un sens disparaît dans l'autre, à la même vitesse.",
+"figCorr": null,
+"notion": "Équilibre dynamique à l'échelle microscopique",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Le système est à l'équilibre.",
+"consigne": "Comparer la vitesse de disparition et la vitesse d'apparition des ions Fe³⁺.",
+"bonne": "Elles sont égales, mais pas nulles.",
+"fautes": [
+{
+"r": "Elles sont toutes les deux nulles.",
+"e": "L'équilibre est dynamique : à l'échelle microscopique, les réactions continuent."
+},
+{
+"r": "La vitesse de disparition est la plus grande.",
+"e": "La quantité d'ions Fe³⁺ diminuerait encore : le système ne serait pas à l'équilibre."
+},
+{
+"r": "La vitesse d'apparition est la plus grande.",
+"e": "La quantité d'ions Fe³⁺ augmenterait encore : le système ne serait pas à l'équilibre."
+}
+],
+"correction": "À chaque instant, il disparaît autant d'ions Fe³⁺ qu'il s'en forme : leur quantité de matière ne varie plus."
+}
+]
+},
+{
+"id": "ch7-q103",
+"carte": "ch7-p1-evolution-spontanee-10",
+"type": "cours",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>L'ion FeSCN²⁺ donne une couleur rouge à la solution.",
+"consigne": "Indiquer ce que l'on observe quand l'équilibre est atteint.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La couleur rouge ne varie plus.",
+"fautes": [
+{
+"r": "La solution devient incolore.",
+"e": "À l'équilibre, des ions FeSCN²⁺ sont présents : la solution est rouge."
+},
+{
+"r": "La couleur rouge continue de s'intensifier.",
+"e": "La quantité d'ions FeSCN²⁺ augmenterait encore : l'équilibre ne serait pas atteint."
+},
+{
+"r": "La couleur rouge apparaît et disparaît sans cesse.",
+"e": "Les deux réactions se compensent à chaque instant : à notre échelle, rien ne varie."
+}
+],
+"correction": "À l'échelle macroscopique, les concentrations sont constantes à l'équilibre, donc la couleur aussi.",
+"figCorr": null,
+"notion": "Équilibre à l'échelle macroscopique",
+"variantes": [
+{
+"theme": "Équilibre chimique",
+"enonce": "Une transformation non totale a conduit à un état d'équilibre.",
+"consigne": "Choisir l'affirmation correcte sur les quantités de matière à l'équilibre.",
+"bonne": "Elles ne varient plus au cours du temps.",
+"fautes": [
+{
+"r": "Elles sont toutes égales.",
+"e": "Constantes ne veut pas dire égales."
+},
+{
+"r": "Celles des réactifs sont nulles.",
+"e": "Aucun réactif n'est épuisé : la transformation n'est pas totale."
+},
+{
+"r": "Elles sont égales à celles de l'état initial.",
+"e": "Le système a évolué avant d'atteindre l'équilibre."
+}
+],
+"correction": "À l'échelle macroscopique, la composition du système à l'équilibre est constante."
+}
+]
+},
+{
+"id": "ch7-q104",
+"carte": "ch7-p1-evolution-spontanee-02",
+"type": "cours",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions fer (III) réagissent avec les ions thiocyanate SCN⁻ pour former des ions FeSCN²⁺. À l'état final, les trois espèces sont présentes.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))",
+"fautes": [
+{
+"r": "Fe³⁺_((aq)) + SCN⁻_((aq)) → FeSCN²⁺_((aq))",
+"e": "La flèche simple traduit une transformation totale. Ici, il reste des deux réactifs."
+},
+{
+"r": "FeSCN²⁺_((aq)) ⇄ Fe³⁺_((aq)) + SCN⁻_((aq))",
+"e": "Les réactifs, mélangés au départ, s'écrivent à gauche."
+},
+{
+"r": "Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN³⁺_((aq))",
+"e": "La charge n'est pas conservée : 3 − 1 = 2."
+}
+],
+"correction": "Les réactifs et le produit coexistent à l'état final : la transformation n'est pas totale, on écrit une double flèche.",
+"figCorr": null,
+"notion": "Flèche simple ou double flèche",
+"variantes": [
+{
+"theme": "Zinc et ions cuivre",
+"enonce": "Le zinc réagit avec les ions Cu²⁺ pour former des ions Zn²⁺ et du cuivre. À l'état final, il ne reste plus d'ions Cu²⁺.",
+"bonne": "Zn_((s)) + Cu²⁺_((aq)) → Zn²⁺_((aq)) + Cu_((s))",
+"fautes": [
+{
+"r": "Zn_((s)) + Cu²⁺_((aq)) ⇄ Zn²⁺_((aq)) + Cu_((s))",
+"e": "La double flèche traduit une transformation non totale. Ici, les ions Cu²⁺ ont disparu."
+},
+{
+"r": "Zn²⁺_((aq)) + Cu_((s)) → Zn_((s)) + Cu²⁺_((aq))",
+"e": "Les réactifs, mélangés au départ, s'écrivent à gauche."
+},
+{
+"r": "Zn_((s)) + Cu²⁺_((aq)) → Zn⁺_((aq)) + Cu_((s))",
+"e": "La charge n'est pas conservée, et l'énoncé indique des ions Zn²⁺."
+}
+],
+"correction": "Un réactif a entièrement disparu : la transformation est totale, on écrit une flèche simple."
+}
+]
+},
+{
+"id": "ch7-q105",
+"carte": "ch7-p1-evolution-spontanee-04",
+"type": "schema",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>La transformation n'est pas totale. Au départ, le bécher contient quatre ions Fe²⁺ et quatre ions Ag⁺. On représente seulement ces ions et les ions Fe³⁺.",
+"consigne": "Choisir le schéma possible pour l'état final.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Fe²⁺",
+"Ag⁺",
+"Fe³⁺"
+],
+"n": [
+3,
+3,
+1
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Fe²⁺",
+"Ag⁺",
+"Fe³⁺"
+],
+"n": [
+0,
+0,
+4
+]
+},
+"e": "Tous les réactifs ont disparu : ce serait une transformation totale."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Fe²⁺",
+"Ag⁺",
+"Fe³⁺"
+],
+"n": [
+4,
+4,
+0
+]
+},
+"e": "C'est l'état initial : aucun ion n'a réagi."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Fe²⁺",
+"Ag⁺",
+"Fe³⁺"
+],
+"n": [
+3,
+1,
+3
+]
+},
+"e": "Fe²⁺ et Ag⁺ réagissent un pour un : il doit en rester autant."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Fe²⁺",
+"Ag⁺",
+"Fe³⁺"
+],
+"n": [
+3,
+3,
+3
+]
+},
+"e": "Un ion Fe²⁺ a réagi : il s'est formé un seul ion Fe³⁺."
+}
+],
+"correction": "Un ion Fe²⁺ et un ion Ag⁺ ont réagi pour former un ion Fe³⁺ et un atome d'argent. À l'équilibre, réactifs et produits coexistent.",
+"figCorr": null,
+"notion": "Schéma de l'état final",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-03",
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>La transformation est totale et le cuivre est en excès. Au départ, le bécher contient quatre ions Ag⁺. On représente seulement les ions Ag⁺ et Cu²⁺.",
+"consigne": "Choisir le schéma de l'état final.",
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Ag⁺",
+"Cu²⁺"
+],
+"n": [
+0,
+2,
+0
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Ag⁺",
+"Cu²⁺"
+],
+"n": [
+0,
+4,
+0
+]
+},
+"e": "Il faut deux ions Ag⁺ pour former un ion Cu²⁺."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Ag⁺",
+"Cu²⁺"
+],
+"n": [
+2,
+1,
+0
+]
+},
+"e": "Il reste des ions Ag⁺ : la transformation ne serait pas totale."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Ag⁺",
+"Cu²⁺"
+],
+"n": [
+4,
+2,
+0
+]
+},
+"e": "Les ions Ag⁺ qui ont réagi ne sont plus dans la solution."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Ag⁺",
+"Cu²⁺"
+],
+"n": [
+4,
+0,
+0
+]
+},
+"e": "C'est l'état initial : aucun ion n'a réagi."
+}
+],
+"correction": "Le cuivre est en excès, donc tous les ions Ag⁺ réagissent. Quatre ions Ag⁺ forment deux ions Cu²⁺."
+}
+]
+},
+{
+"id": "ch7-q107",
+"carte": "ch7-p1-evolution-spontanee-03",
+"type": "raison",
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>Au départ, n₁(S₂O₈²⁻) = 3,0 × 10⁻³ mol et n₂(I⁻) = 5,0 × 10⁻³ mol. La transformation est totale.",
+"consigne": "Déterminer le réactif limitant. Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "I⁻, car {n₂|2} < n₁.",
+"fautes": [
+{
+"r": "S₂O₈²⁻, car n₁ < n₂.",
+"e": "Il faut tenir compte des nombres stœchiométriques : on compare n₁ et {n₂|2}."
+},
+{
+"r": "S₂O₈²⁻, car son nombre stœchiométrique est le plus petit.",
+"e": "Le réactif limitant dépend aussi des quantités introduites."
+},
+{
+"r": "Aucun, car les deux réactifs disparaissent.",
+"e": "Il faudrait n₁ = {n₂|2} : ce n'est pas le cas ici."
+}
+],
+"correction": "On compare n₁ = 3,0 × 10⁻³ mol et {n₂|2} = 2,5 × 10⁻³ mol. La plus petite valeur correspond au réactif limitant : I⁻.",
+"figCorr": null,
+"notion": "Trouver le réactif limitant",
+"variantes": [
+{
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>Au départ, n₁(Cu) = 2,0 × 10⁻³ mol et n₂(Ag⁺) = 6,0 × 10⁻³ mol. La transformation est totale.",
+"bonne": "Cu, car n₁ < {n₂|2}.",
+"fautes": [
+{
+"r": "Ag⁺, car il en faut deux fois plus.",
+"e": "Il en faut deux fois plus, mais il est ici introduit en quantité suffisante : {n₂|2} > n₁."
+},
+{
+"r": "Ag⁺, car n₂ > n₁.",
+"e": "Le réactif limitant n'est pas celui dont la quantité est la plus grande."
+},
+{
+"r": "Aucun, car les deux réactifs disparaissent.",
+"e": "Il faudrait n₁ = {n₂|2} : ce n'est pas le cas ici."
+}
+],
+"correction": "On compare n₁ = 2,0 × 10⁻³ mol et {n₂|2} = 3,0 × 10⁻³ mol. La plus petite valeur correspond au réactif limitant : Cu."
+},
+{
+"theme": "Diiode et thiosulfate",
+"enonce": "Le diiode réagit avec les ions thiosulfate :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>Au départ, n₁(I₂) = 4,0 × 10⁻³ mol et n₂(S₂O₃²⁻) = 6,0 × 10⁻³ mol. La transformation est totale.",
+"bonne": "S₂O₃²⁻, car {n₂|2} < n₁.",
+"fautes": [
+{
+"r": "I₂, car n₁ < n₂.",
+"e": "Il faut tenir compte des nombres stœchiométriques : on compare n₁ et {n₂|2}."
+},
+{
+"r": "I₂, car son nombre stœchiométrique est le plus petit.",
+"e": "Le réactif limitant dépend aussi des quantités introduites."
+},
+{
+"r": "Aucun, car les deux réactifs disparaissent.",
+"e": "Il faudrait n₁ = {n₂|2} : ce n'est pas le cas ici."
+}
+],
+"correction": "On compare n₁ = 4,0 × 10⁻³ mol et {n₂|2} = 3,0 × 10⁻³ mol. La plus petite valeur correspond au réactif limitant : S₂O₃²⁻."
+}
+]
+},
+{
+"id": "ch7-q106",
+"carte": "ch7-p1-evolution-spontanee-05",
+"type": "calcul",
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>Au départ, n₁(S₂O₈²⁻) = 5,0 × 10⁻³ mol et n₂(I⁻) = 8,0 × 10⁻³ mol.",
+"consigne": "Calculer l'avancement maximal x_(max).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "x_(max) = 4,0 × 10⁻³ mol",
+"fautes": [
+{
+"r": "x_(max) = 5,0 × 10⁻³ mol",
+"e": "C'est la valeur obtenue avec S₂O₈²⁻. On garde la plus petite des deux valeurs."
+},
+{
+"r": "x_(max) = 8,0 × 10⁻³ mol",
+"e": "Tu as oublié le nombre stœchiométrique 2 devant I⁻."
+},
+{
+"r": "x_(max) = 1,6 × 10⁻² mol",
+"e": "Tu as multiplié par 2. On cherche x_(max) tel que n₂ − 2 x_(max) = 0 : il faut diviser par 2."
+}
+],
+"correction": "Avec S₂O₈²⁻ : x_(max) = n₁ = 5,0 × 10⁻³ mol. Avec I⁻ : x_(max) = {n₂|2} = 4,0 × 10⁻³ mol. On garde la plus petite valeur : I⁻ est le réactif limitant.",
+"figCorr": null,
+"notion": "Calcul de l'avancement maximal",
+"variantes": [
+{
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>Au départ, n₁(Cu) = 1,0 × 10⁻² mol et n₂(Ag⁺) = 6,0 × 10⁻³ mol.",
+"bonne": "x_(max) = 3,0 × 10⁻³ mol",
+"fautes": [
+{
+"r": "x_(max) = 1,0 × 10⁻² mol",
+"e": "C'est la valeur obtenue avec Cu. On garde la plus petite des deux valeurs."
+},
+{
+"r": "x_(max) = 6,0 × 10⁻³ mol",
+"e": "Tu as oublié le nombre stœchiométrique 2 devant Ag⁺."
+},
+{
+"r": "x_(max) = 1,2 × 10⁻² mol",
+"e": "Tu as multiplié par 2. On cherche x_(max) tel que n₂ − 2 x_(max) = 0 : il faut diviser par 2."
+}
+],
+"correction": "Avec Cu : x_(max) = n₁ = 1,0 × 10⁻² mol. Avec Ag⁺ : x_(max) = {n₂|2} = 3,0 × 10⁻³ mol. On garde la plus petite valeur : Ag⁺ est le réactif limitant."
+},
+{
+"theme": "Diiode et thiosulfate",
+"enonce": "Le diiode réagit avec les ions thiosulfate :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>Au départ, n₁(I₂) = 2,0 × 10⁻³ mol et n₂(S₂O₃²⁻) = 3,0 × 10⁻³ mol.",
+"bonne": "x_(max) = 1,5 × 10⁻³ mol",
+"fautes": [
+{
+"r": "x_(max) = 2,0 × 10⁻³ mol",
+"e": "C'est la valeur obtenue avec I₂. On garde la plus petite des deux valeurs."
+},
+{
+"r": "x_(max) = 3,0 × 10⁻³ mol",
+"e": "Tu as oublié le nombre stœchiométrique 2 devant S₂O₃²⁻."
+},
+{
+"r": "x_(max) = 6,0 × 10⁻³ mol",
+"e": "Tu as multiplié par 2. On cherche x_(max) tel que n₂ − 2 x_(max) = 0 : il faut diviser par 2."
+}
+],
+"correction": "Avec I₂ : x_(max) = n₁ = 2,0 × 10⁻³ mol. Avec S₂O₃²⁻ : x_(max) = {n₂|2} = 1,5 × 10⁻³ mol. On garde la plus petite valeur : S₂O₃²⁻ est le réactif limitant."
+},
+{
+"theme": "Eau oxygénée",
+"enonce": "L'eau oxygénée réagit avec les ions iodure, en milieu acide :<br>H₂O₂_((aq)) + 2 I⁻_((aq)) + 2 H⁺_((aq)) → I₂_((aq)) + 2 H₂O_((ℓ))<br>Au départ, n₁(H₂O₂) = 4,0 × 10⁻³ mol et n₂(I⁻) = 5,0 × 10⁻³ mol. Les ions H⁺ sont en excès.",
+"bonne": "x_(max) = 2,5 × 10⁻³ mol",
+"fautes": [
+{
+"r": "x_(max) = 4,0 × 10⁻³ mol",
+"e": "C'est la valeur obtenue avec H₂O₂. On garde la plus petite des deux valeurs."
+},
+{
+"r": "x_(max) = 5,0 × 10⁻³ mol",
+"e": "Tu as oublié le nombre stœchiométrique 2 devant I⁻."
+},
+{
+"r": "x_(max) = 1,0 × 10⁻² mol",
+"e": "Tu as multiplié par 2. On cherche x_(max) tel que n₂ − 2 x_(max) = 0 : il faut diviser par 2."
+}
+],
+"correction": "Avec H₂O₂ : x_(max) = n₁ = 4,0 × 10⁻³ mol. Avec I⁻ : x_(max) = {n₂|2} = 2,5 × 10⁻³ mol. On garde la plus petite valeur : I⁻ est le réactif limitant."
+}
+]
+},
+{
+"id": "ch7-q108",
+"carte": "ch7-p1-evolution-spontanee-05",
+"type": "expr",
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>Les quantités initiales des deux réactifs sont notées n₁ et n₂, dans l'ordre de l'équation. Il n'y a pas de produit au départ.",
+"consigne": "Exprimer la quantité de matière d'ions I⁻ à l'état final.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n₂ − 2 x_(f)",
+"fautes": [
+{
+"r": "n₂ − x_(f)",
+"e": "Tu as oublié le nombre stœchiométrique 2 devant I⁻."
+},
+{
+"r": "n₂ + 2 x_(f)",
+"e": "I⁻ est un réactif : sa quantité de matière diminue."
+},
+{
+"r": "2 x_(f)",
+"e": "C'est la quantité d'ions I⁻ qui a réagi, pas celle qui reste."
+}
+],
+"correction": "I⁻ est un réactif de nombre stœchiométrique 2 : il en disparaît 2 x_(f).",
+"figCorr": null,
+"notion": "Ligne du tableau d'avancement",
+"variantes": [
+{
+"consigne": "Exprimer la quantité de matière d'ions SO₄²⁻ à l'état final.",
+"bonne": "2 x_(f)",
+"fautes": [
+{
+"r": "x_(f)",
+"e": "Tu as oublié le nombre stœchiométrique 2 devant SO₄²⁻."
+},
+{
+"r": "n₁ − 2 x_(f)",
+"e": "SO₄²⁻ est un produit : sa quantité de matière augmente."
+},
+{
+"r": "n₁ + 2 x_(f)",
+"e": "Il n'y a pas d'ions SO₄²⁻ au départ."
+}
+],
+"correction": "SO₄²⁻ est un produit de nombre stœchiométrique 2, absent au départ : il s'en forme 2 x_(f)."
+},
+{
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>Les quantités initiales des deux réactifs sont notées n₁ et n₂, dans l'ordre de l'équation. Il n'y a pas de produit au départ.",
+"consigne": "Exprimer la quantité de matière d'ions Ag⁺ à l'état final.",
+"fautes": [
+{
+"r": "n₂ − x_(f)",
+"e": "Tu as oublié le nombre stœchiométrique 2 devant Ag⁺."
+},
+{
+"r": "n₂ + 2 x_(f)",
+"e": "Ag⁺ est un réactif : sa quantité de matière diminue."
+},
+{
+"r": "2 x_(f)",
+"e": "C'est la quantité d'ions Ag⁺ qui a réagi, pas celle qui reste."
+}
+],
+"correction": "Ag⁺ est un réactif de nombre stœchiométrique 2 : il en disparaît 2 x_(f)."
+}
+]
+},
+{
+"id": "ch7-q109",
+"carte": "ch7-p1-evolution-spontanee-06",
+"type": "calcul",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Le volume du mélange est 100 mL. Il n'y a pas de produit au départ. À l'état final, on mesure [FeSCN²⁺] = 2,0 × 10⁻⁴ mol·L⁻¹.",
+"consigne": "Calculer l'avancement final x_(f).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "x_(f) = 2,0 × 10⁻⁵ mol",
+"fautes": [
+{
+"r": "x_(f) = 2,0 × 10⁻⁴ mol",
+"e": "C'est une concentration, en mol·L⁻¹. Il faut la multiplier par le volume."
+},
+{
+"r": "x_(f) = 2,0 × 10⁻² mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "x_(f) = 2,0 × 10⁻³ mol",
+"e": "n = [X] × V : on multiplie par le volume, on ne divise pas."
+}
+],
+"correction": "D'après l'équation, n(FeSCN²⁺) = x_(f), donc x_(f) = [FeSCN²⁺] × V = 2,0 × 10⁻⁴ × 0,100 = 2,0 × 10⁻⁵ mol.",
+"figCorr": null,
+"notion": "Avancement final à partir d'une concentration",
+"variantes": [
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Le volume du mélange est 50 mL. Il n'y a pas de produit au départ. À l'état final, on mesure [Fe³⁺] = 3,0 × 10⁻² mol·L⁻¹.",
+"bonne": "x_(f) = 1,5 × 10⁻³ mol",
+"fautes": [
+{
+"r": "x_(f) = 3,0 × 10⁻² mol",
+"e": "C'est une concentration, en mol·L⁻¹. Il faut la multiplier par le volume."
+},
+{
+"r": "x_(f) = 1,5 mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "x_(f) = 0,60 mol",
+"e": "n = [X] × V : on multiplie par le volume, on ne divise pas."
+}
+],
+"correction": "D'après l'équation, n(Fe³⁺) = x_(f), donc x_(f) = [Fe³⁺] × V = 3,0 × 10⁻² × 0,050 = 1,5 × 10⁻³ mol."
+},
+{
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>Le volume du mélange est 200 mL. Il n'y a pas de produit au départ. À l'état final, on mesure [SO₄²⁻] = 4,0 × 10⁻³ mol·L⁻¹.",
+"bonne": "x_(f) = 4,0 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "x_(f) = 4,0 × 10⁻³ mol",
+"e": "C'est une concentration, en mol·L⁻¹. Il faut la multiplier par le volume."
+},
+{
+"r": "x_(f) = 0,40 mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "x_(f) = 8,0 × 10⁻⁴ mol",
+"e": "C'est la quantité d'ions SO₄²⁻. Le tableau d'avancement donne n = 2 x_(f)."
+}
+],
+"correction": "D'après l'équation, n(SO₄²⁻) = 2 x_(f), donc x_(f) = {[SO₄²⁻] × V|2} = {4,0 × 10⁻³ × 0,200|2} = 4,0 × 10⁻⁴ mol."
+},
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Le volume du mélange est 150 mL. Il n'y a pas de produit au départ. À l'état final, on mesure [Sn²⁺] = 6,0 × 10⁻² mol·L⁻¹.",
+"bonne": "x_(f) = 9,0 × 10⁻³ mol",
+"fautes": [
+{
+"r": "x_(f) = 6,0 × 10⁻² mol",
+"e": "C'est une concentration, en mol·L⁻¹. Il faut la multiplier par le volume."
+},
+{
+"r": "x_(f) = 9,0 mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "x_(f) = 0,40 mol",
+"e": "n = [X] × V : on multiplie par le volume, on ne divise pas."
+}
+],
+"correction": "D'après l'équation, n(Sn²⁺) = x_(f), donc x_(f) = [Sn²⁺] × V = 6,0 × 10⁻² × 0,150 = 9,0 × 10⁻³ mol."
+}
+]
+},
+{
+"id": "ch7-q110",
+"carte": "ch7-p1-evolution-spontanee-06",
+"type": "schema",
+"theme": "Suivi d'une transformation",
+"enonce": "On suit l'avancement x d'une transformation au cours du temps.",
+"consigne": "À l'aide de la figure, indiquer si la transformation est totale. Justifier.",
+"donnees": null,
+"fig": {
+"type": "montee",
+"y": [
+0,
+6
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+30
+],
+"px": 5.0,
+"yi": 0,
+"yf": 3.0,
+"tau": 4,
+"yl": "x (mmol)",
+"xl": "t (min)",
+"ref": [
+5.0,
+"x",
+"max"
+]
+},
+"tableau": null,
+"bonne": "Non, car x_(f) est inférieur à x_(max).",
+"fautes": [
+{
+"r": "Oui, car l'avancement ne varie plus à la fin.",
+"e": "L'avancement est toujours constant à l'état final. Il faut le comparer à x_(max)."
+},
+{
+"r": "Oui, car x_(f) est égal à x_(max).",
+"e": "Lis la figure : x_(f) = 3,0 mmol et x_(max) = 5,0 mmol."
+},
+{
+"r": "Non, car la courbe n'est pas une droite.",
+"e": "La forme de la courbe renseigne sur la vitesse, pas sur l'état final."
+}
+],
+"correction": "À la fin, la courbe reste sous la droite en pointillés : x_(f) = 3,0 mmol et x_(max) = 5,0 mmol.",
+"figCorr": null,
+"notion": "Lire une courbe d'avancement",
+"variantes": [
+{
+"fig": {
+"type": "montee",
+"y": [
+0,
+5
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+60
+],
+"px": 10.0,
+"yi": 0,
+"yf": 4.0,
+"tau": 8,
+"yl": "x (mmol)",
+"xl": "t (min)",
+"ref": [
+4.0,
+"x",
+"max"
+]
+},
+"bonne": "Oui, car x_(f) est égal à x_(max).",
+"fautes": [
+{
+"r": "Oui, car l'avancement augmente.",
+"e": "L'avancement augmente aussi quand la transformation n'est pas totale. Il faut comparer x_(f) à x_(max)."
+},
+{
+"r": "Non, car l'avancement ne varie plus à la fin.",
+"e": "L'avancement est toujours constant à l'état final. Il faut le comparer à x_(max)."
+},
+{
+"r": "Non, car la transformation est lente.",
+"e": "La durée ne permet pas de savoir si une transformation est totale."
+}
+],
+"correction": "À la fin, la courbe rejoint la droite en pointillés : x_(f) = 4,0 mmol et x_(max) = 4,0 mmol."
+},
+{
+"fig": {
+"type": "montee",
+"y": [
+0,
+6
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+12
+],
+"px": 2.0,
+"yi": 0,
+"yf": 2.0,
+"tau": 1.6,
+"yl": "x (mmol)",
+"xl": "t (min)",
+"ref": [
+4.5,
+"x",
+"max"
+]
+},
+"fautes": [
+{
+"r": "Oui, car l'avancement ne varie plus à la fin.",
+"e": "L'avancement est toujours constant à l'état final. Il faut le comparer à x_(max)."
+},
+{
+"r": "Oui, car x_(f) est égal à x_(max).",
+"e": "Lis la figure : x_(f) = 2,0 mmol et x_(max) = 4,5 mmol."
+},
+{
+"r": "Non, car la courbe n'est pas une droite.",
+"e": "La forme de la courbe renseigne sur la vitesse, pas sur l'état final."
+}
+],
+"correction": "À la fin, la courbe reste sous la droite en pointillés : x_(f) = 2,0 mmol et x_(max) = 4,5 mmol."
+}
+]
+},
+{
+"id": "ch7-q111",
+"carte": "ch7-p1-evolution-spontanee-06",
+"type": "schema",
+"theme": "Allure d'une courbe",
+"enonce": "Une transformation conduit à un équilibre : elle n'est pas totale. Il n'y a pas de produit au départ.",
+"consigne": "Choisir la courbe qui représente son avancement x au cours du temps.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "minix",
+"petit": true,
+"mode": "limitee"
+},
+"fautes": [
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "totale"
+},
+"e": "Le palier est à x_(max) : la transformation est totale."
+},
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "droite"
+},
+"e": "L'avancement augmenterait sans jamais s'arrêter."
+},
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "baisse"
+},
+"e": "Il n'y a pas de produit au départ : l'avancement part de zéro et augmente."
+},
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "depasse"
+},
+"e": "L'avancement ne peut pas dépasser x_(max)."
+}
+],
+"correction": "L'avancement part de zéro, augmente, puis devient constant. Le palier est sous la valeur x_(max).",
+"figCorr": null,
+"notion": "Reconnaître une courbe d'avancement",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-05",
+"enonce": "Une transformation est totale. Il n'y a pas de produit au départ.",
+"bonne": {
+"type": "minix",
+"petit": true,
+"mode": "totale"
+},
+"fautes": [
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "limitee"
+},
+"e": "Le palier est sous x_(max) : la transformation n'est pas totale."
+},
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "droite"
+},
+"e": "L'avancement augmenterait sans jamais s'arrêter."
+},
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "baisse"
+},
+"e": "Il n'y a pas de produit au départ : l'avancement part de zéro et augmente."
+},
+{
+"r": {
+"type": "minix",
+"petit": true,
+"mode": "depasse"
+},
+"e": "L'avancement ne peut pas dépasser x_(max)."
+}
+],
+"correction": "L'avancement part de zéro, augmente, puis devient constant. Le palier est à la valeur x_(max)."
+}
+]
+},
+{
+"id": "ch7-q112",
+"carte": "ch7-p1-evolution-spontanee-04",
+"type": "raison",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>L'ion FeSCN²⁺ est rouge. On partage un mélange à l'équilibre dans deux tubes. On ajoute des ions Fe³⁺ dans le premier et des ions SCN⁻ dans le second. La couleur rouge s'intensifie dans les deux tubes.",
+"consigne": "Indiquer ce que montre cette expérience.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Les deux réactifs étaient encore présents à l'équilibre.",
+"fautes": [
+{
+"r": "Les deux réactifs étaient épuisés à l'équilibre.",
+"e": "Si SCN⁻ était épuisé, l'ajout de Fe³⁺ ne formerait pas de FeSCN²⁺."
+},
+{
+"r": "Un seul des réactifs était encore présent à l'équilibre.",
+"e": "La couleur s'intensifierait dans un seul des deux tubes."
+},
+{
+"r": "La transformation était totale.",
+"e": "Après une transformation totale, au moins un réactif a disparu."
+}
+],
+"correction": "L'ajout de Fe³⁺ forme du FeSCN²⁺ : il restait donc des ions SCN⁻. L'ajout de SCN⁻ en forme aussi : il restait donc des ions Fe³⁺.",
+"figCorr": null,
+"notion": "Ajout d'un réactif à l'équilibre",
+"variantes": [
+{
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>L'ion FeSCN²⁺ est rouge. On ajoute quelques gouttes d'une solution d'ions Fe³⁺ à un mélange à l'équilibre. La couleur rouge s'intensifie.",
+"consigne": "Indiquer ce que l'on peut en déduire.",
+"bonne": "Il restait des ions SCN⁻ à l'équilibre.",
+"fautes": [
+{
+"r": "Il ne restait plus d'ions SCN⁻ à l'équilibre.",
+"e": "Sans ions SCN⁻, l'ajout de Fe³⁺ ne pourrait pas former de FeSCN²⁺."
+},
+{
+"r": "Les ions FeSCN²⁺ avaient disparu à l'équilibre.",
+"e": "FeSCN²⁺ est un produit : il est présent à l'équilibre."
+},
+{
+"r": "La constante d'équilibre a augmenté.",
+"e": "K ne dépend que de la température."
+}
+],
+"correction": "Il s'est formé des ions FeSCN²⁺ à partir des ions Fe³⁺ ajoutés : ils ont réagi avec des ions SCN⁻ encore présents."
+}
+]
+},
+{
+"id": "ch7-q114",
+"carte": "ch7-p1-evolution-spontanee-06",
+"type": "cours",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>À l'état final, les quatre espèces sont présentes.",
+"consigne": "Comparer l'avancement final x_(f) et l'avancement maximal x_(max).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "x_(f) < x_(max)",
+"fautes": [
+{
+"r": "x_(f) = x_(max)",
+"e": "Ce serait une transformation totale : un réactif aurait disparu."
+},
+{
+"r": "x_(f) > x_(max)",
+"e": "L'avancement ne peut pas dépasser x_(max) : il n'y aurait plus assez de réactifs."
+},
+{
+"r": "x_(f) = 0",
+"e": "Il s'est formé des produits : le système a évolué."
+}
+],
+"correction": "Aucun réactif n'est épuisé : la transformation n'est pas totale, donc x_(f) < x_(max).",
+"figCorr": null,
+"notion": "Comparer xf et xmax",
+"variantes": [
+{
+"theme": "Zinc et ions cuivre",
+"enonce": "On plonge du zinc dans une solution contenant des ions Cu²⁺ :<br>Zn_((s)) + Cu²⁺_((aq)) → Zn²⁺_((aq)) + Cu_((s))<br>À l'état final, la solution ne contient plus d'ions Cu²⁺.",
+"bonne": "x_(f) = x_(max)",
+"fautes": [
+{
+"r": "x_(f) < x_(max)",
+"e": "Ce serait le cas s'il restait des deux réactifs."
+},
+{
+"r": "x_(f) > x_(max)",
+"e": "L'avancement ne peut pas dépasser x_(max), même avec un réactif en excès."
+},
+{
+"r": "x_(f) = 0",
+"e": "Il s'est formé des produits : le système a évolué."
+}
+],
+"correction": "Le réactif limitant Cu²⁺ est épuisé : la transformation est totale, donc x_(f) = x_(max)."
+}
+]
+},
+{
+"id": "ch7-q115",
+"carte": "ch7-p1-evolution-spontanee-05",
+"type": "calcul",
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>Au départ, n₁(S₂O₈²⁻) = 2,0 × 10⁻³ mol et n₂(I⁻) = 1,0 × 10⁻² mol. La transformation est totale.",
+"consigne": "Calculer la quantité de matière d'ions I⁻ à l'état final.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n(I⁻) = 6,0 × 10⁻³ mol",
+"fautes": [
+{
+"r": "n(I⁻) = 8,0 × 10⁻³ mol",
+"e": "Tu as oublié le nombre stœchiométrique : n₂ − 2 x_(max), et non n₂ − x_(max)."
+},
+{
+"r": "n(I⁻) = 4,0 × 10⁻³ mol",
+"e": "C'est la quantité qui a réagi, pas celle qui reste."
+},
+{
+"r": "n(I⁻) = 0 mol",
+"e": "I⁻ est en excès : le réactif limitant est S₂O₈²⁻."
+}
+],
+"correction": "S₂O₈²⁻ est limitant : x_(max) = n₁ = 2,0 × 10⁻³ mol. Il reste n₂ − 2 x_(max) = 1,0 × 10⁻² − 2 × 2,0 × 10⁻³ = 6,0 × 10⁻³ mol.",
+"figCorr": null,
+"notion": "Quantité restante d'un réactif en excès",
+"variantes": [
+{
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>Au départ, n₁(Cu) = 1,5 × 10⁻³ mol et n₂(Ag⁺) = 5,0 × 10⁻³ mol. La transformation est totale.",
+"consigne": "Calculer la quantité de matière d'ions Ag⁺ à l'état final.",
+"bonne": "n(Ag⁺) = 2,0 × 10⁻³ mol",
+"fautes": [
+{
+"r": "n(Ag⁺) = 3,5 × 10⁻³ mol",
+"e": "Tu as oublié le nombre stœchiométrique : n₂ − 2 x_(max), et non n₂ − x_(max)."
+},
+{
+"r": "n(Ag⁺) = 3,0 × 10⁻³ mol",
+"e": "C'est la quantité qui a réagi, pas celle qui reste."
+},
+{
+"r": "n(Ag⁺) = 0 mol",
+"e": "Ag⁺ est en excès : le réactif limitant est Cu."
+}
+],
+"correction": "Cu est limitant : x_(max) = n₁ = 1,5 × 10⁻³ mol. Il reste n₂ − 2 x_(max) = 5,0 × 10⁻³ − 2 × 1,5 × 10⁻³ = 2,0 × 10⁻³ mol."
+},
+{
+"theme": "Diiode et thiosulfate",
+"enonce": "Le diiode réagit avec les ions thiosulfate :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>Au départ, n₁(I₂) = 1,0 × 10⁻³ mol et n₂(S₂O₃²⁻) = 4,5 × 10⁻³ mol. La transformation est totale.",
+"consigne": "Calculer la quantité de matière d'ions S₂O₃²⁻ à l'état final.",
+"bonne": "n(S₂O₃²⁻) = 2,5 × 10⁻³ mol",
+"fautes": [
+{
+"r": "n(S₂O₃²⁻) = 3,5 × 10⁻³ mol",
+"e": "Tu as oublié le nombre stœchiométrique : n₂ − 2 x_(max), et non n₂ − x_(max)."
+},
+{
+"r": "n(S₂O₃²⁻) = 2,0 × 10⁻³ mol",
+"e": "C'est la quantité qui a réagi, pas celle qui reste."
+},
+{
+"r": "n(S₂O₃²⁻) = 0 mol",
+"e": "S₂O₃²⁻ est en excès : le réactif limitant est I₂."
+}
+],
+"correction": "I₂ est limitant : x_(max) = n₁ = 1,0 × 10⁻³ mol. Il reste n₂ − 2 x_(max) = 4,5 × 10⁻³ − 2 × 1,0 × 10⁻³ = 2,5 × 10⁻³ mol."
+}
+]
+},
+{
+"id": "ch7-q116",
+"carte": "ch7-p1-evolution-spontanee-04",
+"type": "raison",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On introduit 1,0 × 10⁻² mol de chaque réactif. À l'état final, on mesure n(Ag) = 2,0 × 10⁻³ mol.",
+"consigne": "Indiquer, en justifiant, si la transformation est totale.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Non, car n(Ag) < x_(max).",
+"fautes": [
+{
+"r": "Oui, car il s'est formé un produit.",
+"e": "Il se forme aussi un produit quand la transformation n'est pas totale. Il faut comparer x_(f) à x_(max)."
+},
+{
+"r": "Oui, car le système n'évolue plus.",
+"e": "Un système à l'équilibre n'évolue plus non plus. Il faut comparer x_(f) à x_(max)."
+},
+{
+"r": "Non, car les réactifs sont en quantités égales.",
+"e": "La conclusion est juste, mais elle ne dépend pas de ces proportions."
+}
+],
+"correction": "x_(max) = 1,0 × 10⁻² mol et x_(f) = n(Ag) = 2,0 × 10⁻³ mol. x_(f) < x_(max) : la transformation n'est pas totale.",
+"figCorr": null,
+"notion": "Conclure à partir d'une mesure",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>On introduit 2,0 × 10⁻³ mol de chaque réactif. À l'état final, on mesure n(FeSCN²⁺) = 1,0 × 10⁻³ mol.",
+"bonne": "Non, car n(FeSCN²⁺) < x_(max).",
+"correction": "x_(max) = 2,0 × 10⁻³ mol et x_(f) = n(FeSCN²⁺) = 1,0 × 10⁻³ mol. x_(f) < x_(max) : la transformation n'est pas totale."
+},
+{
+"theme": "Zinc et ions cuivre",
+"enonce": "On plonge du zinc dans une solution contenant des ions Cu²⁺ :<br>Zn_((s)) + Cu²⁺_((aq)) → Zn²⁺_((aq)) + Cu_((s))<br>On introduit 5,0 × 10⁻³ mol de chaque réactif. À l'état final, on mesure n(Cu) = 5,0 × 10⁻³ mol.",
+"bonne": "Oui, car n(Cu) = x_(max).",
+"fautes": [
+{
+"r": "Oui, car le système n'évolue plus.",
+"e": "Un système à l'équilibre n'évolue plus non plus. Il faut comparer x_(f) à x_(max)."
+},
+{
+"r": "Non, car n(Cu) n'est pas égal à 1.",
+"e": "C'est le taux d'avancement final qui vaut 1, pas une quantité de matière."
+},
+{
+"r": "Non, car il reste de l'eau.",
+"e": "L'eau est le solvant. Il faut regarder s'il reste des deux réactifs."
+}
+],
+"correction": "x_(max) = 5,0 × 10⁻³ mol et x_(f) = n(Cu) = 5,0 × 10⁻³ mol. x_(f) = x_(max) : la transformation est totale."
+}
+]
+}
+]
+},
+{
+"titre": "Taux d'avancement final",
+"questions": [
+{
+"id": "ch7-q201",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "cours",
+"theme": "Définition",
+"enonce": "On note x_(f) l'avancement final et x_(max) l'avancement maximal d'une réaction.",
+"consigne": "Donner la définition du taux d'avancement final τ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "τ = {x_(f)|x_(max)}",
+"fautes": [
+{
+"r": "τ = {x_(max)|x_(f)}",
+"e": "Rapport inversé : τ ne peut pas dépasser 1."
+},
+{
+"r": "τ = x_(max) − x_(f)",
+"e": "C'est une différence d'avancements, en mol. τ est un rapport."
+},
+{
+"r": "τ = x_(f) × x_(max)",
+"e": "τ compare les deux avancements : c'est un rapport."
+}
+],
+"correction": "τ est le rapport de l'avancement final à l'avancement maximal. Il est compris entre 0 et 1.",
+"figCorr": null,
+"notion": "Définition du taux d'avancement final",
+"variantes": [
+{
+"enonce": "On connaît le taux d'avancement final τ d'une réaction.",
+"consigne": "Exprimer l'avancement final x_(f) en fonction de τ et de l'avancement maximal x_(max).",
+"bonne": "x_(f) = τ × x_(max)",
+"fautes": [
+{
+"r": "x_(f) = {x_(max)|τ}",
+"e": "x_(f) serait supérieur à x_(max) : c'est impossible."
+},
+{
+"r": "x_(f) = {τ|x_(max)}",
+"e": "On part de τ = {x_(f)|x_(max)} et on multiplie par x_(max)."
+},
+{
+"r": "x_(f) = (1 − τ) × x_(max)",
+"e": "1 − τ correspond au réactif limitant qui reste."
+}
+],
+"correction": "τ = {x_(f)|x_(max)}, donc x_(f) = τ × x_(max)."
+}
+]
+},
+{
+"id": "ch7-q202",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "cours",
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Le taux d'avancement final est τ = 0,24.",
+"consigne": "Donner la signification de cette valeur.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "24 % du réactif limitant a réagi.",
+"fautes": [
+{
+"r": "Il reste 24 % du réactif limitant.",
+"e": "C'est l'inverse : 24 % a réagi, il en reste 76 %."
+},
+{
+"r": "24 % du réactif en excès a réagi.",
+"e": "τ se calcule avec le réactif limitant."
+},
+{
+"r": "L'équilibre est atteint après 24 % de la durée prévue.",
+"e": "τ ne renseigne pas sur la durée de la transformation."
+}
+],
+"correction": "τ = {x_(f)|x_(max)}. x_(max) correspond à la disparition totale du réactif limitant : ici, 24 % de ce réactif a réagi.",
+"figCorr": null,
+"notion": "Signification du taux d'avancement",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Le taux d'avancement final est τ = 0,38.",
+"bonne": "38 % du réactif limitant a réagi.",
+"fautes": [
+{
+"r": "Il reste 38 % du réactif limitant.",
+"e": "C'est l'inverse : 38 % a réagi, il en reste 62 %."
+},
+{
+"r": "38 % du réactif en excès a réagi.",
+"e": "τ se calcule avec le réactif limitant."
+},
+{
+"r": "L'équilibre est atteint après 38 % de la durée prévue.",
+"e": "τ ne renseigne pas sur la durée de la transformation."
+}
+],
+"correction": "τ = {x_(f)|x_(max)}. x_(max) correspond à la disparition totale du réactif limitant : ici, 38 % de ce réactif a réagi."
+},
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Le taux d'avancement final est τ = 0,69.",
+"bonne": "69 % du réactif limitant a réagi.",
+"fautes": [
+{
+"r": "Il reste 69 % du réactif limitant.",
+"e": "C'est l'inverse : 69 % a réagi, il en reste 31 %."
+},
+{
+"r": "69 % du réactif en excès a réagi.",
+"e": "τ se calcule avec le réactif limitant."
+},
+{
+"r": "L'équilibre est atteint après 69 % de la durée prévue.",
+"e": "τ ne renseigne pas sur la durée de la transformation."
+}
+],
+"correction": "τ = {x_(f)|x_(max)}. x_(max) correspond à la disparition totale du réactif limitant : ici, 69 % de ce réactif a réagi."
+}
+]
+},
+{
+"id": "ch7-q203",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "calcul",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Au départ, n₁(Fe²⁺) = 1,0 × 10⁻² mol et n₂(Ag⁺) = 2,0 × 10⁻² mol. L'avancement final est x_(f) = 3,5 × 10⁻³ mol.",
+"consigne": "Calculer le taux d'avancement final τ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "τ = 0,35",
+"fautes": [
+{
+"r": "τ = 0,18",
+"e": "Tu as divisé par la quantité du réactif en excès. x_(max) se calcule avec le réactif limitant."
+},
+{
+"r": "τ = 2,9",
+"e": "Tu as inversé le rapport : x_(f) ne peut pas dépasser x_(max)."
+},
+{
+"r": "τ = 0,65",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+}
+],
+"correction": "Le réactif limitant est Fe²⁺ : x_(max) = 1,0 × 10⁻² mol. Donc τ = {x_(f)|x_(max)} = {3,5 × 10⁻³|1,0 × 10⁻²} = 0,35.",
+"figCorr": null,
+"notion": "Taux d'avancement à partir de xf",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Au départ, n₁(Fe³⁺) = 2,0 × 10⁻³ mol et n₂(SCN⁻) = 1,0 × 10⁻³ mol. L'avancement final est x_(f) = 5,9 × 10⁻⁴ mol.",
+"bonne": "τ = 0,59",
+"fautes": [
+{
+"r": "τ = 0,30",
+"e": "Tu as divisé par la quantité du réactif en excès. x_(max) se calcule avec le réactif limitant."
+},
+{
+"r": "τ = 1,7",
+"e": "Tu as inversé le rapport : x_(f) ne peut pas dépasser x_(max)."
+},
+{
+"r": "τ = 0,41",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+}
+],
+"correction": "Le réactif limitant est SCN⁻ : x_(max) = 1,0 × 10⁻³ mol. Donc τ = {x_(f)|x_(max)} = {5,9 × 10⁻⁴|1,0 × 10⁻³} = 0,59."
+},
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Au départ, n₁(CH₃COOH) = 4,0 × 10⁻² mol et n₂(HCOO⁻) = 1,0 × 10⁻² mol. L'avancement final est x_(f) = 4,4 × 10⁻³ mol.",
+"bonne": "τ = 0,44",
+"fautes": [
+{
+"r": "τ = 0,11",
+"e": "Tu as divisé par la quantité du réactif en excès. x_(max) se calcule avec le réactif limitant."
+},
+{
+"r": "τ = 2,3",
+"e": "Tu as inversé le rapport : x_(f) ne peut pas dépasser x_(max)."
+},
+{
+"r": "τ = 0,56",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+}
+],
+"correction": "Le réactif limitant est HCOO⁻ : x_(max) = 1,0 × 10⁻² mol. Donc τ = {x_(f)|x_(max)} = {4,4 × 10⁻³|1,0 × 10⁻²} = 0,44."
+},
+{
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Au départ, n₁(Fe²⁺) = 5,0 × 10⁻² mol et n₂(Ag⁺) = 2,0 × 10⁻² mol. L'avancement final est x_(f) = 1,1 × 10⁻² mol.",
+"bonne": "τ = 0,55",
+"fautes": [
+{
+"r": "τ = 0,22",
+"e": "Tu as divisé par la quantité du réactif en excès. x_(max) se calcule avec le réactif limitant."
+},
+{
+"r": "τ = 1,8",
+"e": "Tu as inversé le rapport : x_(f) ne peut pas dépasser x_(max)."
+},
+{
+"r": "τ = 0,45",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+}
+],
+"correction": "Le réactif limitant est Ag⁺ : x_(max) = 2,0 × 10⁻² mol. Donc τ = {x_(f)|x_(max)} = {1,1 × 10⁻²|2,0 × 10⁻²} = 0,55."
+}
+]
+},
+{
+"id": "ch7-q204",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "calcul",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Juste après le mélange, [Fe³⁺]_(i) = 5,0 × 10⁻³ mol·L⁻¹ et [SCN⁻]_(i) = 2,0 × 10⁻³ mol·L⁻¹. À l'équilibre, on mesure [FeSCN²⁺] = 6,1 × 10⁻⁴ mol·L⁻¹.",
+"consigne": "Calculer le taux d'avancement final τ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "τ = 0,31",
+"fautes": [
+{
+"r": "τ = 0,12",
+"e": "Tu as divisé par la concentration du réactif en excès, Fe³⁺."
+},
+{
+"r": "τ = 3,3",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,70",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+}
+],
+"correction": "x_(f) = [FeSCN²⁺] × V et x_(max) = [SCN⁻]_(i) × V. On simplifie par V : τ = {6,1 × 10⁻⁴|2,0 × 10⁻³} = 0,31.",
+"figCorr": null,
+"notion": "Taux d'avancement à partir d'une concentration",
+"variantes": [
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Juste après le mélange, [Fe²⁺]_(i) = 0,10 mol·L⁻¹ et [Ag⁺]_(i) = 0,30 mol·L⁻¹. À l'équilibre, on mesure [Fe³⁺] = 4,5 × 10⁻² mol·L⁻¹.",
+"bonne": "τ = 0,45",
+"fautes": [
+{
+"r": "τ = 0,15",
+"e": "Tu as divisé par la concentration du réactif en excès, Ag⁺."
+},
+{
+"r": "τ = 2,2",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,55",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+}
+],
+"correction": "x_(f) = [Fe³⁺] × V et x_(max) = [Fe²⁺]_(i) × V. On simplifie par V : τ = {4,5 × 10⁻²|0,10} = 0,45."
+},
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Juste après le mélange, [CH₃COOH]_(i) = 0,10 mol·L⁻¹ et [HCOO⁻]_(i) = 0,20 mol·L⁻¹. À l'équilibre, on mesure [HCOOH] = 3,3 × 10⁻² mol·L⁻¹.",
+"bonne": "τ = 0,33",
+"fautes": [
+{
+"r": "τ = 0,17",
+"e": "Tu as divisé par la concentration du réactif en excès, HCOO⁻."
+},
+{
+"r": "τ = 3,0",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,67",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+}
+],
+"correction": "x_(f) = [HCOOH] × V et x_(max) = [CH₃COOH]_(i) × V. On simplifie par V : τ = {3,3 × 10⁻²|0,10} = 0,33."
+}
+]
+},
+{
+"id": "ch7-q205",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "schema",
+"theme": "Suivi d'une transformation",
+"enonce": "On suit l'avancement x d'une transformation au cours du temps.",
+"consigne": "À l'aide de la figure, déterminer le taux d'avancement final τ.",
+"donnees": null,
+"fig": {
+"type": "montee",
+"y": [
+0,
+6
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+30
+],
+"px": 5.0,
+"yi": 0,
+"yf": 3.0,
+"tau": 4,
+"yl": "x (mmol)",
+"xl": "t (min)",
+"ref": [
+5.0,
+"x",
+"max"
+]
+},
+"tableau": null,
+"bonne": "τ = 0,60",
+"fautes": [
+{
+"r": "τ = 1,7",
+"e": "Tu as inversé le rapport : τ = {x_(f)|x_(max)}."
+},
+{
+"r": "τ = 3,0",
+"e": "C'est la valeur de x_(f) en mmol. Il reste à la diviser par x_(max)."
+},
+{
+"r": "τ = 0,40",
+"e": "C'est la valeur de 1 − τ."
+}
+],
+"correction": "On lit x_(f) = 3,0 mmol sur le palier et x_(max) = 5,0 mmol sur la droite en pointillés : τ = {3,0|5,0} = 0,60.",
+"figCorr": null,
+"notion": "Taux d'avancement sur une courbe",
+"variantes": [
+{
+"fig": {
+"type": "montee",
+"y": [
+0,
+6
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+60
+],
+"px": 10.0,
+"yi": 0,
+"yf": 3.5,
+"tau": 8,
+"yl": "x (mmol)",
+"xl": "t (min)",
+"ref": [
+5.0,
+"x",
+"max"
+]
+},
+"bonne": "τ = 0,70",
+"fautes": [
+{
+"r": "τ = 1,4",
+"e": "Tu as inversé le rapport : τ = {x_(f)|x_(max)}."
+},
+{
+"r": "τ = 3,5",
+"e": "C'est la valeur de x_(f) en mmol. Il reste à la diviser par x_(max)."
+},
+{
+"r": "τ = 0,30",
+"e": "C'est la valeur de 1 − τ."
+}
+],
+"correction": "On lit x_(f) = 3,5 mmol sur le palier et x_(max) = 5,0 mmol sur la droite en pointillés : τ = {3,5|5,0} = 0,70."
+},
+{
+"fig": {
+"type": "montee",
+"y": [
+0,
+7
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+12
+],
+"px": 2.0,
+"yi": 0,
+"yf": 1.5,
+"tau": 1.6,
+"yl": "x (mmol)",
+"xl": "t (min)",
+"ref": [
+6.0,
+"x",
+"max"
+]
+},
+"bonne": "τ = 0,25",
+"fautes": [
+{
+"r": "τ = 4,0",
+"e": "Tu as inversé le rapport : τ = {x_(f)|x_(max)}."
+},
+{
+"r": "τ = 1,5",
+"e": "C'est la valeur de x_(f) en mmol. Il reste à la diviser par x_(max)."
+},
+{
+"r": "τ = 0,75",
+"e": "C'est la valeur de 1 − τ."
+}
+],
+"correction": "On lit x_(f) = 1,5 mmol sur le palier et x_(max) = 6,0 mmol sur la droite en pointillés : τ = {1,5|6,0} = 0,25."
+}
+]
+},
+{
+"id": "ch7-q206",
+"carte": "ch7-p1-evolution-spontanee-09",
+"type": "raison",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>On réalise trois mélanges. La concentration initiale en ions SCN⁻ est toujours 1,0 × 10⁻³ mol·L⁻¹. On augmente celle des ions Fe³⁺.",
+"consigne": "À l'aide du tableau, indiquer l'effet d'un excès d'ions Fe³⁺.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"[Fe³⁺]_(i) (mol·L⁻¹)",
+"τ"
+],
+"lignes": [
+[
+"1,0 × 10⁻³",
+"0,084"
+],
+[
+"1,0 × 10⁻²",
+"0,49"
+],
+[
+"0,10",
+"0,91"
+]
+]
+},
+"bonne": "τ augmente : une plus grande proportion d'ions SCN⁻ réagit.",
+"fautes": [
+{
+"r": "τ augmente : la constante K augmente.",
+"e": "K ne dépend que de la température. C'est l'état final qui change."
+},
+{
+"r": "τ diminue : il y a trop d'ions Fe³⁺.",
+"e": "Lis le tableau : τ augmente d'un mélange à l'autre."
+},
+{
+"r": "τ ne change pas : SCN⁻ reste le réactif limitant.",
+"e": "SCN⁻ est bien le réactif limitant, mais il réagit davantage quand Fe³⁺ est en excès."
+}
+],
+"correction": "τ passe de 0,084 à 0,91 : un excès d'ions Fe³⁺ déplace l'état final vers la formation des produits.",
+"figCorr": null,
+"notion": "Effet d'un réactif en excès",
+"variantes": [
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On réalise trois mélanges. La concentration initiale en ions Ag⁺ est toujours 1,0 × 10⁻² mol·L⁻¹. On augmente celle des ions Fe²⁺.",
+"consigne": "À l'aide du tableau, indiquer l'effet d'un excès d'ions Fe²⁺.",
+"tableau": {
+"tete": [
+"[Fe²⁺]_(i) (mol·L⁻¹)",
+"τ"
+],
+"lignes": [
+[
+"1,0 × 10⁻²",
+"0,030"
+],
+[
+"0,10",
+"0,24"
+],
+[
+"1,0",
+"0,76"
+]
+]
+},
+"bonne": "τ augmente : une plus grande proportion d'ions Ag⁺ réagit.",
+"fautes": [
+{
+"r": "τ augmente : la constante K augmente.",
+"e": "K ne dépend que de la température. C'est l'état final qui change."
+},
+{
+"r": "τ diminue : il y a trop d'ions Fe²⁺.",
+"e": "Lis le tableau : τ augmente d'un mélange à l'autre."
+},
+{
+"r": "τ ne change pas : Ag⁺ reste le réactif limitant.",
+"e": "Ag⁺ est bien le réactif limitant, mais il réagit davantage quand Fe²⁺ est en excès."
+}
+],
+"correction": "τ passe de 0,030 à 0,76 : un excès d'ions Fe²⁺ déplace l'état final vers la formation des produits."
+}
+]
+},
+{
+"id": "ch7-q207",
+"carte": "ch7-p1-evolution-spontanee-09",
+"type": "calcul",
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Au départ, n₁(CH₃COOH) = 5,0 × 10⁻² mol et n₂(HCOO⁻) = 5,0 × 10⁻² mol. Le taux d'avancement final est τ = 0,24.",
+"consigne": "Calculer la quantité de matière de CH₃COOH à l'état final.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n(CH₃COOH) = 3,8 × 10⁻² mol",
+"fautes": [
+{
+"r": "n(CH₃COOH) = 1,2 × 10⁻² mol",
+"e": "C'est la quantité qui a réagi, pas celle qui reste."
+},
+{
+"r": "n(CH₃COOH) = 2,1 × 10⁻¹ mol",
+"e": "Tu as divisé par τ. La quantité restante ne peut pas dépasser la quantité initiale."
+},
+{
+"r": "n(CH₃COOH) = 5,0 × 10⁻² mol",
+"e": "C'est la quantité initiale : une partie a réagi."
+}
+],
+"correction": "x_(f) = τ × x_(max) = 0,24 × 5,0 × 10⁻² = 1,2 × 10⁻² mol. Il reste 5,0 × 10⁻² − 1,2 × 10⁻² = 3,8 × 10⁻² mol.",
+"figCorr": null,
+"notion": "Quantité restante à partir de τ",
+"variantes": [
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Au départ, n₁(Fe²⁺) = 2,0 × 10⁻² mol et n₂(Ag⁺) = 3,0 × 10⁻² mol. Le taux d'avancement final est τ = 0,41.",
+"consigne": "Calculer la quantité de matière d'ions Ag⁺ à l'état final.",
+"bonne": "n(Ag⁺) = 2,2 × 10⁻² mol",
+"fautes": [
+{
+"r": "n(Ag⁺) = 1,8 × 10⁻² mol",
+"e": "τ se calcule avec le réactif limitant, pas avec celui en excès."
+},
+{
+"r": "n(Ag⁺) = 8,2 × 10⁻³ mol",
+"e": "C'est la quantité qui a réagi, pas celle qui reste."
+},
+{
+"r": "n(Ag⁺) = 3,8 × 10⁻² mol",
+"e": "C'est un réactif : sa quantité de matière diminue."
+}
+],
+"correction": "x_(f) = τ × x_(max) = 0,41 × 2,0 × 10⁻² = 8,2 × 10⁻³ mol. Il reste 3,0 × 10⁻² − 8,2 × 10⁻³ = 2,2 × 10⁻² mol."
+},
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Au départ, n₁(Fe³⁺) = 5,0 × 10⁻³ mol et n₂(SCN⁻) = 2,0 × 10⁻³ mol. Le taux d'avancement final est τ = 0,78.",
+"consigne": "Calculer la quantité de matière d'ions SCN⁻ à l'état final.",
+"bonne": "n(SCN⁻) = 4,4 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "n(SCN⁻) = 1,6 × 10⁻³ mol",
+"e": "C'est la quantité qui a réagi, pas celle qui reste."
+},
+{
+"r": "n(SCN⁻) = 2,6 × 10⁻³ mol",
+"e": "Tu as divisé par τ. La quantité restante ne peut pas dépasser la quantité initiale."
+},
+{
+"r": "n(SCN⁻) = 2,0 × 10⁻³ mol",
+"e": "C'est la quantité initiale : une partie a réagi."
+}
+],
+"correction": "x_(f) = τ × x_(max) = 0,78 × 2,0 × 10⁻³ = 1,56 × 10⁻³ mol. Il reste 2,0 × 10⁻³ − 1,56 × 10⁻³ = 4,4 × 10⁻⁴ mol."
+}
+]
+},
+{
+"id": "ch7-q208",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "raison",
+"theme": "Une erreur de calcul",
+"enonce": "Pour une transformation en solution aqueuse, un élève trouve τ = 1,7.",
+"consigne": "Choisir le commentaire correct.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C'est impossible : x_(f) ne peut pas dépasser x_(max).",
+"fautes": [
+{
+"r": "C'est possible : la transformation est plus que totale.",
+"e": "Quand le réactif limitant a disparu, l'avancement ne peut plus augmenter."
+},
+{
+"r": "C'est possible : l'un des réactifs est en excès.",
+"e": "x_(max) se calcule avec le réactif limitant : τ ne dépasse jamais 1."
+},
+{
+"r": "C'est impossible : une valeur de τ est toujours inférieure à 0,5.",
+"e": "τ est compris entre 0 et 1."
+}
+],
+"correction": "τ = {x_(f)|x_(max)} et x_(f) ≤ x_(max), donc τ est compris entre 0 et 1. L'élève a sans doute inversé le rapport.",
+"figCorr": null,
+"notion": "Valeurs possibles de τ",
+"variantes": [
+{
+"enonce": "Pour une transformation en solution aqueuse, un élève écrit : « τ = 0,35 mol ».",
+"bonne": "τ n'a pas d'unité : c'est le rapport de deux avancements.",
+"fautes": [
+{
+"r": "L'unité correcte est mol·L⁻¹.",
+"e": "C'est l'unité d'une concentration. τ est un rapport de deux avancements."
+},
+{
+"r": "Le résultat est bien écrit : un avancement est en mol.",
+"e": "x_(f) et x_(max) sont en mol, mais leur rapport n'a pas d'unité."
+},
+{
+"r": "τ ne peut pas être inférieur à 1.",
+"e": "τ est compris entre 0 et 1."
+}
+],
+"correction": "τ = {x_(f)|x_(max)} : les unités se simplifient. On écrit τ = 0,35 ou τ = 35 %."
+}
+]
+},
+{
+"id": "ch7-q209",
+"carte": "ch7-p1-evolution-spontanee-08",
+"type": "cours",
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>Cette transformation est totale. Elle dure plus d'une heure à température ambiante.",
+"consigne": "Choisir l'affirmation correcte.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "τ = 1, même si la transformation est lente.",
+"fautes": [
+{
+"r": "τ < 1, car la transformation est lente.",
+"e": "Une transformation totale a un taux d'avancement final égal à 1, quelle que soit sa durée."
+},
+{
+"r": "τ augmente si on chauffe, car la transformation est plus rapide.",
+"e": "En chauffant, l'état final est atteint plus vite. τ vaut déjà 1."
+},
+{
+"r": "On ne peut pas connaître τ avant la fin.",
+"e": "La transformation est totale : on sait que τ = 1."
+}
+],
+"correction": "τ décrit l'état final, pas la durée. Totale ne veut pas dire rapide.",
+"figCorr": null,
+"notion": "Transformation totale ou rapide",
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>L'état final est atteint dès le mélange. On calcule τ = 0,24.",
+"bonne": "La transformation est rapide, mais elle n'est pas totale.",
+"fautes": [
+{
+"r": "La transformation est rapide, donc elle est totale.",
+"e": "Une transformation rapide peut conduire à un équilibre. Ici, τ < 1."
+},
+{
+"r": "La transformation est lente, car τ est petit.",
+"e": "τ ne renseigne pas sur la durée. L'énoncé indique qu'elle est rapide."
+},
+{
+"r": "La transformation n'est pas terminée, car τ < 1.",
+"e": "Le système est dans son état final : il est à l'équilibre."
+}
+],
+"correction": "τ décrit l'état final, pas la durée. Rapide ne veut pas dire totale."
+}
+]
+},
+{
+"id": "ch7-q210",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "expr",
+"theme": "Acide dans l'eau",
+"enonce": "Un acide AH, de concentration apportée C, réagit avec l'eau :<br>AH_((aq)) + H₂O_((ℓ)) ⇄ A⁻_((aq)) + H₃O⁺_((aq))<br>On mesure le pH de la solution.",
+"consigne": "Exprimer le taux d'avancement final τ en fonction du pH et de C.",
+"donnees": "[H₃O⁺] = c° × 10^(−pH)",
+"fig": null,
+"tableau": null,
+"bonne": "τ = {c° × 10^(−pH)|C}",
+"fautes": [
+{
+"r": "τ = {C|c° × 10^(−pH)}",
+"e": "Rapport inversé : τ ne peut pas dépasser 1."
+},
+{
+"r": "τ = {pH|C}",
+"e": "Le pH n'est pas une concentration : on calcule d'abord [H₃O⁺]."
+},
+{
+"r": "τ = c° × 10^(−pH) × C",
+"e": "τ est un rapport : on divise par C."
+}
+],
+"correction": "x_(f) = [H₃O⁺] × V et x_(max) = C × V. On simplifie par V : τ = {[H₃O⁺]|C} = {c° × 10^(−pH)|C}.",
+"figCorr": null,
+"notion": "Avancement et pH",
+"variantes": [
+{
+"enonce": "Un acide AH réagit avec l'eau :<br>AH_((aq)) + H₂O_((ℓ)) ⇄ A⁻_((aq)) + H₃O⁺_((aq))<br>On mesure le pH de la solution, de volume V.",
+"consigne": "Exprimer l'avancement final x_(f) en fonction du pH et de V.",
+"bonne": "x_(f) = c° × 10^(−pH) × V",
+"fautes": [
+{
+"r": "x_(f) = {c° × 10^(−pH)|V}",
+"e": "n = [H₃O⁺] × V : on multiplie par le volume."
+},
+{
+"r": "x_(f) = c° × 10^(−pH)",
+"e": "C'est une concentration. L'avancement est une quantité de matière, en mol."
+},
+{
+"r": "x_(f) = pH × V",
+"e": "Le pH n'est pas une concentration : on calcule d'abord [H₃O⁺]."
+}
+],
+"correction": "D'après l'équation, x_(f) = n(H₃O⁺) = [H₃O⁺] × V = c° × 10^(−pH) × V."
+}
+]
+},
+{
+"id": "ch7-q211",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "calcul",
+"theme": "Vinaigre dilué",
+"enonce": "L'acide éthanoïque est l'acide du vinaigre. On le note AH. Sa réaction avec l'eau est :<br>AH_((aq)) + H₂O_((ℓ)) ⇄ A⁻_((aq)) + H₃O⁺_((aq))<br>La concentration apportée est C = 5,0 × 10⁻² mol·L⁻¹. Le pH est égal à 3,1.",
+"consigne": "Calculer le taux d'avancement final τ.",
+"donnees": "[H₃O⁺] = c° × 10^(−pH)",
+"fig": null,
+"tableau": null,
+"bonne": "τ = 1,6 × 10⁻²",
+"fautes": [
+{
+"r": "τ = 7,9 × 10⁻⁴",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 63",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,98",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "x_(f) = [H₃O⁺] × V et x_(max) = C × V, donc τ = {[H₃O⁺]|C} = {10^(−3,1)|5,0 × 10⁻²} = 1,6 × 10⁻².",
+"figCorr": null,
+"notion": "Taux d'avancement à partir du pH",
+"variantes": [
+{
+"theme": "Acide méthanoïque",
+"enonce": "L'acide méthanoïque est utilisé comme détartrant. On le note AH. Sa réaction avec l'eau est :<br>AH_((aq)) + H₂O_((ℓ)) ⇄ A⁻_((aq)) + H₃O⁺_((aq))<br>La concentration apportée est C = 2,0 × 10⁻² mol·L⁻¹. Le pH est égal à 2,8.",
+"bonne": "τ = 7,9 × 10⁻²",
+"fautes": [
+{
+"r": "τ = 1,6 × 10⁻³",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 13",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,92",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "x_(f) = [H₃O⁺] × V et x_(max) = C × V, donc τ = {[H₃O⁺]|C} = {10^(−2,8)|2,0 × 10⁻²} = 7,9 × 10⁻²."
+},
+{
+"theme": "Acide butanoïque",
+"enonce": "L'acide butanoïque se forme dans le beurre rance. On le note AH. Sa réaction avec l'eau est :<br>AH_((aq)) + H₂O_((ℓ)) ⇄ A⁻_((aq)) + H₃O⁺_((aq))<br>La concentration apportée est C = 5,0 × 10⁻³ mol·L⁻¹. Le pH est égal à 3,6.",
+"bonne": "τ = 5,0 × 10⁻²",
+"fautes": [
+{
+"r": "τ = 2,5 × 10⁻⁴",
+"e": "C'est la valeur de [H₃O⁺] en mol·L⁻¹. Il reste à la diviser par C."
+},
+{
+"r": "τ = 20",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+},
+{
+"r": "τ = 0,95",
+"e": "C'est la proportion d'acide qui n'a pas réagi : 1 − τ."
+}
+],
+"correction": "x_(f) = [H₃O⁺] × V et x_(max) = C × V, donc τ = {[H₃O⁺]|C} = {10^(−3,6)|5,0 × 10⁻³} = 5,0 × 10⁻²."
+}
+]
+},
+{
+"id": "ch7-q212",
+"carte": "ch7-p1-evolution-spontanee-09",
+"type": "raison",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>À partir de mesures, on calcule τ = 0,38.",
+"consigne": "Indiquer, en justifiant, si la transformation est totale.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Non, car τ est inférieur à 1.",
+"fautes": [
+{
+"r": "Oui, car τ est positif.",
+"e": "τ est positif dès que le système évolue. Une transformation est totale si τ = 1."
+},
+{
+"r": "Oui, car le système n'évolue plus.",
+"e": "Le système est à l'équilibre, mais il reste des réactifs."
+},
+{
+"r": "Non, car τ est inférieur à 0,5.",
+"e": "La conclusion est juste, mais la valeur de référence est 1."
+}
+],
+"correction": "τ < 1 signifie que x_(f) < x_(max) : à l'état final, il reste des deux réactifs.",
+"figCorr": null,
+"notion": "Conclure à partir de τ",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-08",
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>À partir de mesures, on calcule τ = 1,0.",
+"bonne": "Oui, car τ est égal à 1.",
+"fautes": [
+{
+"r": "Non, car τ n'est pas égal à 100.",
+"e": "τ = 1 correspond à 100 % : c'est la même chose."
+},
+{
+"r": "Non, car la solution contient encore de l'eau.",
+"e": "L'eau est le solvant : elle n'est pas le réactif limitant."
+},
+{
+"r": "Oui, car le système n'évolue plus.",
+"e": "La conclusion est juste, mais un système à l'équilibre n'évolue plus non plus."
+}
+],
+"correction": "τ = 1 signifie que x_(f) = x_(max) : le réactif limitant a disparu."
+},
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>À partir de mesures, on calcule τ = 0,24."
+}
+]
+},
+{
+"id": "ch7-q213",
+"carte": "ch7-p1-evolution-spontanee-09",
+"type": "calcul",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Au départ, n(Ag⁺) = 2,0 × 10⁻² mol. Les ions Fe²⁺ sont en excès. Le taux d'avancement final est τ = 0,35.",
+"consigne": "Calculer la masse d'argent formée.",
+"donnees": "M(Ag) = 107,9 g·mol⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "m = 0,76 g",
+"fautes": [
+{
+"r": "m = 2,2 g",
+"e": "C'est la masse obtenue si la transformation était totale. Ici, τ < 1."
+},
+{
+"r": "m = 1,4 g",
+"e": "Tu as utilisé 1 − τ : c'est la proportion de réactif qui reste."
+},
+{
+"r": "m = 6,2 g",
+"e": "Tu as divisé par τ. La masse formée ne peut pas dépasser celle d'une transformation totale."
+}
+],
+"correction": "x_(f) = τ × x_(max), avec x_(max) = 2,0 × 10⁻² mol. Donc m = x_(f) × M = 0,35 × 2,0 × 10⁻² × 107,9 = 0,76 g.",
+"figCorr": null,
+"notion": "Masse formée à partir de τ",
+"variantes": [
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Au départ, n(Pb²⁺) = 5,0 × 10⁻³ mol. L'étain est en excès. Le taux d'avancement final est τ = 0,69.",
+"consigne": "Calculer la masse de plomb formée.",
+"donnees": "M(Pb) = 207,2 g·mol⁻¹",
+"bonne": "m = 0,71 g",
+"fautes": [
+{
+"r": "m = 1,0 g",
+"e": "C'est la masse obtenue si la transformation était totale. Ici, τ < 1."
+},
+{
+"r": "m = 0,32 g",
+"e": "Tu as utilisé 1 − τ : c'est la proportion de réactif qui reste."
+},
+{
+"r": "m = 1,5 g",
+"e": "Tu as divisé par τ. La masse formée ne peut pas dépasser celle d'une transformation totale."
+}
+],
+"correction": "x_(f) = τ × x_(max), avec x_(max) = 5,0 × 10⁻³ mol. Donc m = x_(f) × M = 0,69 × 5,0 × 10⁻³ × 207,2 = 0,71 g."
+},
+{
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Au départ, n(Ag⁺) = 1,0 × 10⁻² mol. Les ions Fe²⁺ sont en excès. Le taux d'avancement final est τ = 0,75.",
+"bonne": "m = 0,81 g",
+"fautes": [
+{
+"r": "m = 1,1 g",
+"e": "C'est la masse obtenue si la transformation était totale. Ici, τ < 1."
+},
+{
+"r": "m = 0,27 g",
+"e": "Tu as utilisé 1 − τ : c'est la proportion de réactif qui reste."
+},
+{
+"r": "m = 1,4 g",
+"e": "Tu as divisé par τ. La masse formée ne peut pas dépasser celle d'une transformation totale."
+}
+],
+"correction": "x_(f) = τ × x_(max), avec x_(max) = 1,0 × 10⁻² mol. Donc m = x_(f) × M = 0,75 × 1,0 × 10⁻² × 107,9 = 0,81 g."
+}
+]
+},
+{
+"id": "ch7-q214",
+"carte": "ch7-p1-evolution-spontanee-07",
+"type": "calcul",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Le tableau donne les quantités de matière, en mmol.",
+"consigne": "À l'aide du tableau, calculer le taux d'avancement final τ.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"État",
+"Fe²⁺",
+"Ag⁺",
+"Fe³⁺"
+],
+"lignes": [
+[
+"initial",
+"5,0",
+"8,0",
+"0"
+],
+[
+"final",
+"3,3",
+"6,3",
+"1,7"
+]
+]
+},
+"bonne": "τ = 0,34",
+"fautes": [
+{
+"r": "τ = 0,21",
+"e": "Tu as divisé par la quantité du réactif en excès, Ag⁺."
+},
+{
+"r": "τ = 0,66",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+},
+{
+"r": "τ = 2,9",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+}
+],
+"correction": "x_(f) = n(Fe³⁺) = 1,7 mmol. Le réactif limitant est Fe²⁺, donc x_(max) = 5,0 mmol et τ = {1,7|5,0} = 0,34.",
+"figCorr": null,
+"notion": "Taux d'avancement dans un tableau",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Le tableau donne les quantités de matière, en mmol.",
+"tableau": {
+"tete": [
+"État",
+"Fe³⁺",
+"SCN⁻",
+"FeSCN²⁺"
+],
+"lignes": [
+[
+"initial",
+"6,0",
+"2,0",
+"0"
+],
+[
+"final",
+"4,6",
+"0,6",
+"1,4"
+]
+]
+},
+"bonne": "τ = 0,70",
+"fautes": [
+{
+"r": "τ = 0,23",
+"e": "Tu as divisé par la quantité du réactif en excès, Fe³⁺."
+},
+{
+"r": "τ = 0,30",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+},
+{
+"r": "τ = 1,4",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+}
+],
+"correction": "x_(f) = n(FeSCN²⁺) = 1,4 mmol. Le réactif limitant est SCN⁻, donc x_(max) = 2,0 mmol et τ = {1,4|2,0} = 0,70."
+},
+{
+"tableau": {
+"tete": [
+"État",
+"Fe²⁺",
+"Ag⁺",
+"Fe³⁺"
+],
+"lignes": [
+[
+"initial",
+"9,0",
+"6,0",
+"0"
+],
+[
+"final",
+"6,3",
+"3,3",
+"2,7"
+]
+]
+},
+"bonne": "τ = 0,45",
+"fautes": [
+{
+"r": "τ = 0,30",
+"e": "Tu as divisé par la quantité du réactif en excès, Fe²⁺."
+},
+{
+"r": "τ = 0,55",
+"e": "C'est la proportion du réactif limitant qui reste : 1 − τ."
+},
+{
+"r": "τ = 2,2",
+"e": "Tu as inversé le rapport. Un taux d'avancement ne peut pas dépasser 1."
+}
+],
+"correction": "x_(f) = n(Fe³⁺) = 2,7 mmol. Le réactif limitant est Ag⁺, donc x_(max) = 6,0 mmol et τ = {2,7|6,0} = 0,45."
+}
+]
+},
+{
+"id": "ch7-q215",
+"carte": "ch7-p1-evolution-spontanee-09",
+"type": "expr",
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Les concentrations initiales des deux réactifs sont égales à C. Il n'y a pas de produit au départ. On note τ le taux d'avancement final.",
+"consigne": "Exprimer [HCOO⁻]_(éq) en fonction de C et de τ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[HCOO⁻]_(éq) = C × (1 − τ)",
+"fautes": [
+{
+"r": "[HCOO⁻]_(éq) = C × τ",
+"e": "C'est la concentration des ions HCOO⁻ qui ont réagi."
+},
+{
+"r": "[HCOO⁻]_(éq) = C − τ",
+"e": "τ n'a pas d'unité : on ne peut pas le soustraire à une concentration."
+},
+{
+"r": "[HCOO⁻]_(éq) = C × (1 + τ)",
+"e": "HCOO⁻ est un réactif : sa concentration diminue."
+}
+],
+"correction": "τ est la proportion qui a réagi. Il reste donc la proportion 1 − τ de la concentration initiale C.",
+"figCorr": null,
+"notion": "Concentration à l'équilibre et τ",
+"variantes": [
+{
+"consigne": "Exprimer [HCOOH]_(éq) en fonction de C et de τ.",
+"bonne": "[HCOOH]_(éq) = C × τ",
+"fautes": [
+{
+"r": "[HCOOH]_(éq) = C × (1 − τ)",
+"e": "C'est la concentration d'un réactif à l'équilibre."
+},
+{
+"r": "[HCOOH]_(éq) = C + τ",
+"e": "τ n'a pas d'unité : on ne peut pas l'ajouter à une concentration."
+},
+{
+"r": "[HCOOH]_(éq) = {C|τ}",
+"e": "Tu as divisé par τ. Cette concentration ne peut pas dépasser C."
+}
+],
+"correction": "x_(f) = τ × x_(max) = τ × C × V. Donc [HCOOH]_(éq) = {x_(f)|V} = C × τ."
+}
+]
+},
+{
+"id": "ch7-q216",
+"carte": "ch7-p1-evolution-spontanee-09",
+"type": "raison",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Les ions Fe³⁺ sont en très large excès. On trouve τ = 0,99.",
+"consigne": "Commenter la valeur de τ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Presque tous les ions SCN⁻ ont réagi.",
+"fautes": [
+{
+"r": "Presque tous les ions Fe³⁺ ont réagi.",
+"e": "Fe³⁺ est en excès : τ se calcule avec le réactif limitant SCN⁻."
+},
+{
+"r": "Il reste presque tous les ions SCN⁻.",
+"e": "C'est l'inverse : τ proche de 1 signifie que presque tout a réagi."
+},
+{
+"r": "La transformation est très rapide.",
+"e": "τ ne renseigne pas sur la durée de la transformation."
+}
+],
+"correction": "τ est presque égal à 1 : la transformation est quasi-totale. L'excès d'ions Fe³⁺ fait réagir presque tous les ions SCN⁻.",
+"figCorr": null,
+"notion": "Transformation quasi-totale",
+"variantes": [
+{
+"theme": "Acide éthanoïque et ammoniac",
+"enonce": "L'acide éthanoïque réagit avec l'ammoniac :<br>CH₃COOH_((aq)) + NH₃_((aq)) ⇄ CH₃COO⁻_((aq)) + NH₄⁺_((aq))<br>Les deux réactifs sont introduits en quantités égales. On trouve τ = 0,99.",
+"bonne": "Presque toute la quantité des deux réactifs a réagi.",
+"fautes": [
+{
+"r": "Il reste presque toute la quantité des deux réactifs.",
+"e": "C'est l'inverse : τ proche de 1 signifie que presque tout a réagi."
+},
+{
+"r": "La transformation est très rapide.",
+"e": "τ ne renseigne pas sur la durée de la transformation."
+},
+{
+"r": "La transformation n'a presque pas eu lieu.",
+"e": "Ce serait le cas si τ était proche de 0."
+}
+],
+"correction": "τ est presque égal à 1 : la transformation est quasi-totale, il reste très peu de réactifs."
+}
+]
+}
+]
+},
+{
+"titre": "Quotient de réaction et constante K",
+"questions": [
+{
+"id": "ch7-q301",
+"carte": "ch7-p1-evolution-spontanee-12",
+"type": "expr",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))",
+"consigne": "Donner l'expression du quotient de réaction Q_(r).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r) = {[Fe³⁺] × c°|[Fe²⁺] × [Ag⁺]}",
+"fautes": [
+{
+"r": "Q_(r) = {[Fe³⁺] × [Ag]|[Fe²⁺] × [Ag⁺]}",
+"e": "L'argent est solide : il n'intervient pas."
+},
+{
+"r": "Q_(r) = {[Fe²⁺] × [Ag⁺]|[Fe³⁺] × c°}",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "Q_(r) = {[Fe³⁺] × c°|[Fe²⁺] + [Ag⁺]}",
+"e": "On multiplie les concentrations, on ne les ajoute pas."
+}
+],
+"correction": "Le produit Fe³⁺ est au numérateur et les réactifs en solution au dénominateur. L'argent solide compte pour 1.",
+"figCorr": null,
+"notion": "Expression du quotient de réaction",
+"variantes": [
+{
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))",
+"bonne": "Q_(r) = {[Cu²⁺] × c°|[Ag⁺]²}",
+"fautes": [
+{
+"r": "Q_(r) = {[Cu²⁺]|2 × [Ag⁺]}",
+"e": "Le nombre stœchiométrique se met en exposant, pas en facteur."
+},
+{
+"r": "Q_(r) = {[Cu²⁺]|[Ag⁺]}",
+"e": "Tu as oublié l'exposant : le nombre stœchiométrique de Ag⁺ est 2."
+},
+{
+"r": "Q_(r) = {[Ag⁺]²|[Cu²⁺] × c°}",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "Q_(r) = {[Cu²⁺] × [Ag]²|[Cu] × [Ag⁺]²}",
+"e": "Le cuivre et l'argent sont solides : ils n'interviennent pas."
+}
+],
+"correction": "Cu²⁺ est au numérateur. Le nombre stœchiométrique 2 de Ag⁺ devient un exposant. Les solides comptent pour 1."
+},
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))",
+"bonne": "Q_(r) = {[FeSCN²⁺] × c°|[Fe³⁺] × [SCN⁻]}",
+"fautes": [
+{
+"r": "Q_(r) = {[Fe³⁺] × [SCN⁻]|[FeSCN²⁺] × c°}",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "Q_(r) = {[FeSCN²⁺] × c°|[Fe³⁺] + [SCN⁻]}",
+"e": "On multiplie les concentrations, on ne les ajoute pas."
+},
+{
+"r": "Q_(r) = {[FeSCN²⁺]|[Fe³⁺] × [SCN⁻] × c°}",
+"e": "Q_(r) n'a pas d'unité : c° doit être au numérateur."
+}
+],
+"correction": "Chaque concentration est divisée par c° : il reste un facteur c° au numérateur."
+},
+{
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))",
+"bonne": "Q_(r) = {[SO₄²⁻]² × [I₂]|[S₂O₈²⁻] × [I⁻]²}",
+"fautes": [
+{
+"r": "Q_(r) = {2 × [SO₄²⁻] × [I₂]|[S₂O₈²⁻] × 2 × [I⁻]}",
+"e": "Le nombre stœchiométrique se met en exposant, pas en facteur."
+},
+{
+"r": "Q_(r) = {[SO₄²⁻] × [I₂]|[S₂O₈²⁻] × [I⁻]}",
+"e": "Tu as oublié les exposants : SO₄²⁻ et I⁻ ont un nombre stœchiométrique égal à 2."
+},
+{
+"r": "Q_(r) = {[S₂O₈²⁻] × [I⁻]²|[SO₄²⁻]² × [I₂]}",
+"e": "Rapport inversé : les produits vont au numérateur."
+}
+],
+"correction": "Les nombres stœchiométriques deviennent des exposants. Ici, les facteurs c° se simplifient."
+},
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))",
+"bonne": "Q_(r) = {[CH₃COO⁻] × [HCOOH]|[CH₃COOH] × [HCOO⁻]}",
+"fautes": [
+{
+"r": "Q_(r) = {[CH₃COOH] × [HCOO⁻]|[CH₃COO⁻] × [HCOOH]}",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "Q_(r) = {[CH₃COO⁻] + [HCOOH]|[CH₃COOH] + [HCOO⁻]}",
+"e": "On multiplie les concentrations, on ne les ajoute pas."
+},
+{
+"r": "Q_(r) = {[CH₃COO⁻] × [HCOO⁻]|[CH₃COOH] × [HCOOH]}",
+"e": "HCOO⁻ est un réactif et HCOOH un produit : tu les as échangés."
+}
+],
+"correction": "Les produits sont au numérateur et les réactifs au dénominateur. Les facteurs c° se simplifient."
+}
+]
+},
+{
+"id": "ch7-q302",
+"carte": "ch7-p1-evolution-spontanee-11",
+"type": "cours",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))",
+"consigne": "Indiquer les espèces dont la concentration intervient dans le quotient de réaction Q_(r).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Pb²⁺ et Sn²⁺",
+"fautes": [
+{
+"r": "Sn, Pb²⁺, Sn²⁺ et Pb",
+"e": "Sn et Pb sont solides : ils n'interviennent pas."
+},
+{
+"r": "Sn et Pb",
+"e": "Ce sont les solides : ils n'interviennent pas. Seuls comptent les ions en solution."
+},
+{
+"r": "Sn²⁺ uniquement",
+"e": "Le réactif Pb²⁺ est aussi en solution : il est au dénominateur."
+}
+],
+"correction": "Seules les espèces en solution interviennent : Q_(r) = {[Sn²⁺]|[Pb²⁺]}. Les solides comptent pour 1.",
+"figCorr": null,
+"notion": "Solides et solvant dans le quotient",
+"variantes": [
+{
+"theme": "Acide dans l'eau",
+"enonce": "L'acide éthanoïque réagit avec l'eau :<br>CH₃COOH_((aq)) + H₂O_((ℓ)) ⇄ CH₃COO⁻_((aq)) + H₃O⁺_((aq))",
+"bonne": "CH₃COOH, CH₃COO⁻ et H₃O⁺",
+"fautes": [
+{
+"r": "CH₃COOH, H₂O, CH₃COO⁻ et H₃O⁺",
+"e": "L'eau est le solvant : elle n'intervient pas."
+},
+{
+"r": "CH₃COO⁻ et H₃O⁺ uniquement",
+"e": "Le réactif CH₃COOH est aussi en solution : il est au dénominateur."
+},
+{
+"r": "CH₃COOH et H₂O",
+"e": "L'eau est le solvant, et les produits interviennent aussi."
+}
+],
+"correction": "L'eau est le solvant : elle compte pour 1. Q_(r) = {[CH₃COO⁻] × [H₃O⁺]|[CH₃COOH] × c°}."
+},
+{
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))",
+"bonne": "Ag⁺ et Cu²⁺",
+"fautes": [
+{
+"r": "Cu, Ag⁺, Cu²⁺ et Ag",
+"e": "Cu et Ag sont solides : ils n'interviennent pas."
+},
+{
+"r": "Cu et Ag",
+"e": "Ce sont les solides : ils n'interviennent pas. Seuls comptent les ions en solution."
+},
+{
+"r": "Cu²⁺ uniquement",
+"e": "Le réactif Ag⁺ est aussi en solution : il est au dénominateur."
+}
+],
+"correction": "Seules les espèces en solution interviennent : Q_(r) = {[Cu²⁺] × c°|[Ag⁺]²}. Les solides comptent pour 1."
+}
+]
+},
+{
+"id": "ch7-q305",
+"carte": "ch7-p1-evolution-spontanee-12",
+"type": "raison",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>On mélange une solution d'ions Fe³⁺ et une solution d'ions SCN⁻.",
+"consigne": "Donner la valeur du quotient de réaction initial Q_(r,i). Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,i) = 0, car [FeSCN²⁺]_(i) = 0.",
+"fautes": [
+{
+"r": "Q_(r,i) = 1, car le système n'a pas encore réagi.",
+"e": "Avant la réaction, il n'y a pas d'ions FeSCN²⁺ : le numérateur est nul."
+},
+{
+"r": "Q_(r,i) = K, car la température est fixée.",
+"e": "Q_(r) est égal à K à l'équilibre, pas au départ."
+},
+{
+"r": "Q_(r,i) n'existe pas, car on divise par zéro.",
+"e": "C'est le numérateur qui est nul. Les réactifs, au dénominateur, sont présents."
+}
+],
+"correction": "Q_(r,i) = {[FeSCN²⁺]_(i) × c°|[Fe³⁺]_(i) × [SCN⁻]_(i)}. Il n'y a pas de FeSCN²⁺ au départ, donc Q_(r,i) = 0.",
+"figCorr": null,
+"notion": "Quotient initial sans produit",
+"variantes": [
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On mélange une solution d'ions Fe²⁺ et une solution d'ions Ag⁺.",
+"bonne": "Q_(r,i) = 0, car [Fe³⁺]_(i) = 0.",
+"fautes": [
+{
+"r": "Q_(r,i) = 1, car le système n'a pas encore réagi.",
+"e": "Avant la réaction, il n'y a pas d'ions Fe³⁺ : le numérateur est nul."
+},
+{
+"r": "Q_(r,i) = K, car la température est fixée.",
+"e": "Q_(r) est égal à K à l'équilibre, pas au départ."
+},
+{
+"r": "Q_(r,i) n'existe pas, car on divise par zéro.",
+"e": "C'est le numérateur qui est nul. Les réactifs, au dénominateur, sont présents."
+}
+],
+"correction": "Q_(r,i) = {[Fe³⁺]_(i) × c°|[Fe²⁺]_(i) × [Ag⁺]_(i)}. Il n'y a pas d'ions Fe³⁺ au départ, donc Q_(r,i) = 0."
+}
+]
+},
+{
+"id": "ch7-q304",
+"carte": "ch7-p1-evolution-spontanee-12",
+"type": "calcul",
+"theme": "Préparation d'un mélange",
+"enonce": "On mélange 20 mL d'une solution d'ions Fe³⁺, de concentration 0,10 mol·L⁻¹, et 30 mL d'une solution d'ions SCN⁻.",
+"consigne": "Calculer la concentration [Fe³⁺]_(i) juste après le mélange, avant toute réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[Fe³⁺]_(i) = 4,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "[Fe³⁺]_(i) = 0,10 mol·L⁻¹",
+"e": "Le volume a augmenté : les ions sont dilués."
+},
+{
+"r": "[Fe³⁺]_(i) = 6,7 × 10⁻² mol·L⁻¹",
+"e": "Tu as divisé par le volume de l'autre solution. Il faut le volume total, 50 mL."
+},
+{
+"r": "[Fe³⁺]_(i) = 0,25 mol·L⁻¹",
+"e": "Rapport inversé : la concentration doit diminuer."
+}
+],
+"correction": "[Fe³⁺]_(i) = {0,10 × 20|20 + 30} = 4,0 × 10⁻² mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration après un mélange",
+"variantes": [
+{
+"enonce": "On mélange 10 mL d'une solution d'ions Ag⁺, de concentration 0,20 mol·L⁻¹, et 40 mL d'une solution d'ions Fe²⁺.",
+"consigne": "Calculer la concentration [Ag⁺]_(i) juste après le mélange, avant toute réaction.",
+"bonne": "[Ag⁺]_(i) = 4,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "[Ag⁺]_(i) = 0,20 mol·L⁻¹",
+"e": "Le volume a augmenté : les ions sont dilués."
+},
+{
+"r": "[Ag⁺]_(i) = 5,0 × 10⁻² mol·L⁻¹",
+"e": "Tu as divisé par le volume de l'autre solution. Il faut le volume total, 50 mL."
+},
+{
+"r": "[Ag⁺]_(i) = 1,0 mol·L⁻¹",
+"e": "Rapport inversé : la concentration doit diminuer."
+}
+],
+"correction": "[Ag⁺]_(i) = {0,20 × 10|10 + 40} = 4,0 × 10⁻² mol·L⁻¹."
+},
+{
+"enonce": "On mélange 30 mL d'une solution d'ions Pb²⁺, de concentration 5,0 × 10⁻² mol·L⁻¹, et 20 mL d'une solution d'ions Sn²⁺.",
+"consigne": "Calculer la concentration [Pb²⁺]_(i) juste après le mélange, avant toute réaction.",
+"bonne": "[Pb²⁺]_(i) = 3,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "[Pb²⁺]_(i) = 5,0 × 10⁻² mol·L⁻¹",
+"e": "Le volume a augmenté : les ions sont dilués."
+},
+{
+"r": "[Pb²⁺]_(i) = 7,5 × 10⁻² mol·L⁻¹",
+"e": "Tu as divisé par le volume de l'autre solution. Il faut le volume total, 50 mL."
+},
+{
+"r": "[Pb²⁺]_(i) = 8,3 × 10⁻² mol·L⁻¹",
+"e": "Rapport inversé : la concentration doit diminuer."
+}
+],
+"correction": "[Pb²⁺]_(i) = {5,0 × 10⁻² × 30|30 + 20} = 3,0 × 10⁻² mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch7-q303",
+"carte": "ch7-p1-evolution-spontanee-12",
+"type": "calcul",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On mélange 10 mL d'une solution d'ions Pb²⁺ à 0,10 mol·L⁻¹ et 40 mL d'une solution d'ions Sn²⁺ à 0,20 mol·L⁻¹. On ajoute de l'étain et du plomb.",
+"consigne": "Calculer le quotient de réaction initial Q_(r,i).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,i) = 8,0",
+"fautes": [
+{
+"r": "Q_(r,i) = 2,0",
+"e": "Tu as oublié les volumes : les concentrations changent quand on mélange les solutions."
+},
+{
+"r": "Q_(r,i) = 0,13",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "Q_(r,i) = 0,50",
+"e": "Tu as échangé les volumes des deux solutions."
+}
+],
+"correction": "Dans le mélange, [Sn²⁺]_(i) = {0,20 × 40|50} = 0,16 mol·L⁻¹ et [Pb²⁺]_(i) = {0,10 × 10|50} = 2,0 × 10⁻² mol·L⁻¹. Donc Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = 8,0.",
+"figCorr": null,
+"notion": "Quotient initial après un mélange",
+"variantes": [
+{
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>On mélange 30 mL d'une solution d'ions Cd²⁺ à 0,20 mol·L⁻¹ et 10 mL d'une solution d'ions Fe²⁺ à 0,10 mol·L⁻¹. On ajoute du fer et du cadmium.",
+"bonne": "Q_(r,i) = 0,17",
+"fautes": [
+{
+"r": "Q_(r,i) = 0,50",
+"e": "Tu as oublié les volumes : les concentrations changent quand on mélange les solutions."
+},
+{
+"r": "Q_(r,i) = 6,0",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "Q_(r,i) = 1,5",
+"e": "Tu as échangé les volumes des deux solutions."
+}
+],
+"correction": "Dans le mélange, [Fe²⁺]_(i) = {0,10 × 10|40} = 2,5 × 10⁻² mol·L⁻¹ et [Cd²⁺]_(i) = {0,20 × 30|40} = 0,15 mol·L⁻¹. Donc Q_(r,i) = {[Fe²⁺]_(i)|[Cd²⁺]_(i)} = 0,17."
+},
+{
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On mélange 20 mL d'une solution d'ions Pb²⁺ à 0,30 mol·L⁻¹ et 50 mL d'une solution d'ions Sn²⁺ à 0,10 mol·L⁻¹. On ajoute de l'étain et du plomb.",
+"bonne": "Q_(r,i) = 0,83",
+"fautes": [
+{
+"r": "Q_(r,i) = 0,33",
+"e": "Tu as oublié les volumes : les concentrations changent quand on mélange les solutions."
+},
+{
+"r": "Q_(r,i) = 1,2",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "Q_(r,i) = 0,13",
+"e": "Tu as échangé les volumes des deux solutions."
+}
+],
+"correction": "Dans le mélange, [Sn²⁺]_(i) = {0,10 × 50|70} = 7,1 × 10⁻² mol·L⁻¹ et [Pb²⁺]_(i) = {0,30 × 20|70} = 8,6 × 10⁻² mol·L⁻¹. Donc Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = 0,83."
+}
+]
+},
+{
+"id": "ch7-q306",
+"carte": "ch7-p1-evolution-spontanee-13",
+"type": "calcul",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On mesure les concentrations à l'équilibre.",
+"consigne": "Calculer la constante d'équilibre K.",
+"donnees": "[Fe²⁺]_(éq) = 0,20 mol·L⁻¹<br>[Ag⁺]_(éq) = 5,0 × 10⁻² mol·L⁻¹<br>[Fe³⁺]_(éq) = 3,2 × 10⁻² mol·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "K = 3,2",
+"fautes": [
+{
+"r": "K = 0,31",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = 0,64",
+"e": "Tu as oublié la concentration de Fe²⁺ au dénominateur."
+},
+{
+"r": "K = 0,13",
+"e": "On multiplie les concentrations des réactifs, on ne les ajoute pas."
+}
+],
+"correction": "K = {[Fe³⁺]_(éq) × c°|[Fe²⁺]_(éq) × [Ag⁺]_(éq)} = {3,2 × 10⁻²|0,20 × 5,0 × 10⁻²} = 3,2. L'argent est solide : il n'intervient pas.",
+"figCorr": null,
+"notion": "Calcul de la constante d'équilibre",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>On mesure les concentrations à l'équilibre.",
+"donnees": "[Fe³⁺]_(éq) = 5,0 × 10⁻³ mol·L⁻¹<br>[SCN⁻]_(éq) = 2,0 × 10⁻³ mol·L⁻¹<br>[FeSCN²⁺]_(éq) = 1,0 × 10⁻³ mol·L⁻¹",
+"bonne": "K = 1,0 × 10²",
+"fautes": [
+{
+"r": "K = 1,0 × 10⁻²",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = 0,14",
+"e": "On multiplie les concentrations des réactifs, on ne les ajoute pas."
+},
+{
+"r": "K = 0,50",
+"e": "Tu as oublié la concentration de Fe³⁺ au dénominateur."
+}
+],
+"correction": "K = {[FeSCN²⁺]_(éq) × c°|[Fe³⁺]_(éq) × [SCN⁻]_(éq)} = {1,0 × 10⁻³|5,0 × 10⁻³ × 2,0 × 10⁻³} = 1,0 × 10²."
+},
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>On mesure les concentrations à l'équilibre.",
+"donnees": "[CH₃COOH]_(éq) = 5,0 × 10⁻² mol·L⁻¹<br>[HCOO⁻]_(éq) = 2,0 × 10⁻² mol·L⁻¹<br>[CH₃COO⁻]_(éq) = [HCOOH]_(éq) = 1,0 × 10⁻² mol·L⁻¹",
+"bonne": "K = 0,10",
+"fautes": [
+{
+"r": "K = 10",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = 0,29",
+"e": "On multiplie les concentrations, on ne les ajoute pas."
+},
+{
+"r": "K = 0,50",
+"e": "Tu as oublié CH₃COO⁻ et CH₃COOH dans l'expression de K."
+}
+],
+"correction": "K = {[CH₃COO⁻]_(éq) × [HCOOH]_(éq)|[CH₃COOH]_(éq) × [HCOO⁻]_(éq)} = {(1,0 × 10⁻²)²|5,0 × 10⁻² × 2,0 × 10⁻²} = 0,10."
+},
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On mesure les concentrations à l'équilibre.",
+"donnees": "[Pb²⁺]_(éq) = 5,0 × 10⁻² mol·L⁻¹<br>[Sn²⁺]_(éq) = 0,11 mol·L⁻¹",
+"bonne": "K = 2,2",
+"fautes": [
+{
+"r": "K = 0,45",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = 5,5 × 10⁻³",
+"e": "On divise la concentration du produit par celle du réactif."
+},
+{
+"r": "K = 0,16",
+"e": "On divise les concentrations, on ne les ajoute pas."
+}
+],
+"correction": "K = {[Sn²⁺]_(éq)|[Pb²⁺]_(éq)} = {0,11|5,0 × 10⁻²} = 2,2. Les solides n'interviennent pas."
+}
+]
+},
+{
+"id": "ch7-q307",
+"carte": "ch7-p1-evolution-spontanee-14",
+"type": "cours",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>À température constante, on ajoute des ions SCN⁻ à un système à l'équilibre.",
+"consigne": "Indiquer l'effet sur la constante d'équilibre K.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "K ne change pas : elle dépend seulement de la température.",
+"fautes": [
+{
+"r": "K augmente, car il se forme plus d'ions FeSCN²⁺.",
+"e": "Les concentrations changent, mais leur rapport à l'équilibre reste égal à K."
+},
+{
+"r": "K diminue, car [SCN⁻] est au dénominateur.",
+"e": "C'est Q_(r) qui diminue juste après l'ajout, pas K."
+},
+{
+"r": "K devient égale à 0, car l'équilibre est rompu.",
+"e": "K garde sa valeur, même si le système n'est plus à l'équilibre."
+}
+],
+"correction": "À température constante, K garde la même valeur. Le système évolue jusqu'à ce que Q_(r) soit de nouveau égal à K.",
+"figCorr": null,
+"notion": "Ce dont dépend la constante K",
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>À température constante, on double toutes les concentrations initiales.",
+"fautes": [
+{
+"r": "K double, comme les concentrations.",
+"e": "K ne dépend pas de la composition initiale."
+},
+{
+"r": "K augmente, car il y a plus de réactifs.",
+"e": "Les quantités à l'équilibre changent, mais pas la valeur de K."
+},
+{
+"r": "K diminue, car le dénominateur augmente.",
+"e": "À l'équilibre, le numérateur augmente aussi : Q_(r,éq) reste égal à K."
+}
+],
+"correction": "À une température donnée, K ne dépend pas de la composition initiale."
+},
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On réalise la même expérience à 25 °C, puis à 50 °C.",
+"bonne": "K peut être différente : elle dépend de la température.",
+"fautes": [
+{
+"r": "K est la même, car les quantités initiales sont les mêmes.",
+"e": "K ne dépend pas de la composition initiale, mais elle dépend de la température."
+},
+{
+"r": "K est la même, car c'est une constante.",
+"e": "K est constante à une température donnée. Ici, la température change."
+},
+{
+"r": "K double, car la température en °C a doublé.",
+"e": "K dépend de la température, mais elle ne lui est pas proportionnelle."
+}
+],
+"correction": "La constante d'équilibre dépend seulement de la température. Si la température change, K change en général."
+}
+]
+},
+{
+"id": "ch7-q308",
+"carte": "ch7-p1-evolution-spontanee-14",
+"type": "raison",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On réalise trois expériences à 25 °C. Dans chacune, les deux réactifs ont la même concentration initiale C.",
+"consigne": "À l'aide du tableau, choisir la conclusion correcte.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"C (mol·L⁻¹)",
+"τ",
+"Q_(r,éq)"
+],
+"lignes": [
+[
+"0,10",
+"0,20",
+"3,2"
+],
+[
+"0,20",
+"0,31",
+"3,2"
+],
+[
+"0,50",
+"0,46",
+"3,2"
+]
+]
+},
+"bonne": "Q_(r,éq) ne dépend pas de la composition initiale : c'est K.",
+"fautes": [
+{
+"r": "τ ne dépend pas de la composition initiale.",
+"e": "Lis le tableau : τ varie d'une expérience à l'autre."
+},
+{
+"r": "Q_(r,éq) augmente avec les concentrations initiales.",
+"e": "Lis le tableau : Q_(r,éq) garde la même valeur."
+},
+{
+"r": "Seule la première expérience a atteint l'équilibre.",
+"e": "Q_(r,éq) est la même dans les trois cas : les trois systèmes sont à l'équilibre."
+}
+],
+"correction": "À une température donnée, Q_(r,éq) a toujours la même valeur : c'est la constante d'équilibre K = 3,2. τ, lui, dépend de la composition initiale.",
+"figCorr": null,
+"notion": "K et composition initiale",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>On réalise trois expériences à 25 °C. Dans chacune, les deux réactifs ont la même concentration initiale C.",
+"tableau": {
+"tete": [
+"C (mol·L⁻¹)",
+"τ",
+"Q_(r,éq)"
+],
+"lignes": [
+[
+"1,0 × 10⁻³",
+"0,084",
+"1,0 × 10²"
+],
+[
+"5,0 × 10⁻³",
+"0,27",
+"1,0 × 10²"
+],
+[
+"1,0 × 10⁻²",
+"0,38",
+"1,0 × 10²"
+]
+]
+},
+"correction": "À une température donnée, Q_(r,éq) a toujours la même valeur : c'est la constante d'équilibre K = 1,0 × 10². τ, lui, dépend de la composition initiale."
+}
+]
+},
+{
+"id": "ch7-q309",
+"carte": "ch7-p1-evolution-spontanee-13",
+"type": "expr",
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Les concentrations initiales des deux réactifs sont égales à C. Il n'y a pas de produit au départ. On note τ le taux d'avancement final.",
+"consigne": "Exprimer la constante d'équilibre K en fonction de τ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "K = {τ²|(1 − τ)²}",
+"fautes": [
+{
+"r": "K = {(1 − τ)²|τ²}",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = {τ|1 − τ}",
+"e": "Il y a deux produits et deux réactifs : le rapport est au carré."
+},
+{
+"r": "K = {τ²|1 − τ²}",
+"e": "(1 − τ)² n'est pas égal à 1 − τ²."
+}
+],
+"correction": "À l'équilibre, chaque produit a pour concentration C × τ et chaque réactif C × (1 − τ). Les C se simplifient.",
+"figCorr": null,
+"notion": "K en fonction de τ",
+"variantes": [
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Les concentrations initiales des deux réactifs sont égales à C. Il n'y a pas de produit au départ. On note τ le taux d'avancement final.",
+"consigne": "Exprimer la constante d'équilibre K en fonction de τ et de C.",
+"bonne": "K = {τ × c°|C × (1 − τ)²}",
+"fautes": [
+{
+"r": "K = {C × (1 − τ)²|τ × c°}",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = {τ² × c°|C × (1 − τ)²}",
+"e": "Il y a un seul produit : τ n'est pas au carré."
+},
+{
+"r": "K = {τ × c°|C × (1 − τ)}",
+"e": "Il y a deux réactifs : (1 − τ) est au carré."
+}
+],
+"correction": "[FeSCN²⁺]_(éq) = C × τ et [Fe³⁺]_(éq) = [SCN⁻]_(éq) = C × (1 − τ). On remplace dans K, puis on simplifie par C."
+}
+]
+},
+{
+"id": "ch7-q310",
+"carte": "ch7-p1-evolution-spontanee-13",
+"type": "expr",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On introduit n₁ et n₂ des deux réactifs, dans un volume V. Il n'y a pas de produit au départ. L'avancement à l'équilibre est noté x_(éq).",
+"consigne": "Exprimer la constante d'équilibre K en fonction de x_(éq), n₁, n₂, V et c°.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "K = {x_(éq) × V × c°|(n₁ − x_(éq)) × (n₂ − x_(éq))}",
+"fautes": [
+{
+"r": "K = {x_(éq) × V × c°|n₁ × n₂}",
+"e": "Ce sont les quantités initiales. À l'équilibre, une partie des réactifs a disparu."
+},
+{
+"r": "K = {x_(éq) × V × c°|(n₁ + x_(éq)) × (n₂ + x_(éq))}",
+"e": "Fe²⁺ et Ag⁺ sont des réactifs : leurs quantités diminuent."
+},
+{
+"r": "K = {(n₁ − x_(éq)) × (n₂ − x_(éq))|x_(éq) × V × c°}",
+"e": "Rapport inversé : les produits vont au numérateur."
+}
+],
+"correction": "[Fe³⁺]_(éq) = {x_(éq)|V}, [Fe²⁺]_(éq) = {n₁ − x_(éq)|V} et [Ag⁺]_(éq) = {n₂ − x_(éq)|V}. On remplace dans K, puis on simplifie par V.",
+"figCorr": null,
+"notion": "K en fonction de l'avancement",
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>On introduit n₁ et n₂ des deux réactifs, dans un volume V. Il n'y a pas de produit au départ. L'avancement à l'équilibre est noté x_(éq).",
+"consigne": "Exprimer la constante d'équilibre K en fonction de x_(éq), n₁ et n₂.",
+"bonne": "K = {x_(éq)²|(n₁ − x_(éq)) × (n₂ − x_(éq))}",
+"fautes": [
+{
+"r": "K = {x_(éq)²|n₁ × n₂}",
+"e": "Ce sont les quantités initiales. À l'équilibre, une partie des réactifs a disparu."
+},
+{
+"r": "K = {x_(éq)|(n₁ − x_(éq)) × (n₂ − x_(éq))}",
+"e": "Il y a deux produits, de quantité x_(éq) chacun : le numérateur est x_(éq)²."
+},
+{
+"r": "K = {(n₁ − x_(éq)) × (n₂ − x_(éq))|x_(éq)²}",
+"e": "Rapport inversé : les produits vont au numérateur."
+}
+],
+"correction": "Chaque produit a pour concentration {x_(éq)|V}. Les réactifs ont pour concentrations {n₁ − x_(éq)|V} et {n₂ − x_(éq)|V}. Les volumes se simplifient."
+}
+]
+},
+{
+"id": "ch7-q311",
+"carte": "ch7-p1-evolution-spontanee-14",
+"type": "raison",
+"theme": "Zinc et ions cuivre",
+"enonce": "On plonge du zinc dans une solution contenant des ions Cu²⁺ :<br>Zn_((s)) + Cu²⁺_((aq)) ⇄ Zn²⁺_((aq)) + Cu_((s))<br>Il n'y a pas de produit au départ. La constante d'équilibre est K = 10³⁷ à 25 °C.",
+"consigne": "Indiquer ce que l'on peut prévoir pour l'état final.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La transformation est quasi-totale.",
+"fautes": [
+{
+"r": "La transformation est très rapide.",
+"e": "K ne renseigne pas sur la durée de la transformation."
+},
+{
+"r": "La transformation n'a presque pas lieu.",
+"e": "Ce serait le cas si K était très petite."
+},
+{
+"r": "Réactifs et produits sont en quantités voisines.",
+"e": "K très grande : à l'équilibre, il y a beaucoup plus de produits que de réactifs."
+}
+],
+"correction": "K est très grande : à l'équilibre, le réactif Cu²⁺ a presque entièrement disparu. On peut considérer que la transformation est totale.",
+"figCorr": null,
+"notion": "Constante K très grande ou très petite",
+"variantes": [
+{
+"theme": "Cuivre et ions zinc",
+"enonce": "On plonge du cuivre dans une solution contenant des ions Zn²⁺ :<br>Cu_((s)) + Zn²⁺_((aq)) ⇄ Cu²⁺_((aq)) + Zn_((s))<br>Il n'y a pas de produit au départ. La constante d'équilibre est K = 10⁻³⁷ à 25 °C.",
+"bonne": "La transformation n'a presque pas lieu.",
+"fautes": [
+{
+"r": "La transformation est quasi-totale.",
+"e": "Ce serait le cas si K était très grande."
+},
+{
+"r": "La transformation est très lente.",
+"e": "K ne renseigne pas sur la durée de la transformation."
+},
+{
+"r": "Réactifs et produits sont en quantités voisines.",
+"e": "K très petite : à l'équilibre, il y a beaucoup plus de réactifs que de produits."
+}
+],
+"correction": "K est très petite : à l'équilibre, il ne s'est presque pas formé de produits."
+},
+{
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) ⇄ Cu²⁺_((aq)) + 2 Ag_((s))<br>Il n'y a pas de produit au départ. La constante d'équilibre est K = 10¹⁵ à 25 °C.",
+"fautes": [
+{
+"r": "La transformation est très rapide.",
+"e": "K ne renseigne pas sur la durée de la transformation."
+},
+{
+"r": "La transformation n'a presque pas lieu.",
+"e": "Ce serait le cas si K était très petite."
+},
+{
+"r": "L'avancement final dépasse x_(max).",
+"e": "L'avancement ne peut jamais dépasser x_(max), même si K est très grande."
+}
+],
+"correction": "K est très grande : à l'équilibre, le réactif limitant a presque entièrement disparu. On peut considérer que la transformation est totale."
+}
+]
+},
+{
+"id": "ch7-q312",
+"carte": "ch7-p1-evolution-spontanee-13",
+"type": "calcul",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Les concentrations initiales des deux réactifs sont égales à 0,20 mol·L⁻¹. Il n'y a pas de produit au départ. À l'équilibre, [Fe³⁺]_(éq) = 6,1 × 10⁻² mol·L⁻¹.",
+"consigne": "Calculer la constante d'équilibre K.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "K = 3,2",
+"fautes": [
+{
+"r": "K = 1,5",
+"e": "Tu as utilisé les concentrations initiales des réactifs. K se calcule à l'équilibre."
+},
+{
+"r": "K = 0,32",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = 0,44",
+"e": "Tu as oublié l'un des deux réactifs au dénominateur."
+}
+],
+"correction": "À l'équilibre, [Fe²⁺] = [Ag⁺] = 0,20 − 6,1 × 10⁻² = 0,139 mol·L⁻¹. Donc K = {[Fe³⁺]_(éq) × c°|[Fe²⁺]_(éq) × [Ag⁺]_(éq)} = {6,1 × 10⁻²|(0,139)²} = 3,2.",
+"figCorr": null,
+"notion": "Calcul de K à partir de l'état initial",
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Les concentrations initiales des deux réactifs sont égales à 0,10 mol·L⁻¹. Il n'y a pas de produit au départ. À l'équilibre, [HCOOH]_(éq) = 2,4 × 10⁻² mol·L⁻¹.",
+"bonne": "K = 0,10",
+"fautes": [
+{
+"r": "K = 5,8 × 10⁻²",
+"e": "Tu as utilisé les concentrations initiales des réactifs. K se calcule à l'équilibre."
+},
+{
+"r": "K = 10",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = 0,32",
+"e": "Il y a deux produits et deux réactifs : le rapport est au carré."
+}
+],
+"correction": "À l'équilibre, [CH₃COOH] = [HCOO⁻] = 0,10 − 2,4 × 10⁻² = 7,6 × 10⁻² mol·L⁻¹. Donc K = {[HCOOH]_(éq) × [CH₃COO⁻]_(éq)|[CH₃COOH]_(éq) × [HCOO⁻]_(éq)} = {(2,4 × 10⁻²)²|(7,6 × 10⁻²)²} = 0,10."
+},
+{
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>Les concentrations initiales des deux réactifs sont égales à 2,0 × 10⁻² mol·L⁻¹. Il n'y a pas de produit au départ. À l'équilibre, [FeSCN²⁺]_(éq) = 1,0 × 10⁻² mol·L⁻¹.",
+"bonne": "K = 1,0 × 10²",
+"fautes": [
+{
+"r": "K = 25",
+"e": "Tu as utilisé les concentrations initiales des réactifs. K se calcule à l'équilibre."
+},
+{
+"r": "K = 1,0 × 10⁻²",
+"e": "Rapport inversé : les produits vont au numérateur."
+},
+{
+"r": "K = 1,0",
+"e": "Tu as oublié l'un des deux réactifs au dénominateur."
+}
+],
+"correction": "À l'équilibre, [Fe³⁺] = [SCN⁻] = 2,0 × 10⁻² − 1,0 × 10⁻² = 1,0 × 10⁻² mol·L⁻¹. Donc K = {[FeSCN²⁺]_(éq) × c°|[Fe³⁺]_(éq) × [SCN⁻]_(éq)} = {1,0 × 10⁻²|(1,0 × 10⁻²)²} = 1,0 × 10²."
+}
+]
+},
+{
+"id": "ch7-q313",
+"carte": "ch7-p1-evolution-spontanee-13",
+"type": "cours",
+"theme": "Évolution d'un système",
+"enonce": "Un système chimique évolue spontanément, puis atteint l'équilibre à 25 °C.",
+"consigne": "Donner la valeur du quotient de réaction Q_(r) à l'équilibre.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,éq) = K",
+"fautes": [
+{
+"r": "Q_(r,éq) = 0",
+"e": "Q_(r) est nul quand il n'y a pas de produit."
+},
+{
+"r": "Q_(r,éq) = 1",
+"e": "K peut prendre des valeurs très différentes de 1."
+},
+{
+"r": "Q_(r,éq) = Q_(r,i)",
+"e": "Q_(r) varie au cours de l'évolution du système."
+}
+],
+"correction": "Par définition, la constante d'équilibre K est la valeur de Q_(r) à l'équilibre.",
+"figCorr": null,
+"notion": "Quotient de réaction et équilibre",
+"variantes": [
+{
+"enonce": "Un système chimique, qui n'est pas à l'équilibre, évolue spontanément à 25 °C.",
+"consigne": "Indiquer comment varie le quotient de réaction Q_(r).",
+"bonne": "Q_(r) se rapproche de K.",
+"fautes": [
+{
+"r": "Q_(r) se rapproche de 0.",
+"e": "Q_(r) = 0 correspond à une absence de produit."
+},
+{
+"r": "Q_(r) se rapproche de 1.",
+"e": "La valeur à atteindre est K, qui dépend de la réaction et de la température."
+},
+{
+"r": "Q_(r) reste constant et K varie.",
+"e": "C'est l'inverse : K est fixée par la température et Q_(r) varie."
+}
+],
+"correction": "Le système évolue de façon que Q_(r) se rapproche de K."
+}
+]
+},
+{
+"id": "ch7-q314",
+"carte": "ch7-p1-evolution-spontanee-13",
+"type": "raison",
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>À une date t, on mesure [Fe²⁺] = 9,0 × 10⁻² mol·L⁻¹ et [Cd²⁺] = 1,0 × 10⁻² mol·L⁻¹. Les deux métaux sont présents.",
+"consigne": "Indiquer, en justifiant, si le système est à l'équilibre.",
+"donnees": "K = 22",
+"fig": null,
+"tableau": null,
+"bonne": "Non, car Q_(r) = 9,0 est différent de K.",
+"fautes": [
+{
+"r": "Oui, car toutes les espèces sont présentes.",
+"e": "Ce n'est pas suffisant : il faut comparer Q_(r) à K."
+},
+{
+"r": "Oui, car Q_(r) est supérieur à 0.",
+"e": "Q_(r) est positif dès qu'il y a des produits. Il faut le comparer à K."
+},
+{
+"r": "Non, car [Fe²⁺] et [Cd²⁺] ne sont pas égales.",
+"e": "La conclusion est juste, mais l'argument est faux : à l'équilibre, les concentrations ne sont pas forcément égales."
+}
+],
+"correction": "Q_(r) = {[Fe²⁺]|[Cd²⁺]} = {9,0 × 10⁻²|1,0 × 10⁻²} = 9,0, différent de K = 22 : le système évolue encore.",
+"figCorr": null,
+"notion": "Vérifier si l'équilibre est atteint",
+"variantes": [
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>À une date t, on mesure [Sn²⁺] = 0,11 mol·L⁻¹ et [Pb²⁺] = 5,0 × 10⁻² mol·L⁻¹. Les deux métaux sont présents.",
+"donnees": "K = 2,2",
+"bonne": "Oui, car Q_(r) = 2,2 est égal à K.",
+"fautes": [
+{
+"r": "Non, car [Sn²⁺] et [Pb²⁺] ne sont pas égales.",
+"e": "À l'équilibre, les concentrations sont constantes, pas forcément égales."
+},
+{
+"r": "Non, car il reste des réactifs.",
+"e": "C'est justement le cas à l'équilibre : réactifs et produits coexistent."
+},
+{
+"r": "Oui, car toutes les espèces sont présentes.",
+"e": "Ce n'est pas suffisant : il faut comparer Q_(r) à K."
+}
+],
+"correction": "Q_(r) = {[Sn²⁺]|[Pb²⁺]} = {0,11|5,0 × 10⁻²} = 2,2, égal à K = 2,2 : le système est à l'équilibre."
+},
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>À une date t, on mesure [Sn²⁺] = 0,10 mol·L⁻¹ et [Pb²⁺] = 2,0 × 10⁻² mol·L⁻¹. Les deux métaux sont présents.",
+"donnees": "K = 2,2",
+"bonne": "Non, car Q_(r) = 5,0 est différent de K.",
+"fautes": [
+{
+"r": "Oui, car toutes les espèces sont présentes.",
+"e": "Ce n'est pas suffisant : il faut comparer Q_(r) à K."
+},
+{
+"r": "Oui, car Q_(r) est supérieur à 0.",
+"e": "Q_(r) est positif dès qu'il y a des produits. Il faut le comparer à K."
+},
+{
+"r": "Non, car [Sn²⁺] et [Pb²⁺] ne sont pas égales.",
+"e": "La conclusion est juste, mais l'argument est faux : à l'équilibre, les concentrations ne sont pas forcément égales."
+}
+],
+"correction": "Q_(r) = {[Sn²⁺]|[Pb²⁺]} = {0,10|2,0 × 10⁻²} = 5,0, différent de K = 2,2 : le système évolue encore."
+}
+]
+},
+{
+"id": "ch7-q315",
+"carte": "ch7-p1-evolution-spontanee-12",
+"type": "calcul",
+"theme": "Fil de cuivre",
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>À une date t, [Cu²⁺] = 1,0 × 10⁻² mol·L⁻¹ et [Ag⁺] = 5,0 × 10⁻² mol·L⁻¹.",
+"consigne": "Calculer le quotient de réaction Q_(r) à cette date.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r) = 4,0",
+"fautes": [
+{
+"r": "Q_(r) = 0,20",
+"e": "Tu as oublié l'exposant : le nombre stœchiométrique de Ag⁺ est 2."
+},
+{
+"r": "Q_(r) = 0,10",
+"e": "Le nombre stœchiométrique se met en exposant, pas en facteur."
+},
+{
+"r": "Q_(r) = 0,25",
+"e": "Rapport inversé : les produits vont au numérateur."
+}
+],
+"correction": "Q_(r) = {[Cu²⁺] × c°|[Ag⁺]²} = {1,0 × 10⁻²|(5,0 × 10⁻²)²} = 4,0. Le cuivre et l'argent sont solides : ils n'interviennent pas.",
+"figCorr": null,
+"notion": "Quotient avec un nombre stœchiométrique",
+"variantes": [
+{
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>À une date t, [Cu²⁺] = 2,0 × 10⁻² mol·L⁻¹ et [Ag⁺] = 0,10 mol·L⁻¹.",
+"bonne": "Q_(r) = 2,0",
+"fautes": [
+{
+"r": "Q_(r) = 0,20",
+"e": "Tu as oublié l'exposant : le nombre stœchiométrique de Ag⁺ est 2."
+},
+{
+"r": "Q_(r) = 0,10",
+"e": "Le nombre stœchiométrique se met en exposant, pas en facteur."
+},
+{
+"r": "Q_(r) = 0,50",
+"e": "Rapport inversé : les produits vont au numérateur."
+}
+],
+"correction": "Q_(r) = {[Cu²⁺] × c°|[Ag⁺]²} = {2,0 × 10⁻²|(0,10)²} = 2,0. Le cuivre et l'argent sont solides : ils n'interviennent pas."
+},
+{
+"enonce": "On plonge un fil de cuivre dans une solution contenant des ions Ag⁺ :<br>Cu_((s)) + 2 Ag⁺_((aq)) → Cu²⁺_((aq)) + 2 Ag_((s))<br>À une date t, [Cu²⁺] = 4,0 × 10⁻² mol·L⁻¹ et [Ag⁺] = 2,0 × 10⁻² mol·L⁻¹.",
+"bonne": "Q_(r) = 1,0 × 10²",
+"fautes": [
+{
+"r": "Q_(r) = 2,0",
+"e": "Tu as oublié l'exposant : le nombre stœchiométrique de Ag⁺ est 2."
+},
+{
+"r": "Q_(r) = 1,0",
+"e": "Le nombre stœchiométrique se met en exposant, pas en facteur."
+},
+{
+"r": "Q_(r) = 1,0 × 10⁻²",
+"e": "Rapport inversé : les produits vont au numérateur."
+}
+],
+"correction": "Q_(r) = {[Cu²⁺] × c°|[Ag⁺]²} = {4,0 × 10⁻²|(2,0 × 10⁻²)²} = 1,0 × 10². Le cuivre et l'argent sont solides : ils n'interviennent pas."
+}
+]
+},
+{
+"id": "ch7-q316",
+"carte": "ch7-p1-evolution-spontanee-13",
+"type": "schema",
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>On suit le quotient de réaction Q_(r) au cours du temps.",
+"consigne": "À l'aide de la figure, déterminer la constante d'équilibre K.",
+"donnees": null,
+"fig": {
+"type": "montee",
+"y": [
+0,
+30
+],
+"py": 10,
+"py2": 2,
+"x": [
+0,
+60
+],
+"px": 10.0,
+"yi": 0,
+"yf": 22,
+"tau": 7,
+"yl": "Quotient de réaction",
+"xl": "t (min)"
+},
+"tableau": null,
+"bonne": "K = 22",
+"fautes": [
+{
+"r": "K = 0",
+"e": "C'est la valeur initiale Q_(r,i). K est la valeur de Q_(r) à l'équilibre."
+},
+{
+"r": "K = 40",
+"e": "C'est environ la date, en min, à laquelle l'équilibre est atteint."
+},
+{
+"r": "K = 11",
+"e": "C'est une valeur à mi-parcours. À l'équilibre, Q_(r) ne varie plus : on lit le palier."
+}
+],
+"correction": "À l'équilibre, Q_(r) ne varie plus et Q_(r,éq) = K. On lit la valeur du palier : K = 22.",
+"figCorr": null,
+"notion": "Lire K sur une courbe",
+"variantes": [
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On suit le quotient de réaction Q_(r) au cours du temps.",
+"fig": {
+"type": "montee",
+"y": [
+0,
+5
+],
+"py": 1,
+"py2": 0.2,
+"x": [
+0,
+30
+],
+"px": 5.0,
+"yi": 4.0,
+"yf": 2.2,
+"tau": 3.4,
+"yl": "Quotient de réaction",
+"xl": "t (min)"
+},
+"bonne": "K = 2,2",
+"fautes": [
+{
+"r": "K = 4,0",
+"e": "C'est la valeur initiale Q_(r,i). K est la valeur de Q_(r) à l'équilibre."
+},
+{
+"r": "K = 20",
+"e": "C'est environ la date, en min, à laquelle l'équilibre est atteint."
+},
+{
+"r": "K = 3,1",
+"e": "C'est une valeur à mi-parcours. À l'équilibre, Q_(r) ne varie plus : on lit le palier."
+}
+],
+"correction": "À l'équilibre, Q_(r) ne varie plus et Q_(r,éq) = K. On lit la valeur du palier : K = 2,2."
+},
+{
+"theme": "Suivi d'une réaction",
+"enonce": "On étudie une réaction en solution aqueuse à 25 °C.<br>On suit le quotient de réaction Q_(r) au cours du temps.",
+"fig": {
+"type": "montee",
+"y": [
+0,
+5
+],
+"py": 1,
+"py2": 0.2,
+"x": [
+0,
+12
+],
+"px": 2.0,
+"yi": 0,
+"yf": 3.2,
+"tau": 1.4,
+"yl": "Quotient de réaction",
+"xl": "t (min)"
+},
+"bonne": "K = 3,2",
+"fautes": [
+{
+"r": "K = 0",
+"e": "C'est la valeur initiale Q_(r,i). K est la valeur de Q_(r) à l'équilibre."
+},
+{
+"r": "K = 8",
+"e": "C'est environ la date, en min, à laquelle l'équilibre est atteint."
+},
+{
+"r": "K = 1,6",
+"e": "C'est une valeur à mi-parcours. À l'équilibre, Q_(r) ne varie plus : on lit le palier."
+}
+],
+"correction": "À l'équilibre, Q_(r) ne varie plus et Q_(r,éq) = K. On lit la valeur du palier : K = 3,2."
+}
+]
+}
+]
+},
+{
+"titre": "Sens d'évolution spontanée",
+"questions": [
+{
+"id": "ch7-q412",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "cours",
+"theme": "Critère d'évolution",
+"enonce": "On connaît le quotient de réaction initial d'un système et la constante d'équilibre K.",
+"consigne": "Donner la condition pour que le système évolue spontanément dans le sens direct.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,i) < K",
+"fautes": [
+{
+"r": "Q_(r,i) > K",
+"e": "Q_(r) devrait diminuer pour atteindre K : c'est le sens inverse (ou sens indirect)."
+},
+{
+"r": "Q_(r,i) = K",
+"e": "Le système est à l'équilibre : il n'évolue pas."
+},
+{
+"r": "Q_(r,i) < 1",
+"e": "On compare à K, pas à 1."
+}
+],
+"correction": "Le système évolue de façon que Q_(r) se rapproche de K. Dans le sens direct, des produits se forment et Q_(r) augmente : il faut Q_(r,i) < K.",
+"figCorr": null,
+"notion": "Critère d'évolution spontanée",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"consigne": "Donner la condition pour que le système évolue spontanément dans le sens inverse (ou sens indirect).",
+"bonne": "Q_(r,i) > K",
+"fautes": [
+{
+"r": "Q_(r,i) < K",
+"e": "Q_(r) devrait augmenter pour atteindre K : c'est le sens direct."
+},
+{
+"r": "Q_(r,i) = K",
+"e": "Le système est à l'équilibre : il n'évolue pas."
+},
+{
+"r": "Q_(r,i) > 1",
+"e": "On compare à K, pas à 1."
+}
+],
+"correction": "Le système évolue de façon que Q_(r) se rapproche de K. Dans le sens inverse, des réactifs se forment et Q_(r) diminue : il faut Q_(r,i) > K."
+}
+]
+},
+{
+"id": "ch7-q401",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "raison",
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>Les quatre espèces sont présentes. Le quotient de réaction initial est Q_(r,i) = 4,0.",
+"consigne": "Déterminer le sens d'évolution spontanée du système. Justifier.",
+"donnees": "K = 22",
+"fig": null,
+"tableau": null,
+"bonne": "Sens direct, car Q_(r,i) < K.",
+"fautes": [
+{
+"r": "Sens inverse, car Q_(r,i) < K.",
+"e": "La comparaison est juste, mais Q_(r) doit augmenter pour se rapprocher de K."
+},
+{
+"r": "Sens inverse, car Q_(r,i) > K.",
+"e": "4,0 est inférieur à 22 : ta comparaison est fausse."
+},
+{
+"r": "Aucune évolution, car les quatre espèces sont présentes.",
+"e": "Le système est à l'équilibre seulement si Q_(r,i) = K."
+}
+],
+"correction": "4,0 < 22. Q_(r) augmente jusqu'à K : il se forme des produits, c'est le sens direct.",
+"figCorr": null,
+"notion": "Comparer Qr,i et K",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Les quatre espèces sont présentes. Le quotient de réaction initial est Q_(r,i) = 6,0.",
+"donnees": "K = 2,2",
+"bonne": "Sens inverse, car Q_(r,i) > K.",
+"fautes": [
+{
+"r": "Sens direct, car Q_(r,i) > K.",
+"e": "La comparaison est juste, mais Q_(r) doit diminuer pour se rapprocher de K."
+},
+{
+"r": "Sens direct, car Q_(r,i) < K.",
+"e": "6,0 est supérieur à 2,2 : ta comparaison est fausse."
+},
+{
+"r": "Aucune évolution, car les quatre espèces sont présentes.",
+"e": "Le système est à l'équilibre seulement si Q_(r,i) = K."
+}
+],
+"correction": "6,0 > 2,2. Q_(r) diminue jusqu'à K : il se forme des réactifs, c'est le sens inverse."
+},
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>Les quatre espèces sont présentes. Le quotient de réaction initial est Q_(r,i) = 1,0.",
+"donnees": "K = 0,10",
+"bonne": "Sens inverse, car Q_(r,i) > K.",
+"fautes": [
+{
+"r": "Sens direct, car Q_(r,i) > K.",
+"e": "La comparaison est juste, mais Q_(r) doit diminuer pour se rapprocher de K."
+},
+{
+"r": "Sens direct, car Q_(r,i) < K.",
+"e": "1,0 est supérieur à 0,10 : ta comparaison est fausse."
+},
+{
+"r": "Aucune évolution, car les quatre espèces sont présentes.",
+"e": "Le système est à l'équilibre seulement si Q_(r,i) = K."
+}
+],
+"correction": "1,0 > 0,10. Q_(r) diminue jusqu'à K : il se forme des réactifs, c'est le sens inverse."
+},
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Les quatre espèces sont présentes. Le quotient de réaction initial est Q_(r,i) = 0,50.",
+"donnees": "K = 3,2",
+"fautes": [
+{
+"r": "Sens inverse, car Q_(r,i) < K.",
+"e": "La comparaison est juste, mais Q_(r) doit augmenter pour se rapprocher de K."
+},
+{
+"r": "Sens inverse, car Q_(r,i) > K.",
+"e": "0,50 est inférieur à 3,2 : ta comparaison est fausse."
+},
+{
+"r": "Aucune évolution, car les quatre espèces sont présentes.",
+"e": "Le système est à l'équilibre seulement si Q_(r,i) = K."
+}
+],
+"correction": "0,50 < 3,2. Q_(r) augmente jusqu'à K : il se forme des produits, c'est le sens direct."
+}
+]
+},
+{
+"id": "ch7-q411",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "raison",
+"theme": "Ions thiocyanate",
+"enonce": "Les ions Fe³⁺ réagissent avec les ions thiocyanate SCN⁻ :<br>Fe³⁺_((aq)) + SCN⁻_((aq)) ⇄ FeSCN²⁺_((aq))<br>On mélange les deux réactifs. Il n'y a pas de produit au départ.",
+"consigne": "Justifier que la transformation est spontanée dans le sens direct dès le mélange.",
+"donnees": "K = 1,0 × 10²",
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,i) = 0 est inférieur à K.",
+"fautes": [
+{
+"r": "Q_(r,i) = 0 : le système ne peut évoluer que lentement.",
+"e": "Q_(r,i) ne renseigne pas sur la durée. Il faut le comparer à K."
+},
+{
+"r": "Q_(r,i) = 1 est inférieur à K.",
+"e": "Sans produit au départ, le numérateur est nul : Q_(r,i) = 0."
+},
+{
+"r": "K est positive.",
+"e": "K est toujours positive. Il faut comparer Q_(r,i) à K."
+},
+{
+"r": "Les deux réactifs sont en solution.",
+"e": "Cela ne suffit pas : il faut comparer Q_(r,i) à K."
+}
+],
+"correction": "Il n'y a pas de produit au départ, donc Q_(r,i) = 0 < K. Q_(r) doit augmenter : le système évolue dans le sens direct.",
+"figCorr": null,
+"notion": "Évolution sans produit au départ",
+"variantes": [
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>On mélange les deux réactifs. Il n'y a pas de produit au départ.",
+"donnees": "K = 3,2"
+},
+{
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque réagit avec l'ion méthanoate :<br>CH₃COOH_((aq)) + HCOO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HCOOH_((aq))<br>On mélange les deux réactifs. Il n'y a pas de produit au départ.",
+"donnees": "K = 0,10",
+"fautes": [
+{
+"r": "Q_(r,i) = 0 : le système ne peut évoluer que lentement.",
+"e": "Q_(r,i) ne renseigne pas sur la durée. Il faut le comparer à K."
+},
+{
+"r": "Q_(r,i) = 1 est supérieur à K.",
+"e": "Sans produit au départ, le numérateur est nul : Q_(r,i) = 0."
+},
+{
+"r": "K est positive.",
+"e": "K est toujours positive. Il faut comparer Q_(r,i) à K."
+},
+{
+"r": "Les deux réactifs sont en solution.",
+"e": "Cela ne suffit pas : il faut comparer Q_(r,i) à K."
+}
+]
+}
+]
+},
+{
+"id": "ch7-q403",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "raison",
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>Au départ, Q_(r,i) est inférieur à K.",
+"consigne": "Prévoir l'évolution des quantités de matière.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n(Cd²⁺) diminue et n(Fe²⁺) augmente.",
+"fautes": [
+{
+"r": "n(Cd²⁺) augmente et n(Fe²⁺) diminue.",
+"e": "C'est l'évolution dans le sens inverse."
+},
+{
+"r": "n(Cd²⁺) et n(Fe²⁺) diminuent.",
+"e": "Cd²⁺ est un réactif et Fe²⁺ un produit : l'un disparaît quand l'autre se forme."
+},
+{
+"r": "n(Cd²⁺) et n(Fe²⁺) ne varient pas.",
+"e": "Q_(r,i) est différent de K : le système évolue."
+}
+],
+"correction": "Q_(r,i) < K : le système évolue dans le sens direct. Cd²⁺ est consommé et Fe²⁺ se forme.",
+"figCorr": null,
+"notion": "Effet sur les quantités de matière",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Au départ, Q_(r,i) est supérieur à K.",
+"bonne": "n(Pb²⁺) augmente et n(Sn²⁺) diminue.",
+"fautes": [
+{
+"r": "n(Pb²⁺) diminue et n(Sn²⁺) augmente.",
+"e": "C'est l'évolution dans le sens direct."
+},
+{
+"r": "n(Pb²⁺) et n(Sn²⁺) diminuent.",
+"e": "Pb²⁺ est un réactif et Sn²⁺ un produit : l'un disparaît quand l'autre se forme."
+},
+{
+"r": "n(Pb²⁺) et n(Sn²⁺) ne varient pas.",
+"e": "Q_(r,i) est différent de K : le système évolue."
+}
+],
+"correction": "Q_(r,i) > K : le système évolue dans le sens inverse. Sn²⁺ est consommé et Pb²⁺ se forme."
+},
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Au départ, Q_(r,i) est supérieur à K.",
+"bonne": "n(Ag⁺) augmente et n(Fe³⁺) diminue.",
+"fautes": [
+{
+"r": "n(Ag⁺) diminue et n(Fe³⁺) augmente.",
+"e": "C'est l'évolution dans le sens direct."
+},
+{
+"r": "n(Ag⁺) et n(Fe³⁺) diminuent.",
+"e": "Ag⁺ est un réactif et Fe³⁺ un produit : l'un disparaît quand l'autre se forme."
+},
+{
+"r": "n(Ag⁺) et n(Fe³⁺) ne varient pas.",
+"e": "Q_(r,i) est différent de K : le système évolue."
+}
+],
+"correction": "Q_(r,i) > K : le système évolue dans le sens inverse. Fe³⁺ est consommé et Ag⁺ se forme."
+}
+]
+},
+{
+"id": "ch7-q404",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "schema",
+"theme": "Évolution sur un axe",
+"enonce": "Pour un système chimique, Q_(r,i) = 0,50 et K = 3,2. La flèche représente l'évolution de Q_(r) au cours du temps.",
+"consigne": "Choisir le schéma correct.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "axeq",
+"petit": true,
+"q": "g",
+"vers": 1
+},
+"fautes": [
+{
+"r": {
+"type": "axeq",
+"petit": true,
+"q": "g",
+"vers": -1
+},
+"e": "Q_(r) doit se rapprocher de K, pas s'en éloigner."
+},
+{
+"r": {
+"type": "axeq",
+"petit": true,
+"q": "d",
+"vers": 1
+},
+"e": "Q_(r,i) est inférieur à K : il doit être à gauche de K."
+},
+{
+"r": {
+"type": "axeq",
+"petit": true,
+"q": "d",
+"vers": -1
+},
+"e": "Q_(r,i) est à gauche de K, et Q_(r) doit se rapprocher de K."
+}
+],
+"correction": "Q_(r,i) < K. Q_(r) augmente jusqu'à la valeur K : le système évolue dans le sens direct.",
+"figCorr": null,
+"notion": "Représenter l'évolution sur un axe",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"enonce": "Pour un système chimique, Q_(r,i) = 40 et K = 22. La flèche représente l'évolution de Q_(r) au cours du temps.",
+"bonne": {
+"type": "axeq",
+"petit": true,
+"q": "d",
+"vers": 1
+},
+"fautes": [
+{
+"r": {
+"type": "axeq",
+"petit": true,
+"q": "d",
+"vers": -1
+},
+"e": "Q_(r) doit se rapprocher de K, pas s'en éloigner."
+},
+{
+"r": {
+"type": "axeq",
+"petit": true,
+"q": "g",
+"vers": 1
+},
+"e": "Q_(r,i) est supérieur à K : il doit être à droite de K."
+},
+{
+"r": {
+"type": "axeq",
+"petit": true,
+"q": "g",
+"vers": -1
+},
+"e": "Q_(r,i) est à droite de K, et Q_(r) doit se rapprocher de K."
+}
+],
+"correction": "Q_(r,i) > K. Q_(r) diminue jusqu'à la valeur K : le système évolue dans le sens inverse."
+}
+]
+},
+{
+"id": "ch7-q405",
+"carte": "ch7-p1-evolution-spontanee-16",
+"type": "schema",
+"theme": "Trois mélanges",
+"enonce": "On prépare trois mélanges A, B et C des mêmes espèces. On place sur un axe leurs quotients de réaction initiaux et la constante K.",
+"consigne": "À l'aide de la figure, identifier le mélange qui évolue dans le sens inverse.",
+"donnees": null,
+"fig": {
+"type": "axem",
+"pos": [
+[
+"A",
+-0.7
+],
+[
+"B",
+-0.3
+],
+[
+"C",
+0.5
+]
+]
+},
+"tableau": null,
+"bonne": "Le mélange C",
+"fautes": [
+{
+"r": "Le mélange A",
+"e": "Q_(r,i) < K : ce mélange évolue dans le sens direct."
+},
+{
+"r": "Le mélange B",
+"e": "Q_(r,i) < K : ce mélange évolue dans le sens direct."
+},
+{
+"r": "Aucun des trois",
+"e": "Compare la position de chaque mélange à celle de K."
+}
+],
+"correction": "Q_(r,i) > K : le mélange C évolue dans le sens inverse.",
+"figCorr": null,
+"notion": "Lire l'axe de trois mélanges",
+"variantes": [
+{
+"consigne": "À l'aide de la figure, identifier le mélange qui n'évolue pas.",
+"fig": {
+"type": "axem",
+"pos": [
+[
+"A",
+0.6
+],
+[
+"B",
+0
+],
+[
+"C",
+-0.5
+]
+]
+},
+"bonne": "Le mélange B",
+"fautes": [
+{
+"r": "Le mélange A",
+"e": "Q_(r,i) > K : ce mélange évolue dans le sens inverse."
+},
+{
+"r": "Le mélange C",
+"e": "Q_(r,i) < K : ce mélange évolue dans le sens direct."
+},
+{
+"r": "Aucun des trois",
+"e": "Compare la position de chaque mélange à celle de K."
+}
+],
+"correction": "Q_(r,i) = K : le mélange B est à l'équilibre."
+},
+{
+"consigne": "À l'aide de la figure, identifier le mélange qui évolue dans le sens direct.",
+"fig": {
+"type": "axem",
+"pos": [
+[
+"A",
+0.3
+],
+[
+"B",
+-0.6
+],
+[
+"C",
+0.75
+]
+]
+},
+"bonne": "Le mélange B",
+"fautes": [
+{
+"r": "Le mélange A",
+"e": "Q_(r,i) > K : ce mélange évolue dans le sens inverse."
+},
+{
+"r": "Le mélange C",
+"e": "Q_(r,i) > K : ce mélange évolue dans le sens inverse."
+},
+{
+"r": "Aucun des trois",
+"e": "Compare la position de chaque mélange à celle de K."
+}
+],
+"correction": "Q_(r,i) < K : le mélange B évolue dans le sens direct."
+}
+]
+},
+{
+"id": "ch7-q406",
+"carte": "ch7-p1-evolution-spontanee-17",
+"type": "cours",
+"theme": "Évolution d'un système",
+"enonce": "Pour un système chimique, le quotient de réaction initial Q_(r,i) est égal à la constante d'équilibre K.",
+"consigne": "Prévoir l'évolution du système.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Les quantités de matière ne varient pas.",
+"fautes": [
+{
+"r": "Le système évolue jusqu'à la disparition d'un réactif.",
+"e": "Q_(r,i) = K : le système est déjà à l'équilibre."
+},
+{
+"r": "Les réactions s'arrêtent à l'échelle microscopique.",
+"e": "L'équilibre est dynamique : les réactions continuent dans les deux sens."
+},
+{
+"r": "Le système évolue dans le sens direct.",
+"e": "Ce serait le cas si Q_(r,i) était inférieur à K."
+}
+],
+"correction": "Q_(r,i) = K : le système est à l'équilibre. À l'échelle macroscopique, rien ne varie.",
+"figCorr": null,
+"notion": "Cas où Qr,i est égal à K",
+"variantes": [
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Au départ, [Sn²⁺]_(i) = 0,22 mol·L⁻¹ et [Pb²⁺]_(i) = 0,10 mol·L⁻¹. Les deux métaux sont présents.",
+"donnees": "K = 2,2",
+"fautes": [
+{
+"r": "Le système évolue dans le sens inverse, car [Sn²⁺]_(i) > [Pb²⁺]_(i).",
+"e": "On compare Q_(r,i) à K, pas les deux concentrations entre elles."
+},
+{
+"r": "Le système évolue dans le sens direct, car il reste de l'étain.",
+"e": "La présence de réactifs ne suffit pas : Q_(r,i) est égal à K."
+},
+{
+"r": "Le système évolue jusqu'à la disparition des ions Pb²⁺.",
+"e": "Q_(r,i) = K : le système est déjà à l'équilibre."
+}
+],
+"correction": "Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = {0,22|0,10} = 2,2 = K : le système est à l'équilibre."
+}
+]
+},
+{
+"id": "ch7-q402",
+"carte": "ch7-p1-evolution-spontanee-16",
+"type": "calcul",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Au départ, [Pb²⁺]_(i) = 0,10 mol·L⁻¹ et [Sn²⁺]_(i) = 0,50 mol·L⁻¹. Les deux métaux sont présents.",
+"consigne": "Calculer Q_(r,i) et en déduire le sens d'évolution spontanée.",
+"donnees": "K = 2,2",
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,i) = 5,0 > K : sens inverse",
+"fautes": [
+{
+"r": "Q_(r,i) = 0,20 < K : sens direct",
+"e": "Rapport inversé : le produit va au numérateur et le réactif au dénominateur."
+},
+{
+"r": "Q_(r,i) = 5,0 > K : sens direct",
+"e": "Le calcul est juste, mais Q_(r) doit diminuer pour atteindre K."
+},
+{
+"r": "Q_(r,i) = 5,0 : aucune évolution",
+"e": "Il n'y aurait aucune évolution si Q_(r,i) était égal à K."
+}
+],
+"correction": "Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = {0,50|0,10} = 5,0, supérieur à K = 2,2 : le système évolue dans le sens inverse.",
+"figCorr": null,
+"notion": "Calculer Qr,i et conclure",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-15",
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>Au départ, [Cd²⁺]_(i) = 2,0 × 10⁻² mol·L⁻¹ et [Fe²⁺]_(i) = 0,10 mol·L⁻¹. Les deux métaux sont présents.",
+"donnees": "K = 22",
+"bonne": "Q_(r,i) = 5,0 < K : sens direct",
+"fautes": [
+{
+"r": "Q_(r,i) = 0,20 < K : sens direct",
+"e": "Rapport inversé : le produit va au numérateur et le réactif au dénominateur."
+},
+{
+"r": "Q_(r,i) = 5,0 < K : sens inverse",
+"e": "Le calcul est juste, mais Q_(r) doit augmenter pour atteindre K."
+},
+{
+"r": "Q_(r,i) = 5,0 : aucune évolution",
+"e": "Il n'y aurait aucune évolution si Q_(r,i) était égal à K."
+}
+],
+"correction": "Q_(r,i) = {[Fe²⁺]_(i)|[Cd²⁺]_(i)} = {0,10|2,0 × 10⁻²} = 5,0, inférieur à K = 22 : le système évolue dans le sens direct."
+},
+{
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>Au départ, [Cd²⁺]_(i) = 5,0 × 10⁻³ mol·L⁻¹ et [Fe²⁺]_(i) = 0,20 mol·L⁻¹. Les deux métaux sont présents.",
+"donnees": "K = 22",
+"bonne": "Q_(r,i) = 40 > K : sens inverse",
+"fautes": [
+{
+"r": "Q_(r,i) = 2,5 × 10⁻² < K : sens direct",
+"e": "Rapport inversé : le produit va au numérateur et le réactif au dénominateur."
+},
+{
+"r": "Q_(r,i) = 40 > K : sens direct",
+"e": "Le calcul est juste, mais Q_(r) doit diminuer pour atteindre K."
+},
+{
+"r": "Q_(r,i) = 40 : aucune évolution",
+"e": "Il n'y aurait aucune évolution si Q_(r,i) était égal à K."
+}
+],
+"correction": "Q_(r,i) = {[Fe²⁺]_(i)|[Cd²⁺]_(i)} = {0,20|5,0 × 10⁻³} = 40, supérieur à K = 22 : le système évolue dans le sens inverse."
+},
+{
+"carte": "ch7-p1-evolution-spontanee-15",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Au départ, [Pb²⁺]_(i) = 0,20 mol·L⁻¹ et [Sn²⁺]_(i) = 5,0 × 10⁻² mol·L⁻¹. Les deux métaux sont présents.",
+"bonne": "Q_(r,i) = 0,25 < K : sens direct",
+"fautes": [
+{
+"r": "Q_(r,i) = 4,0 > K : sens inverse",
+"e": "Rapport inversé : le produit va au numérateur et le réactif au dénominateur."
+},
+{
+"r": "Q_(r,i) = 0,25 < K : sens inverse",
+"e": "Le calcul est juste, mais Q_(r) doit augmenter pour atteindre K."
+},
+{
+"r": "Q_(r,i) = 0,25 : aucune évolution",
+"e": "Il n'y aurait aucune évolution si Q_(r,i) était égal à K."
+}
+],
+"correction": "Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = {5,0 × 10⁻²|0,20} = 0,25, inférieur à K = 2,2 : le système évolue dans le sens direct."
+}
+]
+},
+{
+"id": "ch7-q407",
+"carte": "ch7-p1-evolution-spontanee-16",
+"type": "raison",
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>On prépare trois mélanges. Les métaux sont présents dans chacun. Le tableau donne les concentrations initiales, en mol·L⁻¹.",
+"consigne": "Identifier le mélange qui évolue dans le sens inverse.",
+"donnees": "K = 22",
+"fig": null,
+"tableau": {
+"tete": [
+"Mélange",
+"[Cd²⁺]_(i)",
+"[Fe²⁺]_(i)"
+],
+"lignes": [
+[
+"A",
+"0,10",
+"0,10"
+],
+[
+"B",
+"1,0 × 10⁻²",
+"0,50"
+],
+[
+"C",
+"1,0 × 10⁻²",
+"0,22"
+]
+]
+},
+"bonne": "Le mélange B",
+"fautes": [
+{
+"r": "Le mélange A",
+"e": "Q_(r,i) = 1,0 < K : ce mélange évolue dans le sens direct."
+},
+{
+"r": "Le mélange C",
+"e": "Q_(r,i) = 22 = K : ce mélange est à l'équilibre."
+},
+{
+"r": "Aucun : ils contiennent les mêmes espèces.",
+"e": "Les espèces sont les mêmes, mais Q_(r,i) dépend des concentrations."
+}
+],
+"correction": "Q_(r,i) = {[Fe²⁺]_(i)|[Cd²⁺]_(i)}. Pour le mélange B, Q_(r,i) = 50 > K : il évolue dans le sens inverse.",
+"figCorr": null,
+"notion": "Comparer plusieurs mélanges",
+"variantes": [
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On prépare trois mélanges. Les métaux sont présents dans chacun. Le tableau donne les concentrations initiales, en mol·L⁻¹.",
+"consigne": "Identifier le mélange qui n'évolue pas.",
+"donnees": "K = 2,2",
+"tableau": {
+"tete": [
+"Mélange",
+"[Pb²⁺]_(i)",
+"[Sn²⁺]_(i)"
+],
+"lignes": [
+[
+"A",
+"5,0 × 10⁻²",
+"0,11"
+],
+[
+"B",
+"0,10",
+"0,10"
+],
+[
+"C",
+"0,10",
+"0,40"
+]
+]
+},
+"bonne": "Le mélange A",
+"fautes": [
+{
+"r": "Le mélange B",
+"e": "Q_(r,i) = 1,0 < K : ce mélange évolue dans le sens direct."
+},
+{
+"r": "Le mélange C",
+"e": "Q_(r,i) = 4,0 > K : ce mélange évolue dans le sens inverse."
+},
+{
+"r": "Aucun : ils contiennent les mêmes espèces.",
+"e": "Les espèces sont les mêmes, mais Q_(r,i) dépend des concentrations."
+}
+],
+"correction": "Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)}. Pour le mélange A, Q_(r,i) = 2,2 = K : il est à l'équilibre."
+},
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On prépare trois mélanges. Les métaux sont présents dans chacun. Le tableau donne les concentrations initiales, en mol·L⁻¹.",
+"consigne": "Identifier le mélange qui évolue dans le sens direct.",
+"donnees": "K = 2,2",
+"tableau": {
+"tete": [
+"Mélange",
+"[Pb²⁺]_(i)",
+"[Sn²⁺]_(i)"
+],
+"lignes": [
+[
+"A",
+"0,10",
+"0,50"
+],
+[
+"B",
+"2,0 × 10⁻²",
+"0,20"
+],
+[
+"C",
+"0,20",
+"0,10"
+]
+]
+},
+"bonne": "Le mélange C",
+"fautes": [
+{
+"r": "Le mélange A",
+"e": "Q_(r,i) = 5,0 > K : ce mélange évolue dans le sens inverse."
+},
+{
+"r": "Le mélange B",
+"e": "Q_(r,i) = 10 > K : ce mélange évolue dans le sens inverse."
+},
+{
+"r": "Aucun : ils contiennent les mêmes espèces.",
+"e": "Les espèces sont les mêmes, mais Q_(r,i) dépend des concentrations."
+}
+],
+"correction": "Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)}. Pour le mélange C, Q_(r,i) = 0,50 < K : il évolue dans le sens direct."
+}
+]
+},
+{
+"id": "ch7-q413",
+"carte": "ch7-p1-evolution-spontanee-17",
+"type": "calcul",
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>Une solution contient des ions Cd²⁺ à la concentration 1,0 × 10⁻² mol·L⁻¹. On ajoute les deux métaux et des ions Fe²⁺, sans changer le volume.",
+"consigne": "Déterminer la concentration en ions Fe²⁺ pour que le système n'évolue pas.",
+"donnees": "K = 22",
+"fig": null,
+"tableau": null,
+"bonne": "[Fe²⁺]_(i) = 0,22 mol·L⁻¹",
+"fautes": [
+{
+"r": "[Fe²⁺]_(i) = 4,5 × 10⁻⁴ mol·L⁻¹",
+"e": "Tu as divisé par K. Le produit est au numérateur : il faut multiplier."
+},
+{
+"r": "[Fe²⁺]_(i) = 1,0 × 10⁻² mol·L⁻¹",
+"e": "À l'équilibre, les concentrations ne sont pas forcément égales."
+},
+{
+"r": "[Fe²⁺]_(i) = 22 mol·L⁻¹",
+"e": "K est un rapport : il faut encore multiplier par [Cd²⁺]."
+}
+],
+"correction": "Le système n'évolue pas si Q_(r,i) = {[Fe²⁺]_(i)|[Cd²⁺]_(i)} = K. Donc [Fe²⁺]_(i) = K × [Cd²⁺]_(i) = 22 × 1,0 × 10⁻² = 0,22 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration pour être à l'équilibre",
+"variantes": [
+{
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Une solution contient des ions Pb²⁺ à la concentration 0,20 mol·L⁻¹. On ajoute les deux métaux et des ions Sn²⁺, sans changer le volume.",
+"consigne": "Déterminer la concentration en ions Sn²⁺ pour que le système n'évolue pas.",
+"donnees": "K = 2,2",
+"bonne": "[Sn²⁺]_(i) = 0,44 mol·L⁻¹",
+"fautes": [
+{
+"r": "[Sn²⁺]_(i) = 9,1 × 10⁻² mol·L⁻¹",
+"e": "Tu as divisé par K. Le produit est au numérateur : il faut multiplier."
+},
+{
+"r": "[Sn²⁺]_(i) = 0,20 mol·L⁻¹",
+"e": "À l'équilibre, les concentrations ne sont pas forcément égales."
+},
+{
+"r": "[Sn²⁺]_(i) = 2,2 mol·L⁻¹",
+"e": "K est un rapport : il faut encore multiplier par [Pb²⁺]."
+}
+],
+"correction": "Le système n'évolue pas si Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = K. Donc [Sn²⁺]_(i) = K × [Pb²⁺]_(i) = 2,2 × 0,20 = 0,44 mol·L⁻¹."
+},
+{
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>Une solution contient des ions Cd²⁺ à la concentration 5,0 × 10⁻³ mol·L⁻¹. On ajoute les deux métaux et des ions Fe²⁺, sans changer le volume.",
+"bonne": "[Fe²⁺]_(i) = 0,11 mol·L⁻¹",
+"fautes": [
+{
+"r": "[Fe²⁺]_(i) = 2,3 × 10⁻⁴ mol·L⁻¹",
+"e": "Tu as divisé par K. Le produit est au numérateur : il faut multiplier."
+},
+{
+"r": "[Fe²⁺]_(i) = 5,0 × 10⁻³ mol·L⁻¹",
+"e": "À l'équilibre, les concentrations ne sont pas forcément égales."
+},
+{
+"r": "[Fe²⁺]_(i) = 22 mol·L⁻¹",
+"e": "K est un rapport : il faut encore multiplier par [Cd²⁺]."
+}
+],
+"correction": "Le système n'évolue pas si Q_(r,i) = {[Fe²⁺]_(i)|[Cd²⁺]_(i)} = K. Donc [Fe²⁺]_(i) = K × [Cd²⁺]_(i) = 22 × 5,0 × 10⁻³ = 0,11 mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch7-q408",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "raison",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>Le système est à l'équilibre. À température constante, on ajoute des ions Pb²⁺.",
+"consigne": "Prévoir l'évolution du système. Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Sens direct, car Q_(r) devient inférieur à K.",
+"fautes": [
+{
+"r": "Sens inverse, car Q_(r) devient supérieur à K.",
+"e": "Pb²⁺ est au dénominateur de Q_(r) : si [Pb²⁺] augmente, Q_(r) diminue."
+},
+{
+"r": "Sens direct, car K augmente.",
+"e": "K ne dépend que de la température. C'est Q_(r) qui change."
+},
+{
+"r": "Aucune évolution, car Q_(r) reste égal à K.",
+"e": "[Pb²⁺] intervient dans Q_(r) : le système n'est plus à l'équilibre."
+}
+],
+"correction": "Q_(r) = {[Sn²⁺]|[Pb²⁺]}. L'ajout d'ions Pb²⁺ fait diminuer Q_(r) : Q_(r) < K, le système évolue dans le sens direct.",
+"figCorr": null,
+"notion": "Système à l'équilibre que l'on perturbe",
+"variantes": [
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Le système est à l'équilibre. À température constante, on ajoute des ions Fe³⁺.",
+"bonne": "Sens inverse, car Q_(r) devient supérieur à K.",
+"fautes": [
+{
+"r": "Sens direct, car Q_(r) devient inférieur à K.",
+"e": "Fe³⁺ est au numérateur de Q_(r) : si [Fe³⁺] augmente, Q_(r) augmente."
+},
+{
+"r": "Sens inverse, car K diminue.",
+"e": "K ne dépend que de la température. C'est Q_(r) qui change."
+},
+{
+"r": "Aucune évolution, car Q_(r) reste égal à K.",
+"e": "[Fe³⁺] intervient dans Q_(r) : le système n'est plus à l'équilibre."
+}
+],
+"correction": "[Fe³⁺] est au numérateur de Q_(r). L'ajout d'ions Fe³⁺ fait augmenter Q_(r) : Q_(r) > K, le système évolue dans le sens inverse."
+},
+{
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Le système est à l'équilibre. À température constante, on ajoute un peu de poudre d'argent.",
+"bonne": "Aucune évolution, car Q_(r) reste égal à K.",
+"fautes": [
+{
+"r": "Sens inverse, car Q_(r) devient supérieur à K.",
+"e": "L'argent est solide : il n'intervient pas dans Q_(r)."
+},
+{
+"r": "Sens direct, car Q_(r) devient inférieur à K.",
+"e": "L'argent est solide : il n'intervient pas dans Q_(r)."
+},
+{
+"r": "Sens inverse, car K diminue.",
+"e": "K ne dépend que de la température."
+}
+],
+"correction": "L'argent est solide : il compte pour 1 dans Q_(r). Q_(r) ne change pas, le système reste à l'équilibre."
+}
+]
+},
+{
+"id": "ch7-q409",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "cours",
+"theme": "Formation de diiode",
+"enonce": "Les ions peroxodisulfate réagissent avec les ions iodure :<br>S₂O₈²⁻_((aq)) + 2 I⁻_((aq)) → 2 SO₄²⁻_((aq)) + I₂_((aq))<br>On mélange les réactifs. Au bout de quelques secondes, on n'observe rien. Au bout d'une heure, la solution est brune : il s'est formé du diiode.",
+"consigne": "Choisir l'affirmation correcte.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La transformation est spontanée, mais lente.",
+"fautes": [
+{
+"r": "La transformation n'est pas spontanée, car elle est lente.",
+"e": "Spontanée ne veut pas dire rapide."
+},
+{
+"r": "Au départ, Q_(r,i) est supérieur à K.",
+"e": "Du diiode se forme : le système évolue dans le sens direct."
+},
+{
+"r": "Au départ, le système est à l'équilibre.",
+"e": "Un système à l'équilibre n'évolue pas. Ici, il se forme du diiode."
+}
+],
+"correction": "Le critère d'évolution indique le sens, pas la durée. Ici, Q_(r,i) = 0 < K : la transformation est spontanée.",
+"figCorr": null,
+"notion": "Transformation spontanée ou rapide",
+"variantes": [
+{
+"theme": "Évolution spontanée",
+"enonce": "Un système chimique évolue spontanément dans le sens direct.",
+"bonne": "Il évolue sans intervention extérieure.",
+"fautes": [
+{
+"r": "Il évolue très rapidement.",
+"e": "Spontanée ne veut pas dire rapide."
+},
+{
+"r": "Il évolue jusqu'à la disparition d'un réactif.",
+"e": "Ce n'est pas toujours le cas : le système peut atteindre l'équilibre avant."
+},
+{
+"r": "Il évolue seulement si on le chauffe.",
+"e": "Une évolution spontanée ne demande pas d'apport d'énergie."
+}
+],
+"correction": "Spontanée signifie que le système évolue seul. Cela ne donne ni la durée, ni la valeur de τ."
+}
+]
+},
+{
+"id": "ch7-q414",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "schema",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On suit les quantités de matière des ions au cours du temps.",
+"consigne": "À l'aide de la figure, déterminer le sens d'évolution du système. Justifier.",
+"donnees": null,
+"fig": {
+"type": "deuxn",
+"y": [
+0,
+5
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+30
+],
+"px": 5.0,
+"tau": 4,
+"c": [
+[
+"Pb²⁺",
+4.0,
+1.56
+],
+[
+"Sn²⁺",
+1.0,
+3.44
+]
+]
+},
+"tableau": null,
+"bonne": "Sens direct, car n(Pb²⁺) diminue.",
+"fautes": [
+{
+"r": "Sens inverse, car n(Pb²⁺) diminue.",
+"e": "Pb²⁺ est un réactif de l'équation : s'il disparaît, c'est le sens direct."
+},
+{
+"r": "Sens inverse, car n(Sn²⁺) diminue.",
+"e": "Lis la figure : n(Sn²⁺) augmente."
+},
+{
+"r": "Aucun, car les quantités ne varient plus à la fin.",
+"e": "Le système est à l'équilibre à la fin, mais il a évolué avant."
+}
+],
+"correction": "n(Pb²⁺) diminue et n(Sn²⁺) augmente : des produits se forment, c'est le sens direct.",
+"figCorr": null,
+"notion": "Déduire le sens d'une figure",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"fig": {
+"type": "deuxn",
+"y": [
+0,
+5
+],
+"py": 1,
+"py2": 0.5,
+"x": [
+0,
+60
+],
+"px": 10.0,
+"tau": 8,
+"c": [
+[
+"Pb²⁺",
+0.5,
+1.56
+],
+[
+"Sn²⁺",
+4.5,
+3.44
+]
+]
+},
+"bonne": "Sens inverse, car n(Pb²⁺) augmente.",
+"fautes": [
+{
+"r": "Sens direct, car n(Pb²⁺) augmente.",
+"e": "Pb²⁺ est un réactif de l'équation : s'il se forme, c'est le sens inverse."
+},
+{
+"r": "Sens direct, car n(Sn²⁺) augmente.",
+"e": "Lis la figure : n(Sn²⁺) diminue."
+},
+{
+"r": "Aucun, car les quantités ne varient plus à la fin.",
+"e": "Le système est à l'équilibre à la fin, mais il a évolué avant."
+}
+],
+"correction": "n(Pb²⁺) augmente et n(Sn²⁺) diminue : des réactifs se forment, c'est le sens inverse."
+}
+]
+},
+{
+"id": "ch7-q415",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "raison",
+"theme": "Récupération de l'argent",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Un mélange contient les quatre espèces au départ. Au cours de l'évolution, la masse d'argent augmente.",
+"consigne": "En déduire la relation entre Q_(r,i) et K.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,i) < K",
+"fautes": [
+{
+"r": "Q_(r,i) > K",
+"e": "De l'argent se forme : c'est le sens direct, donc Q_(r) augmente."
+},
+{
+"r": "Q_(r,i) = K",
+"e": "La masse d'argent ne varierait pas."
+},
+{
+"r": "Q_(r,i) = 0",
+"e": "Les quatre espèces sont présentes : le numérateur n'est pas nul."
+}
+],
+"correction": "L'argent est un produit. S'il se forme, le système évolue dans le sens direct : Q_(r,i) < K.",
+"figCorr": null,
+"notion": "Déduire la relation entre Qr,i et K",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"enonce": "On fait réagir des ions Ag⁺ avec des ions Fe²⁺ pour récupérer l'argent :<br>Fe²⁺_((aq)) + Ag⁺_((aq)) ⇄ Fe³⁺_((aq)) + Ag_((s))<br>Un mélange contient les quatre espèces au départ. Au cours de l'évolution, la masse d'argent diminue.",
+"bonne": "Q_(r,i) > K",
+"fautes": [
+{
+"r": "Q_(r,i) < K",
+"e": "De l'argent disparaît : c'est le sens inverse, donc Q_(r) diminue."
+},
+{
+"r": "Q_(r,i) = K",
+"e": "La masse d'argent ne varierait pas."
+},
+{
+"r": "Q_(r,i) = 0",
+"e": "Les quatre espèces sont présentes : le numérateur n'est pas nul."
+}
+],
+"correction": "L'argent est un produit. S'il disparaît, le système évolue dans le sens inverse : Q_(r,i) > K."
+}
+]
+},
+{
+"id": "ch7-q416",
+"carte": "ch7-p1-evolution-spontanee-15",
+"type": "calcul",
+"theme": "Étain et plomb",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On mélange 40 mL d'une solution d'ions Pb²⁺ à 0,10 mol·L⁻¹ et 10 mL d'une solution d'ions Sn²⁺ à 0,30 mol·L⁻¹. On ajoute les deux métaux.",
+"consigne": "Calculer Q_(r,i) et en déduire le sens d'évolution spontanée.",
+"donnees": "K = 2,2",
+"fig": null,
+"tableau": null,
+"bonne": "Q_(r,i) = 0,75 < K : sens direct",
+"fautes": [
+{
+"r": "Q_(r,i) = 3,0 > K : sens inverse",
+"e": "Tu as oublié les volumes : les concentrations changent quand on mélange les solutions."
+},
+{
+"r": "Q_(r,i) = 0,75 < K : sens inverse",
+"e": "Le calcul est juste, mais Q_(r) doit augmenter pour atteindre K."
+},
+{
+"r": "Q_(r,i) = 1,3 < K : sens direct",
+"e": "Rapport inversé : le produit va au numérateur et le réactif au dénominateur."
+}
+],
+"correction": "Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = {0,30 × 10|0,10 × 40} = 0,75 (le volume total se simplifie). Q_(r,i) < K : sens direct.",
+"figCorr": null,
+"notion": "Mélange de deux solutions et sens d'évolution",
+"variantes": [
+{
+"carte": "ch7-p1-evolution-spontanee-16",
+"enonce": "On étudie la réaction entre l'étain et les ions plomb :<br>Sn_((s)) + Pb²⁺_((aq)) ⇄ Sn²⁺_((aq)) + Pb_((s))<br>On mélange 10 mL d'une solution d'ions Pb²⁺ à 0,20 mol·L⁻¹ et 50 mL d'une solution d'ions Sn²⁺ à 0,20 mol·L⁻¹. On ajoute les deux métaux.",
+"bonne": "Q_(r,i) = 5,0 > K : sens inverse",
+"fautes": [
+{
+"r": "Q_(r,i) = 1,0 < K : sens direct",
+"e": "Tu as oublié les volumes : les concentrations changent quand on mélange les solutions."
+},
+{
+"r": "Q_(r,i) = 5,0 > K : sens direct",
+"e": "Le calcul est juste, mais Q_(r) doit diminuer pour atteindre K."
+},
+{
+"r": "Q_(r,i) = 0,20 < K : sens direct",
+"e": "Rapport inversé : le produit va au numérateur et le réactif au dénominateur."
+}
+],
+"correction": "Q_(r,i) = {[Sn²⁺]_(i)|[Pb²⁺]_(i)} = {0,20 × 50|0,20 × 10} = 5,0 (le volume total se simplifie). Q_(r,i) > K : sens inverse."
+},
+{
+"theme": "Dépollution d'une eau",
+"enonce": "De la poudre de fer permet d'éliminer les ions Cd²⁺ d'une eau polluée :<br>Fe_((s)) + Cd²⁺_((aq)) ⇄ Fe²⁺_((aq)) + Cd_((s))<br>On mélange 60 mL d'une solution d'ions Cd²⁺ à 1,0 × 10⁻² mol·L⁻¹ et 20 mL d'une solution d'ions Fe²⁺ à 0,40 mol·L⁻¹. On ajoute les deux métaux.",
+"donnees": "K = 22",
+"bonne": "Q_(r,i) = 13 < K : sens direct",
+"fautes": [
+{
+"r": "Q_(r,i) = 40 > K : sens inverse",
+"e": "Tu as oublié les volumes : les concentrations changent quand on mélange les solutions."
+},
+{
+"r": "Q_(r,i) = 13 < K : sens inverse",
+"e": "Le calcul est juste, mais Q_(r) doit augmenter pour atteindre K."
+},
+{
+"r": "Q_(r,i) = 7,5 × 10⁻² < K : sens direct",
+"e": "Rapport inversé : le produit va au numérateur et le réactif au dénominateur."
+}
+],
+"correction": "Q_(r,i) = {[Fe²⁺]_(i)|[Cd²⁺]_(i)} = {0,40 × 20|1,0 × 10⁻² × 60} = 13 (le volume total se simplifie). Q_(r,i) < K : sens direct."
+}
+]
+}
+]
+}
+]
+}

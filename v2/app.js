@@ -1,5 +1,7 @@
 /* PC Lab v2 — application élève (flashcards à répétition espacée) */
 'use strict';
+/* téléphone qui a gardé l'ancienne page en mémoire (sans qcm.js) : on recharge la page à jour, une seule fois */
+if (typeof vQcm === 'undefined' && !/[?&]maj=/.test(location.search)) location.replace(location.pathname + '?maj=' + Date.now() + location.hash);
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 const APP = document.getElementById('app');
 const DEVISE = 'À force de forger on devient forgeron';
@@ -182,6 +184,7 @@ function alerteSauvegarde() {
 const ROUTES = {
   accueil: vAccueil, chapitres: vChapitres, chapitre: vChapitre, partie: vPartie, complet: vComplet,
   cartes: vCartes, consulter: vConsulter, revisions: vRevisions, examen: vExamen, progression: vProgression, profil: vProfil, bonus: vBonus,
+  qcm: vQcm, qcmserie: vQcmSerie, qcmessais: vQcmEssais, qcmmelange: vQcmMelange, qcmexamen: vQcmExamen,
   aide: () => vAide(false), bienvenue: revoirExplications,
 };
 async function route() {
@@ -236,9 +239,8 @@ function vChapitre(n) {
   const c = chap(n); if (!c) return vAccueil();
   localStorage.setItem('pclab_chap', c.num);
   const parts = c.parties.map((p, i) => {
-    const ids = idsPart(p), r = compte(ids), vues = p.n - r.nouvelle;
-    const meta = vues ? `${p.n} cartes` : `${p.n} cartes · pas encore commencé`;
-    return `<a class="item mx" href="#/partie/${p.slug}"><span class="num">${i + 1}</span><span class="body"><span class="tt">${esc(p.titre)}</span><span class="meta"><span>${meta}</span>${r.due ? `<span class="due">${r.due} à revoir</span>` : ''}</span>${barre(r, p.n)}</span>${ICON.chev}</a>`;
+    const r = compte(idsPart(p));
+    return `<a class="item mx" href="#/partie/${p.slug}"><span class="num">${i + 1}</span><span class="body"><span class="tt">${esc(p.titre)}</span><span class="jg"><span>Flashcards</span>${barre(r, p.n, 8)}</span>${jaugeQcm(p.slug)}</span>${ICON.chev}</a>`;
   }).join('');
   page(`<div class="top" style="padding-bottom:58px"><div class="top-row"><a class="back" href="#/accueil">${ICON.back}Accueil</a>${BADGE}</div><h1>Travailler un chapitre</h1></div>
   <a class="banner" href="#/chapitres"><span class="chn">Ch.&#160;${c.num}</span><span class="txt2"><small>Chapitre travaillé</small><b>${esc(c.titre)}</b></span><span class="pill">Changer</span></a>
@@ -251,15 +253,16 @@ function vPartie(slug) {
   const sub = (c.parties.length > 1 ? `Partie ${i} / ${c.parties.length} · ` : '') + `Ch. ${c.num} ${esc(c.titre)}`;
   page(head(`#/chapitre/${c.num}`, `Chapitre ${c.num}`, esc(p.titre), sub) + `<div style="height:4px"></div>
   ${(() => { const se = seriesPartie(p), rp = lireReprise(slug, se), reste = rp ? new Set(rp.queue).size : 0; return big('ch compact', `#/cartes/partie/${slug}`, ICON.cards, 'Flashcards', rp ? `Reprendre${se.nb > 1 ? ` la série ${se.k + 1}` : ''} · ${reste} carte${reste > 1 ? 's' : ''} restante${reste > 1 ? 's' : ''}` : se.nb > 1 ? `${p.n} cartes en ${se.nb} séries · prochaine : série ${se.k + 1} (${se.ids.length} cartes)` : `${p.n} cartes${vues ? '' : ' · pas encore commencé'}${r.due ? ` · ${r.due} à revoir` : ''}`); })()}
-  ${big('mid compact off', '#', ICON.qcm, 'QCM', 'Bientôt disponible')}
+  ${qcmDispo(slug) ? big('mid compact', `#/qcm/${slug}`, ICON.qcm, 'QCM', resumeQcm(slug), 'data-tour="qcm"') : big('mid compact off', '#', ICON.qcm, 'QCM', 'Bientôt disponible')}
   ${S.consulter !== false ? `<a class="link-discret" href="#/consulter/${slug}">Consulter les cartes</a>` : ''}`, 'accueil');
+  bulleQcm('qcm', '[data-tour="qcm"]');
 }
 function vComplet(n) {
   const c = chap(n); if (!c) return vAccueil();
   const ids = idsChap(c), r = compte(ids), diff = ids.filter(id => etat(id) === 'consolider').length;
   page(head(`#/chapitre/${c.num}`, `Chapitre ${c.num}`, 'Réviser tout le chapitre', `Ch. ${c.num} · toutes les parties mélangées`) + `<div style="height:4px"></div>
   ${big('ch', `#/cartes/chapitre/${c.num}`, ICON.cards, 'Flashcards du chapitre', `${ids.length} cartes, les plus fragiles d'abord, par séries de ${SERIE}`)}
-  ${big('mid off', '#', ICON.qcm, 'QCM du chapitre', 'Bientôt disponible')}
+  ${partiesQcm(c).length ? big('mid', `#/qcmmelange/${c.num}`, ICON.qcm, 'QCM du chapitre', `${QCM_MELANGE} questions, séries mélangées`) : big('mid off', '#', ICON.qcm, 'QCM du chapitre', 'Bientôt disponible')}
   <a class="row-link mx" href="#/cartes/difficiles/${c.num}"><span><b>Revoir mes cartes difficiles</b><small>${diff} carte${diff > 1 ? 's' : ''} à consolider dans ce chapitre</small></span>${ICON.chev}</a>`, 'accueil');
 }
 async function vRevisions() {
@@ -278,7 +281,7 @@ function vExamen() {
   if (!S.examenSel) S.examenSel = new Set(ch.slice(-3).map(c => c.num));
   const vues = c => idsChap(c).filter(id => S.suivi[id]).length;
   const sel = ch.filter(c => S.examenSel.has(c.num)), nb = sel.reduce((s, c) => s + vues(c), 0);
-  const nouveaux = sel.filter(c => !vues(c));
+  const nouveaux = sel.filter(c => !vues(c)), avecQcm = sel.filter(c => partiesQcm(c).length);
   const rows = ch.map(c => `<button class="check ${S.examenSel.has(c.num) ? 'on' : ''}" data-tog="${c.num}"><span class="box">${S.examenSel.has(c.num) ? ICON.ok : ''}</span><span style="flex:1;display:flex;flex-direction:column"><b style="font-size:15px">Ch. ${c.num} · ${esc(c.titre)}</b><small style="color:var(--muted)">${vues(c) ? `${vues(c)} carte${vues(c) > 1 ? 's' : ''} déjà vue${vues(c) > 1 ? 's' : ''}` : 'Pas encore commencé'}</small></span></button>`).join('');
   const avis = nouveaux.length ? `<div class="mx" style="padding:12px 14px;border-radius:12px;background:var(--card,#fff);border:1px solid var(--line,#dde);font-size:14px;line-height:1.45">${nouveaux.length > 1 ? `Tu n'as pas encore travaillé les chapitres ${nouveaux.map(c => c.num).join(', ').replace(/, (\d+)$/, ' et $1')}.` : `Tu n'as pas encore travaillé le chapitre ${nouveaux[0].num}.`} Commence par <a href="#/chapitre/${nouveaux[0].num}" style="color:var(--chTxt,var(--ch));font-weight:700">Travailler un chapitre</a>.</div>` : '';
   page(head('#/revisions', 'Révisions générales', 'Préparer un examen', 'DS, bac blanc ou bac') + `
@@ -286,7 +289,7 @@ function vExamen() {
   <div class="mx" style="display:flex;flex-direction:column;gap:8px">${rows}</div>
   <span class="label">2. Choisis ton entraînement</span>
   ${avis}
-  ${nb ? big('gen compact', `#/cartes/examen/${sel.map(c => c.num).join(',')}`, ICON.cards, 'Flashcards', `${nb} cartes, les plus fragiles d'abord, par séries de ${SERIE_EXAMEN}, chapitres mélangés`) + big('genmid compact off', '#', ICON.qcm, 'QCM', 'Bientôt disponible')
+  ${nb ? big('gen compact', `#/cartes/examen/${sel.map(c => c.num).join(',')}`, ICON.cards, 'Flashcards', `${nb} cartes, les plus fragiles d'abord, par séries de ${SERIE_EXAMEN}, chapitres mélangés`) + (avecQcm.length ? big('genmid compact', `#/qcmexamen/${avecQcm.map(c => c.num).join(',')}`, ICON.qcm, 'QCM', `${QCM_MELANGE} questions · ${avecQcm.length > 1 ? 'chapitres' : 'chapitre'} ${avecQcm.map(c => c.num).join(', ')}`) : big('genmid compact off', '#', ICON.qcm, 'QCM', 'Bientôt disponible'))
     : sel.length ? '' : '<p class="note">Coche au moins un chapitre.</p>'}`, 'accueil');
   const garder = f => { const sc = APP.querySelector('.scroll'), y = window.scrollY, ys = sc ? sc.scrollTop : 0; f(); vExamen(); window.scrollTo(0, y); const sc2 = APP.querySelector('.scroll'); if (sc2) sc2.scrollTop = ys; };
   APP.querySelectorAll('[data-tog]').forEach(b => b.addEventListener('click', () => garder(() => { const n = +b.dataset.tog; S.examenSel.has(n) ? S.examenSel.delete(n) : S.examenSel.add(n); })));
@@ -483,14 +486,14 @@ async function vProgression() {
   const leg = (col, n, l) => `<span style="flex:1;display:flex;flex-direction:column;align-items:center"><b style="font-size:24px;color:${col}">${n}</b><small style="font-size:12px;color:var(--muted);text-align:center">${l}</small></span>`;
   const chs = ch.map(c => {
     const ids = idsChap(c), rc = compte(ids), open = !!S.progOpen[c.num];
-    const parts = open ? c.parties.map(p => { const rp = compte(idsPart(p)), vues = p.n - rp.nouvelle; return `<div style="padding:12px 0;border-top:1px solid var(--line2);display:flex;flex-direction:column;gap:6px"><b style="font-size:15px">${esc(p.titre)}</b>${barre(rp, p.n, 8)}${vues ? '' : `<small style="color:var(--muted)">Pas encore commencé</small>`}</div>`; }).join('') : '';
-    return `<div class="panel mx" style="padding:4px 16px;gap:0"><button data-p="${c.num}" style="display:flex;align-items:center;gap:12px;min-height:64px;border:none;background:none;padding:10px 0;text-align:left;width:100%;color:var(--ink)"><span class="num" style="background:var(--ch);color:#fff;font-size:13px">Ch.&#160;${c.num}</span><span style="flex:1;display:flex;flex-direction:column;gap:6px"><b style="font-size:16px">${esc(c.titre)}</b>${barre(rc, ids.length, 8)}</span><span>${open ? '▴' : '▾'}</span></button>${parts}</div>`;
+    const parts = c.parties.map(p => { const rp = compte(idsPart(p)), vues = p.n - rp.nouvelle; return `<div style="padding:12px 0;border-top:1px solid var(--line2);display:flex;flex-direction:column;gap:6px"><b style="font-size:15px">${esc(p.titre)}</b>${barre(rp, p.n, 8)}${vues ? '' : `<small style="color:var(--muted)">Pas encore commencé</small>`}</div>`; }).join('');
+    return `<div class="panel mx pg-c"><div class="pg-h"><span class="num" style="background:var(--ch);color:#fff;font-size:13px">Ch.&#160;${c.num}</span><div class="pg-d"><b>${esc(c.titre)}</b>${progQcm(c)}<button class="pg-l" data-p="${c.num}" aria-expanded="${open}"><span>Flashcards</span>${barre(rc, ids.length, 8)}${ICON.chev}</button></div></div><div class="pg-p"${open ? '' : ' hidden'}>${parts}</div></div>`;
   }).join('');
   page(`<div class="top home"><div><h1>Ma progression</h1>${seances !== null ? `<p>Cette semaine : ${seances} séance${seances > 1 ? 's' : ''}</p>` : ''}</div>${BADGE}</div>
-  <div class="panel mx"><div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:17px;color:var(--title)">Mes flashcards</b></div>
+  <div class="panel mx">${progQcmHaut()}<div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:17px;color:var(--title)">Mes flashcards</b></div>
   ${barre(r, all.length || 1, 12)}<div class="etapes-leg">${ETAPES.slice().reverse().map(([k, s1]) => `<span><i style="background:${coulEtape(k)}"></i><small>${s1[0].toUpperCase() + s1.slice(1)}</small></span>`).join('')}</div></div>
   ${chs}`, 'progression');
-  APP.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { surPlace(() => { S.progOpen[b.dataset.p] = !S.progOpen[b.dataset.p]; vProgression(); }); });
+  APP.querySelectorAll('[data-p]').forEach(b => b.onclick = () => { const o = S.progOpen[b.dataset.p] = !S.progOpen[b.dataset.p]; b.setAttribute('aria-expanded', o); b.closest('.pg-c').querySelector('.pg-p').hidden = !o; });
 }
 
 /* ---------- profil ---------- */
@@ -626,8 +629,10 @@ async function demarrer() {
     S.apercu = true; S.prof = prof;
     if (!location.hash || location.hash === '#/' || location.hash === '#/accueil') history.replaceState(null, '', '#/prof');
     try { S.suivi = JSON.parse(localStorage.getItem('pclab_apercu_suivi') || '{}'); } catch (e) { S.suivi = {}; }
+    await chargerQcm();
   } else {
     S.theme = S.eleve.theme || 'ocean';
+    const qcm = chargerQcm();
     try { const { data: cl } = await sb.from('classes').select('*').eq('id', S.eleve.classe_id).maybeSingle(); S.message = cl && cl.message ? cl : null; S.consulter = !cl || cl.consulter !== false; } catch (e) { }
     const { data: cc } = await sb.from('classe_chapitres').select('chapter_id').eq('classe_id', S.eleve.classe_id).eq('active', true);
     S.ouverts = (cc || []).map(x => +x.chapter_id);
@@ -640,6 +645,7 @@ async function demarrer() {
       data.forEach(r => S.suivi[r.carte_id] = r);
       if (data.length < 1000) break; from += 1000;
     }
+    await qcm;
   }
   document.documentElement.dataset.theme = S.theme;
   route();
