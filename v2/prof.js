@@ -535,7 +535,8 @@ function qcmChapitre(cc) {
 /* section de la fiche élève : un chapitre par ligne */
 function qcmFiche(id) {
   const ch = chapOuverts().filter(partieQcm); if (!P.qcm || !ch.length) return '';
-  return `<section class="panel mx sv"><b class="ptitre">QCM</b><div class="sv-d"><table class="sv-t"><thead><tr><th>Chapitre</th>${[1, 2, 3, 4].map(k => `<th>Série ${k}</th>`).join('')}</tr></thead><tbody>${ch.map(c => `<tr><td><a href="#/prof/qcmeleve/${id}/${c.num}">Ch. ${c.num}</a></td>${[0, 1, 2, 3].map(k => `<td>${cellule(essaisDe(id, partieQcm(c).slug, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="petit">Meilleur score et nombre d'essais. Touchez un chapitre pour voir tous les essais.</p></section>`;
+  const ks = Array.from({ length: Math.max(...ch.map(c => nbSeries(partieQcm(c).slug))) }, (_, k) => k);
+  return `<section class="panel mx sv"><b class="ptitre">QCM</b><div class="sv-d"><table class="sv-t"><thead><tr><th>Chapitre</th>${ks.map(k => `<th>${ks.length > 4 ? 'S' : 'Série '}${k + 1}</th>`).join('')}</tr></thead><tbody>${ch.map(c => `<tr><td><a href="#/prof/qcmeleve/${id}/${c.num}">Ch. ${c.num}</a></td>${ks.map(k => `<td>${k < nbSeries(partieQcm(c).slug) ? cellule(essaisDe(id, partieQcm(c).slug, k)) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="petit">Meilleur score et nombre d'essais. Touchez un chapitre pour voir tous les essais.</p></section>`;
 }
 async function vProfQcm(num, vue = 'classe') {
   if (!frais()) attente('chapitres'); await charger();
@@ -546,7 +547,7 @@ async function vProfQcm(num, vue = 'classe') {
     const l = d.series.flatMap((s, k) => s.questions.map(q => ({ q, k, ...t[q.id] }))).filter(o => o.rates && o.rates.size).sort((x, y) => y.rates.size - x.rates.size || y.rates.size / y.vus.size - x.rates.size / x.vus.size).slice(0, 10);
     h = l.map(o => `<article class="panel mx sv"><h2>${math(esc(o.q.notion))}</h2><p>${math(o.q.consigne)}</p><small>Série ${o.k + 1} · ratée par ${pluriel(o.rates.size, 'élève')} sur ${o.vus.size}</small></article>`).join('') || '<p class="note">Aucune question ratée pour le moment.</p>';
   } else h = `<p class="note" style="margin:0 20px">Meilleur score et nombre d'essais. Touchez un élève pour voir tous ses essais.</p>
-    <div class="panel mx sv" style="padding:6px 12px"><div class="sv-d"><table class="sv-t"><thead><tr><th>Élève</th>${d.series.map((s, k) => `<th>Série ${k + 1}</th>`).join('')}</tr></thead><tbody>${parNom(P.el).map(e => `<tr><td><a href="#/prof/qcmeleve/${e.eleve_id}/${cc.num}">${nomCourt(e)}</a></td>${d.series.map((s, k) => `<td>${cellule(essaisDe(e.eleve_id, p.slug, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
+    <div class="panel mx sv" style="padding:6px 12px"><div class="sv-d"><table class="sv-t"><thead><tr><th>Élève</th>${d.series.map((s, k) => `<th>${d.series.length > 4 ? 'S' : 'Série '}${k + 1}</th>`).join('')}</tr></thead><tbody>${parNom(P.el).map(e => `<tr><td><a href="#/prof/qcmeleve/${e.eleve_id}/${cc.num}">${nomCourt(e)}</a></td>${d.series.map((s, k) => `<td>${cellule(essaisDe(e.eleve_id, p.slug, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
     <p class="note">${d.series.map((s, k) => `Série ${k + 1} : ${math(esc(s.titre))}`).join('<br>')}</p>`;
   pageProf(head(`#/prof/chapitre/${cc.num}`, `Chapitre ${cc.num}`, 'QCM', `Ch. ${cc.num} · ${esc(classe().nom)}`) + `<div class="chips mx" style="margin-top:4px">${[['classe', 'Ma classe'], ['questions', 'Questions ratées']].map(([v, t]) => `<a class="chip lien-chip ${v === vue ? 'on' : ''}" href="#/prof/qcm/${cc.num}/${v}">${t}</a>`).join('')}</div>${h}`, 'chapitres');
 }

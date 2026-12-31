@@ -1,0 +1,6717 @@
+{
+"chapitre": 3,
+"partie": "ch3-p1-titrages",
+"tirage": 6,
+"series": [
+{
+"titre": "Préparer une solution",
+"questions": [
+{
+"id": "ch3-q101",
+"carte": "ch3-p1-titrages-05",
+"type": "expr",
+"theme": "Dilution",
+"enonce": "On prépare une solution fille à partir d'une solution mère.",
+"consigne": "Donner l'expression du facteur de dilution F.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "F = {C_(mère)|C_(fille)}",
+"fautes": [
+{
+"r": "F = {C_(fille)|C_(mère)}",
+"e": "Rapport inversé : F serait inférieur à 1."
+},
+{
+"r": "F = C_(mère) − C_(fille)",
+"e": "Le facteur de dilution est un rapport, pas une différence."
+},
+{
+"r": "F = C_(mère) × C_(fille)",
+"e": "Il faut diviser les concentrations."
+}
+],
+"correction": "Le facteur de dilution indique par combien la concentration est divisée : F = {C_(mère)|C_(fille)}.",
+"figCorr": null,
+"notion": "Expression du facteur de dilution",
+"variantes": [
+{
+"enonce": "On prélève un volume V_(mère) de solution mère pour préparer un volume V_(fille) de solution diluée.",
+"bonne": "F = {V_(fille)|V_(mère)}",
+"fautes": [
+{
+"r": "F = {V_(mère)|V_(fille)}",
+"e": "Rapport inversé : F serait inférieur à 1."
+},
+{
+"r": "F = V_(fille) − V_(mère)",
+"e": "C'est le volume d'eau ajouté. Le facteur de dilution est un rapport."
+},
+{
+"r": "F = {V_(eau)|V_(mère)}",
+"e": "On utilise le volume total de la solution fille, pas le volume d'eau ajouté."
+}
+],
+"correction": "C_(mère) × V_(mère) = C_(fille) × V_(fille), donc F = {C_(mère)|C_(fille)} = {V_(fille)|V_(mère)}."
+}
+]
+},
+{
+"id": "ch3-q106",
+"carte": "ch3-p1-titrages-02",
+"type": "schema",
+"theme": "Prélèvement",
+"enonce": "Quatre éléments de verrerie sont représentés.",
+"consigne": "Choisir l'instrument qui permet de prélever un volume unique avec précision, lors d'une dilution.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "verre",
+"petit": true,
+"v": "pipette"
+},
+"fautes": [
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "fiole"
+},
+"e": "C'est la fiole jaugée. Elle sert à préparer un volume précis de solution."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "eprouvette"
+},
+"e": "C'est l'éprouvette graduée. Elle mesure un volume approximatif."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "becher"
+},
+"e": "C'est le bécher. Ses graduations sont approximatives."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "burette"
+},
+"e": "C'est la burette graduée. Elle sert à verser peu à peu, au cours d'un titrage."
+}
+],
+"correction": "La pipette jaugée a un renflement et un trait de jauge : elle délivre un seul volume, très précis.",
+"figCorr": null,
+"notion": "Reconnaître la verrerie",
+"variantes": [
+{
+"theme": "Préparation d'une solution",
+"consigne": "Choisir le récipient qui permet de préparer 100,0 mL de solution avec précision.",
+"bonne": {
+"type": "verre",
+"petit": true,
+"v": "fiole"
+},
+"fautes": [
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "pipette"
+},
+"e": "C'est la pipette jaugée. Elle sert à prélever un volume précis."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "eprouvette"
+},
+"e": "C'est l'éprouvette graduée. Elle mesure un volume approximatif."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "becher"
+},
+"e": "C'est le bécher. Ses graduations sont approximatives."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "burette"
+},
+"e": "C'est la burette graduée. Elle sert à verser peu à peu, au cours d'un titrage."
+}
+],
+"correction": "La fiole jaugée a un col étroit et un seul trait de jauge : elle contient un volume précis."
+},
+{
+"theme": "Titrage",
+"consigne": "Choisir l'instrument qui permet de verser une solution peu à peu et de mesurer le volume versé.",
+"bonne": {
+"type": "verre",
+"petit": true,
+"v": "burette"
+},
+"fautes": [
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "pipette"
+},
+"e": "C'est la pipette jaugée. Elle sert à prélever un volume précis."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "fiole"
+},
+"e": "C'est la fiole jaugée. Elle sert à préparer un volume précis de solution."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "eprouvette"
+},
+"e": "C'est l'éprouvette graduée. Elle mesure un volume approximatif."
+},
+{
+"r": {
+"type": "verre",
+"petit": true,
+"v": "becher"
+},
+"e": "C'est le bécher. Ses graduations sont approximatives."
+}
+],
+"correction": "La burette graduée a un robinet : on verse la solution peu à peu et on lit le volume versé."
+}
+]
+},
+{
+"id": "ch3-q116",
+"carte": "ch3-p1-titrages-05",
+"type": "expr",
+"theme": "Dilution",
+"enonce": "On prélève un volume V₀ de solution mère de concentration C₀. On obtient un volume V₁ de solution fille de concentration C₁.",
+"consigne": "Écrire la relation entre ces grandeurs.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C₀ × V₀ = C₁ × V₁",
+"fautes": [
+{
+"r": "{C₀|V₀} = {C₁|V₁}",
+"e": "La quantité de matière est n = C × V, pas {C|V}."
+},
+{
+"r": "C₀ × V₁ = C₁ × V₀",
+"e": "Chaque concentration est multipliée par le volume de la même solution."
+},
+{
+"r": "C₀ + V₀ = C₁ + V₁",
+"e": "On ne peut pas ajouter une concentration et un volume."
+}
+],
+"correction": "Diluer ne change pas la quantité de matière de soluté prélevée : n = C₀ × V₀ = C₁ × V₁.",
+"figCorr": null,
+"notion": "Conservation de la quantité de matière",
+"variantes": [
+{
+"enonce": "On prélève un volume V₀ de solution mère de concentration C₀ pour préparer un volume V₁ de solution fille de concentration C₁.",
+"consigne": "Exprimer le volume V₀ à prélever.",
+"bonne": "V₀ = {C₁ × V₁|C₀}",
+"fautes": [
+{
+"r": "V₀ = {C₀ × V₁|C₁}",
+"e": "Rapport inversé : V₀ serait plus grand que V₁."
+},
+{
+"r": "V₀ = {C₀|C₁ × V₁}",
+"e": "On part de C₀ × V₀ = C₁ × V₁, puis on divise par C₀."
+},
+{
+"r": "V₀ = {C₁|C₀ × V₁}",
+"e": "V₁ est du même côté que C₁ : il est au numérateur."
+}
+],
+"correction": "C₀ × V₀ = C₁ × V₁, donc V₀ = {C₁ × V₁|C₀}."
+}
+]
+},
+{
+"id": "ch3-q102",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Acide lactique",
+"enonce": "On dispose d'une solution mère d'acide lactique, de concentration C₀ = 1,0 mol·L⁻¹. On veut préparer 50,0 mL d'une solution fille de concentration C₁ = 0,20 mol·L⁻¹.",
+"consigne": "Calculer le volume V₀ de solution mère à prélever.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "V₀ = 10,0 mL",
+"fautes": [
+{
+"r": "V₀ = 250 mL",
+"e": "Rapport inversé : on prélève un volume plus petit que le volume final."
+},
+{
+"r": "V₀ = 40,0 mL",
+"e": "C'est le volume d'eau à ajouter, pas le volume à prélever."
+},
+{
+"r": "V₀ = 0,20 mL",
+"e": "Tu as oublié de multiplier par le volume de la solution fille."
+}
+],
+"correction": "La quantité de matière se conserve : C₀ × V₀ = C₁ × V₁. Donc V₀ = {C₁ × V₁|C₀} = {0,20 × 50,0|1,0} = 10,0 mL.",
+"figCorr": null,
+"notion": "Volume de solution mère à prélever",
+"variantes": [
+{
+"theme": "Soude",
+"enonce": "On dispose d'une solution mère de soude, de concentration C₀ = 0,50 mol·L⁻¹. On veut préparer 100,0 mL d'une solution fille de concentration C₁ = 5,0 × 10⁻² mol·L⁻¹.",
+"fautes": [
+{
+"r": "V₀ = 1000 mL",
+"e": "Rapport inversé : on prélève un volume plus petit que le volume final."
+},
+{
+"r": "V₀ = 90,0 mL",
+"e": "C'est le volume d'eau à ajouter, pas le volume à prélever."
+},
+{
+"r": "V₀ = 0,10 mL",
+"e": "Tu as oublié de multiplier par le volume de la solution fille."
+}
+],
+"correction": "La quantité de matière se conserve : C₀ × V₀ = C₁ × V₁. Donc V₀ = {C₁ × V₁|C₀} = {5,0 × 10⁻² × 100,0|0,50} = 10,0 mL."
+},
+{
+"theme": "Ammoniaque",
+"enonce": "On dispose d'une solution mère d'ammoniac, de concentration C₀ = 0,80 mol·L⁻¹. On veut préparer 200,0 mL d'une solution fille de concentration C₁ = 8,0 × 10⁻² mol·L⁻¹.",
+"bonne": "V₀ = 20,0 mL",
+"fautes": [
+{
+"r": "V₀ = 2000 mL",
+"e": "Rapport inversé : on prélève un volume plus petit que le volume final."
+},
+{
+"r": "V₀ = 180 mL",
+"e": "C'est le volume d'eau à ajouter, pas le volume à prélever."
+},
+{
+"r": "V₀ = 0,10 mL",
+"e": "Tu as oublié de multiplier par le volume de la solution fille."
+}
+],
+"correction": "La quantité de matière se conserve : C₀ × V₀ = C₁ × V₁. Donc V₀ = {C₁ × V₁|C₀} = {8,0 × 10⁻² × 200,0|0,80} = 20,0 mL."
+}
+]
+},
+{
+"id": "ch3-q103",
+"carte": "ch3-p1-titrages-02",
+"type": "raison",
+"theme": "Vinaigre",
+"enonce": "On veut diluer 10 fois une solution de vinaigre, avec précision.",
+"consigne": "Choisir la verrerie adaptée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Une pipette jaugée de 10,0 mL et une fiole jaugée de 100,0 mL",
+"fautes": [
+{
+"r": "Une éprouvette graduée de 10 mL et un bécher de 100 mL",
+"e": "Les volumes conviennent, mais cette verrerie n'est pas assez précise."
+},
+{
+"r": "Une pipette jaugée de 20,0 mL et une fiole jaugée de 100,0 mL",
+"e": "Le facteur de dilution serait {100,0|20,0} = 5."
+},
+{
+"r": "Une pipette jaugée de 10,0 mL et une fiole jaugée de 200,0 mL",
+"e": "Le facteur de dilution serait {200,0|10,0} = 20."
+}
+],
+"correction": "F = {V_(fille)|V_(mère)} = {100,0|10,0} = 10. La pipette jaugée et la fiole jaugée donnent des volumes précis.",
+"figCorr": null,
+"notion": "Choisir la verrerie d'une dilution",
+"variantes": [
+{
+"theme": "Déboucheur",
+"enonce": "On veut diluer 20 fois une solution de déboucheur, avec précision.",
+"bonne": "Une pipette jaugée de 5,0 mL et une fiole jaugée de 100,0 mL",
+"fautes": [
+{
+"r": "Une éprouvette graduée de 5 mL et un bécher de 100 mL",
+"e": "Les volumes conviennent, mais cette verrerie n'est pas assez précise."
+},
+{
+"r": "Une pipette jaugée de 10,0 mL et une fiole jaugée de 100,0 mL",
+"e": "Le facteur de dilution serait {100,0|10,0} = 10."
+},
+{
+"r": "Une pipette jaugée de 5,0 mL et une fiole jaugée de 200,0 mL",
+"e": "Le facteur de dilution serait {200,0|5,0} = 40."
+}
+],
+"correction": "F = {V_(fille)|V_(mère)} = {100,0|5,0} = 20. La pipette jaugée et la fiole jaugée donnent des volumes précis."
+},
+{
+"theme": "Sérum physiologique",
+"enonce": "On veut diluer 5 fois une solution de sérum physiologique, avec précision.",
+"bonne": "Une pipette jaugée de 10,0 mL et une fiole jaugée de 50,0 mL",
+"fautes": [
+{
+"r": "Une éprouvette graduée de 10 mL et un bécher de 50 mL",
+"e": "Les volumes conviennent, mais cette verrerie n'est pas assez précise."
+},
+{
+"r": "Une pipette jaugée de 20,0 mL et une fiole jaugée de 50,0 mL",
+"e": "Le facteur de dilution serait {50,0|20,0} = 2,5."
+},
+{
+"r": "Une pipette jaugée de 10,0 mL et une fiole jaugée de 100,0 mL",
+"e": "Le facteur de dilution serait {100,0|10,0} = 10."
+}
+],
+"correction": "F = {V_(fille)|V_(mère)} = {50,0|10,0} = 5. La pipette jaugée et la fiole jaugée donnent des volumes précis."
+}
+]
+},
+{
+"id": "ch3-q107",
+"carte": "ch3-p1-titrages-02",
+"type": "raison",
+"theme": "Prise d'essai",
+"enonce": "Pour un titrage, on prélève 10,0 mL de solution avec une pipette jaugée plutôt qu'avec une éprouvette graduée.",
+"consigne": "Justifier ce choix.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La pipette jaugée est plus précise que l'éprouvette graduée.",
+"fautes": [
+{
+"r": "La pipette jaugée est plus rapide à utiliser que l'éprouvette.",
+"e": "Ce n'est pas la raison : on cherche un volume connu avec précision."
+},
+{
+"r": "L'éprouvette graduée réagit avec la solution à titrer.",
+"e": "Les deux sont en verre et ne réagissent pas."
+},
+{
+"r": "L'éprouvette graduée ne peut pas contenir 10 mL.",
+"e": "Elle peut les contenir, mais le volume est moins précis."
+}
+],
+"correction": "Le volume prélevé intervient dans le calcul de la concentration : il doit être connu avec précision.",
+"figCorr": null,
+"notion": "Justifier le choix d'une verrerie",
+"variantes": [
+{
+"theme": "Eau ajoutée",
+"enonce": "Avant un titrage, on ajoute environ 50 mL d'eau distillée dans le bécher, avec une éprouvette graduée.",
+"consigne": "Justifier ce choix de verrerie.",
+"bonne": "Ce volume n'intervient pas dans les calculs : il peut être approximatif.",
+"fautes": [
+{
+"r": "L'éprouvette graduée est l'instrument le plus précis du laboratoire.",
+"e": "La pipette jaugée est plus précise."
+},
+{
+"r": "Ce volume fixe le volume équivalent : il doit être très précis.",
+"e": "L'eau ajoutée ne change pas la quantité titrée, donc pas le volume équivalent."
+},
+{
+"r": "L'eau distillée réagit avec le verre d'une pipette jaugée.",
+"e": "L'eau ne réagit pas avec le verre."
+}
+],
+"correction": "L'eau ajoutée ne change pas la quantité de matière à titrer. Son volume n'a pas besoin d'être précis."
+}
+]
+},
+{
+"id": "ch3-q104",
+"carte": "ch3-p1-titrages-02",
+"type": "cours",
+"theme": "Protocole de dilution",
+"enonce": "On a prélevé la solution mère avec une pipette jaugée et on l'a versée dans une fiole jaugée.",
+"consigne": "Donner la suite du protocole.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Ajouter de l'eau distillée jusqu'au trait de jauge, boucher et agiter.",
+"fautes": [
+{
+"r": "Ajouter 100 mL d'eau distillée avec une éprouvette, boucher et agiter.",
+"e": "Le niveau doit atteindre le trait de jauge : on n'ajoute pas un volume d'eau mesuré."
+},
+{
+"r": "Ajouter de la solution mère jusqu'au trait de jauge, boucher et agiter.",
+"e": "On dilue avec de l'eau distillée."
+},
+{
+"r": "Agiter, puis laisser la fiole ouverte.",
+"e": "Il faut d'abord compléter avec de l'eau distillée jusqu'au trait de jauge."
+}
+],
+"correction": "On complète avec de l'eau distillée jusqu'au trait de jauge, puis on bouche et on agite pour homogénéiser.",
+"figCorr": null,
+"notion": "Étapes d'une dilution ou d'une dissolution",
+"variantes": [
+{
+"enonce": "Avant de prélever la solution mère, on rince la pipette jaugée.",
+"consigne": "Indiquer avec quoi on termine ce rinçage.",
+"bonne": "Avec la solution à prélever",
+"fautes": [
+{
+"r": "Avec de l'eau distillée",
+"e": "Il resterait de l'eau dans la pipette : la solution prélevée serait un peu diluée."
+},
+{
+"r": "Avec la solution diluée",
+"e": "Elle n'est pas encore préparée."
+},
+{
+"r": "Avec de l'éthanol",
+"e": "On ne doit pas introduire une autre espèce chimique."
+}
+],
+"correction": "On rince à l'eau distillée, puis avec la solution à prélever : on ne modifie pas sa concentration."
+},
+{
+"theme": "Protocole de dissolution",
+"enonce": "On a pesé un solide dans une coupelle. On veut préparer 100,0 mL de solution.",
+"consigne": "Donner l'étape suivante.",
+"bonne": "Verser le solide dans une fiole jaugée, en rinçant la coupelle.",
+"fautes": [
+{
+"r": "Verser le solide dans une fiole déjà remplie jusqu'au trait.",
+"e": "Le niveau dépasserait le trait. On complète après avoir dissous le solide."
+},
+{
+"r": "Verser le solide dans 100 mL d'eau, dans un bécher.",
+"e": "Un bécher ne donne pas un volume précis."
+},
+{
+"r": "Verser le solide dans une pipette jaugée, en rinçant la coupelle.",
+"e": "La pipette sert à prélever un liquide."
+}
+],
+"correction": "On verse tout le solide dans la fiole en rinçant la coupelle. On ajoute de l'eau, on dissout, puis on complète jusqu'au trait de jauge."
+}
+]
+},
+{
+"id": "ch3-q105",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Eau salée",
+"enonce": "On veut préparer 200,0 mL d'une solution de chlorure de sodium de concentration C = 0,15 mol·L⁻¹, par dissolution.",
+"consigne": "Calculer la masse de solide à peser.",
+"donnees": "M = 58,5 g·mol⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "m = 1,8 g",
+"fautes": [
+{
+"r": "m = 8,8 g",
+"e": "C'est la masse pour un litre de solution. Il faut multiplier par le volume."
+},
+{
+"r": "m = 3,0 × 10⁻² g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+},
+{
+"r": "m = 1760 g",
+"e": "Le volume doit être exprimé en litres."
+}
+],
+"correction": "m = n × M = C × V × M = 0,15 × 0,200 × 58,5 = 1,8 g.",
+"figCorr": null,
+"notion": "Masse de solide à peser",
+"variantes": [
+{
+"theme": "Soude",
+"enonce": "On veut préparer 250,0 mL d'une solution d'hydroxyde de sodium de concentration C = 0,20 mol·L⁻¹, par dissolution.",
+"donnees": "M = 40,0 g·mol⁻¹",
+"bonne": "m = 2,0 g",
+"fautes": [
+{
+"r": "m = 8,0 g",
+"e": "C'est la masse pour un litre de solution. Il faut multiplier par le volume."
+},
+{
+"r": "m = 5,0 × 10⁻² g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+},
+{
+"r": "m = 2000 g",
+"e": "Le volume doit être exprimé en litres."
+}
+],
+"correction": "m = n × M = C × V × M = 0,20 × 0,250 × 40,0 = 2,0 g."
+},
+{
+"theme": "Détartrant",
+"enonce": "On veut préparer 100,0 mL d'une solution d'acide sulfamique de concentration C = 5,0 × 10⁻² mol·L⁻¹, par dissolution.",
+"donnees": "M = 97,1 g·mol⁻¹",
+"bonne": "m = 0,49 g",
+"fautes": [
+{
+"r": "m = 4,9 g",
+"e": "C'est la masse pour un litre de solution. Il faut multiplier par le volume."
+},
+{
+"r": "m = 5,0 × 10⁻³ g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+},
+{
+"r": "m = 486 g",
+"e": "Le volume doit être exprimé en litres."
+}
+],
+"correction": "m = n × M = C × V × M = 5,0 × 10⁻² × 0,100 × 97,1 = 0,49 g."
+}
+]
+},
+{
+"id": "ch3-q112",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Acide chlorhydrique",
+"enonce": "Une solution commerciale d'acide chlorhydrique a une concentration C₀ = 12 mol·L⁻¹. Pour la titrer, on veut une solution de concentration C₁ = 0,10 mol·L⁻¹.",
+"consigne": "Calculer le facteur de dilution F.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "F = 120",
+"fautes": [
+{
+"r": "F = 8,3 × 10⁻³",
+"e": "Rapport inversé : un facteur de dilution est supérieur à 1."
+},
+{
+"r": "F = 12",
+"e": "Le facteur de dilution est un rapport, pas une différence."
+},
+{
+"r": "F = 1,2",
+"e": "Il faut diviser les concentrations, pas les multiplier."
+}
+],
+"correction": "F = {C_(mère)|C_(fille)} = {12|0,10} = 120.",
+"figCorr": null,
+"notion": "Calculer un facteur de dilution",
+"variantes": [
+{
+"theme": "Vinaigre",
+"enonce": "Une solution commerciale de vinaigre a une concentration C₀ = 1,4 mol·L⁻¹. Pour la titrer, on veut une solution de concentration C₁ = 7,0 × 10⁻² mol·L⁻¹.",
+"bonne": "F = 20",
+"fautes": [
+{
+"r": "F = 5,0 × 10⁻²",
+"e": "Rapport inversé : un facteur de dilution est supérieur à 1."
+},
+{
+"r": "F = 1,3",
+"e": "Le facteur de dilution est un rapport, pas une différence."
+},
+{
+"r": "F = 9,8 × 10⁻²",
+"e": "Il faut diviser les concentrations, pas les multiplier."
+}
+],
+"correction": "F = {C_(mère)|C_(fille)} = {1,4|7,0 × 10⁻²} = 20."
+},
+{
+"theme": "Ammoniaque",
+"enonce": "Une solution commerciale d'ammoniac a une concentration C₀ = 7,5 mol·L⁻¹. Pour la titrer, on veut une solution de concentration C₁ = 0,15 mol·L⁻¹.",
+"bonne": "F = 50",
+"fautes": [
+{
+"r": "F = 2,0 × 10⁻²",
+"e": "Rapport inversé : un facteur de dilution est supérieur à 1."
+},
+{
+"r": "F = 7,4",
+"e": "Le facteur de dilution est un rapport, pas une différence."
+},
+{
+"r": "F = 1,1",
+"e": "Il faut diviser les concentrations, pas les multiplier."
+}
+],
+"correction": "F = {C_(mère)|C_(fille)} = {7,5|0,15} = 50."
+}
+]
+},
+{
+"id": "ch3-q113",
+"carte": "ch3-p1-titrages-02",
+"type": "raison",
+"theme": "Grande dilution",
+"enonce": "On veut diluer une solution 1 000 fois. On dispose de pipettes jaugées de 5,0, 10,0 et 20,0 mL et de fioles jaugées de 50,0, 100,0 et 200,0 mL.",
+"consigne": "Indiquer comment procéder.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Faire plusieurs dilutions l'une après l'autre.",
+"fautes": [
+{
+"r": "Faire une seule dilution, avec 5,0 mL et 200,0 mL.",
+"e": "Le facteur de dilution serait seulement {200,0|5,0} = 40."
+},
+{
+"r": "Faire une seule dilution, avec 20,0 mL et 50,0 mL.",
+"e": "Le facteur de dilution serait seulement {50,0|20,0} = 2,5."
+},
+{
+"r": "Prélever 0,2 mL avec la pipette de 5,0 mL.",
+"e": "Une pipette jaugée délivre un seul volume précis."
+}
+],
+"correction": "Le plus grand facteur possible en une fois est {200,0|5,0} = 40. Pour 1 000, on fait par exemple trois dilutions par 10.",
+"figCorr": null,
+"notion": "Dilutions successives",
+"variantes": [
+{
+"theme": "Deux dilutions",
+"enonce": "On dilue une solution 10 fois, puis on dilue 20 fois la solution obtenue.",
+"consigne": "Donner le facteur de dilution total.",
+"bonne": "200",
+"fautes": [
+{
+"r": "30",
+"e": "Les facteurs de dilution se multiplient, ils ne s'ajoutent pas."
+},
+{
+"r": "2",
+"e": "Il ne faut pas diviser les deux facteurs."
+},
+{
+"r": "20",
+"e": "Il faut aussi tenir compte de la première dilution."
+}
+],
+"correction": "La concentration est divisée par 10, puis par 20 : elle est divisée par 10 × 20 = 200."
+}
+]
+},
+{
+"id": "ch3-q115",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Vinaigre",
+"enonce": "On dilue 10 fois un vinaigre. Un titrage montre que la solution diluée a une concentration C₁ = 0,12 mol·L⁻¹.",
+"consigne": "Calculer la concentration C₀ de la solution de départ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C₀ = 1,2 mol·L⁻¹",
+"fautes": [
+{
+"r": "C₀ = 1,2 × 10⁻² mol·L⁻¹",
+"e": "Tu as divisé par F. La solution de départ est la plus concentrée."
+},
+{
+"r": "C₀ = 0,12 mol·L⁻¹",
+"e": "C'est la concentration de la solution diluée."
+},
+{
+"r": "C₀ = 10 mol·L⁻¹",
+"e": "On multiplie par F, on ne l'ajoute pas."
+}
+],
+"correction": "C₀ = F × C₁ = 10 × 0,12 = 1,2 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Revenir à la solution de départ",
+"variantes": [
+{
+"theme": "Déboucheur",
+"enonce": "On dilue 50 fois un déboucheur. Un titrage montre que la solution diluée a une concentration C₁ = 8,0 × 10⁻² mol·L⁻¹.",
+"bonne": "C₀ = 4,0 mol·L⁻¹",
+"fautes": [
+{
+"r": "C₀ = 1,6 × 10⁻³ mol·L⁻¹",
+"e": "Tu as divisé par F. La solution de départ est la plus concentrée."
+},
+{
+"r": "C₀ = 8,0 × 10⁻² mol·L⁻¹",
+"e": "C'est la concentration de la solution diluée."
+},
+{
+"r": "C₀ = 50 mol·L⁻¹",
+"e": "On multiplie par F, on ne l'ajoute pas."
+}
+],
+"correction": "C₀ = F × C₁ = 50 × 8,0 × 10⁻² = 4,0 mol·L⁻¹."
+},
+{
+"theme": "Jus de citron",
+"enonce": "On dilue 5 fois un jus de citron. Un titrage montre que la solution diluée a une concentration C₁ = 7,0 × 10⁻² mol·L⁻¹.",
+"bonne": "C₀ = 0,35 mol·L⁻¹",
+"fautes": [
+{
+"r": "C₀ = 1,4 × 10⁻² mol·L⁻¹",
+"e": "Tu as divisé par F. La solution de départ est la plus concentrée."
+},
+{
+"r": "C₀ = 7,0 × 10⁻² mol·L⁻¹",
+"e": "C'est la concentration de la solution diluée."
+},
+{
+"r": "C₀ = 5,1 mol·L⁻¹",
+"e": "On multiplie par F, on ne l'ajoute pas."
+}
+],
+"correction": "C₀ = F × C₁ = 5 × 7,0 × 10⁻² = 0,35 mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch3-q108",
+"carte": "ch3-p1-titrages-05",
+"type": "cours",
+"theme": "Solution commerciale",
+"enonce": "Une solution d'acide chlorhydrique a un titre massique de 30 %.",
+"consigne": "Donner la signification de cette indication.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "100 g de solution contiennent 30 g d'acide.",
+"fautes": [
+{
+"r": "100 mL de solution contiennent 30 g d'acide.",
+"e": "Le titre massique est un rapport de masses : il s'agit de 100 g de solution."
+},
+{
+"r": "100 g d'eau contiennent 30 g d'acide.",
+"e": "Il s'agit de 100 g de solution, qui contiennent 70 g d'eau."
+},
+{
+"r": "1 L de solution contient 30 g d'acide.",
+"e": "Ce serait une concentration en masse de 30 g·L⁻¹."
+}
+],
+"correction": "Le titre massique est le rapport de la masse de soluté à la masse de solution.",
+"figCorr": null,
+"notion": "Signification du titre massique",
+"variantes": [
+{
+"enonce": "Une solution de masse m_(solution) contient une masse m_(soluté) de soluté.",
+"consigne": "Donner l'expression du titre massique w.",
+"bonne": "w = {m_(soluté)|m_(solution)}",
+"fautes": [
+{
+"r": "w = {m_(solution)|m_(soluté)}",
+"e": "Rapport inversé : w serait supérieur à 1."
+},
+{
+"r": "w = {m_(soluté)|V_(solution)}",
+"e": "C'est la concentration en masse, en g·L⁻¹."
+},
+{
+"r": "w = {m_(soluté)|m_(eau)}",
+"e": "On divise par la masse de la solution, soluté compris."
+}
+],
+"correction": "Le titre massique compare deux masses. Il n'a pas d'unité et s'exprime souvent en pourcentage."
+}
+]
+},
+{
+"id": "ch3-q111",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Vinaigre",
+"enonce": "Une bouteille contient 750 mL de vinaigre, à 8 % en masse d'acide éthanoïque.",
+"consigne": "Calculer la masse d'acide contenue dans la bouteille.",
+"donnees": "Masse volumique : ρ = 1010 g·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "m = 61 g",
+"fautes": [
+{
+"r": "m = 758 g",
+"e": "C'est la masse de la solution, pas celle de l'acide."
+},
+{
+"r": "m = 81 g",
+"e": "C'est la masse pour un litre. Il faut tenir compte du volume de la bouteille."
+},
+{
+"r": "m = 95 g",
+"e": "Tu as divisé par 8. Prendre 8 % d'une masse, c'est la multiplier par 0,080."
+}
+],
+"correction": "Masse de la solution : ρ × V = 1010 × 0,750 = 758 g. Masse d'acide : 0,080 × 758 = 61 g.",
+"figCorr": null,
+"notion": "Masse de soluté dans une bouteille",
+"variantes": [
+{
+"theme": "Détartrant",
+"enonce": "Un flacon contient 500 mL de détartrant, à 12 % en masse d'acide citrique.",
+"donnees": "Masse volumique : ρ = 1050 g·L⁻¹",
+"bonne": "m = 63 g",
+"fautes": [
+{
+"r": "m = 525 g",
+"e": "C'est la masse de la solution, pas celle de l'acide."
+},
+{
+"r": "m = 126 g",
+"e": "C'est la masse pour un litre. Il faut tenir compte du volume de la bouteille."
+},
+{
+"r": "m = 44 g",
+"e": "Tu as divisé par 12. Prendre 12 % d'une masse, c'est la multiplier par 0,12."
+}
+],
+"correction": "Masse de la solution : ρ × V = 1050 × 0,500 = 525 g. Masse d'acide : 0,12 × 525 = 63 g."
+},
+{
+"theme": "Nettoyant",
+"enonce": "Un flacon contient 250 mL de nettoyant, à 15 % en masse d'acide lactique.",
+"donnees": "Masse volumique : ρ = 1040 g·L⁻¹",
+"bonne": "m = 39 g",
+"fautes": [
+{
+"r": "m = 260 g",
+"e": "C'est la masse de la solution, pas celle de l'acide."
+},
+{
+"r": "m = 156 g",
+"e": "C'est la masse pour un litre. Il faut tenir compte du volume de la bouteille."
+},
+{
+"r": "m = 17 g",
+"e": "Tu as divisé par 15. Prendre 15 % d'une masse, c'est la multiplier par 0,15."
+}
+],
+"correction": "Masse de la solution : ρ × V = 1040 × 0,250 = 260 g. Masse d'acide : 0,15 × 260 = 39 g."
+}
+]
+},
+{
+"id": "ch3-q110",
+"carte": "ch3-p1-titrages-05",
+"type": "expr",
+"theme": "Solution commerciale",
+"enonce": "Une solution a un titre massique w et une masse volumique ρ. Le soluté a une masse molaire M.",
+"consigne": "Exprimer la concentration en quantité de matière C du soluté.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C = {w × ρ|M}",
+"fautes": [
+{
+"r": "C = {ρ|w × M}",
+"e": "La masse de soluté est w × m_(solution) : w est au numérateur."
+},
+{
+"r": "C = {w × M|ρ}",
+"e": "On multiplie par ρ et on divise par M."
+},
+{
+"r": "C = w × ρ × M",
+"e": "n = {m|M} : il faut diviser par la masse molaire."
+}
+],
+"correction": "Dans un litre de solution, la masse de soluté est w × ρ. On divise par M pour obtenir la quantité de matière.",
+"figCorr": null,
+"notion": "Expression à partir du titre massique",
+"variantes": [
+{
+"enonce": "Une solution a un titre massique w et une densité d.",
+"consigne": "Exprimer la concentration en masse C_(m) du soluté.",
+"bonne": "C_(m) = w × d × ρ_(eau)",
+"fautes": [
+{
+"r": "C_(m) = {w × ρ_(eau)|d}",
+"e": "La masse volumique de la solution est ρ = d × ρ_(eau)."
+},
+{
+"r": "C_(m) = {d × ρ_(eau)|w}",
+"e": "La masse de soluté est une partie de la masse de solution : on multiplie par w."
+},
+{
+"r": "C_(m) = w × ρ_(eau)",
+"e": "Tu as oublié la densité de la solution."
+}
+],
+"correction": "La masse volumique de la solution est ρ = d × ρ_(eau). La masse de soluté par litre est w × ρ."
+}
+]
+},
+{
+"id": "ch3-q109",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Acide chlorhydrique",
+"enonce": "L'étiquette d'une solution commerciale indique : 37 % en masse d'acide chlorhydrique, densité d = 1,18.",
+"consigne": "Calculer la concentration en quantité de matière de cette solution.",
+"donnees": "M = 36,5 g·mol⁻¹ ; ρ_(eau) = 1 000 g·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "C = 12 mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 1,0 mol·L⁻¹",
+"e": "Tu as calculé la quantité contenue dans 100 g de solution. Il faut raisonner sur un litre."
+},
+{
+"r": "C = 32 mol·L⁻¹",
+"e": "Tu as oublié le titre massique : la solution ne contient que 37 % de soluté."
+},
+{
+"r": "C = 437 mol·L⁻¹",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut diviser par la masse molaire."
+}
+],
+"correction": "1,0 L de solution a une masse de 1180 g et contient 0,37 × 1180 = 437 g de soluté. Donc C = {437|36,5} = 12 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration à partir du titre massique",
+"variantes": [
+{
+"theme": "Ammoniaque",
+"enonce": "L'étiquette d'une solution commerciale indique : 25 % en masse d'ammoniac, densité d = 0,910.",
+"donnees": "M = 17,0 g·mol⁻¹ ; ρ_(eau) = 1 000 g·L⁻¹",
+"bonne": "C = 13 mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 1,5 mol·L⁻¹",
+"e": "Tu as calculé la quantité contenue dans 100 g de solution. Il faut raisonner sur un litre."
+},
+{
+"r": "C = 54 mol·L⁻¹",
+"e": "Tu as oublié le titre massique : la solution ne contient que 25 % de soluté."
+},
+{
+"r": "C = 228 mol·L⁻¹",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut diviser par la masse molaire."
+}
+],
+"correction": "1,0 L de solution a une masse de 910 g et contient 0,25 × 910 = 228 g de soluté. Donc C = {228|17,0} = 13 mol·L⁻¹."
+},
+{
+"theme": "Détartrant",
+"enonce": "L'étiquette d'une solution commerciale indique : 80 % en masse d'acide lactique, densité d = 1,21.",
+"donnees": "M = 90,0 g·mol⁻¹ ; ρ_(eau) = 1 000 g·L⁻¹",
+"bonne": "C = 11 mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 0,89 mol·L⁻¹",
+"e": "Tu as calculé la quantité contenue dans 100 g de solution. Il faut raisonner sur un litre."
+},
+{
+"r": "C = 13 mol·L⁻¹",
+"e": "Tu as oublié le titre massique : la solution ne contient que 80 % de soluté."
+},
+{
+"r": "C = 968 mol·L⁻¹",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut diviser par la masse molaire."
+}
+],
+"correction": "1,0 L de solution a une masse de 1210 g et contient 0,80 × 1210 = 968 g de soluté. Donc C = {968|90,0} = 11 mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch3-q114",
+"carte": "ch3-p1-titrages-15",
+"type": "raison",
+"theme": "Erreur de manipulation",
+"enonce": "Lors d'une dilution, un élève dépasse le trait de jauge de la fiole avec l'eau distillée.",
+"consigne": "Indiquer l'effet sur la concentration de la solution préparée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elle est plus petite que prévu.",
+"fautes": [
+{
+"r": "Elle est plus grande que prévu.",
+"e": "Le volume est trop grand, pour la même quantité de matière."
+},
+{
+"r": "Elle est correcte, car on ajoute seulement de l'eau.",
+"e": "La quantité de matière ne change pas, mais le volume augmente."
+},
+{
+"r": "Elle est correcte si on retire le liquide en trop.",
+"e": "On retirerait aussi du soluté : la concentration resterait trop faible."
+}
+],
+"correction": "C = {n|V} : la quantité de matière est la même, mais le volume est trop grand.",
+"figCorr": null,
+"notion": "Effet d'une erreur de préparation",
+"variantes": [
+{
+"enonce": "Lors d'une dissolution, un élève oublie de rincer la coupelle : un peu de solide y reste.",
+"fautes": [
+{
+"r": "Elle est plus grande que prévu.",
+"e": "Il y a moins de solide dissous que prévu."
+},
+{
+"r": "Elle est correcte, car le volume est correct.",
+"e": "Le volume est correct, mais la quantité de matière est trop petite."
+},
+{
+"r": "Elle est correcte, car la masse pesée est correcte.",
+"e": "Toute la masse pesée n'est pas arrivée dans la fiole."
+}
+],
+"correction": "C = {n|V} : le volume est correct, mais il manque du soluté."
+}
+]
+}
+]
+},
+{
+"titre": "Principe d'un titrage",
+"questions": [
+{
+"id": "ch3-q203",
+"carte": "ch3-p1-titrages-02",
+"type": "cours",
+"theme": "Titrage du vinaigre",
+"enonce": "On cherche la concentration en acide d'un vinaigre. On utilise une solution de soude à 0,10 mol·L⁻¹.",
+"consigne": "Identifier la solution titrante et l'endroit où on la place.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La soude, dans la burette",
+"fautes": [
+{
+"r": "La soude, dans le bécher",
+"e": "La soude est bien la solution titrante, mais on la verse avec la burette."
+},
+{
+"r": "Le vinaigre, dans la burette",
+"e": "On cherche sa concentration : le vinaigre est la solution titrée."
+},
+{
+"r": "Le vinaigre, dans le bécher",
+"e": "Il est bien dans le bécher, mais c'est la solution titrée."
+}
+],
+"correction": "La solution titrante a une concentration connue. On la verse avec la burette, qui mesure le volume.",
+"figCorr": null,
+"notion": "Solution titrée et solution titrante",
+"variantes": [
+{
+"theme": "Contrôle d'une eau",
+"enonce": "On détermine la concentration en ions chlorure d'une eau, avec une solution de nitrate d'argent de concentration connue.",
+"consigne": "Identifier la solution titrée et l'endroit où on la place.",
+"bonne": "L'eau, dans le bécher",
+"fautes": [
+{
+"r": "L'eau, dans la burette",
+"e": "L'eau est bien la solution titrée, mais on la place dans le bécher."
+},
+{
+"r": "Le nitrate d'argent, dans le bécher",
+"e": "Sa concentration est connue : c'est la solution titrante."
+},
+{
+"r": "Le nitrate d'argent, dans la burette",
+"e": "Il est bien dans la burette, mais c'est la solution titrante."
+}
+],
+"correction": "La solution titrée est celle dont on cherche la concentration. On la place dans le bécher."
+}
+]
+},
+{
+"id": "ch3-q204",
+"carte": "ch3-p1-titrages-16",
+"type": "schema",
+"theme": "Montage de titrage",
+"enonce": "On donne le schéma d'un montage de titrage.",
+"consigne": "À l'aide de la figure, nommer l'élément 1.",
+"donnees": null,
+"fig": {
+"type": "montage",
+"sonde": true,
+"num": [
+[
+"burette",
+1
+],
+[
+"becher",
+2
+],
+[
+"agitateur",
+3
+],
+[
+"sonde",
+4
+],
+[
+"appareil",
+5
+]
+]
+},
+"tableau": null,
+"bonne": "La burette graduée",
+"fautes": [
+{
+"r": "La pipette jaugée",
+"e": "La pipette sert à prélever la solution titrée, avant le titrage."
+},
+{
+"r": "L'éprouvette graduée",
+"e": "L'élément 1 a un robinet : il permet de verser peu à peu."
+},
+{
+"r": "La fiole jaugée",
+"e": "La fiole sert à préparer une solution."
+}
+],
+"correction": "La burette graduée contient la solution titrante et mesure le volume versé.",
+"figCorr": null,
+"notion": "Légender un montage",
+"variantes": [
+{
+"consigne": "À l'aide de la figure, indiquer ce que contient l'élément 2.",
+"bonne": "La solution titrée",
+"fautes": [
+{
+"r": "La solution titrante",
+"e": "Elle est dans la burette, repérée par le numéro 1."
+},
+{
+"r": "De l'eau distillée uniquement",
+"e": "On peut en ajouter, mais il faut surtout l'espèce à titrer."
+},
+{
+"r": "Une solution d'étalonnage",
+"e": "Elle sert à régler l'appareil, avant le titrage."
+}
+],
+"correction": "L'élément 2 est le bécher. Il contient la solution titrée."
+},
+{
+"consigne": "À l'aide de la figure, nommer l'élément 3 et donner son rôle.",
+"bonne": "Agitateur magnétique : il mélange la solution.",
+"fautes": [
+{
+"r": "Plaque chauffante : elle accélère la réaction.",
+"e": "La réaction support est déjà rapide : on ne chauffe pas."
+},
+{
+"r": "Balance : elle mesure la masse versée.",
+"e": "On mesure un volume, avec la burette."
+},
+{
+"r": "pH-mètre : il mesure le pH de la solution.",
+"e": "L'appareil de mesure est relié à la sonde : c'est l'élément 5."
+}
+],
+"correction": "L'agitateur magnétique fait tourner un barreau aimanté placé dans le bécher : le mélange est homogène."
+}
+]
+},
+{
+"id": "ch3-q205",
+"carte": "ch3-p1-titrages-15",
+"type": "schema",
+"theme": "Titrage du vinaigre",
+"enonce": "On titre un vinaigre par de la soude de concentration connue. Le BBT est un indicateur coloré.",
+"consigne": "Choisir le montage correct.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "montage",
+"petit": true,
+"bur": [
+"soude"
+],
+"bec": [
+"vinaigre",
+"+ BBT"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "montage",
+"petit": true,
+"bur": [
+"vinaigre"
+],
+"bec": [
+"soude",
+"+ BBT"
+]
+},
+"e": "Les deux solutions sont échangées : la solution titrante, de concentration connue, va dans la burette."
+},
+{
+"r": {
+"type": "montage",
+"petit": true,
+"bur": [
+"soude",
+"+ BBT"
+],
+"bec": [
+"vinaigre"
+]
+},
+"e": "L'indicateur coloré va dans le bécher, où l'on observe le changement de couleur."
+},
+{
+"r": {
+"type": "montage",
+"petit": true,
+"bur": [
+"vinaigre",
+"+ BBT"
+],
+"bec": [
+"soude"
+]
+},
+"e": "La solution titrante va dans la burette, et l'indicateur coloré dans le bécher."
+}
+],
+"correction": "La solution titrante, de concentration connue, est dans la burette. La solution titrée et l'indicateur coloré sont dans le bécher.",
+"figCorr": null,
+"notion": "Choisir le bon montage",
+"variantes": [
+{
+"theme": "Titrage de l'ammoniac",
+"enonce": "On titre une solution d'ammoniac par un acide de concentration connue. Le BBT est un indicateur coloré.",
+"bonne": {
+"type": "montage",
+"petit": true,
+"bur": [
+"acide"
+],
+"bec": [
+"ammoniac",
+"+ BBT"
+]
+},
+"fautes": [
+{
+"r": {
+"type": "montage",
+"petit": true,
+"bur": [
+"ammoniac"
+],
+"bec": [
+"acide",
+"+ BBT"
+]
+},
+"e": "Les deux solutions sont échangées : la solution titrante, de concentration connue, va dans la burette."
+},
+{
+"r": {
+"type": "montage",
+"petit": true,
+"bur": [
+"acide",
+"+ BBT"
+],
+"bec": [
+"ammoniac"
+]
+},
+"e": "L'indicateur coloré va dans le bécher, où l'on observe le changement de couleur."
+},
+{
+"r": {
+"type": "montage",
+"petit": true,
+"bur": [
+"ammoniac",
+"+ BBT"
+],
+"bec": [
+"acide"
+]
+},
+"e": "La solution titrante va dans la burette, et l'indicateur coloré dans le bécher."
+}
+]
+}
+]
+},
+{
+"id": "ch3-q214",
+"carte": "ch3-p1-titrages-15",
+"type": "cours",
+"theme": "Prise d'essai",
+"enonce": "On prélève un volume précis de solution à titrer. On l'appelle la prise d'essai.",
+"consigne": "Nommer l'instrument à utiliser.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Une pipette jaugée",
+"fautes": [
+{
+"r": "Une éprouvette graduée",
+"e": "Elle n'est pas assez précise : ce volume intervient dans le calcul."
+},
+{
+"r": "Un bécher gradué",
+"e": "Ses graduations sont approximatives."
+},
+{
+"r": "Une fiole jaugée",
+"e": "Elle sert à préparer une solution, pas à prélever."
+}
+],
+"correction": "Le volume de la prise d'essai intervient dans le calcul : on le mesure avec une pipette jaugée.",
+"figCorr": null,
+"notion": "Préparer la burette et la prise d'essai",
+"variantes": [
+{
+"theme": "Préparation de la burette",
+"enonce": "On prépare la burette avant un titrage.",
+"consigne": "Donner la solution avec laquelle on termine le rinçage.",
+"bonne": "La solution titrante",
+"fautes": [
+{
+"r": "L'eau distillée",
+"e": "L'eau restante diluerait la solution titrante."
+},
+{
+"r": "La solution titrée",
+"e": "Elle réagirait avec la solution titrante."
+},
+{
+"r": "L'indicateur coloré",
+"e": "Il se place dans le bécher."
+}
+],
+"correction": "On rince la burette avec la solution titrante, pour ne pas modifier sa concentration."
+}
+]
+},
+{
+"id": "ch3-q202",
+"carte": "ch3-p1-titrages-03",
+"type": "cours",
+"theme": "Réaction support",
+"enonce": "On choisit une réaction pour réaliser un titrage.",
+"consigne": "Donner les qualités que doit avoir cette réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Rapide, totale et unique",
+"fautes": [
+{
+"r": "Lente, totale et unique",
+"e": "Si elle est lente, on ne peut pas repérer l'équivalence au fur et à mesure."
+},
+{
+"r": "Rapide, non totale et unique",
+"e": "Si elle n'est pas totale, l'espèce titrée ne réagit pas entièrement."
+},
+{
+"r": "Rapide, totale et multiple",
+"e": "S'il y a plusieurs réactions, le titrant réagit aussi avec d'autres espèces."
+}
+],
+"correction": "La réaction support doit être rapide, totale et unique.",
+"figCorr": null,
+"notion": "Qualités de la réaction support",
+"variantes": [
+{
+"theme": "Hydrolyse de l'urée",
+"enonce": "La réaction entre l'urée et l'eau est totale, mais elle dure plusieurs heures.",
+"consigne": "Indiquer si elle peut servir de réaction support d'un titrage. Justifier.",
+"bonne": "Non, car elle est trop lente.",
+"fautes": [
+{
+"r": "Oui, car elle est totale.",
+"e": "Ce n'est pas suffisant : la réaction doit aussi être rapide."
+},
+{
+"r": "Non, car elle est totale.",
+"e": "Être totale est au contraire une qualité nécessaire."
+},
+{
+"r": "Oui, car elle est unique.",
+"e": "Ce n'est pas suffisant : la réaction doit aussi être rapide."
+}
+],
+"correction": "Une réaction support doit être rapide, pour que chaque ajout réagisse aussitôt."
+}
+]
+},
+{
+"id": "ch3-q207",
+"carte": "ch3-p1-titrages-03",
+"type": "expr",
+"theme": "Acide éthanoïque",
+"enonce": "On titre l'acide éthanoïque CH₃COOH par une solution de soude (Na⁺, HO⁻).",
+"consigne": "Écrire l'équation de la réaction support.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "CH₃COOH_((aq)) + H₂O_((ℓ)) → CH₃COO⁻_((aq)) + H₃O⁺_((aq))",
+"e": "Le réactif titrant est l'ion HO⁻ de la soude, pas l'eau."
+},
+{
+"r": "CH₃COO⁻_((aq)) + H₂O_((ℓ)) → CH₃COOH_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction inverse : CH₃COOH est un réactif."
+},
+{
+"r": "CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₃O⁺_((aq))",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O, pas H₃O⁺."
+}
+],
+"correction": "CH₃COOH cède un ion H⁺ à HO⁻. Na⁺ est spectateur.",
+"figCorr": null,
+"notion": "Équation d'un titrage acide-base",
+"variantes": [
+{
+"theme": "Ibuprofène",
+"enonce": "On titre l'ibuprofène, noté R–COOH, par une solution de soude (Na⁺, HO⁻).",
+"bonne": "R–COOH_((aq)) + HO⁻_((aq)) → R–COO⁻_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "R–COO⁻_((aq)) + H₂O_((ℓ)) → R–COOH_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction inverse : l'ibuprofène R–COOH est un réactif."
+},
+{
+"r": "R–COOH_((aq)) + H₂O_((ℓ)) → R–COO⁻_((aq)) + H₃O⁺_((aq))",
+"e": "Le réactif titrant est l'ion HO⁻ de la soude, pas l'eau."
+},
+{
+"r": "R–COOH_((aq)) + HO⁻_((aq)) → R–COO⁻_((aq)) + H₃O⁺_((aq))",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O, pas H₃O⁺."
+}
+],
+"correction": "R–COOH cède un ion H⁺ à HO⁻ : il se forme R–COO⁻ et H₂O."
+},
+{
+"theme": "Ammoniac",
+"enonce": "On titre l'ammoniac NH₃ par de l'acide chlorhydrique (H₃O⁺, Cl⁻).",
+"bonne": "NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "NH₄⁺_((aq)) + H₂O_((ℓ)) → NH₃_((aq)) + H₃O⁺_((aq))",
+"e": "C'est la réaction inverse : NH₃ est un réactif."
+},
+{
+"r": "NH₃_((aq)) + H₂O_((ℓ)) → NH₄⁺_((aq)) + HO⁻_((aq))",
+"e": "Le réactif titrant est l'ion H₃O⁺, pas l'eau."
+},
+{
+"r": "NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + HO⁻_((aq))",
+"e": "H₃O⁺ cède un ion H⁺ : il donne H₂O, pas HO⁻."
+}
+],
+"correction": "NH₃ capte un ion H⁺ cédé par H₃O⁺. Cl⁻ est spectateur."
+}
+]
+},
+{
+"id": "ch3-q208",
+"carte": "ch3-p1-titrages-03",
+"type": "expr",
+"theme": "Ions chlorure",
+"enonce": "On titre les ions chlorure Cl⁻ d'une eau par une solution de nitrate d'argent (Ag⁺, NO₃⁻). Il se forme un solide blanc, AgCl.",
+"consigne": "Écrire l'équation de la réaction support.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))",
+"fautes": [
+{
+"r": "Ag⁺_((aq)) + NO₃⁻_((aq)) → AgNO₃_((s))",
+"e": "Le solide formé est AgCl. NO₃⁻ est spectateur."
+},
+{
+"r": "Ag⁺_((aq)) + 2 Cl⁻_((aq)) → AgCl₂_((s))",
+"e": "La charge n'est pas conservée, et le solide est AgCl."
+},
+{
+"r": "AgCl_((s)) → Ag⁺_((aq)) + Cl⁻_((aq))",
+"e": "C'est la réaction inverse : le solide se forme."
+}
+],
+"correction": "Un ion Ag⁺ et un ion Cl⁻ forment le solide AgCl. NO₃⁻ est spectateur.",
+"figCorr": null,
+"notion": "Autres équations de titrage",
+"variantes": [
+{
+"theme": "Acide malique",
+"enonce": "L'acide malique, noté H₂A, est titré par une solution de soude. À l'équivalence, ses deux acidités ont réagi.",
+"bonne": "H₂A_((aq)) + 2 HO⁻_((aq)) → A²⁻_((aq)) + 2 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "H₂A_((aq)) + HO⁻_((aq)) → HA⁻_((aq)) + H₂O_((ℓ))",
+"e": "Une seule acidité aurait réagi."
+},
+{
+"r": "H₂A_((aq)) + HO⁻_((aq)) → A²⁻_((aq)) + H₂O_((ℓ))",
+"e": "Les charges et les atomes H ne sont pas conservés : il faut 2 HO⁻."
+},
+{
+"r": "H₂A_((aq)) + 2 HO⁻_((aq)) → A²⁻_((aq)) + H₂O_((ℓ))",
+"e": "Les atomes H et O ne sont pas conservés : il se forme 2 H₂O."
+}
+],
+"correction": "H₂A cède deux ions H⁺, captés par deux ions HO⁻."
+},
+{
+"theme": "Ions carbonate",
+"enonce": "On titre les ions carbonate CO₃²⁻ par de l'acide chlorhydrique. À l'équivalence, chaque ion CO₃²⁻ a capté deux ions H⁺ et formé H₂CO₃.",
+"bonne": "CO₃²⁻_((aq)) + 2 H₃O⁺_((aq)) → H₂CO₃_((aq)) + 2 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "CO₃²⁻_((aq)) + H₃O⁺_((aq)) → HCO₃⁻_((aq)) + H₂O_((ℓ))",
+"e": "Un seul ion H⁺ aurait été capté."
+},
+{
+"r": "CO₃²⁻_((aq)) + H₃O⁺_((aq)) → H₂CO₃_((aq)) + H₂O_((ℓ))",
+"e": "Les charges et les atomes H ne sont pas conservés : il faut 2 H₃O⁺."
+},
+{
+"r": "CO₃²⁻_((aq)) + 2 H₃O⁺_((aq)) → H₂CO₃_((aq)) + H₂O_((ℓ))",
+"e": "Les atomes H et O ne sont pas conservés : il se forme 2 H₂O."
+}
+],
+"correction": "CO₃²⁻ capte deux ions H⁺, cédés par deux ions H₃O⁺."
+}
+]
+},
+{
+"id": "ch3-q213",
+"carte": "ch3-p1-titrages-03",
+"type": "cours",
+"theme": "Espèce spectatrice",
+"enonce": "Lors d'un titrage par la soude (Na⁺, HO⁻), l'ion Na⁺ est dit spectateur.",
+"consigne": "Donner la signification de ce mot.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il est présent, mais il ne réagit pas.",
+"fautes": [
+{
+"r": "Il n'est pas présent dans le bécher.",
+"e": "Il est versé avec les ions HO⁻ : il est bien dans le bécher."
+},
+{
+"r": "Il réagit seulement à l'équivalence.",
+"e": "Un ion spectateur ne réagit à aucun moment."
+},
+{
+"r": "Il change de couleur pendant le titrage.",
+"e": "Na⁺ est incolore du début à la fin."
+}
+],
+"correction": "Un ion spectateur ne participe pas à la réaction. Il n'apparaît pas dans l'équation.",
+"figCorr": null,
+"notion": "Ions spectateurs",
+"variantes": [
+{
+"theme": "Titrage de l'ammoniac",
+"enonce": "On titre l'ammoniac par de l'acide chlorhydrique (H₃O⁺, Cl⁻) :<br>NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + H₂O_((ℓ))",
+"consigne": "Identifier l'ion spectateur.",
+"bonne": "Cl⁻",
+"fautes": [
+{
+"r": "H₃O⁺",
+"e": "H₃O⁺ cède un ion H⁺ à NH₃ : c'est le réactif titrant."
+},
+{
+"r": "NH₄⁺",
+"e": "NH₄⁺ est formé par la réaction."
+},
+{
+"r": "HO⁻",
+"e": "On verse un acide : les ions HO⁻ ne sont pas apportés."
+}
+],
+"correction": "Cl⁻ est apporté avec H₃O⁺, mais il n'apparaît pas dans l'équation : il est spectateur."
+}
+]
+},
+{
+"id": "ch3-q201",
+"carte": "ch3-p1-titrages-04",
+"type": "cours",
+"theme": "Définition",
+"enonce": "On réalise un titrage.",
+"consigne": "Définir l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Les réactifs ont été introduits dans les proportions stœchiométriques.",
+"fautes": [
+{
+"r": "Les deux solutions ont été introduites en volumes égaux.",
+"e": "Les volumes dépendent des concentrations. On compare des quantités de matière."
+},
+{
+"r": "Les deux solutions introduites ont la même concentration.",
+"e": "Les concentrations sont en général différentes."
+},
+{
+"r": "Le mélange obtenu a toujours un pH égal à 7.",
+"e": "Ce n'est pas la définition, et ce n'est pas toujours vrai."
+}
+],
+"correction": "À l'équivalence, les réactifs sont dans les proportions stœchiométriques : ils sont tous les deux entièrement consommés.",
+"figCorr": null,
+"notion": "Définition de l'équivalence",
+"variantes": [
+{
+"theme": "Équivalence",
+"enonce": "On réalise un titrage. On s'intéresse au réactif limitant de la réaction support.",
+"consigne": "Indiquer ce qui se passe à l'équivalence.",
+"bonne": "Le réactif limitant change.",
+"fautes": [
+{
+"r": "La réaction devient lente.",
+"e": "La réaction support est rapide pendant tout le titrage."
+},
+{
+"r": "Le réactif titrant devient limitant.",
+"e": "Il l'est avant l'équivalence. Après, il est en excès."
+},
+{
+"r": "Le réactif titré commence à réagir.",
+"e": "Il réagit dès la première goutte et disparaît à l'équivalence."
+}
+],
+"correction": "Avant l'équivalence, le réactif titrant est limitant. Après, c'est le réactif titré, qui a disparu."
+}
+]
+},
+{
+"id": "ch3-q209",
+"carte": "ch3-p1-titrages-04",
+"type": "raison",
+"theme": "Avant l'équivalence",
+"enonce": "On titre une espèce A par une espèce B. Le volume versé V est inférieur au volume équivalent.",
+"consigne": "Identifier le réactif limitant. Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "B, car il en a été versé trop peu.",
+"fautes": [
+{
+"r": "A, car il se trouve dans le bécher.",
+"e": "A est encore en excès : il n'a pas fini de réagir."
+},
+{
+"r": "A, car il est l'espèce titrée.",
+"e": "A devient limitant seulement après l'équivalence."
+},
+{
+"r": "Aucun, car la réaction n'est pas terminée.",
+"e": "À chaque ajout, la réaction est rapide et totale : B disparaît."
+}
+],
+"correction": "Avant l'équivalence, l'espèce titrante B réagit entièrement dès qu'elle est versée : elle est limitante.",
+"figCorr": null,
+"notion": "Réactif limitant pendant un titrage",
+"variantes": [
+{
+"theme": "Après l'équivalence",
+"enonce": "On titre une espèce A par une espèce B. Le volume versé V est supérieur au volume équivalent.",
+"bonne": "A, car il a entièrement réagi.",
+"fautes": [
+{
+"r": "B, car on continue d'en verser.",
+"e": "B s'accumule dans le bécher : il est en excès."
+},
+{
+"r": "B, car il est l'espèce titrante.",
+"e": "B est limitant seulement avant l'équivalence."
+},
+{
+"r": "Aucun, car les proportions sont stœchiométriques.",
+"e": "C'est vrai à l'équivalence, pas après."
+}
+],
+"correction": "À l'équivalence, A a disparu. Ensuite, B ne réagit plus : il est en excès."
+}
+]
+},
+{
+"id": "ch3-q210",
+"carte": "ch3-p1-titrages-04",
+"type": "raison",
+"theme": "Titrage du vinaigre",
+"enonce": "On titre l'acide éthanoïque par de la soude :<br>CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))<br>Le volume versé est inférieur au volume équivalent. On ne tient pas compte de Na⁺ ni de l'eau.",
+"consigne": "Indiquer les espèces présentes dans le bécher.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "CH₃COOH et CH₃COO⁻",
+"fautes": [
+{
+"r": "CH₃COOH et HO⁻",
+"e": "HO⁻ réagit dès qu'il est versé. Il s'est aussi formé CH₃COO⁻."
+},
+{
+"r": "CH₃COO⁻ uniquement",
+"e": "Ce serait le cas à l'équivalence. Ici, il reste de l'acide."
+},
+{
+"r": "CH₃COO⁻ et HO⁻",
+"e": "Ce serait le cas après l'équivalence."
+}
+],
+"correction": "Avant l'équivalence, HO⁻ est limitant : il a disparu. Il reste CH₃COOH et il s'est formé CH₃COO⁻.",
+"figCorr": null,
+"notion": "Espèces présentes dans le bécher",
+"variantes": [
+{
+"theme": "Ions chlorure",
+"enonce": "On titre les ions Cl⁻ par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))<br>Le volume versé est supérieur au volume équivalent.",
+"consigne": "Indiquer les ions en solution, parmi Ag⁺, Cl⁻ et NO₃⁻.",
+"bonne": "Ag⁺ et NO₃⁻",
+"fautes": [
+{
+"r": "Cl⁻ et NO₃⁻",
+"e": "Ce serait le cas avant l'équivalence. Ici, Cl⁻ a disparu."
+},
+{
+"r": "NO₃⁻ uniquement",
+"e": "Ce serait le cas à l'équivalence. Ici, Ag⁺ est en excès."
+},
+{
+"r": "Ag⁺, Cl⁻ et NO₃⁻",
+"e": "Ag⁺ et Cl⁻ réagissent ensemble : l'un des deux a disparu."
+}
+],
+"correction": "Après l'équivalence, Cl⁻ a disparu. Ag⁺ est en excès, et NO₃⁻ est spectateur."
+},
+{
+"enonce": "On titre l'acide éthanoïque par de la soude :<br>CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))<br>Le volume versé est supérieur au volume équivalent. On ne tient pas compte de Na⁺ ni de l'eau.",
+"bonne": "CH₃COO⁻ et HO⁻",
+"fautes": [
+{
+"r": "CH₃COOH et HO⁻",
+"e": "CH₃COOH a disparu à l'équivalence."
+},
+{
+"r": "CH₃COO⁻ uniquement",
+"e": "Ce serait le cas à l'équivalence. Ici, HO⁻ est en excès."
+},
+{
+"r": "CH₃COOH et CH₃COO⁻",
+"e": "Ce serait le cas avant l'équivalence."
+}
+],
+"correction": "Après l'équivalence, CH₃COOH a disparu. HO⁻ ne réagit plus et s'accumule."
+}
+]
+},
+{
+"id": "ch3-q216",
+"carte": "ch3-p1-titrages-04",
+"type": "schema",
+"theme": "Titrage d'un acide",
+"enonce": "On titre un acide AH par de la soude :<br>AH_((aq)) + HO⁻_((aq)) → A⁻_((aq)) + H₂O_((ℓ))<br>Le bécher contenait 5 AH. On a versé 3 HO⁻. On ne représente ni l'eau ni les ions spectateurs.",
+"consigne": "Choisir le schéma du contenu du bécher.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+2,
+3,
+0
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+5,
+0,
+3
+]
+},
+"e": "La réaction est totale : AH et HO⁻ ne peuvent pas rester ensemble."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+0,
+3,
+0
+]
+},
+"e": "AH est en excès : il doit en rester."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+0,
+3,
+2
+]
+},
+"e": "C'est AH qui reste, pas HO⁻."
+}
+],
+"correction": "HO⁻ est limitant : il disparaît. Il se forme 3 A⁻ et il reste 2 AH : on est avant l'équivalence.",
+"figCorr": null,
+"notion": "Contenu du bécher pendant le titrage",
+"variantes": [
+{
+"enonce": "On titre un acide AH par de la soude :<br>AH_((aq)) + HO⁻_((aq)) → A⁻_((aq)) + H₂O_((ℓ))<br>Le bécher contenait 3 AH. On a versé 5 HO⁻. On ne représente ni l'eau ni les ions spectateurs.",
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+0,
+3,
+2
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+3,
+0,
+5
+]
+},
+"e": "La réaction est totale : AH et HO⁻ ne peuvent pas rester ensemble."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+0,
+3,
+0
+]
+},
+"e": "HO⁻ est en excès : il doit en rester."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+2,
+3,
+0
+]
+},
+"e": "C'est HO⁻ qui reste, pas AH."
+}
+],
+"correction": "AH est limitant : il disparaît. Il se forme 3 A⁻ et il reste 2 HO⁻ : on est après l'équivalence."
+},
+{
+"enonce": "On titre un acide AH par de la soude :<br>AH_((aq)) + HO⁻_((aq)) → A⁻_((aq)) + H₂O_((ℓ))<br>Le bécher contenait 6 AH. On a versé 2 HO⁻. On ne représente ni l'eau ni les ions spectateurs.",
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+4,
+2,
+0
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+6,
+0,
+2
+]
+},
+"e": "La réaction est totale : AH et HO⁻ ne peuvent pas rester ensemble."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+0,
+2,
+0
+]
+},
+"e": "AH est en excès : il doit en rester."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"AH",
+"A⁻",
+"HO⁻"
+],
+"n": [
+0,
+2,
+4
+]
+},
+"e": "C'est AH qui reste, pas HO⁻."
+}
+],
+"correction": "HO⁻ est limitant : il disparaît. Il se forme 2 A⁻ et il reste 4 AH : on est avant l'équivalence."
+}
+]
+},
+{
+"id": "ch3-q206",
+"carte": "ch3-p1-titrages-05",
+"type": "expr",
+"theme": "Ions fer (II)",
+"enonce": "On titre l'espèce Fe²⁺ par l'espèce MnO₄⁻ :<br>5 Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq)) → 5 Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ))<br>On note n₀(Fe²⁺) la quantité titrée et n_(E)(MnO₄⁻) la quantité versée à l'équivalence.",
+"consigne": "Écrire la relation à l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "{n₀(Fe²⁺)|5} = n_(E)(MnO₄⁻)",
+"fautes": [
+{
+"r": "5 × n₀(Fe²⁺) = n_(E)(MnO₄⁻)",
+"e": "Il faut diviser chaque quantité par son nombre stœchiométrique, pas la multiplier."
+},
+{
+"r": "n₀(Fe²⁺) = n_(E)(MnO₄⁻)",
+"e": "Tu as oublié les nombres stœchiométriques."
+},
+{
+"r": "n₀(Fe²⁺) > n_(E)(MnO₄⁻)",
+"e": "À l'équivalence, les réactifs sont dans les proportions stœchiométriques : on écrit une égalité."
+}
+],
+"correction": "À l'équivalence, on divise chaque quantité par son nombre stœchiométrique : 5 pour Fe²⁺ et 1 pour MnO₄⁻.",
+"figCorr": null,
+"notion": "Relation à l'équivalence",
+"variantes": [
+{
+"theme": "Diiode",
+"enonce": "On titre l'espèce I₂ par l'espèce S₂O₃²⁻ :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>On note n₀(I₂) la quantité titrée et n_(E)(S₂O₃²⁻) la quantité versée à l'équivalence.",
+"bonne": "n₀(I₂) = {n_(E)(S₂O₃²⁻)|2}",
+"fautes": [
+{
+"r": "n₀(I₂) = 2 × n_(E)(S₂O₃²⁻)",
+"e": "Il faut diviser chaque quantité par son nombre stœchiométrique, pas la multiplier."
+},
+{
+"r": "n₀(I₂) = n_(E)(S₂O₃²⁻)",
+"e": "Tu as oublié les nombres stœchiométriques."
+},
+{
+"r": "n₀(I₂) > n_(E)(S₂O₃²⁻)",
+"e": "À l'équivalence, les réactifs sont dans les proportions stœchiométriques : on écrit une égalité."
+}
+],
+"correction": "À l'équivalence, on divise chaque quantité par son nombre stœchiométrique : 1 pour I₂ et 2 pour S₂O₃²⁻."
+},
+{
+"theme": "Vinaigre",
+"enonce": "On titre l'espèce CH₃COOH par l'espèce HO⁻ :<br>CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))<br>On note n₀(CH₃COOH) la quantité titrée et n_(E)(HO⁻) la quantité versée à l'équivalence.",
+"bonne": "n₀(CH₃COOH) = n_(E)(HO⁻)",
+"fautes": [
+{
+"r": "n₀(CH₃COOH) = {n_(E)(HO⁻)|2}",
+"e": "Les nombres stœchiométriques sont égaux à 1."
+},
+{
+"r": "n₀(CH₃COOH) = 2 × n_(E)(HO⁻)",
+"e": "Les nombres stœchiométriques sont égaux à 1."
+},
+{
+"r": "n₀(CH₃COOH) > n_(E)(HO⁻)",
+"e": "Ce serait vrai avant l'équivalence : l'espèce titrée est encore en excès."
+}
+],
+"correction": "À l'équivalence, on divise chaque quantité par son nombre stœchiométrique : 1 pour CH₃COOH et 1 pour HO⁻."
+},
+{
+"theme": "Acide oxalique",
+"enonce": "On titre l'espèce H₂C₂O₄ par l'espèce MnO₄⁻ :<br>5 H₂C₂O₄_((aq)) + 2 MnO₄⁻_((aq)) + 6 H⁺_((aq)) → 10 CO₂_((g)) + 2 Mn²⁺_((aq)) + 8 H₂O_((ℓ))<br>On note n₀(H₂C₂O₄) la quantité titrée et n_(E)(MnO₄⁻) la quantité versée à l'équivalence.",
+"bonne": "{n₀(H₂C₂O₄)|5} = {n_(E)(MnO₄⁻)|2}",
+"fautes": [
+{
+"r": "5 × n₀(H₂C₂O₄) = 2 × n_(E)(MnO₄⁻)",
+"e": "Il faut diviser chaque quantité par son nombre stœchiométrique, pas la multiplier."
+},
+{
+"r": "n₀(H₂C₂O₄) = n_(E)(MnO₄⁻)",
+"e": "Tu as oublié les nombres stœchiométriques."
+},
+{
+"r": "n₀(H₂C₂O₄) > n_(E)(MnO₄⁻)",
+"e": "À l'équivalence, les réactifs sont dans les proportions stœchiométriques : on écrit une égalité."
+}
+],
+"correction": "À l'équivalence, on divise chaque quantité par son nombre stœchiométrique : 5 pour H₂C₂O₄ et 2 pour MnO₄⁻."
+}
+]
+},
+{
+"id": "ch3-q211",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Titrage du vinaigre",
+"enonce": "On titre un vinaigre dilué par de la soude. La concentration en ions HO⁻ est 0,10 mol·L⁻¹. À l'équivalence, on a versé V_(E) = 12,4 mL.",
+"consigne": "Calculer la quantité de matière d'ions HO⁻ versée à l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n = 1,2 × 10⁻³ mol",
+"fautes": [
+{
+"r": "n = 1,2 mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "n = 8,1 mol",
+"e": "n = C × V : on multiplie par le volume."
+},
+{
+"r": "n = 0,12 mol",
+"e": "n = C × V : on ne divise pas par la concentration."
+}
+],
+"correction": "n = C × V_(E) = 0,10 × 0,0124 = 1,2 × 10⁻³ mol.",
+"figCorr": null,
+"notion": "Quantité versée à l'équivalence",
+"variantes": [
+{
+"theme": "Ions chlorure",
+"enonce": "On titre une eau par une solution de nitrate d'argent. La concentration en ions Ag⁺ est 5,0 × 10⁻² mol·L⁻¹. À l'équivalence, on a versé V_(E) = 8,0 mL.",
+"consigne": "Calculer la quantité de matière d'ions Ag⁺ versée à l'équivalence.",
+"bonne": "n = 4,0 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "n = 0,40 mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "n = 6,3 mol",
+"e": "n = C × V : on multiplie par le volume."
+},
+{
+"r": "n = 0,16 mol",
+"e": "n = C × V : on ne divise pas par la concentration."
+}
+],
+"correction": "n = C × V_(E) = 5,0 × 10⁻² × 0,0080 = 4,0 × 10⁻⁴ mol."
+},
+{
+"theme": "Eau oxygénée",
+"enonce": "On titre une eau oxygénée par une solution de permanganate de potassium. La concentration en ions MnO₄⁻ est 2,0 × 10⁻² mol·L⁻¹. À l'équivalence, on a versé V_(E) = 15,0 mL.",
+"consigne": "Calculer la quantité de matière d'ions MnO₄⁻ versée à l'équivalence.",
+"bonne": "n = 3,0 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "n = 0,30 mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "n = 1,3 mol",
+"e": "n = C × V : on multiplie par le volume."
+},
+{
+"r": "n = 0,75 mol",
+"e": "n = C × V : on ne divise pas par la concentration."
+}
+],
+"correction": "n = C × V_(E) = 2,0 × 10⁻² × 0,0150 = 3,0 × 10⁻⁴ mol."
+}
+]
+},
+{
+"id": "ch3-q212",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Acide lactique",
+"enonce": "On titre 1,2 × 10⁻³ mol de C₃H₆O₃ par une solution d'ions HO⁻, de concentration 0,10 mol·L⁻¹ :<br>C₃H₆O₃_((aq)) + HO⁻_((aq)) → C₃H₅O₃⁻_((aq)) + H₂O_((ℓ))",
+"consigne": "Calculer le volume équivalent V_(E).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "V_(E) = 12,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 24,0 mL",
+"e": "Les nombres stœchiométriques sont égaux à 1 : il ne faut pas multiplier par 2."
+},
+{
+"r": "V_(E) = 1,2 × 10⁻² mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000."
+},
+{
+"r": "V_(E) = 0,12 mL",
+"e": "On divise la quantité de matière par la concentration, on ne multiplie pas."
+}
+],
+"correction": "À l'équivalence, n_(E)(HO⁻) = 1,2 × 10⁻³ mol. Donc V_(E) = {1,2 × 10⁻³|0,10} = 1,20 × 10⁻² L, soit 12,0 mL.",
+"figCorr": null,
+"notion": "Prévoir le volume équivalent",
+"variantes": [
+{
+"theme": "Diiode",
+"enonce": "On titre 5,0 × 10⁻⁴ mol de I₂ par une solution d'ions S₂O₃²⁻, de concentration 0,10 mol·L⁻¹ :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))",
+"bonne": "V_(E) = 10,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 5,0 mL",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "V_(E) = 1,0 × 10⁻² mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000."
+},
+{
+"r": "V_(E) = 0,10 mL",
+"e": "On divise la quantité de matière par la concentration, on ne multiplie pas."
+}
+],
+"correction": "À l'équivalence, n_(E)(S₂O₃²⁻) = 2 × 5,0 × 10⁻⁴ = 1,0 × 10⁻³ mol. Donc V_(E) = {1,0 × 10⁻³|0,10} = 1,00 × 10⁻² L, soit 10,0 mL."
+},
+{
+"theme": "Acide tartrique",
+"enonce": "On titre 4,0 × 10⁻⁴ mol de H₂T par une solution d'ions HO⁻, de concentration 5,0 × 10⁻² mol·L⁻¹ :<br>H₂T_((aq)) + 2 HO⁻_((aq)) → T²⁻_((aq)) + 2 H₂O_((ℓ))",
+"bonne": "V_(E) = 16,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 8,0 mL",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "V_(E) = 1,6 × 10⁻² mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000."
+},
+{
+"r": "V_(E) = 4,0 × 10⁻² mL",
+"e": "On divise la quantité de matière par la concentration, on ne multiplie pas."
+}
+],
+"correction": "À l'équivalence, n_(E)(HO⁻) = 2 × 4,0 × 10⁻⁴ = 8,0 × 10⁻⁴ mol. Donc V_(E) = {8,0 × 10⁻⁴|5,0 × 10⁻²} = 1,60 × 10⁻² L, soit 16,0 mL."
+}
+]
+},
+{
+"id": "ch3-q215",
+"carte": "ch3-p1-titrages-14",
+"type": "raison",
+"theme": "Ajout d'eau",
+"enonce": "Avant un titrage, un élève ajoute 50 mL d'eau distillée à la prise d'essai de 10,0 mL.",
+"consigne": "Indiquer l'effet sur le volume équivalent.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il ne change pas.",
+"fautes": [
+{
+"r": "Il augmente, car le volume à titrer augmente.",
+"e": "Le volume augmente, mais la quantité de matière à titrer reste la même."
+},
+{
+"r": "Il diminue, car la solution est plus diluée.",
+"e": "La concentration diminue, mais la quantité de matière reste la même."
+},
+{
+"r": "Il est multiplié par 6, comme le volume.",
+"e": "Le volume équivalent dépend de la quantité de matière titrée."
+}
+],
+"correction": "L'eau ne change pas la quantité de matière de l'espèce titrée, donc le volume équivalent est le même.",
+"figCorr": null,
+"notion": "Volume équivalent et prise d'essai",
+"variantes": [
+{
+"theme": "Prise d'essai",
+"enonce": "On recommence un titrage avec une prise d'essai de 20,0 mL au lieu de 10,0 mL.",
+"bonne": "Il est multiplié par 2.",
+"fautes": [
+{
+"r": "Il ne change pas.",
+"e": "La quantité de matière à titrer a doublé."
+},
+{
+"r": "Il est divisé par 2.",
+"e": "Il y a plus d'espèce à titrer : il faut verser davantage."
+},
+{
+"r": "Il augmente de 10,0 mL.",
+"e": "Il est proportionnel à la quantité titrée : il double."
+}
+],
+"correction": "La quantité de matière titrée double : il faut verser deux fois plus de solution titrante."
+}
+]
+}
+]
+},
+{
+"titre": "Titrage conductimétrique",
+"questions": [
+{
+"id": "ch3-q310",
+"carte": "ch3-p1-titrages-13",
+"type": "cours",
+"theme": "Choix d'une méthode",
+"enonce": "On veut réaliser un titrage conductimétrique.",
+"consigne": "Donner la condition nécessaire sur la réaction support.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elle doit faire intervenir des ions.",
+"fautes": [
+{
+"r": "Elle doit faire intervenir une espèce colorée.",
+"e": "C'est utile pour un titrage colorimétrique."
+},
+{
+"r": "Elle doit être une réaction acide-base.",
+"e": "C'est nécessaire pour un titrage pH-métrique. Ici, une précipitation convient aussi."
+},
+{
+"r": "Elle doit être lente.",
+"e": "Une réaction support doit être rapide."
+}
+],
+"correction": "La conductivité est due aux ions en solution : elle varie si la réaction en consomme ou en forme.",
+"figCorr": null,
+"notion": "Conditions d'un titrage conductimétrique",
+"variantes": [
+{
+"enonce": "On titre des ions chlorure par des ions argent :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))",
+"consigne": "Choisir la méthode de suivi adaptée.",
+"bonne": "Un suivi conductimétrique",
+"fautes": [
+{
+"r": "Un suivi pH-métrique",
+"e": "Ni H₃O⁺ ni HO⁻ n'intervient : le pH ne varie pas nettement."
+},
+{
+"r": "Un suivi colorimétrique avec du BBT",
+"e": "Le BBT change de couleur avec le pH, qui ne varie pas ici."
+},
+{
+"r": "Aucun suivi n'est possible",
+"e": "Des ions sont consommés et ajoutés : la conductivité varie."
+}
+],
+"correction": "Des ions sont consommés et remplacés par d'autres : la conductivité varie. Le pH, lui, ne change pas nettement."
+}
+]
+},
+{
+"id": "ch3-q308",
+"carte": "ch3-p1-titrages-14",
+"type": "cours",
+"theme": "Préparation du titrage",
+"enonce": "Pour un titrage conductimétrique, on ajoute un grand volume d'eau distillée dans le bécher.",
+"consigne": "Donner l'intérêt de cet ajout.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "On peut négliger la dilution due aux ajouts.",
+"fautes": [
+{
+"r": "On augmente le volume équivalent.",
+"e": "L'eau ne change pas la quantité titrée, donc pas le volume équivalent."
+},
+{
+"r": "On augmente la conductivité de la solution.",
+"e": "La solution est plus diluée : sa conductivité diminue."
+},
+{
+"r": "On accélère la réaction support.",
+"e": "La réaction support est déjà rapide."
+}
+],
+"correction": "Le volume total varie très peu pendant le titrage : on obtient deux vraies portions de droite.",
+"figCorr": null,
+"notion": "Pourquoi ajouter beaucoup d'eau",
+"variantes": [
+{
+"theme": "Tracé de la courbe",
+"enonce": "Lors d'un titrage conductimétrique, un élève n'a pas ajouté d'eau dans le bécher. Les points ne sont pas bien alignés.",
+"consigne": "Expliquer cette observation.",
+"bonne": "Chaque ajout dilue nettement le mélange.",
+"fautes": [
+{
+"r": "Le volume équivalent change à chaque ajout.",
+"e": "Le volume équivalent est fixé par la quantité titrée."
+},
+{
+"r": "La réaction support n'est plus totale.",
+"e": "Le volume d'eau ne change pas ce caractère total."
+},
+{
+"r": "Les ions spectateurs disparaissent.",
+"e": "Les ions spectateurs restent en solution."
+}
+],
+"correction": "Sans grand volume d'eau au départ, le volume du mélange augmente nettement : les concentrations diminuent aussi à cause de la dilution."
+}
+]
+},
+{
+"id": "ch3-q301",
+"carte": "ch3-p1-titrages-13",
+"type": "cours",
+"theme": "Méthode",
+"enonce": "On a tracé la conductivité σ en fonction du volume V versé.",
+"consigne": "Indiquer comment repérer l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Au point d'intersection des deux droites",
+"fautes": [
+{
+"r": "Au point où la conductivité est nulle",
+"e": "La conductivité ne s'annule pas : il reste des ions en solution."
+},
+{
+"r": "Au dernier point mesuré de la courbe",
+"e": "On continue les mesures après l'équivalence."
+},
+{
+"r": "Au milieu de la première droite",
+"e": "L'équivalence correspond au changement de pente."
+}
+],
+"correction": "On trace les deux droites qui passent par les points. Leur intersection donne le volume équivalent.",
+"figCorr": null,
+"notion": "Repérer l'équivalence par conductimétrie",
+"variantes": [
+{
+"enonce": "Lors d'un titrage conductimétrique, la pente de la courbe change brusquement.",
+"consigne": "Interpréter ce changement de pente.",
+"bonne": "C'est l'équivalence : le réactif limitant change.",
+"fautes": [
+{
+"r": "C'est la fin de la réaction, qui est lente.",
+"e": "La réaction support est rapide. À l'équivalence, l'espèce titrée a disparu."
+},
+{
+"r": "C'est un défaut d'étalonnage de l'appareil.",
+"e": "Un mauvais étalonnage décale toute la courbe, il ne change pas la pente en un point."
+},
+{
+"r": "C'est la disparition de tous les ions du mélange.",
+"e": "Il reste des ions : la solution conduit toujours le courant."
+}
+],
+"correction": "Les ions présents ne sont plus les mêmes avant et après l'équivalence, donc la pente change."
+}
+]
+},
+{
+"id": "ch3-q302",
+"carte": "ch3-p1-titrages-13",
+"type": "schema",
+"theme": "Lecture d'une courbe",
+"enonce": "On a tracé la conductivité σ du mélange en fonction du volume V versé.",
+"consigne": "À l'aide de la figure, déterminer le volume équivalent V_(E).",
+"donnees": null,
+"fig": {
+"type": "conduc",
+"x": [
+0,
+20
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 12.0,
+"s": [
+4.0,
+1.6,
+3.2
+]
+},
+"tableau": null,
+"bonne": "V_(E) = 12,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 20,0 mL",
+"e": "C'est le dernier point mesuré. L'équivalence est au changement de pente."
+},
+{
+"r": "V_(E) = 6,0 mL",
+"e": "C'est la moitié du volume équivalent. Cherche le changement de pente."
+},
+{
+"r": "V_(E) = 15,0 mL",
+"e": "Trace les deux droites : elles ne se coupent pas à cet endroit."
+}
+],
+"correction": "On trace les deux droites. Elles se coupent pour V = 12,0 mL : c'est le volume équivalent.",
+"figCorr": {
+"type": "conduc",
+"x": [
+0,
+20
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 12.0,
+"s": [
+4.0,
+1.6,
+3.2
+],
+"droites": true
+},
+"notion": "Lire le volume équivalent (conductimétrie)",
+"variantes": [
+{
+"fig": {
+"type": "conduc",
+"x": [
+0,
+20
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 8.0,
+"s": [
+1.4,
+1.2,
+4.2
+]
+},
+"bonne": "V_(E) = 8,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 20,0 mL",
+"e": "C'est le dernier point mesuré. L'équivalence est au changement de pente."
+},
+{
+"r": "V_(E) = 4,0 mL",
+"e": "C'est la moitié du volume équivalent. Cherche le changement de pente."
+},
+{
+"r": "V_(E) = 11,0 mL",
+"e": "Trace les deux droites : elles ne se coupent pas à cet endroit."
+}
+],
+"correction": "On trace les deux droites. Elles se coupent pour V = 8,0 mL : c'est le volume équivalent.",
+"figCorr": {
+"type": "conduc",
+"x": [
+0,
+20
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 8.0,
+"s": [
+1.4,
+1.2,
+4.2
+],
+"droites": true
+}
+},
+{
+"fig": {
+"type": "conduc",
+"x": [
+0,
+25
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 14.0,
+"s": [
+0.6,
+1.8,
+4.2
+]
+},
+"bonne": "V_(E) = 14,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 25,0 mL",
+"e": "C'est le dernier point mesuré. L'équivalence est au changement de pente."
+},
+{
+"r": "V_(E) = 7,0 mL",
+"e": "C'est la moitié du volume équivalent. Cherche le changement de pente."
+},
+{
+"r": "V_(E) = 11,0 mL",
+"e": "Trace les deux droites : elles ne se coupent pas à cet endroit."
+}
+],
+"correction": "On trace les deux droites. Elles se coupent pour V = 14,0 mL : c'est le volume équivalent.",
+"figCorr": {
+"type": "conduc",
+"x": [
+0,
+25
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 14.0,
+"s": [
+0.6,
+1.8,
+4.2
+],
+"droites": true
+}
+}
+]
+},
+{
+"id": "ch3-q312",
+"carte": "ch3-p1-titrages-13",
+"type": "raison",
+"theme": "Tracé de la courbe",
+"enonce": "Sur une courbe de titrage conductimétrique, les points proches de l'équivalence ne sont pas exactement sur les deux droites.",
+"consigne": "Indiquer comment déterminer le volume équivalent.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Tracer les deux droites avec les points éloignés, puis lire l'intersection.",
+"fautes": [
+{
+"r": "Relier tous les points, puis lire le point le plus bas de la courbe.",
+"e": "Le point le plus bas n'est pas forcément exactement à l'équivalence."
+},
+{
+"r": "Garder seulement les points proches de l'équivalence.",
+"e": "Ce sont justement ceux qui s'écartent des droites."
+},
+{
+"r": "Tracer une seule droite passant au milieu de tous les points.",
+"e": "La pente change à l'équivalence : il faut deux droites."
+}
+],
+"correction": "Les points éloignés de l'équivalence sont bien alignés. On prolonge les deux droites jusqu'à leur intersection.",
+"figCorr": null,
+"notion": "Exploiter correctement les points",
+"variantes": [
+{
+"theme": "Nombre de mesures",
+"enonce": "Lors d'un titrage conductimétrique, un élève arrête les mesures juste avant l'équivalence.",
+"consigne": "Indiquer la conséquence.",
+"bonne": "Il ne peut pas tracer la seconde droite.",
+"fautes": [
+{
+"r": "Le volume équivalent est le dernier volume versé.",
+"e": "L'équivalence n'est pas atteinte : ce volume est trop petit."
+},
+{
+"r": "Le volume équivalent est égal à zéro.",
+"e": "Il existe, mais les mesures ne permettent pas de le trouver."
+},
+{
+"r": "La première droite suffit pour conclure.",
+"e": "Il faut deux droites pour lire leur intersection."
+}
+],
+"correction": "Il faut plusieurs points après l'équivalence pour tracer la seconde droite."
+}
+]
+},
+{
+"id": "ch3-q307",
+"carte": "ch3-p1-titrages-13",
+"type": "raison",
+"theme": "Acide chlorhydrique et soude",
+"enonce": "On titre un acide chlorhydrique (H₃O⁺, Cl⁻) par de la soude (Na⁺, HO⁻) :<br>H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))<br>On néglige la dilution. On se place avant l'équivalence.",
+"consigne": "Indiquer comment évoluent les concentrations.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[H₃O⁺] diminue, [Na⁺] augmente et [Cl⁻] ne change pas.",
+"fautes": [
+{
+"r": "[H₃O⁺] diminue, [Na⁺] augmente et [Cl⁻] diminue.",
+"e": "Cl⁻ est spectateur et reste dans le bécher : sa concentration ne change pas."
+},
+{
+"r": "[H₃O⁺] diminue, [HO⁻] augmente et [Cl⁻] ne change pas.",
+"e": "HO⁻ réagit dès qu'il est versé : sa concentration reste négligeable."
+},
+{
+"r": "[H₃O⁺] ne change pas, [Na⁺] augmente et [Cl⁻] ne change pas.",
+"e": "H₃O⁺ est l'espèce titrée : elle réagit avec HO⁻."
+}
+],
+"correction": "H₃O⁺ réagit avec HO⁻. Na⁺ est apporté par la soude. Cl⁻ est spectateur et reste dans le bécher.",
+"figCorr": null,
+"notion": "Évolution des ions pendant le titrage",
+"variantes": [
+{
+"theme": "Ions chlorure",
+"enonce": "On titre les ions Cl⁻ d'une eau par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))<br>On néglige la dilution. On se place après l'équivalence.",
+"bonne": "[Ag⁺] et [NO₃⁻] augmentent, [Cl⁻] est négligeable.",
+"fautes": [
+{
+"r": "[Ag⁺] diminue, [NO₃⁻] augmente et [Cl⁻] est négligeable.",
+"e": "Il n'y a plus de Cl⁻ : les ions Ag⁺ versés ne réagissent plus et s'accumulent."
+},
+{
+"r": "[Ag⁺] et [Cl⁻] augmentent, [NO₃⁻] ne change pas.",
+"e": "On ne verse pas de Cl⁻, mais on verse des ions NO₃⁻."
+},
+{
+"r": "[Ag⁺] est négligeable, [NO₃⁻] augmente et [Cl⁻] diminue.",
+"e": "C'est l'évolution avant l'équivalence."
+}
+],
+"correction": "Cl⁻ a disparu. On continue de verser Ag⁺ et NO₃⁻, qui ne réagissent plus."
+}
+]
+},
+{
+"id": "ch3-q309",
+"carte": "ch3-p1-titrages-13",
+"type": "schema",
+"theme": "Ions chlorure",
+"enonce": "On titre les ions Cl⁻ d'une eau par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))<br>La figure donne les quantités de matière de trois ions dans le bécher.",
+"consigne": "À l'aide de la figure, identifier l'ion de la courbe A.",
+"donnees": null,
+"fig": {
+"type": "nions",
+"x": [
+0,
+20
+],
+"px": 5,
+"y": [
+0,
+2
+],
+"py": 1,
+"VE": 10,
+"c": [
+[
+"A",
+1.0,
+0,
+0,
+0.13,
+-10
+],
+[
+"B",
+0,
+1.0,
+2.0,
+0.3,
+-11
+],
+[
+"C",
+0,
+0,
+1.0,
+0.82,
+21
+]
+]
+},
+"tableau": null,
+"bonne": "Cl⁻",
+"fautes": [
+{
+"r": "NO₃⁻",
+"e": "NO₃⁻ est spectateur et on en verse sans cesse : sa quantité augmente du début à la fin."
+},
+{
+"r": "Ag⁺",
+"e": "Ag⁺ réagit dès qu'il est versé : sa quantité est nulle avant l'équivalence, puis elle augmente."
+},
+{
+"r": "H₃O⁺",
+"e": "H₃O⁺ n'est ni versé ni consommé : sa quantité ne varie pas."
+}
+],
+"correction": "Cl⁻ est l'ion titré : sa quantité diminue jusqu'à l'équivalence, puis reste nulle.",
+"figCorr": null,
+"notion": "Associer une courbe à un ion",
+"variantes": [
+{
+"consigne": "À l'aide de la figure, identifier l'ion de la courbe B.",
+"bonne": "NO₃⁻",
+"fautes": [
+{
+"r": "Cl⁻",
+"e": "Cl⁻ est l'ion titré : sa quantité diminue jusqu'à l'équivalence, puis reste nulle."
+},
+{
+"r": "Ag⁺",
+"e": "Ag⁺ réagit dès qu'il est versé : sa quantité est nulle avant l'équivalence, puis elle augmente."
+},
+{
+"r": "H₃O⁺",
+"e": "H₃O⁺ n'est ni versé ni consommé : sa quantité ne varie pas."
+}
+],
+"correction": "NO₃⁻ est spectateur et on en verse sans cesse : sa quantité augmente du début à la fin."
+},
+{
+"consigne": "À l'aide de la figure, identifier l'ion de la courbe C.",
+"bonne": "Ag⁺",
+"fautes": [
+{
+"r": "Cl⁻",
+"e": "Cl⁻ est l'ion titré : sa quantité diminue jusqu'à l'équivalence, puis reste nulle."
+},
+{
+"r": "NO₃⁻",
+"e": "NO₃⁻ est spectateur et on en verse sans cesse : sa quantité augmente du début à la fin."
+},
+{
+"r": "H₃O⁺",
+"e": "H₃O⁺ n'est ni versé ni consommé : sa quantité ne varie pas."
+}
+],
+"correction": "Ag⁺ réagit dès qu'il est versé : sa quantité est nulle avant l'équivalence, puis elle augmente."
+}
+]
+},
+{
+"id": "ch3-q304",
+"carte": "ch3-p1-titrages-13",
+"type": "raison",
+"theme": "Acide chlorhydrique et soude",
+"enonce": "On titre un acide chlorhydrique (H₃O⁺, Cl⁻) par de la soude (Na⁺, HO⁻) :<br>H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))<br>Avant l'équivalence, la conductivité diminue.",
+"consigne": "Justifier cette évolution.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(H₃O⁺) = 35,0 ; λ(HO⁻) = 19,9 ; λ(Na⁺) = 5,0 ; λ(Cl⁻) = 7,6",
+"fig": null,
+"tableau": null,
+"bonne": "H₃O⁺ est remplacé par Na⁺, qui conduit moins bien.",
+"fautes": [
+{
+"r": "H₃O⁺ est remplacé par HO⁻, qui conduit moins bien.",
+"e": "HO⁻ réagit dès qu'il est versé : il ne s'accumule pas avant l'équivalence."
+},
+{
+"r": "H₃O⁺ disparaît sans être remplacé par un autre ion.",
+"e": "On apporte un ion Na⁺ pour chaque ion H₃O⁺ consommé."
+},
+{
+"r": "Cl⁻ réagit avec Na⁺ pour former un solide.",
+"e": "Na⁺ et Cl⁻ sont spectateurs : ils restent en solution."
+}
+],
+"correction": "Pour chaque ion H₃O⁺ consommé, un ion Na⁺ est apporté. λ(Na⁺) est bien plus petite que λ(H₃O⁺) : σ diminue.",
+"figCorr": null,
+"notion": "Justifier la pente avant l'équivalence",
+"variantes": [
+{
+"theme": "Ions chlorure",
+"enonce": "On titre les ions Cl⁻ d'une eau par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))<br>Avant l'équivalence, la conductivité diminue très légèrement.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(Cl⁻) = 7,6 ; λ(NO₃⁻) = 7,1 ; λ(Ag⁺) = 6,2",
+"bonne": "Cl⁻ est remplacé par NO₃⁻, qui conduit un peu moins bien.",
+"fautes": [
+{
+"r": "Cl⁻ est remplacé par Ag⁺, qui conduit un peu moins bien.",
+"e": "Ag⁺ réagit dès qu'il est versé : il ne s'accumule pas avant l'équivalence."
+},
+{
+"r": "Cl⁻ disparaît sans être remplacé par un autre ion.",
+"e": "On apporte un ion NO₃⁻ pour chaque ion Cl⁻ consommé."
+},
+{
+"r": "AgCl se forme et conduit moins bien que Cl⁻.",
+"e": "Le solide n'intervient pas : ce sont les ions en solution qui conduisent."
+}
+],
+"correction": "Pour chaque ion Cl⁻ consommé, un ion NO₃⁻ est apporté. λ(NO₃⁻) est un peu plus petite que λ(Cl⁻) : σ diminue légèrement."
+}
+]
+},
+{
+"id": "ch3-q306",
+"carte": "ch3-p1-titrages-13",
+"type": "raison",
+"theme": "Acide chlorhydrique et soude",
+"enonce": "On titre un acide chlorhydrique (H₃O⁺, Cl⁻) par de la soude (Na⁺, HO⁻) :<br>H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))<br>Après l'équivalence, la conductivité augmente.",
+"consigne": "Justifier cette évolution.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Na⁺ et HO⁻ sont versés et ne réagissent plus.",
+"fautes": [
+{
+"r": "H₃O⁺ se forme de nouveau dans le bécher.",
+"e": "H₃O⁺ a disparu à l'équivalence et ne se reforme pas."
+},
+{
+"r": "Na⁺ et HO⁻ réagissent de plus en plus vite.",
+"e": "Il n'y a plus de réaction, car H₃O⁺ a disparu."
+},
+{
+"r": "L'eau formée par la réaction conduit le courant.",
+"e": "Les molécules d'eau ne sont pas des ions : elles ne conduisent presque pas."
+}
+],
+"correction": "H₃O⁺ a disparu. Les ions Na⁺ et HO⁻ versés s'accumulent : σ augmente.",
+"figCorr": null,
+"notion": "Justifier la pente après l'équivalence",
+"variantes": [
+{
+"theme": "Ions chlorure",
+"enonce": "On titre les ions Cl⁻ d'une eau par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))<br>Après l'équivalence, la conductivité augmente nettement.",
+"bonne": "Ag⁺ et NO₃⁻ sont versés et ne réagissent plus.",
+"fautes": [
+{
+"r": "Cl⁻ est remplacé par NO₃⁻, meilleur conducteur.",
+"e": "Après l'équivalence, il n'y a plus de Cl⁻ à remplacer."
+},
+{
+"r": "AgCl se dissout et libère des ions.",
+"e": "Le solide AgCl reste dans le bécher."
+},
+{
+"r": "Cl⁻ est de nouveau présent en solution.",
+"e": "Cl⁻ a disparu à l'équivalence."
+}
+],
+"correction": "Cl⁻ a disparu. Les ions Ag⁺ et NO₃⁻ versés s'accumulent : σ augmente."
+}
+]
+},
+{
+"id": "ch3-q305",
+"carte": "ch3-p1-titrages-13",
+"type": "schema",
+"theme": "Acide chlorhydrique et soude",
+"enonce": "On titre un acide chlorhydrique (H₃O⁺, Cl⁻) par de la soude (Na⁺, HO⁻) :<br>H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))<br>On néglige la dilution.",
+"consigne": "Choisir l'allure de la courbe σ en fonction de V.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(H₃O⁺) = 35,0 ; λ(HO⁻) = 19,9 ; λ(Na⁺) = 5,0 ; λ(Cl⁻) = 7,6",
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.85,
+0.25,
+0.6
+]
+},
+"fautes": [
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.25,
+0.6,
+0.95
+]
+},
+"e": "Avant l'équivalence, H₃O⁺ est remplacé par Na⁺, bien moins conducteur : σ diminue."
+},
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.25,
+0.8,
+0.4
+]
+},
+"e": "C'est l'inverse : σ diminue avant l'équivalence et augmente après."
+},
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.85,
+0.3,
+0.3
+]
+},
+"e": "Après l'équivalence, Na⁺ et HO⁻ s'accumulent : σ augmente."
+}
+],
+"correction": "Avant l'équivalence, H₃O⁺ est remplacé par Na⁺, moins conducteur : σ diminue. Après, Na⁺ et HO⁻ s'accumulent : σ augmente.",
+"figCorr": null,
+"notion": "Choisir l'allure de la courbe",
+"variantes": [
+{
+"theme": "Ions chlorure",
+"enonce": "On titre les ions Cl⁻ d'une eau par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))<br>On néglige la dilution.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(Cl⁻) = 7,6 ; λ(NO₃⁻) = 7,1 ; λ(Ag⁺) = 6,2",
+"bonne": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.4,
+0.35,
+0.9
+]
+},
+"fautes": [
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.9,
+0.35,
+0.8
+]
+},
+"e": "Avant l'équivalence, Cl⁻ est remplacé par NO₃⁻, de conductivité voisine : σ varie très peu."
+},
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.2,
+0.75,
+0.7
+]
+},
+"e": "Avant l'équivalence, σ varie très peu. C'est après qu'elle augmente nettement."
+},
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.4,
+0.35,
+0.1
+]
+},
+"e": "Après l'équivalence, Ag⁺ et NO₃⁻ s'accumulent : σ augmente."
+}
+],
+"correction": "Avant l'équivalence, Cl⁻ est remplacé par NO₃⁻, un peu moins conducteur : σ diminue légèrement. Après, Ag⁺ et NO₃⁻ s'accumulent : σ augmente."
+},
+{
+"theme": "Acide éthanoïque et soude",
+"enonce": "On titre l'acide éthanoïque, très peu dissocié, par de la soude (Na⁺, HO⁻) :<br>CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))<br>On néglige la dilution.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(CH₃COO⁻) = 4,1 ; λ(Na⁺) = 5,0 ; λ(HO⁻) = 19,9",
+"bonne": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.1,
+0.35,
+0.95
+]
+},
+"fautes": [
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.85,
+0.25,
+0.6
+]
+},
+"e": "Au départ, il y a très peu d'ions : σ est faible, puis elle augmente."
+},
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.1,
+0.7,
+0.8
+]
+},
+"e": "Après l'équivalence, HO⁻, très conducteur, s'accumule : la pente devient plus forte."
+},
+{
+"r": {
+"type": "conduc",
+"petit": true,
+"s": [
+0.1,
+0.35,
+0.1
+]
+},
+"e": "Après l'équivalence, Na⁺ et HO⁻ s'accumulent : σ augmente."
+}
+],
+"correction": "Avant l'équivalence, il se forme CH₃COO⁻ et on ajoute Na⁺ : σ augmente. Après, HO⁻, très conducteur, s'accumule : σ augmente plus vite."
+}
+]
+},
+{
+"id": "ch3-q314",
+"carte": "ch3-p1-titrages-13",
+"type": "raison",
+"theme": "Ion vanillinate",
+"enonce": "On titre l'ion vanillinate V⁻ par de l'acide chlorhydrique (H₃O⁺, Cl⁻) :<br>V⁻_((aq)) + H₃O⁺_((aq)) → VH_((aq)) + H₂O_((ℓ))<br>Avant l'équivalence, la conductivité augmente légèrement.",
+"consigne": "En déduire la relation entre λ(V⁻) et λ(Cl⁻).",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "λ(V⁻) < λ(Cl⁻)",
+"fautes": [
+{
+"r": "λ(V⁻) > λ(Cl⁻)",
+"e": "V⁻ est remplacé par Cl⁻. Si λ(V⁻) était plus grande, σ diminuerait."
+},
+{
+"r": "λ(V⁻) = λ(Cl⁻)",
+"e": "σ ne varierait pas."
+},
+{
+"r": "λ(V⁻) = 0",
+"e": "V⁻ est un ion : il conduit le courant."
+}
+],
+"correction": "Pour chaque ion V⁻ consommé, un ion Cl⁻ est apporté. σ augmente, donc Cl⁻ conduit mieux que V⁻.",
+"figCorr": null,
+"notion": "Comparer deux conductivités ioniques",
+"variantes": [
+{
+"theme": "Titrage d'un ion X⁻",
+"enonce": "On titre un ion X⁻ par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + X⁻_((aq)) → AgX_((s))<br>Avant l'équivalence, la conductivité ne varie presque pas.",
+"consigne": "En déduire la relation entre λ(X⁻) et λ(NO₃⁻).",
+"bonne": "λ(X⁻) et λ(NO₃⁻) sont presque égales.",
+"fautes": [
+{
+"r": "λ(X⁻) est très supérieure à λ(NO₃⁻).",
+"e": "X⁻ est remplacé par NO₃⁻ : σ diminuerait nettement."
+},
+{
+"r": "λ(X⁻) est très inférieure à λ(NO₃⁻).",
+"e": "X⁻ est remplacé par NO₃⁻ : σ augmenterait nettement."
+},
+{
+"r": "λ(X⁻) et λ(NO₃⁻) sont presque nulles.",
+"e": "Ce sont des ions : ils conduisent le courant."
+}
+],
+"correction": "Chaque ion X⁻ consommé est remplacé par un ion NO₃⁻. σ ne varie presque pas : les deux ions conduisent presque autant."
+}
+]
+},
+{
+"id": "ch3-q303",
+"carte": "ch3-p1-titrages-13",
+"type": "expr",
+"theme": "Chlorure de sodium",
+"enonce": "Une solution contient des ions Na⁺ et Cl⁻.",
+"consigne": "Exprimer sa conductivité σ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "σ = λ(Na⁺) × [Na⁺] + λ(Cl⁻) × [Cl⁻]",
+"fautes": [
+{
+"r": "σ = λ(Na⁺) × [Na⁺] − λ(Cl⁻) × [Cl⁻]",
+"e": "Les deux ions conduisent le courant : leurs effets s'ajoutent, même si leurs charges sont opposées."
+},
+{
+"r": "σ = λ(Na⁺) × [Na⁺] × λ(Cl⁻) × [Cl⁻]",
+"e": "On ajoute la contribution de chaque ion."
+},
+{
+"r": "σ = {[Na⁺]|λ(Na⁺)} + {[Cl⁻]|λ(Cl⁻)}",
+"e": "La conductivité augmente avec λ : on multiplie."
+}
+],
+"correction": "Chaque ion apporte une contribution λ × [ion]. On ajoute ces contributions.",
+"figCorr": null,
+"notion": "Loi de Kohlrausch",
+"variantes": [
+{
+"theme": "Mélange à l'équivalence",
+"enonce": "On titre les ions Cl⁻ d'une eau par une solution de nitrate d'argent (Ag⁺, NO₃⁻) :<br>Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))<br>L'eau contient aussi des ions Na⁺. On s'intéresse à l'équivalence.",
+"consigne": "Exprimer la conductivité σ du mélange.",
+"bonne": "σ = λ(Na⁺) × [Na⁺] + λ(NO₃⁻) × [NO₃⁻]",
+"fautes": [
+{
+"r": "σ = λ(Ag⁺) × [Ag⁺] + λ(Cl⁻) × [Cl⁻]",
+"e": "Ag⁺ et Cl⁻ ont réagi ensemble : à l'équivalence, il n'en reste presque plus."
+},
+{
+"r": "σ = λ(Na⁺) × [Na⁺] + λ(Cl⁻) × [Cl⁻]",
+"e": "À l'équivalence, Cl⁻ a disparu. Il a été remplacé par NO₃⁻."
+},
+{
+"r": "σ = λ(Ag⁺) × [Ag⁺] + λ(NO₃⁻) × [NO₃⁻]",
+"e": "À l'équivalence, Ag⁺ a entièrement réagi."
+}
+],
+"correction": "À l'équivalence, Ag⁺ et Cl⁻ ont disparu. Il reste les ions spectateurs Na⁺ et NO₃⁻."
+}
+]
+},
+{
+"id": "ch3-q313",
+"carte": "ch3-p1-titrages-13",
+"type": "cours",
+"theme": "Unités",
+"enonce": "On utilise la relation σ = λ × [ion], avec λ en S·m²·mol⁻¹ et σ en S·m⁻¹.",
+"consigne": "Donner l'unité de la concentration dans cette relation.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "mol·m⁻³",
+"fautes": [
+{
+"r": "mol·L⁻¹",
+"e": "C'est l'unité habituelle, mais ici le volume doit être en m³."
+},
+{
+"r": "g·L⁻¹",
+"e": "C'est l'unité d'une concentration en masse."
+},
+{
+"r": "mol·m³",
+"e": "Une concentration est une quantité de matière divisée par un volume."
+}
+],
+"correction": "S·m²·mol⁻¹ × mol·m⁻³ = S·m⁻¹. La concentration est donc en mol·m⁻³.",
+"figCorr": null,
+"notion": "Unités en conductimétrie",
+"variantes": [
+{
+"theme": "Conversion",
+"enonce": "Une solution a une concentration de 2,0 × 10⁻³ mol·L⁻¹.",
+"consigne": "Convertir cette concentration en mol·m⁻³.",
+"bonne": "2,0 mol·m⁻³",
+"fautes": [
+{
+"r": "2,0 × 10⁻⁶ mol·m⁻³",
+"e": "Dans 1 m³, il y a 1 000 L : il faut multiplier par 1 000."
+},
+{
+"r": "2,0 × 10⁻³ mol·m⁻³",
+"e": "1 m³ n'est pas égal à 1 L."
+},
+{
+"r": "0,20 mol·m⁻³",
+"e": "Il faut multiplier par 1 000, pas par 100."
+}
+],
+"correction": "1 m³ = 1 000 L, donc 2,0 × 10⁻³ mol·L⁻¹ = 2,0 × 10⁻³ × 1 000 = 2,0 mol·m⁻³."
+}
+]
+},
+{
+"id": "ch3-q315",
+"carte": "ch3-p1-titrages-13",
+"type": "calcul",
+"theme": "Acide chlorhydrique",
+"enonce": "Une solution d'acide chlorhydrique contient des ions H₃O⁺ et Cl⁻, à la même concentration C = 5,0 × 10⁻³ mol·L⁻¹, soit 5,0 mol·m⁻³.",
+"consigne": "Calculer la conductivité σ de cette solution.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(H₃O⁺) = 35,0 ; λ(Cl⁻) = 7,6",
+"fig": null,
+"tableau": null,
+"bonne": "σ = 0,21 S·m⁻¹",
+"fautes": [
+{
+"r": "σ = 0,18 S·m⁻¹",
+"e": "Tu as oublié l'ion Cl⁻."
+},
+{
+"r": "σ = 2,1 × 10⁻⁴ S·m⁻¹",
+"e": "La concentration doit être exprimée en mol·m⁻³."
+},
+{
+"r": "σ = 213 S·m⁻¹",
+"e": "Les conductivités sont données en mS·m²·mol⁻¹ : il faut les multiplier par 10⁻³."
+}
+],
+"correction": "σ = (λ(H₃O⁺) + λ(Cl⁻)) × C = (35,0 + 7,6) × 10⁻³ × 5,0 = 0,21 S·m⁻¹.",
+"figCorr": null,
+"notion": "Calculer une conductivité",
+"variantes": [
+{
+"theme": "Eau salée",
+"enonce": "Une solution de chlorure de sodium contient des ions Cl⁻ et Na⁺, à la même concentration C = 2,0 × 10⁻² mol·L⁻¹, soit 20 mol·m⁻³.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(Cl⁻) = 7,6 ; λ(Na⁺) = 5,0",
+"bonne": "σ = 0,25 S·m⁻¹",
+"fautes": [
+{
+"r": "σ = 0,15 S·m⁻¹",
+"e": "Tu as oublié l'ion Na⁺."
+},
+{
+"r": "σ = 2,5 × 10⁻⁴ S·m⁻¹",
+"e": "La concentration doit être exprimée en mol·m⁻³."
+},
+{
+"r": "σ = 252 S·m⁻¹",
+"e": "Les conductivités sont données en mS·m²·mol⁻¹ : il faut les multiplier par 10⁻³."
+}
+],
+"correction": "σ = (λ(Cl⁻) + λ(Na⁺)) × C = (7,6 + 5,0) × 10⁻³ × 20 = 0,25 S·m⁻¹."
+},
+{
+"theme": "Soude",
+"enonce": "Une solution de soude contient des ions HO⁻ et Na⁺, à la même concentration C = 4,0 × 10⁻³ mol·L⁻¹, soit 4,0 mol·m⁻³.",
+"donnees": "Conductivités ioniques molaires (mS·m²·mol⁻¹) : λ(HO⁻) = 19,9 ; λ(Na⁺) = 5,0",
+"bonne": "σ = 0,10 S·m⁻¹",
+"fautes": [
+{
+"r": "σ = 8,0 × 10⁻² S·m⁻¹",
+"e": "Tu as oublié l'ion Na⁺."
+},
+{
+"r": "σ = 1,0 × 10⁻⁴ S·m⁻¹",
+"e": "La concentration doit être exprimée en mol·m⁻³."
+},
+{
+"r": "σ = 1,0 × 10² S·m⁻¹",
+"e": "Les conductivités sont données en mS·m²·mol⁻¹ : il faut les multiplier par 10⁻³."
+}
+],
+"correction": "σ = (λ(HO⁻) + λ(Na⁺)) × C = (19,9 + 5,0) × 10⁻³ × 4,0 = 0,10 S·m⁻¹."
+}
+]
+},
+{
+"id": "ch3-q311",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Contrôle d'une eau",
+"enonce": "On titre les ions Cl⁻ d'une eau par des ions Ag⁺ de concentration 2,0 × 10⁻² mol·L⁻¹. Ils réagissent un pour un. La prise d'essai est V_(A) = 50,0 mL.",
+"consigne": "À l'aide de la figure, calculer la concentration C en ions Cl⁻.",
+"donnees": null,
+"fig": {
+"type": "conduc",
+"x": [
+0,
+20
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 8.0,
+"s": [
+1.4,
+1.2,
+4.2
+]
+},
+"tableau": null,
+"bonne": "C = 3,2 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 0,13 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C = 2,0 × 10⁻² mol·L⁻¹",
+"e": "Les deux concentrations ne sont égales que si les volumes le sont."
+},
+{
+"r": "C = 8,0 × 10⁻³ mol·L⁻¹",
+"e": "Tu as utilisé le dernier volume versé. Il faut lire le volume équivalent."
+}
+],
+"correction": "On lit V_(E) = 8,0 mL. À l'équivalence, C × V_(A) = C_(B) × V_(E). Donc C = {2,0 × 10⁻² × 8,0|50,0} = 3,2 × 10⁻³ mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration à partir d'une courbe conductimétrique",
+"variantes": [
+{
+"theme": "Acide chlorhydrique",
+"enonce": "On titre un acide chlorhydrique par de la soude à 0,10 mol·L⁻¹. H₃O⁺ et HO⁻ réagissent un pour un. La prise d'essai est V_(A) = 25,0 mL.",
+"consigne": "À l'aide de la figure, calculer la concentration C en ions H₃O⁺.",
+"fig": {
+"type": "conduc",
+"x": [
+0,
+20
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 12.0,
+"s": [
+4.0,
+1.6,
+3.2
+]
+},
+"bonne": "C = 4,8 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 0,21 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C = 0,10 mol·L⁻¹",
+"e": "Les deux concentrations ne sont égales que si les volumes le sont."
+},
+{
+"r": "C = 8,0 × 10⁻² mol·L⁻¹",
+"e": "Tu as utilisé le dernier volume versé. Il faut lire le volume équivalent."
+}
+],
+"correction": "On lit V_(E) = 12,0 mL. À l'équivalence, C × V_(A) = C_(B) × V_(E). Donc C = {0,10 × 12,0|25,0} = 4,8 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Sérum physiologique",
+"enonce": "On titre les ions Cl⁻ d'un sérum dilué par des ions Ag⁺ de concentration 5,0 × 10⁻² mol·L⁻¹. Ils réagissent un pour un. La prise d'essai est V_(A) = 10,0 mL.",
+"fig": {
+"type": "conduc",
+"x": [
+0,
+25
+],
+"px": 5,
+"y": [
+0,
+5
+],
+"py": 1,
+"VE": 15.0,
+"s": [
+1.8,
+1.5,
+4.0
+]
+},
+"bonne": "C = 7,5 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 3,3 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C = 5,0 × 10⁻² mol·L⁻¹",
+"e": "Les deux concentrations ne sont égales que si les volumes le sont."
+},
+{
+"r": "C = 0,13 mol·L⁻¹",
+"e": "Tu as utilisé le dernier volume versé. Il faut lire le volume équivalent."
+}
+],
+"correction": "On lit V_(E) = 15,0 mL. À l'équivalence, C × V_(A) = C_(B) × V_(E). Donc C = {5,0 × 10⁻² × 15,0|10,0} = 7,5 × 10⁻² mol·L⁻¹."
+}
+]
+}
+]
+},
+{
+"titre": "Titrage pH-métrique",
+"questions": [
+{
+"id": "ch3-q411",
+"carte": "ch3-p1-titrages-10",
+"type": "cours",
+"theme": "Choix d'une méthode",
+"enonce": "On veut réaliser un titrage avec un suivi pH-métrique.",
+"consigne": "Donner la condition nécessaire sur la réaction support.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Ce doit être une réaction acide-base.",
+"fautes": [
+{
+"r": "Ce doit être une réaction de précipitation.",
+"e": "Une précipitation ne fait en général pas varier nettement le pH."
+},
+{
+"r": "Ce doit être une réaction avec une espèce colorée.",
+"e": "C'est utile pour un titrage colorimétrique."
+},
+{
+"r": "Ce doit être une réaction lente.",
+"e": "Une réaction support doit être rapide."
+}
+],
+"correction": "Le pH varie nettement si la réaction consomme ou apporte des ions H₃O⁺ ou HO⁻.",
+"figCorr": null,
+"notion": "Conditions d'un titrage pH-métrique",
+"variantes": [
+{
+"enonce": "Quatre titrages sont proposés.",
+"consigne": "Choisir celui que l'on peut suivre avec un pH-mètre.",
+"bonne": "L'acide lactique par la soude",
+"fautes": [
+{
+"r": "Les ions chlorure par les ions argent",
+"e": "C'est une précipitation : le pH ne varie pas nettement."
+},
+{
+"r": "Le diiode par les ions thiosulfate",
+"e": "C'est une oxydoréduction sans ion H₃O⁺ ni HO⁻ : le pH ne varie pas nettement."
+},
+{
+"r": "Les ions sulfate par les ions baryum",
+"e": "C'est une précipitation : le pH ne varie pas nettement."
+}
+],
+"correction": "L'acide lactique réagit avec HO⁻ : c'est une réaction acide-base, le pH varie nettement."
+}
+]
+},
+{
+"id": "ch3-q413",
+"carte": "ch3-p1-titrages-16",
+"type": "schema",
+"theme": "Montage pH-métrique",
+"enonce": "On donne le schéma du montage d'un titrage pH-métrique.",
+"consigne": "À l'aide de la figure, nommer l'élément 4.",
+"donnees": null,
+"fig": {
+"type": "montage",
+"sonde": true,
+"num": [
+[
+"burette",
+1
+],
+[
+"becher",
+2
+],
+[
+"agitateur",
+3
+],
+[
+"sonde",
+4
+],
+[
+"appareil",
+5
+]
+]
+},
+"tableau": null,
+"bonne": "La sonde du pH-mètre",
+"fautes": [
+{
+"r": "La cellule du conductimètre",
+"e": "On mesure ici le pH, pas la conductivité."
+},
+{
+"r": "Le barreau aimanté",
+"e": "Il est au fond du bécher et mélange la solution."
+},
+{
+"r": "Le thermomètre",
+"e": "On mesure ici le pH, pas la température."
+}
+],
+"correction": "La sonde plonge dans la solution. Elle est reliée au pH-mètre, qui affiche le pH.",
+"figCorr": null,
+"notion": "Matériel d'un titrage pH-métrique",
+"variantes": [
+{
+"enonce": "On titre un acide par de la soude avec un suivi pH-métrique.",
+"consigne": "À l'aide de la figure, indiquer ce que contient l'élément 1.",
+"bonne": "La soude",
+"fautes": [
+{
+"r": "L'acide",
+"e": "L'acide est la solution titrée : il est dans le bécher, élément 2."
+},
+{
+"r": "L'eau distillée",
+"e": "On peut en ajouter dans le bécher, pas dans la burette."
+},
+{
+"r": "Un indicateur coloré",
+"e": "Le pH-mètre suffit. Un indicateur coloré se placerait dans le bécher."
+}
+],
+"correction": "L'élément 1 est la burette. Elle contient la solution titrante : la soude."
+}
+]
+},
+{
+"id": "ch3-q409",
+"carte": "ch3-p1-titrages-16",
+"type": "cours",
+"theme": "Avant le titrage",
+"enonce": "Avant un titrage pH-métrique, on plonge la sonde dans des solutions de pH connu.",
+"consigne": "Nommer cette étape.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "L'étalonnage du pH-mètre",
+"fautes": [
+{
+"r": "La dilution de la solution",
+"e": "Aucune solution n'est diluée à cette étape."
+},
+{
+"r": "Le rinçage de la sonde",
+"e": "On rince la sonde avec de l'eau distillée."
+},
+{
+"r": "Le repérage de l'équivalence",
+"e": "Le titrage n'a pas encore commencé."
+}
+],
+"correction": "On règle l'appareil avec des solutions dont le pH est connu : c'est l'étalonnage.",
+"figCorr": null,
+"notion": "Préparer le pH-mètre",
+"variantes": [
+{
+"enonce": "On ajoute de l'eau distillée dans le bécher pour que la sonde du pH-mètre trempe bien.",
+"consigne": "Indiquer l'effet de cet ajout sur le volume équivalent.",
+"bonne": "Il ne change pas.",
+"fautes": [
+{
+"r": "Il augmente.",
+"e": "La quantité de matière à titrer ne change pas."
+},
+{
+"r": "Il diminue.",
+"e": "La quantité de matière à titrer ne change pas."
+},
+{
+"r": "Il devient impossible à mesurer.",
+"e": "Le saut de pH est toujours visible."
+}
+],
+"correction": "L'eau ajoutée ne change pas la quantité de matière titrée : le volume équivalent est le même."
+}
+]
+},
+{
+"id": "ch3-q410",
+"carte": "ch3-p1-titrages-10",
+"type": "raison",
+"theme": "Conduite du titrage",
+"enonce": "Lors d'un titrage pH-métrique, on verse la solution titrante mL par mL. Près de l'équivalence, on verse de plus petits volumes.",
+"consigne": "Justifier ce choix.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Le pH varie très vite : il faut plus de points.",
+"fautes": [
+{
+"r": "Le pH ne varie plus : il faut attendre plus longtemps.",
+"e": "C'est l'inverse : le pH varie brusquement près de l'équivalence."
+},
+{
+"r": "La burette est presque vide : il faut l'économiser.",
+"e": "Ce n'est pas la raison : on peut remplir la burette."
+},
+{
+"r": "La réaction devient lente : il faut lui laisser du temps.",
+"e": "La réaction support est rapide pendant tout le titrage."
+}
+],
+"correction": "Avec des points rapprochés, on repère plus précisément le saut de pH, donc le volume équivalent.",
+"figCorr": null,
+"notion": "Resserrer les ajouts près de l'équivalence",
+"variantes": [
+{
+"enonce": "Un élève a versé la solution titrante de 5 mL en 5 mL pendant tout le titrage pH-métrique.",
+"consigne": "Indiquer la conséquence.",
+"bonne": "Le volume équivalent est connu avec peu de précision.",
+"fautes": [
+{
+"r": "Le volume équivalent est plus grand que prévu.",
+"e": "Le volume équivalent ne dépend pas de la façon de verser."
+},
+{
+"r": "Le pH mesuré à chaque ajout est faux.",
+"e": "Le pH mesuré est correct, mais il y a trop peu de points."
+},
+{
+"r": "La réaction support n'est plus totale.",
+"e": "La réaction reste totale."
+}
+],
+"correction": "Avec trop peu de points, on ne sait pas où se trouve exactement le saut de pH."
+}
+]
+},
+{
+"id": "ch3-q406",
+"carte": "ch3-p1-titrages-10",
+"type": "raison",
+"theme": "Lecture d'une courbe",
+"enonce": "On a suivi un titrage avec un pH-mètre.",
+"consigne": "À l'aide de la figure, indiquer si l'espèce titrée est acide ou basique. Justifier.",
+"donnees": null,
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.12,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"neutre": true
+},
+"tableau": null,
+"bonne": "Acide, car le pH initial est inférieur à 7.",
+"fautes": [
+{
+"r": "Basique, car le pH final est supérieur à 7.",
+"e": "Le pH final dépend de la solution titrante, versée en excès."
+},
+{
+"r": "Basique, car le pH augmente.",
+"e": "Le pH augmente parce qu'on verse une base."
+},
+{
+"r": "Acide, car le pH final est supérieur à 7.",
+"e": "La conclusion est juste, mais c'est le pH initial qui renseigne directement sur l'espèce titrée."
+}
+],
+"correction": "Au début, le bécher contient seulement l'espèce titrée. Le pH initial vaut environ 2,9 : elle est acide.",
+"figCorr": null,
+"notion": "Reconnaître l'espèce titrée sur la courbe",
+"variantes": [
+{
+"fig": {
+"type": "phm",
+"pKA": 9.2,
+"Ca": 0.12,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"base": true,
+"neutre": true
+},
+"bonne": "Basique, car le pH initial est supérieur à 7.",
+"fautes": [
+{
+"r": "Acide, car le pH final est inférieur à 7.",
+"e": "Le pH final dépend de la solution titrante, versée en excès."
+},
+{
+"r": "Acide, car le pH diminue.",
+"e": "Le pH diminue parce qu'on verse un acide."
+},
+{
+"r": "Basique, car le pH final est inférieur à 7.",
+"e": "La conclusion est juste, mais c'est le pH initial qui renseigne directement sur l'espèce titrée."
+}
+],
+"correction": "Au début, le bécher contient seulement l'espèce titrée. Le pH initial vaut environ 11,1 : elle est basique."
+}
+]
+},
+{
+"id": "ch3-q405",
+"carte": "ch3-p1-titrages-10",
+"type": "schema",
+"theme": "Allure de la courbe",
+"enonce": "On titre un acide par une base. Le pH à l'équivalence est égal à 7.",
+"consigne": "Choisir la courbe du pH en fonction du volume versé.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "allure",
+"petit": true,
+"mode": "fort"
+},
+"fautes": [
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "faible"
+},
+"e": "Le pH à l'équivalence est supérieur à 7 : c'est le titrage d'un acide faible."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "baseforte"
+},
+"e": "Le pH diminue : c'est une base qui est titrée."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "basefaible"
+},
+"e": "Le pH diminue : c'est une base qui est titrée."
+}
+],
+"correction": "Le bécher contient un acide : le pH part d'une valeur faible et augmente. L'énoncé indique un pH égal à 7 à l'équivalence.",
+"figCorr": null,
+"notion": "Reconnaître une courbe de titrage",
+"variantes": [
+{
+"enonce": "On titre une base par un acide. Le pH à l'équivalence est inférieur à 7.",
+"bonne": {
+"type": "allure",
+"petit": true,
+"mode": "basefaible"
+},
+"fautes": [
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "faible"
+},
+"e": "Le pH part d'une valeur acide : c'est un acide qui est titré."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "baseforte"
+},
+"e": "Le pH à l'équivalence est égal à 7 : c'est le titrage d'une base forte."
+},
+{
+"r": {
+"type": "allure",
+"petit": true,
+"mode": "fort"
+},
+"e": "Le pH augmente : c'est un acide qui est titré."
+}
+],
+"correction": "Le bécher contient une base : le pH part d'une valeur supérieure à 7 et diminue. L'énoncé indique un pH inférieur à 7 à l'équivalence."
+}
+]
+},
+{
+"id": "ch3-q401",
+"carte": "ch3-p1-titrages-10",
+"type": "cours",
+"theme": "Méthode",
+"enonce": "On a tracé la courbe du pH en fonction du volume V versé.",
+"consigne": "Indiquer où se trouve l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Dans le saut de pH",
+"fautes": [
+{
+"r": "Au début de la courbe",
+"e": "Au début, on n'a pas encore versé de solution titrante."
+},
+{
+"r": "À la fin de la courbe",
+"e": "À la fin, la solution titrante est en excès."
+},
+{
+"r": "Toujours à pH = 7",
+"e": "Le pH à l'équivalence dépend de l'espèce titrée."
+}
+],
+"correction": "Autour de l'équivalence, le pH varie brusquement : c'est le saut de pH.",
+"figCorr": null,
+"notion": "Repérer l'équivalence par pH-métrie",
+"variantes": [
+{
+"enonce": "On a tracé la courbe du pH en fonction du volume V versé. On veut déterminer précisément le volume équivalent.",
+"consigne": "Citer deux méthodes possibles.",
+"bonne": "Les tangentes parallèles et la courbe dérivée",
+"fautes": [
+{
+"r": "Les tangentes parallèles et l'intersection de deux droites",
+"e": "L'intersection de deux droites sert pour un titrage conductimétrique."
+},
+{
+"r": "La courbe dérivée et la droite d'étalonnage",
+"e": "Une droite d'étalonnage sert pour un dosage par étalonnage, sans réaction."
+},
+{
+"r": "La courbe dérivée et la loi de Kohlrausch",
+"e": "La loi de Kohlrausch concerne la conductivité."
+}
+],
+"correction": "On utilise la méthode des tangentes parallèles, ou le maximum de la courbe dérivée."
+}
+]
+},
+{
+"id": "ch3-q404",
+"carte": "ch3-p1-titrages-11",
+"type": "cours",
+"theme": "Méthode des tangentes",
+"enonce": "Pour trouver l'équivalence, on trace deux tangentes T₁ et T₂, de part et d'autre du saut de pH.",
+"consigne": "Donner la condition que doivent respecter T₁ et T₂.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elles sont parallèles.",
+"fautes": [
+{
+"r": "Elles sont perpendiculaires.",
+"e": "On trace deux tangentes de même pente."
+},
+{
+"r": "Elles sont horizontales.",
+"e": "Elles suivent la pente de la courbe, qui n'est pas forcément nulle."
+},
+{
+"r": "Elles se coupent à l'équivalence.",
+"e": "C'est la méthode des deux droites, en conductimétrie."
+}
+],
+"correction": "On trace deux tangentes parallèles, puis une troisième droite à égale distance des deux.",
+"figCorr": null,
+"notion": "Méthode des tangentes",
+"variantes": [
+{
+"enonce": "On a tracé deux tangentes parallèles T₁ et T₂, de part et d'autre du saut de pH.",
+"consigne": "Donner l'étape suivante.",
+"bonne": "Tracer la parallèle située à égale distance de T₁ et T₂.",
+"fautes": [
+{
+"r": "Lire le point où T₁ et T₂ se coupent.",
+"e": "T₁ et T₂ sont parallèles : elles ne se coupent pas."
+},
+{
+"r": "Lire le point où T₁ touche la courbe.",
+"e": "Ce point est avant l'équivalence."
+},
+{
+"r": "Tracer la droite horizontale qui passe par pH = 7.",
+"e": "Le pH à l'équivalence n'est pas toujours égal à 7."
+}
+],
+"correction": "Cette parallèle coupe la courbe au point équivalent E. On lit alors le volume équivalent en abscisse."
+}
+]
+},
+{
+"id": "ch3-q402",
+"carte": "ch3-p1-titrages-11",
+"type": "schema",
+"theme": "Méthode des tangentes",
+"enonce": "On a titré un acide par de la soude. Les tangentes T₁ et T₂ sont parallèles. T₃ est à égale distance des deux.",
+"consigne": "À l'aide de la figure, déterminer le volume équivalent V_(E).",
+"donnees": null,
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.12,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"tan": true
+},
+"tableau": null,
+"bonne": "V_(E) = 12,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 20,0 mL",
+"e": "C'est la fin des mesures. L'équivalence est au milieu du saut de pH."
+},
+{
+"r": "V_(E) = 6,0 mL",
+"e": "C'est la moitié du volume équivalent."
+},
+{
+"r": "V_(E) = 14,0 mL",
+"e": "Regarde le point où T₃ coupe la courbe, puis lis son abscisse."
+}
+],
+"correction": "T₃ coupe la courbe au point équivalent E. On lit son abscisse : V_(E) = 12,0 mL.",
+"figCorr": null,
+"notion": "Lire le volume équivalent (tangentes)",
+"variantes": [
+{
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.14,
+"Va": 10,
+"Cb": 0.1,
+"x": 25,
+"E": 14,
+"tan": true
+},
+"bonne": "V_(E) = 14,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 25,0 mL",
+"e": "C'est la fin des mesures. L'équivalence est au milieu du saut de pH."
+},
+{
+"r": "V_(E) = 7,0 mL",
+"e": "C'est la moitié du volume équivalent."
+},
+{
+"r": "V_(E) = 16,0 mL",
+"e": "Regarde le point où T₃ coupe la courbe, puis lis son abscisse."
+}
+],
+"correction": "T₃ coupe la courbe au point équivalent E. On lit son abscisse : V_(E) = 14,0 mL."
+},
+{
+"enonce": "On a titré une base par un acide. Les tangentes T₁ et T₂ sont parallèles. T₃ est à égale distance des deux.",
+"fig": {
+"type": "phm",
+"pKA": 9.2,
+"Ca": 0.1,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 10,
+"tan": true,
+"base": true
+},
+"bonne": "V_(E) = 10,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 20,0 mL",
+"e": "C'est la fin des mesures. L'équivalence est au milieu du saut de pH."
+},
+{
+"r": "V_(E) = 5,0 mL",
+"e": "C'est la moitié du volume équivalent."
+},
+{
+"r": "V_(E) = 12,0 mL",
+"e": "Regarde le point où T₃ coupe la courbe, puis lis son abscisse."
+}
+],
+"correction": "T₃ coupe la courbe au point équivalent E. On lit son abscisse : V_(E) = 10,0 mL."
+}
+]
+},
+{
+"id": "ch3-q403",
+"carte": "ch3-p1-titrages-10",
+"type": "schema",
+"theme": "Courbe dérivée",
+"enonce": "On a titré un acide par de la soude. Un logiciel a tracé la dérivée du pH par rapport au volume V.",
+"consigne": "À l'aide de la figure, déterminer le volume équivalent V_(E).",
+"donnees": null,
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.12,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"der": true
+},
+"tableau": null,
+"bonne": "V_(E) = 12,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 20,0 mL",
+"e": "C'est la fin des mesures."
+},
+{
+"r": "V_(E) = 6,0 mL",
+"e": "La dérivée est très faible à cet endroit : le pH varie lentement."
+},
+{
+"r": "V_(E) = 15,0 mL",
+"e": "Lis l'abscisse du sommet de la courbe dérivée."
+}
+],
+"correction": "Le pH varie le plus vite à l'équivalence : la dérivée y est maximale. On lit V_(E) = 12,0 mL.",
+"figCorr": null,
+"notion": "Lire le volume équivalent (dérivée)",
+"variantes": [
+{
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.08,
+"Va": 10,
+"Cb": 0.1,
+"x": 16,
+"E": 8,
+"der": true
+},
+"bonne": "V_(E) = 8,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 16,0 mL",
+"e": "C'est la fin des mesures."
+},
+{
+"r": "V_(E) = 4,0 mL",
+"e": "La dérivée est très faible à cet endroit : le pH varie lentement."
+},
+{
+"r": "V_(E) = 11,0 mL",
+"e": "Lis l'abscisse du sommet de la courbe dérivée."
+}
+],
+"correction": "Le pH varie le plus vite à l'équivalence : la dérivée y est maximale. On lit V_(E) = 8,0 mL."
+},
+{
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.15,
+"Va": 10,
+"Cb": 0.1,
+"x": 25,
+"E": 15,
+"der": true
+},
+"bonne": "V_(E) = 15,0 mL",
+"fautes": [
+{
+"r": "V_(E) = 25,0 mL",
+"e": "C'est la fin des mesures."
+},
+{
+"r": "V_(E) = 7,5 mL",
+"e": "La dérivée est très faible à cet endroit : le pH varie lentement."
+},
+{
+"r": "V_(E) = 18,0 mL",
+"e": "Lis l'abscisse du sommet de la courbe dérivée."
+}
+],
+"correction": "Le pH varie le plus vite à l'équivalence : la dérivée y est maximale. On lit V_(E) = 15,0 mL."
+}
+]
+},
+{
+"id": "ch3-q414",
+"carte": "ch3-p1-titrages-10",
+"type": "raison",
+"theme": "Tableau de mesures",
+"enonce": "On titre un acide par de la soude et on relève le pH après chaque ajout.",
+"consigne": "À l'aide du tableau, encadrer le volume équivalent V_(E).",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"V (mL)",
+"pH"
+],
+"lignes": [
+[
+"10,0",
+"5,5"
+],
+[
+"11,0",
+"5,8"
+],
+[
+"11,8",
+"6,6"
+],
+[
+"12,2",
+"11,0"
+],
+[
+"13,0",
+"11,6"
+],
+[
+"14,0",
+"11,9"
+]
+]
+},
+"bonne": "Entre 11,8 mL et 12,2 mL",
+"fautes": [
+{
+"r": "Entre 10,0 mL et 11,0 mL",
+"e": "Le pH passe seulement de 5,5 à 5,8. Cherche la plus grande variation."
+},
+{
+"r": "Entre 11,0 mL et 11,8 mL",
+"e": "Le pH passe seulement de 5,8 à 6,6. Cherche la plus grande variation."
+},
+{
+"r": "Entre 12,2 mL et 13,0 mL",
+"e": "Le pH passe seulement de 11,0 à 11,6. Cherche la plus grande variation."
+},
+{
+"r": "Entre 13,0 mL et 14,0 mL",
+"e": "Le pH passe seulement de 11,6 à 11,9. Cherche la plus grande variation."
+}
+],
+"correction": "Entre 11,8 mL et 12,2 mL, le pH passe de 6,6 à 11,0 : c'est le saut de pH, qui contient l'équivalence.",
+"figCorr": null,
+"notion": "Encadrer le volume équivalent",
+"variantes": [
+{
+"tableau": {
+"tete": [
+"V (mL)",
+"pH"
+],
+"lignes": [
+[
+"6,0",
+"5,3"
+],
+[
+"7,0",
+"5,6"
+],
+[
+"7,8",
+"6,4"
+],
+[
+"8,2",
+"11,0"
+],
+[
+"9,0",
+"11,7"
+],
+[
+"10,0",
+"12,0"
+]
+]
+},
+"bonne": "Entre 7,8 mL et 8,2 mL",
+"fautes": [
+{
+"r": "Entre 6,0 mL et 7,0 mL",
+"e": "Le pH passe seulement de 5,3 à 5,6. Cherche la plus grande variation."
+},
+{
+"r": "Entre 7,0 mL et 7,8 mL",
+"e": "Le pH passe seulement de 5,6 à 6,4. Cherche la plus grande variation."
+},
+{
+"r": "Entre 8,2 mL et 9,0 mL",
+"e": "Le pH passe seulement de 11,0 à 11,7. Cherche la plus grande variation."
+},
+{
+"r": "Entre 9,0 mL et 10,0 mL",
+"e": "Le pH passe seulement de 11,7 à 12,0. Cherche la plus grande variation."
+}
+],
+"correction": "Entre 7,8 mL et 8,2 mL, le pH passe de 6,4 à 11,0 : c'est le saut de pH, qui contient l'équivalence."
+},
+{
+"tableau": {
+"tete": [
+"V (mL)",
+"pH"
+],
+"lignes": [
+[
+"13,0",
+"5,6"
+],
+[
+"14,0",
+"5,9"
+],
+[
+"14,8",
+"6,7"
+],
+[
+"15,2",
+"10,9"
+],
+[
+"16,0",
+"11,6"
+],
+[
+"17,0",
+"11,9"
+]
+]
+},
+"bonne": "Entre 14,8 mL et 15,2 mL",
+"fautes": [
+{
+"r": "Entre 13,0 mL et 14,0 mL",
+"e": "Le pH passe seulement de 5,6 à 5,9. Cherche la plus grande variation."
+},
+{
+"r": "Entre 14,0 mL et 14,8 mL",
+"e": "Le pH passe seulement de 5,9 à 6,7. Cherche la plus grande variation."
+},
+{
+"r": "Entre 15,2 mL et 16,0 mL",
+"e": "Le pH passe seulement de 10,9 à 11,6. Cherche la plus grande variation."
+},
+{
+"r": "Entre 16,0 mL et 17,0 mL",
+"e": "Le pH passe seulement de 11,6 à 11,9. Cherche la plus grande variation."
+}
+],
+"correction": "Entre 14,8 mL et 15,2 mL, le pH passe de 6,7 à 10,9 : c'est le saut de pH, qui contient l'équivalence."
+}
+]
+},
+{
+"id": "ch3-q407",
+"carte": "ch3-p1-titrages-10",
+"type": "schema",
+"theme": "Point équivalent",
+"enonce": "On a titré un acide par de la soude. Le point équivalent E est placé sur la courbe.",
+"consigne": "À l'aide de la figure, lire les coordonnées du point E.",
+"donnees": null,
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.12,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"pt": true
+},
+"tableau": null,
+"bonne": "V_(E) = 12,0 mL et pH_(E) = 8,8",
+"fautes": [
+{
+"r": "V_(E) = 12,0 mL et pH_(E) = 7,0",
+"e": "Le pH à l'équivalence n'est pas toujours égal à 7 : il faut le lire."
+},
+{
+"r": "V_(E) = 8,8 mL et pH_(E) = 12,0",
+"e": "Tu as échangé les deux axes : le volume se lit en abscisse et le pH en ordonnée."
+},
+{
+"r": "V_(E) = 20,0 mL et pH_(E) = 12,4",
+"e": "Ce sont les coordonnées du dernier point de la courbe."
+}
+],
+"correction": "On lit l'abscisse V_(E) = 12,0 mL et l'ordonnée pH_(E) ≈ 8,8.",
+"figCorr": null,
+"notion": "Coordonnées du point équivalent",
+"variantes": [
+{
+"enonce": "On a titré une base par un acide. Le point équivalent E est placé sur la courbe.",
+"fig": {
+"type": "phm",
+"pKA": 9.2,
+"Ca": 0.09,
+"Va": 10,
+"Cb": 0.1,
+"x": 16,
+"E": 9,
+"pt": true,
+"base": true
+},
+"bonne": "V_(E) = 9,0 mL et pH_(E) = 5,3",
+"fautes": [
+{
+"r": "V_(E) = 9,0 mL et pH_(E) = 7,0",
+"e": "Le pH à l'équivalence n'est pas toujours égal à 7 : il faut le lire."
+},
+{
+"r": "V_(E) = 5,3 mL et pH_(E) = 9,0",
+"e": "Tu as échangé les deux axes : le volume se lit en abscisse et le pH en ordonnée."
+},
+{
+"r": "V_(E) = 16,0 mL et pH_(E) = 1,6",
+"e": "Ce sont les coordonnées du dernier point de la courbe."
+}
+],
+"correction": "On lit l'abscisse V_(E) = 9,0 mL et l'ordonnée pH_(E) ≈ 5,3."
+},
+{
+"fig": {
+"type": "phm",
+"pKA": 3.9,
+"Ca": 0.14,
+"Va": 10,
+"Cb": 0.1,
+"x": 25,
+"E": 14,
+"pt": true
+},
+"bonne": "V_(E) = 14,0 mL et pH_(E) = 8,3",
+"fautes": [
+{
+"r": "V_(E) = 14,0 mL et pH_(E) = 7,0",
+"e": "Le pH à l'équivalence n'est pas toujours égal à 7 : il faut le lire."
+},
+{
+"r": "V_(E) = 8,3 mL et pH_(E) = 14,0",
+"e": "Tu as échangé les deux axes : le volume se lit en abscisse et le pH en ordonnée."
+},
+{
+"r": "V_(E) = 25,0 mL et pH_(E) = 12,5",
+"e": "Ce sont les coordonnées du dernier point de la courbe."
+}
+],
+"correction": "On lit l'abscisse V_(E) = 14,0 mL et l'ordonnée pH_(E) ≈ 8,3."
+}
+]
+},
+{
+"id": "ch3-q415",
+"carte": "ch3-p1-titrages-12",
+"type": "raison",
+"theme": "Avis d'un élève",
+"enonce": "Un élève titre l'acide éthanoïque par de la soude. Il écrit : « L'équivalence est au point de pH égal à 7. »",
+"consigne": "Choisir le commentaire correct.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C'est faux : l'équivalence se repère au saut de pH.",
+"fautes": [
+{
+"r": "C'est vrai : à l'équivalence, le mélange est toujours neutre.",
+"e": "Le pH à l'équivalence dépend de l'espèce titrée."
+},
+{
+"r": "C'est vrai, mais seulement si la soude est diluée.",
+"e": "Diluer la soude ne rend pas le mélange neutre à l'équivalence."
+},
+{
+"r": "C'est faux : l'équivalence est au pH le plus élevé.",
+"e": "Le pH le plus élevé est à la fin, quand la soude est en excès."
+}
+],
+"correction": "À l'équivalence, le mélange contient CH₃COO⁻, qui est une base : le pH est supérieur à 7.",
+"figCorr": null,
+"notion": "Discuter une affirmation sur le titrage",
+"variantes": [
+{
+"enonce": "Un élève réalise un titrage pH-métrique. Il écrit : « Il faut absolument ajouter un indicateur coloré. »",
+"bonne": "C'est faux : le pH-mètre suffit pour repérer l'équivalence.",
+"fautes": [
+{
+"r": "C'est vrai : sans indicateur, la réaction n'a pas lieu.",
+"e": "L'indicateur coloré n'est pas le réactif titrant."
+},
+{
+"r": "C'est vrai : l'indicateur permet d'étalonner le pH-mètre.",
+"e": "On étalonne le pH-mètre avec des solutions de pH connu."
+},
+{
+"r": "C'est faux : il faut l'ajouter dans la burette.",
+"e": "S'il est utilisé, il va dans le bécher. Mais il n'est pas nécessaire ici."
+}
+],
+"correction": "La courbe du pH montre le saut de pH : elle suffit pour trouver le volume équivalent."
+}
+]
+},
+{
+"id": "ch3-q412",
+"carte": "ch3-p1-titrages-05",
+"type": "raison",
+"theme": "Concentration de la soude",
+"enonce": "On titre un acide par de la soude. Le volume équivalent est 16,0 mL. On recommence avec une soude deux fois plus concentrée.",
+"consigne": "Prévoir le nouveau volume équivalent.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "8,0 mL",
+"fautes": [
+{
+"r": "32,0 mL",
+"e": "La soude est plus concentrée : il faut en verser moins."
+},
+{
+"r": "16,0 mL",
+"e": "La quantité d'ions HO⁻ à verser est la même, mais elle est contenue dans un volume plus petit."
+},
+{
+"r": "4,0 mL",
+"e": "Le volume est divisé par 2, pas par 4."
+}
+],
+"correction": "La quantité C_(B) × V_(E) à verser est la même. Si C_(B) est multipliée par 2, V_(E) est divisé par 2.",
+"figCorr": null,
+"notion": "Modifier les conditions d'un titrage",
+"variantes": [
+{
+"theme": "Dilution de l'acide",
+"enonce": "On titre 10,0 mL d'un acide par de la soude. Le volume équivalent est 12,0 mL. On recommence avec 10,0 mL du même acide, dilué deux fois.",
+"bonne": "6,0 mL",
+"fautes": [
+{
+"r": "24,0 mL",
+"e": "L'acide est moins concentré : il faut verser moins de soude."
+},
+{
+"r": "12,0 mL",
+"e": "Le volume prélevé est le même, mais il contient deux fois moins d'acide."
+},
+{
+"r": "3,0 mL",
+"e": "La quantité d'acide est divisée par 2, pas par 4."
+}
+],
+"correction": "La prise d'essai contient deux fois moins d'acide : il faut deux fois moins de soude."
+}
+]
+},
+{
+"id": "ch3-q408",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Vinaigre dilué",
+"enonce": "On titre un vinaigre dilué par de la soude. Les réactifs réagissent un pour un.<br>V_(A) = 10,0 mL ; C_(B) = 0,10 mol·L⁻¹.",
+"consigne": "À l'aide de la figure, calculer la concentration C_(A) en acide éthanoïque.",
+"donnees": null,
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.14,
+"Va": 10,
+"Cb": 0.1,
+"x": 25,
+"E": 14,
+"pt": true
+},
+"tableau": null,
+"bonne": "C_(A) = 0,14 mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 7,1 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = 0,25 mol·L⁻¹",
+"e": "Tu as utilisé le dernier volume versé. Il faut lire le volume équivalent."
+},
+{
+"r": "C_(A) = 5,8 × 10⁻² mol·L⁻¹",
+"e": "On divise par le volume de la prise d'essai V_(A), pas par le volume total."
+}
+],
+"correction": "On lit V_(E) = 14,0 mL. À l'équivalence, C_(A) × V_(A) = C_(B) × V_(E). Donc C_(A) = {0,10 × 14,0|10,0} = 0,14 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration à partir d'une courbe de pH",
+"variantes": [
+{
+"theme": "Lait",
+"enonce": "On titre l'acide lactique d'un lait dilué par de la soude. Les réactifs réagissent un pour un.<br>V_(A) = 20,0 mL ; C_(B) = 5,0 × 10⁻² mol·L⁻¹.",
+"consigne": "À l'aide de la figure, calculer la concentration C_(A) en acide lactique.",
+"fig": {
+"type": "phm",
+"pKA": 3.9,
+"Ca": 0.02,
+"Va": 20,
+"Cb": 0.05,
+"x": 16,
+"E": 8,
+"pt": true
+},
+"bonne": "C_(A) = 2,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 0,13 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = 4,0 × 10⁻² mol·L⁻¹",
+"e": "Tu as utilisé le dernier volume versé. Il faut lire le volume équivalent."
+},
+{
+"r": "C_(A) = 1,4 × 10⁻² mol·L⁻¹",
+"e": "On divise par le volume de la prise d'essai V_(A), pas par le volume total."
+}
+],
+"correction": "On lit V_(E) = 8,0 mL. À l'équivalence, C_(A) × V_(A) = C_(B) × V_(E). Donc C_(A) = {5,0 × 10⁻² × 8,0|20,0} = 2,0 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Nettoyant ménager",
+"enonce": "On titre l'ammoniac d'un nettoyant dilué par de l'acide chlorhydrique. Les réactifs réagissent un pour un.<br>V_(A) = 10,0 mL ; C_(B) = 0,20 mol·L⁻¹.",
+"consigne": "À l'aide de la figure, calculer la concentration C_(A) en ammoniac.",
+"fig": {
+"type": "phm",
+"pKA": 9.2,
+"Ca": 0.24,
+"Va": 10,
+"Cb": 0.2,
+"x": 20,
+"E": 12,
+"pt": true,
+"base": true
+},
+"bonne": "C_(A) = 0,24 mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 0,17 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = 0,40 mol·L⁻¹",
+"e": "Tu as utilisé le dernier volume versé. Il faut lire le volume équivalent."
+},
+{
+"r": "C_(A) = 0,11 mol·L⁻¹",
+"e": "On divise par le volume de la prise d'essai V_(A), pas par le volume total."
+}
+],
+"correction": "On lit V_(E) = 12,0 mL. À l'équivalence, C_(A) × V_(A) = C_(B) × V_(E). Donc C_(A) = {0,20 × 12,0|10,0} = 0,24 mol·L⁻¹."
+}
+]
+}
+]
+},
+{
+"titre": "Titrage colorimétrique",
+"questions": [
+{
+"id": "ch3-q501",
+"carte": "ch3-p1-titrages-09",
+"type": "cours",
+"theme": "Méthode",
+"enonce": "On réalise un titrage colorimétrique.",
+"consigne": "Indiquer comment repérer l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Par un changement de couleur qui persiste",
+"fautes": [
+{
+"r": "Par un changement de couleur qui disparaît en agitant",
+"e": "Si la couleur disparaît, le réactif titrant réagit encore : l'équivalence n'est pas atteinte."
+},
+{
+"r": "Par un changement de couleur dans la burette",
+"e": "On observe la solution du bécher."
+},
+{
+"r": "Par l'intersection de deux droites",
+"e": "C'est la méthode d'un titrage conductimétrique."
+}
+],
+"correction": "À l'équivalence, la couleur change dans le bécher, et ce changement persiste quand on agite.",
+"figCorr": null,
+"notion": "Repérer l'équivalence par la couleur",
+"variantes": [
+{
+"enonce": "On veut repérer avec précision l'équivalence d'un titrage colorimétrique.",
+"consigne": "Indiquer comment verser la solution titrante près de l'équivalence.",
+"bonne": "Goutte à goutte",
+"fautes": [
+{
+"r": "Le plus vite possible",
+"e": "On dépasserait l'équivalence sans s'en rendre compte."
+},
+{
+"r": "De 5 mL en 5 mL",
+"e": "Le volume équivalent ne serait pas connu avec précision."
+},
+{
+"r": "En une seule fois",
+"e": "On ne pourrait pas voir à quel volume la couleur change."
+}
+],
+"correction": "Une seule goutte suffit à changer la couleur : on détermine le volume équivalent à la goutte près."
+}
+]
+},
+{
+"id": "ch3-q507",
+"carte": "ch3-p1-titrages-09",
+"type": "raison",
+"theme": "Ions fer (II)",
+"enonce": "On titre des ions Fe²⁺ par des ions permanganate :<br>5 Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq)) → 5 Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ))<br>MnO₄⁻ est violet. Les autres espèces sont incolores ou très peu colorées. Avant l'équivalence, la solution du bécher n'est pas violette.",
+"consigne": "Expliquer cette observation.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "MnO₄⁻ est limitant : il disparaît dès qu'il est versé.",
+"fautes": [
+{
+"r": "MnO₄⁻ est en excès : il se mélange à la solution.",
+"e": "S'il était en excès, la solution serait violette."
+},
+{
+"r": "Fe²⁺ est limitant : il a déjà disparu.",
+"e": "Avant l'équivalence, il reste des ions Fe²⁺."
+},
+{
+"r": "MnO₄⁻ n'a pas encore commencé à réagir.",
+"e": "La réaction a lieu dès la première goutte versée."
+}
+],
+"correction": "Avant l'équivalence, les ions Fe²⁺ sont en excès et consomment tous les ions MnO₄⁻ versés.",
+"figCorr": null,
+"notion": "Couleur avant et après l'équivalence",
+"variantes": [
+{
+"theme": "Acide oxalique",
+"enonce": "On titre l'acide oxalique par des ions permanganate :<br>5 H₂C₂O₄_((aq)) + 2 MnO₄⁻_((aq)) + 6 H⁺_((aq)) → 10 CO₂_((g)) + 2 Mn²⁺_((aq)) + 8 H₂O_((ℓ))<br>MnO₄⁻ est violet. Les autres espèces sont incolores ou très peu colorées. Juste après l'équivalence, la solution devient violette.",
+"bonne": "L'acide oxalique a disparu : MnO₄⁻ ne réagit plus.",
+"fautes": [
+{
+"r": "L'acide oxalique est en excès : il devient violet.",
+"e": "Il a disparu à l'équivalence, et il est incolore."
+},
+{
+"r": "MnO₄⁻ est limitant : il se transforme en Mn²⁺.",
+"e": "C'est le cas avant l'équivalence : la solution est alors incolore."
+},
+{
+"r": "Mn²⁺ est violet : il s'accumule dans le bécher.",
+"e": "C'est MnO₄⁻ qui est violet."
+}
+],
+"correction": "Après l'équivalence, MnO₄⁻ est en excès : sa couleur violette persiste."
+}
+]
+},
+{
+"id": "ch3-q506",
+"carte": "ch3-p1-titrages-09",
+"type": "raison",
+"theme": "Ions fer (II)",
+"enonce": "On titre des ions Fe²⁺ par des ions permanganate :<br>5 Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq)) → 5 Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ))<br>MnO₄⁻ est violet. Les autres espèces sont incolores ou très peu colorées.",
+"consigne": "Indiquer comment repérer l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La solution du bécher devient violette et le reste.",
+"fautes": [
+{
+"r": "La solution du bécher passe du violet à l'incolore.",
+"e": "MnO₄⁻ est versé avec la burette : il n'est pas dans le bécher au départ."
+},
+{
+"r": "La solution du bécher reste incolore tout le temps.",
+"e": "Après l'équivalence, MnO₄⁻ n'est plus consommé : il colore la solution."
+},
+{
+"r": "La solution de la burette devient incolore.",
+"e": "La burette contient toujours la même solution violette."
+}
+],
+"correction": "Avant l'équivalence, MnO₄⁻ est consommé dès qu'il est versé. Quand Fe²⁺ a disparu, la première goutte en excès colore la solution.",
+"figCorr": null,
+"notion": "Repérage avec une espèce colorée",
+"variantes": [
+{
+"theme": "Diiode",
+"enonce": "On titre du diiode par des ions thiosulfate :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>Le diiode est jaune-brun en solution. Les autres espèces sont incolores.",
+"bonne": "La solution du bécher devient incolore.",
+"fautes": [
+{
+"r": "La solution du bécher devient jaune-brun.",
+"e": "Le diiode est dans le bécher au départ : il disparaît pendant le titrage."
+},
+{
+"r": "La solution du bécher ne change pas.",
+"e": "La seule espèce colorée disparaît : la couleur change."
+},
+{
+"r": "La solution de la burette devient jaune-brun.",
+"e": "La burette contient des ions thiosulfate, incolores."
+}
+],
+"correction": "Le diiode est la seule espèce colorée. Quand il a entièrement réagi, la solution est incolore."
+}
+]
+},
+{
+"id": "ch3-q508",
+"carte": "ch3-p1-titrages-09",
+"type": "cours",
+"theme": "Titrage du diiode",
+"enonce": "On titre du diiode I₂. Près de l'équivalence, la solution est jaune très pâle. On ajoute de l'empois d'amidon, qui devient bleu foncé en présence de diiode.",
+"consigne": "Donner l'intérêt de cet ajout.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "On voit mieux la disparition du diiode.",
+"fautes": [
+{
+"r": "On accélère la réaction du diiode.",
+"e": "L'empois d'amidon n'est pas un catalyseur."
+},
+{
+"r": "On augmente la quantité de diiode.",
+"e": "L'empois d'amidon n'apporte pas de diiode."
+},
+{
+"r": "On augmente le volume équivalent.",
+"e": "La quantité de diiode à titrer ne change pas."
+}
+],
+"correction": "Le jaune pâle est difficile à voir. Le bleu foncé disparaît nettement à l'équivalence.",
+"figCorr": null,
+"notion": "Rôle de l'empois d'amidon",
+"variantes": [
+{
+"enonce": "On titre du diiode I₂ par des ions thiosulfate, avec de l'empois d'amidon. Il est bleu foncé en présence de diiode, et incolore sans diiode.",
+"consigne": "Donner le changement de couleur à l'équivalence.",
+"bonne": "Du bleu foncé à l'incolore",
+"fautes": [
+{
+"r": "De l'incolore au bleu foncé",
+"e": "Le diiode est présent au départ : la solution est d'abord bleu foncé."
+},
+{
+"r": "Du bleu foncé au violet",
+"e": "Sans diiode, l'empois d'amidon est incolore."
+},
+{
+"r": "Du jaune au rouge",
+"e": "L'empois d'amidon n'a pas ces couleurs."
+}
+],
+"correction": "À l'équivalence, le diiode a disparu : la couleur bleu foncé disparaît."
+}
+]
+},
+{
+"id": "ch3-q502",
+"carte": "ch3-p1-titrages-09",
+"type": "cours",
+"theme": "Indicateur coloré",
+"enonce": "On utilise un indicateur coloré acide-base.",
+"consigne": "Le définir.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Une espèce dont les formes acide et basique ont des couleurs différentes",
+"fautes": [
+{
+"r": "Une espèce colorée qui accélère la réaction support du titrage",
+"e": "C'est la définition d'un catalyseur."
+},
+{
+"r": "Une espèce qui donne toujours la même couleur à la solution",
+"e": "Il doit changer de couleur quand le pH varie."
+},
+{
+"r": "Une espèce qui garde le pH de la solution constant",
+"e": "C'est le rôle d'une solution tampon."
+}
+],
+"correction": "Selon le pH, la forme acide ou la forme basique est la plus présente : la couleur change.",
+"figCorr": null,
+"notion": "Définition d'un indicateur coloré",
+"variantes": [
+{
+"theme": "Zone de virage",
+"enonce": "La zone de virage du BBT va de 6,0 à 7,6.",
+"consigne": "Donner la signification de cette zone.",
+"bonne": "Les pH pour lesquels ses deux couleurs se mélangent",
+"fautes": [
+{
+"r": "Les pH pour lesquels il est incolore",
+"e": "Dans cette zone, le BBT est vert : le jaune et le bleu se mélangent."
+},
+{
+"r": "Les pH pour lesquels il ne change jamais de couleur",
+"e": "C'est au contraire la zone où sa couleur change."
+},
+{
+"r": "Les volumes à verser pour qu'il change de couleur",
+"e": "Ce sont des valeurs de pH, pas des volumes."
+}
+],
+"correction": "Dans la zone de virage, les deux formes coexistent : on observe la teinte sensible, ici le vert."
+}
+]
+},
+{
+"id": "ch3-q509",
+"carte": "ch3-p1-titrages-09",
+"type": "cours",
+"theme": "Indicateur coloré",
+"enonce": "Pour un titrage colorimétrique, on ajoute seulement quelques gouttes d'indicateur coloré.",
+"consigne": "Justifier ce choix.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il réagit aussi avec la solution titrante : il fausserait le titrage.",
+"fautes": [
+{
+"r": "Il est lent à réagir : il ralentirait la réaction support.",
+"e": "Un indicateur coloré change de couleur presque aussitôt."
+},
+{
+"r": "Il est coloré : il modifierait l'équation de la réaction.",
+"e": "La réaction support reste la même."
+},
+{
+"r": "Il contient de l'eau : il augmenterait la concentration.",
+"e": "L'eau ne change pas la quantité à titrer."
+}
+],
+"correction": "L'indicateur coloré est lui-même un acide ou une base. En petite quantité, il consomme très peu de solution titrante.",
+"figCorr": null,
+"notion": "Utiliser un indicateur coloré",
+"variantes": [
+{
+"enonce": "On réalise un titrage avec un indicateur coloré.",
+"consigne": "Indiquer où le placer.",
+"bonne": "Dans le bécher, avec la solution titrée",
+"fautes": [
+{
+"r": "Dans la burette, avec la solution titrante",
+"e": "On observe la couleur du bécher : c'est là qu'il doit être."
+},
+{
+"r": "Dans la pipette jaugée, avant la prise d'essai",
+"e": "La pipette sert seulement à mesurer le volume."
+},
+{
+"r": "Dans un second bécher, à côté du premier",
+"e": "Il doit être en contact avec la solution titrée."
+}
+],
+"correction": "Le changement de couleur s'observe dans le bécher : on y met quelques gouttes d'indicateur."
+}
+]
+},
+{
+"id": "ch3-q503",
+"carte": "ch3-p1-titrages-09",
+"type": "raison",
+"theme": "Vinaigre",
+"enonce": "On titre un vinaigre par de la soude. Le pH à l'équivalence est 8,7.",
+"consigne": "À l'aide du tableau, choisir l'indicateur coloré adapté.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Hélianthine",
+"rouge",
+"3,1 – 4,4",
+"jaune"
+],
+[
+"Rouge de méthyle",
+"rouge",
+"4,4 – 6,2",
+"jaune"
+],
+[
+"BBT",
+"jaune",
+"6,0 – 7,6",
+"bleu"
+],
+[
+"Phénolphtaléine",
+"incolore",
+"8,2 – 10,0",
+"rose"
+]
+]
+},
+"bonne": "Phénolphtaléine",
+"fautes": [
+{
+"r": "Hélianthine",
+"e": "Sa zone de virage va de 3,1 à 4,4 : elle ne contient pas 8,7."
+},
+{
+"r": "Rouge de méthyle",
+"e": "Sa zone de virage va de 4,4 à 6,2 : elle ne contient pas 8,7."
+},
+{
+"r": "BBT",
+"e": "Sa zone de virage va de 6,0 à 7,6 : elle ne contient pas 8,7."
+}
+],
+"correction": "La zone de virage doit contenir le pH à l'équivalence. 8,7 est compris entre 8,2 et 10,0.",
+"figCorr": null,
+"notion": "Choisir un indicateur coloré",
+"variantes": [
+{
+"theme": "Ammoniac",
+"enonce": "On titre une solution d'ammoniac par un acide. Le pH à l'équivalence est 5,3.",
+"bonne": "Rouge de méthyle",
+"fautes": [
+{
+"r": "Hélianthine",
+"e": "Sa zone de virage va de 3,1 à 4,4 : elle ne contient pas 5,3."
+},
+{
+"r": "BBT",
+"e": "Sa zone de virage va de 6,0 à 7,6 : elle ne contient pas 5,3."
+},
+{
+"r": "Phénolphtaléine",
+"e": "Sa zone de virage va de 8,2 à 10,0 : elle ne contient pas 5,3."
+}
+],
+"correction": "La zone de virage doit contenir le pH à l'équivalence. 5,3 est compris entre 4,4 et 6,2."
+},
+{
+"theme": "Acide chlorhydrique",
+"enonce": "On titre un acide chlorhydrique par de la soude. Le pH à l'équivalence est 7,0.",
+"bonne": "BBT",
+"fautes": [
+{
+"r": "Hélianthine",
+"e": "Sa zone de virage va de 3,1 à 4,4 : elle ne contient pas 7,0."
+},
+{
+"r": "Rouge de méthyle",
+"e": "Sa zone de virage va de 4,4 à 6,2 : elle ne contient pas 7,0."
+},
+{
+"r": "Phénolphtaléine",
+"e": "Sa zone de virage va de 8,2 à 10,0 : elle ne contient pas 7,0."
+}
+],
+"correction": "La zone de virage doit contenir le pH à l'équivalence. 7,0 est compris entre 6,0 et 7,6."
+},
+{
+"theme": "Pastille digestive",
+"enonce": "On titre les ions hydrogénocarbonate d'une pastille par un acide. Le pH à l'équivalence est 3,9.",
+"bonne": "Hélianthine",
+"fautes": [
+{
+"r": "Rouge de méthyle",
+"e": "Sa zone de virage va de 4,4 à 6,2 : elle ne contient pas 3,9."
+},
+{
+"r": "BBT",
+"e": "Sa zone de virage va de 6,0 à 7,6 : elle ne contient pas 3,9."
+},
+{
+"r": "Phénolphtaléine",
+"e": "Sa zone de virage va de 8,2 à 10,0 : elle ne contient pas 3,9."
+}
+],
+"correction": "La zone de virage doit contenir le pH à l'équivalence. 3,9 est compris entre 3,1 et 4,4."
+}
+]
+},
+{
+"id": "ch3-q504",
+"carte": "ch3-p1-titrages-09",
+"type": "raison",
+"theme": "Acide titré",
+"enonce": "On titre un acide par de la soude. On ajoute dans le bécher l'indicateur suivant : BBT.",
+"consigne": "À l'aide du tableau, prévoir le changement de couleur à l'équivalence.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Indicateur",
+"Teinte acide",
+"Zone de virage",
+"Teinte basique"
+],
+"lignes": [
+[
+"Hélianthine",
+"rouge",
+"3,1 – 4,4",
+"jaune"
+],
+[
+"Rouge de méthyle",
+"rouge",
+"4,4 – 6,2",
+"jaune"
+],
+[
+"BBT",
+"jaune",
+"6,0 – 7,6",
+"bleu"
+],
+[
+"Phénolphtaléine",
+"incolore",
+"8,2 – 10,0",
+"rose"
+]
+]
+},
+"bonne": "Du jaune au bleu",
+"fautes": [
+{
+"r": "Du bleu au jaune",
+"e": "Au départ, le bécher contient un acide : l'indicateur a sa teinte acide."
+},
+{
+"r": "Du jaune au rouge",
+"e": "Lis la teinte finale dans le tableau."
+},
+{
+"r": "Aucun changement",
+"e": "Le pH traverse la zone de virage à l'équivalence : la couleur change."
+}
+],
+"correction": "Avant l'équivalence, l'espèce titrée donne la teinte acide : jaune. Après, c'est la teinte basique : bleu.",
+"figCorr": null,
+"notion": "Prévoir le changement de couleur",
+"variantes": [
+{
+"theme": "Base titrée",
+"enonce": "On titre une base par un acide. On ajoute dans le bécher l'indicateur suivant : rouge de méthyle.",
+"bonne": "Du jaune au rouge",
+"fautes": [
+{
+"r": "Du rouge au jaune",
+"e": "Au départ, le bécher contient une base : l'indicateur a sa teinte basique."
+},
+{
+"r": "Du jaune au bleu",
+"e": "Lis la teinte finale dans le tableau."
+},
+{
+"r": "Aucun changement",
+"e": "Le pH traverse la zone de virage à l'équivalence : la couleur change."
+}
+],
+"correction": "Avant l'équivalence, l'espèce titrée donne la teinte basique : jaune. Après, c'est la teinte acide : rouge."
+},
+{
+"theme": "Vinaigre",
+"enonce": "On titre un vinaigre par de la soude. On ajoute dans le bécher l'indicateur suivant : phénolphtaléine.",
+"bonne": "De l'incolore au rose",
+"fautes": [
+{
+"r": "Du rose à l'incolore",
+"e": "Au départ, le bécher contient un acide : l'indicateur a sa teinte acide."
+},
+{
+"r": "De l'incolore au vert",
+"e": "Lis la teinte finale dans le tableau."
+},
+{
+"r": "Aucun changement",
+"e": "Le pH traverse la zone de virage à l'équivalence : la couleur change."
+}
+],
+"correction": "Avant l'équivalence, l'espèce titrée donne la teinte acide : incolore. Après, c'est la teinte basique : rose."
+}
+]
+},
+{
+"id": "ch3-q505",
+"carte": "ch3-p1-titrages-09",
+"type": "schema",
+"theme": "Courbe et indicateur",
+"enonce": "On veut réaliser avec un indicateur coloré le titrage dont la courbe est donnée. E est le point équivalent.",
+"consigne": "À l'aide de la figure, choisir l'indicateur coloré adapté.",
+"donnees": "La zone de virage de chaque indicateur est entre parenthèses.",
+"fig": {
+"type": "phm",
+"pKA": 4.8,
+"Ca": 0.12,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"pt": true
+},
+"tableau": null,
+"bonne": "Phénolphtaléine (8,2 – 10,0)",
+"fautes": [
+{
+"r": "Hélianthine (3,1 – 4,4)",
+"e": "Le pH à l'équivalence, environ 8,8, n'est pas dans cette zone de virage."
+},
+{
+"r": "Rouge de méthyle (4,4 – 6,2)",
+"e": "Le pH à l'équivalence, environ 8,8, n'est pas dans cette zone de virage."
+},
+{
+"r": "BBT (6,0 – 7,6)",
+"e": "Le pH à l'équivalence, environ 8,8, n'est pas dans cette zone de virage."
+}
+],
+"correction": "On lit un pH à l'équivalence d'environ 8,8. Il est compris entre 8,2 et 10,0.",
+"figCorr": null,
+"notion": "Choisir un indicateur avec la courbe",
+"variantes": [
+{
+"fig": {
+"type": "phm",
+"pKA": 9.2,
+"Ca": 0.12,
+"Va": 10,
+"Cb": 0.1,
+"x": 20,
+"E": 12,
+"pt": true,
+"base": true
+},
+"bonne": "Rouge de méthyle (4,4 – 6,2)",
+"fautes": [
+{
+"r": "Hélianthine (3,1 – 4,4)",
+"e": "Le pH à l'équivalence, environ 5,2, n'est pas dans cette zone de virage."
+},
+{
+"r": "BBT (6,0 – 7,6)",
+"e": "Le pH à l'équivalence, environ 5,2, n'est pas dans cette zone de virage."
+},
+{
+"r": "Phénolphtaléine (8,2 – 10,0)",
+"e": "Le pH à l'équivalence, environ 5,2, n'est pas dans cette zone de virage."
+}
+],
+"correction": "On lit un pH à l'équivalence d'environ 5,2. Il est compris entre 4,4 et 6,2."
+},
+{
+"fig": {
+"type": "phm",
+"pKA": -3,
+"Ca": 0.09,
+"Va": 10,
+"Cb": 0.1,
+"x": 16,
+"E": 9,
+"pt": true
+},
+"bonne": "BBT (6,0 – 7,6)",
+"fautes": [
+{
+"r": "Hélianthine (3,1 – 4,4)",
+"e": "Le pH à l'équivalence, environ 7,0, n'est pas dans cette zone de virage."
+},
+{
+"r": "Rouge de méthyle (4,4 – 6,2)",
+"e": "Le pH à l'équivalence, environ 7,0, n'est pas dans cette zone de virage."
+},
+{
+"r": "Phénolphtaléine (8,2 – 10,0)",
+"e": "Le pH à l'équivalence, environ 7,0, n'est pas dans cette zone de virage."
+}
+],
+"correction": "On lit un pH à l'équivalence d'environ 7,0. Il est compris entre 6,0 et 7,6."
+}
+]
+},
+{
+"id": "ch3-q510",
+"carte": "ch3-p1-titrages-09",
+"type": "raison",
+"theme": "Mauvais indicateur",
+"enonce": "On titre un acide par de la soude. Le pH à l'équivalence est 8,7. Un élève utilise l'hélianthine, qui vire entre 3,1 et 4,4.",
+"consigne": "Indiquer la conséquence sur le volume lu.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il est trop petit : la couleur change trop tôt.",
+"fautes": [
+{
+"r": "Il est trop grand : la couleur change trop tard.",
+"e": "Le pH augmente : il passe par 4,4 avant d'atteindre 8,7."
+},
+{
+"r": "Il est correct : tous les indicateurs conviennent.",
+"e": "Un indicateur change de couleur dans sa zone de virage, pas forcément à l'équivalence."
+},
+{
+"r": "Il est nul : la couleur ne change jamais.",
+"e": "Le pH traverse la zone de virage : la couleur change, mais trop tôt."
+}
+],
+"correction": "Le pH part d'une valeur acide et augmente. Il traverse la zone 3,1 – 4,4 avant l'équivalence.",
+"figCorr": null,
+"notion": "Conséquence d'un mauvais indicateur",
+"variantes": [
+{
+"enonce": "On titre une base par un acide. Le pH à l'équivalence est 5,3. Un élève utilise la phénolphtaléine, qui vire entre 8,2 et 10,0.",
+"fautes": [
+{
+"r": "Il est trop grand : la couleur change trop tard.",
+"e": "Le pH diminue : il passe par 8,2 avant d'atteindre 5,3."
+},
+{
+"r": "Il est correct : elle convient à toutes les bases.",
+"e": "La zone de virage doit contenir le pH à l'équivalence."
+},
+{
+"r": "Il est nul : la couleur ne change jamais.",
+"e": "Le pH traverse la zone de virage : la couleur change, mais trop tôt."
+}
+],
+"correction": "Le pH part d'une valeur basique et diminue. Il traverse la zone 8,2 – 10,0 avant l'équivalence."
+}
+]
+},
+{
+"id": "ch3-q514",
+"carte": "ch3-p1-titrages-03",
+"type": "raison",
+"theme": "Boisson gazeuse",
+"enonce": "On titre l'acide citrique d'une boisson gazeuse par de la soude. Avant, on agite longtemps la boisson pour en chasser le dioxyde de carbone dissous.",
+"consigne": "Justifier cette étape.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "CO₂ dissous est un acide : il réagirait aussi avec la soude.",
+"fautes": [
+{
+"r": "CO₂ dissous est coloré : il cacherait le changement de couleur.",
+"e": "Le dioxyde de carbone est incolore."
+},
+{
+"r": "CO₂ dissous est une base : il réagirait avec l'acide citrique.",
+"e": "Dissous dans l'eau, le dioxyde de carbone est un acide."
+},
+{
+"r": "CO₂ dissous est un catalyseur : il accélérerait la réaction.",
+"e": "Le dioxyde de carbone n'est pas un catalyseur ici."
+}
+],
+"correction": "La soude doit réagir seulement avec l'acide citrique. Sinon, le volume équivalent serait trop grand.",
+"figCorr": null,
+"notion": "Éliminer une espèce gênante",
+"variantes": [
+{
+"enonce": "On titre l'acide citrique d'une boisson gazeuse par de la soude. Un élève oublie de chasser le dioxyde de carbone dissous, qui est un acide.",
+"consigne": "Indiquer la conséquence sur la concentration trouvée.",
+"bonne": "Elle est trop grande.",
+"fautes": [
+{
+"r": "Elle est trop petite.",
+"e": "La soude réagit aussi avec le dioxyde de carbone : on en verse plus."
+},
+{
+"r": "Elle est correcte, car CO₂ est un gaz.",
+"e": "Il est dissous dans la boisson et réagit avec HO⁻."
+},
+{
+"r": "Elle est nulle, car il n'y a plus d'équivalence.",
+"e": "Il y a une équivalence, mais le volume versé est trop grand."
+}
+],
+"correction": "On verse plus de soude que nécessaire pour l'acide citrique : le volume équivalent est trop grand, la concentration aussi."
+}
+]
+},
+{
+"id": "ch3-q512",
+"carte": "ch3-p1-titrages-03",
+"type": "expr",
+"theme": "Ions fer (II)",
+"enonce": "On titre des ions Fe²⁺ par des ions MnO₄⁻, en milieu acide. Les demi-équations sont :<br>Fe²⁺ = Fe³⁺ + e⁻<br>MnO₄⁻ + 8 H⁺ + 5 e⁻ = Mn²⁺ + 4 H₂O",
+"consigne": "Écrire l'équation de la réaction support.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "5 Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq)) → 5 Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq)) → Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ))",
+"e": "Il faut autant d'électrons cédés que captés : on multiplie la première demi-équation par 5."
+},
+{
+"r": "Fe²⁺_((aq)) + 5 MnO₄⁻_((aq)) + 8 H⁺_((aq)) → Fe³⁺_((aq)) + 5 Mn²⁺_((aq)) + 4 H₂O_((ℓ))",
+"e": "C'est la demi-équation du fer qu'il faut multiplier par 5."
+},
+{
+"r": "5 Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ)) → 5 Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq))",
+"e": "C'est la réaction inverse : Fe²⁺ et MnO₄⁻ sont les réactifs."
+}
+],
+"correction": "On multiplie la demi-équation du fer par 5, puis on additionne : les 5 électrons se simplifient.",
+"figCorr": null,
+"notion": "Équation d'un titrage d'oxydoréduction",
+"variantes": [
+{
+"theme": "Diiode",
+"enonce": "On titre du diiode I₂ par des ions thiosulfate S₂O₃²⁻. Les demi-équations sont :<br>I₂ + 2 e⁻ = 2 I⁻<br>2 S₂O₃²⁻ = S₄O₆²⁻ + 2 e⁻",
+"bonne": "I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))",
+"fautes": [
+{
+"r": "I₂_((aq)) + S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))",
+"e": "Les atomes S et les charges ne sont pas conservés : il faut 2 S₂O₃²⁻."
+},
+{
+"r": "2 I⁻_((aq)) + S₄O₆²⁻_((aq)) → I₂_((aq)) + 2 S₂O₃²⁻_((aq))",
+"e": "C'est la réaction inverse : I₂ et S₂O₃²⁻ sont les réactifs."
+},
+{
+"r": "I₂_((aq)) + 2 S₂O₃²⁻_((aq)) + 2 e⁻ → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))",
+"e": "Les électrons ne doivent pas apparaître dans l'équation."
+}
+],
+"correction": "On additionne les deux demi-équations : les 2 électrons se simplifient."
+}
+]
+},
+{
+"id": "ch3-q511",
+"carte": "ch3-p1-titrages-09",
+"type": "calcul",
+"theme": "Titrages successifs",
+"enonce": "On réalise un premier titrage rapide, puis trois titrages à la goutte près. Les volumes équivalents sont, dans l'ordre : 12,6 ; 12,1 ; 12,0 ; 12,2 mL.",
+"consigne": "Déterminer le volume équivalent à retenir.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "V_(E) = 12,1 mL",
+"fautes": [
+{
+"r": "V_(E) = 12,2 mL",
+"e": "Le premier titrage sert seulement à situer l'équivalence : on ne le compte pas dans la moyenne."
+},
+{
+"r": "V_(E) = 12,6 mL",
+"e": "Le premier titrage est rapide, donc peu précis."
+},
+{
+"r": "V_(E) = 36,3 mL",
+"e": "C'est la somme des trois volumes. Il faut calculer leur moyenne."
+}
+],
+"correction": "On garde les trois titrages précis : V_(E) = {12,1 + 12,0 + 12,2|3} = 12,1 mL.",
+"figCorr": null,
+"notion": "Exploiter plusieurs essais",
+"variantes": [
+{
+"enonce": "On réalise un premier titrage rapide, puis trois titrages à la goutte près. Les volumes équivalents sont, dans l'ordre : 9,0 ; 8,4 ; 8,5 ; 8,3 mL.",
+"bonne": "V_(E) = 8,4 mL",
+"fautes": [
+{
+"r": "V_(E) = 8,6 mL",
+"e": "Le premier titrage sert seulement à situer l'équivalence : on ne le compte pas dans la moyenne."
+},
+{
+"r": "V_(E) = 9,0 mL",
+"e": "Le premier titrage est rapide, donc peu précis."
+},
+{
+"r": "V_(E) = 25,2 mL",
+"e": "C'est la somme des trois volumes. Il faut calculer leur moyenne."
+}
+],
+"correction": "On garde les trois titrages précis : V_(E) = {8,4 + 8,5 + 8,3|3} = 8,4 mL."
+},
+{
+"enonce": "On réalise un premier titrage rapide, puis trois titrages à la goutte près. Les volumes équivalents sont, dans l'ordre : 15,8 ; 15,2 ; 15,1 ; 15,3 mL.",
+"bonne": "V_(E) = 15,2 mL",
+"fautes": [
+{
+"r": "V_(E) = 15,3 mL",
+"e": "Le premier titrage sert seulement à situer l'équivalence : on ne le compte pas dans la moyenne."
+},
+{
+"r": "V_(E) = 15,8 mL",
+"e": "Le premier titrage est rapide, donc peu précis."
+},
+{
+"r": "V_(E) = 45,6 mL",
+"e": "C'est la somme des trois volumes. Il faut calculer leur moyenne."
+}
+],
+"correction": "On garde les trois titrages précis : V_(E) = {15,2 + 15,1 + 15,3|3} = 15,2 mL."
+}
+]
+},
+{
+"id": "ch3-q515",
+"carte": "ch3-p1-titrages-15",
+"type": "raison",
+"theme": "Équivalence dépassée",
+"enonce": "Lors d'un titrage colorimétrique, un élève verse trop de solution titrante : il dépasse l'équivalence.",
+"consigne": "Indiquer l'effet sur la concentration calculée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elle est trop grande.",
+"fautes": [
+{
+"r": "Elle est trop petite.",
+"e": "Le volume V_(E) utilisé est trop grand, et la concentration lui est proportionnelle."
+},
+{
+"r": "Elle est correcte.",
+"e": "Le volume lu ne correspond plus à l'équivalence."
+},
+{
+"r": "Elle est nulle.",
+"e": "On calcule la concentration de départ, à partir du volume versé."
+}
+],
+"correction": "La concentration calculée est proportionnelle à V_(E). Si V_(E) est trop grand, elle est trop grande.",
+"figCorr": null,
+"notion": "Effet d'une erreur de manipulation",
+"variantes": [
+{
+"theme": "Burette mal remplie",
+"enonce": "Au départ d'un titrage, le niveau de la solution dans la burette est à 1,0 mL au lieu de 0,0 mL. À l'équivalence, on lit 13,0 mL.",
+"consigne": "Donner le volume réellement versé.",
+"bonne": "12,0 mL",
+"fautes": [
+{
+"r": "13,0 mL",
+"e": "Le niveau de départ n'était pas à zéro."
+},
+{
+"r": "14,0 mL",
+"e": "Il faut retirer 1,0 mL, pas l'ajouter."
+},
+{
+"r": "1,0 mL",
+"e": "C'est le niveau de départ."
+}
+],
+"correction": "Le volume versé est la différence entre les deux lectures : 13,0 − 1,0 = 12,0 mL."
+}
+]
+},
+{
+"id": "ch3-q513",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Ions fer (II)",
+"enonce": "On titre des ions fer (II) par des ions permanganate :<br>5 Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq)) → 5 Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ))<br>V_(A) = 20,0 mL ; [MnO₄⁻] = 2,0 × 10⁻² mol·L⁻¹ ; V_(E) = 12,0 mL.",
+"consigne": "Calculer la concentration C en ions Fe²⁺.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C = 6,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 1,2 × 10⁻² mol·L⁻¹",
+"e": "Tu as oublié les nombres stœchiométriques."
+},
+{
+"r": "C = 2,4 × 10⁻³ mol·L⁻¹",
+"e": "Tu as inversé les nombres stœchiométriques."
+},
+{
+"r": "C = 0,17 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "À l'équivalence, {C × V_(A)|5} = [MnO₄⁻] × V_(E). Donc C = {5 × 2,0 × 10⁻² × 12,0|20,0} = 6,0 × 10⁻² mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration avec des coefficients",
+"variantes": [
+{
+"theme": "Diiode",
+"enonce": "On titre du diiode par des ions thiosulfate :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>V_(A) = 20,0 mL ; [S₂O₃²⁻] = 0,10 mol·L⁻¹ ; V_(E) = 12,0 mL.",
+"consigne": "Calculer la concentration C en I₂.",
+"bonne": "C = 3,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 6,0 × 10⁻² mol·L⁻¹",
+"e": "Tu as oublié les nombres stœchiométriques."
+},
+{
+"r": "C = 0,12 mol·L⁻¹",
+"e": "Tu as inversé les nombres stœchiométriques."
+},
+{
+"r": "C = 8,3 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "À l'équivalence, C × V_(A) = {[S₂O₃²⁻] × V_(E)|2}. Donc C = {0,10 × 12,0|2 × 20,0} = 3,0 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Acide oxalique",
+"enonce": "On titre l'acide oxalique d'un produit par des ions permanganate :<br>5 H₂C₂O₄_((aq)) + 2 MnO₄⁻_((aq)) + 6 H⁺_((aq)) → 10 CO₂_((g)) + 2 Mn²⁺_((aq)) + 8 H₂O_((ℓ))<br>V_(A) = 20,0 mL ; [MnO₄⁻] = 2,0 × 10⁻² mol·L⁻¹ ; V_(E) = 15,0 mL.",
+"consigne": "Calculer la concentration C en H₂C₂O₄.",
+"bonne": "C = 3,8 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 1,5 × 10⁻² mol·L⁻¹",
+"e": "Tu as oublié les nombres stœchiométriques."
+},
+{
+"r": "C = 6,0 × 10⁻³ mol·L⁻¹",
+"e": "Tu as inversé les nombres stœchiométriques."
+},
+{
+"r": "C = 6,7 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "À l'équivalence, {C × V_(A)|5} = {[MnO₄⁻] × V_(E)|2}. Donc C = {5 × 2,0 × 10⁻² × 15,0|2 × 20,0} = 3,8 × 10⁻² mol·L⁻¹."
+}
+]
+}
+]
+},
+{
+"titre": "Calculs après un titrage",
+"questions": [
+{
+"id": "ch3-q603",
+"carte": "ch3-p1-titrages-05",
+"type": "expr",
+"theme": "Réaction un pour un",
+"enonce": "On titre un volume V_(A) d'acide par de la soude de concentration C_(B). Les réactifs réagissent un pour un. Le volume équivalent est V_(E).",
+"consigne": "Exprimer la concentration C_(A) de l'acide.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C_(A) = {C_(B) × V_(E)|V_(A)}",
+"fautes": [
+{
+"r": "C_(A) = {C_(B) × V_(A)|V_(E)}",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = {V_(E)|C_(B) × V_(A)}",
+"e": "On part de C_(A) × V_(A) = C_(B) × V_(E), puis on divise par V_(A)."
+},
+{
+"r": "C_(A) = C_(B) × V_(E) × V_(A)",
+"e": "Il faut diviser par V_(A)."
+}
+],
+"correction": "À l'équivalence, C_(A) × V_(A) = C_(B) × V_(E). On divise par V_(A).",
+"figCorr": null,
+"notion": "Expression de la concentration cherchée",
+"variantes": [
+{
+"theme": "Diiode",
+"enonce": "On titre un volume V₁ de diiode, de concentration C₁, par des ions thiosulfate de concentration C₂ :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>Le volume équivalent est V_(E).",
+"consigne": "Exprimer la concentration C₁ en diiode.",
+"bonne": "C₁ = {C₂ × V_(E)|2 × V₁}",
+"fautes": [
+{
+"r": "C₁ = {C₂ × V_(E)|V₁}",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "C₁ = {2 × C₂ × V_(E)|V₁}",
+"e": "Une molécule I₂ consomme deux ions S₂O₃²⁻ : il faut diviser par 2."
+},
+{
+"r": "C₁ = {C₂ × V₁|2 × V_(E)}",
+"e": "Tu as échangé V₁ et V_(E)."
+}
+],
+"correction": "À l'équivalence, C₁ × V₁ = {C₂ × V_(E)|2}. On divise par V₁."
+},
+{
+"theme": "Ions fer (II)",
+"enonce": "On titre un volume V₁ d'ions Fe²⁺, de concentration C₁, par des ions MnO₄⁻ de concentration C₂ :<br>5 Fe²⁺_((aq)) + MnO₄⁻_((aq)) + 8 H⁺_((aq)) → 5 Fe³⁺_((aq)) + Mn²⁺_((aq)) + 4 H₂O_((ℓ))<br>Le volume équivalent est V_(E).",
+"consigne": "Exprimer la concentration C₁ en ions Fe²⁺.",
+"bonne": "C₁ = {5 × C₂ × V_(E)|V₁}",
+"fautes": [
+{
+"r": "C₁ = {C₂ × V_(E)|5 × V₁}",
+"e": "Un ion MnO₄⁻ consomme cinq ions Fe²⁺ : il faut multiplier par 5."
+},
+{
+"r": "C₁ = {C₂ × V_(E)|V₁}",
+"e": "Tu as oublié le nombre stœchiométrique 5."
+},
+{
+"r": "C₁ = {5 × C₂ × V₁|V_(E)}",
+"e": "Tu as échangé V₁ et V_(E)."
+}
+],
+"correction": "À l'équivalence, {C₁ × V₁|5} = C₂ × V_(E). On multiplie par 5 et on divise par V₁."
+}
+]
+},
+{
+"id": "ch3-q601",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Vinaigre dilué",
+"enonce": "On titre un vinaigre dilué par de la soude. Les réactifs réagissent un pour un.<br>V_(A) = 10,0 mL ; C_(B) = 0,10 mol·L⁻¹ ; V_(E) = 12,4 mL.",
+"consigne": "Calculer la concentration C_(A) en acide éthanoïque.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C_(A) = 0,12 mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 8,1 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = 5,5 × 10⁻² mol·L⁻¹",
+"e": "On divise par le volume de la prise d'essai V_(A), pas par le volume total."
+},
+{
+"r": "C_(A) = 1,2 × 10⁻³ mol·L⁻¹",
+"e": "C'est la quantité de matière versée, en mol. Il reste à diviser par le volume de la prise d'essai."
+}
+],
+"correction": "C_(A) × V_(A) = C_(B) × V_(E), donc C_(A) = {0,10 × 12,4|10,0} = 0,12 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration, réaction un pour un",
+"variantes": [
+{
+"theme": "Eau minérale",
+"enonce": "On titre les ions Cl⁻ d'une eau par des ions Ag⁺. Les réactifs réagissent un pour un.<br>V_(A) = 25,0 mL ; C_(B) = 2,0 × 10⁻² mol·L⁻¹ ; V_(E) = 9,0 mL.",
+"consigne": "Calculer la concentration C_(A) en ions Cl⁻.",
+"bonne": "C_(A) = 7,2 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 5,6 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = 5,3 × 10⁻³ mol·L⁻¹",
+"e": "On divise par le volume de la prise d'essai V_(A), pas par le volume total."
+},
+{
+"r": "C_(A) = 1,8 × 10⁻⁴ mol·L⁻¹",
+"e": "C'est la quantité de matière versée, en mol. Il reste à diviser par le volume de la prise d'essai."
+}
+],
+"correction": "C_(A) × V_(A) = C_(B) × V_(E), donc C_(A) = {2,0 × 10⁻² × 9,0|25,0} = 7,2 × 10⁻³ mol·L⁻¹."
+},
+{
+"theme": "Ammoniaque",
+"enonce": "On titre une solution d'ammoniac par un acide. Les réactifs réagissent un pour un.<br>V_(A) = 20,0 mL ; C_(B) = 5,0 × 10⁻² mol·L⁻¹ ; V_(E) = 16,0 mL.",
+"consigne": "Calculer la concentration C_(A) en ammoniac.",
+"bonne": "C_(A) = 4,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 6,3 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = 2,2 × 10⁻² mol·L⁻¹",
+"e": "On divise par le volume de la prise d'essai V_(A), pas par le volume total."
+},
+{
+"r": "C_(A) = 8,0 × 10⁻⁴ mol·L⁻¹",
+"e": "C'est la quantité de matière versée, en mol. Il reste à diviser par le volume de la prise d'essai."
+}
+],
+"correction": "C_(A) × V_(A) = C_(B) × V_(E), donc C_(A) = {5,0 × 10⁻² × 16,0|20,0} = 4,0 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Lait",
+"enonce": "On titre l'acide lactique d'un lait par de la soude. Les réactifs réagissent un pour un.<br>V_(A) = 20,0 mL ; C_(B) = 5,0 × 10⁻² mol·L⁻¹ ; V_(E) = 8,4 mL.",
+"consigne": "Calculer la concentration C_(A) en acide lactique.",
+"bonne": "C_(A) = 2,1 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 0,12 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+},
+{
+"r": "C_(A) = 1,5 × 10⁻² mol·L⁻¹",
+"e": "On divise par le volume de la prise d'essai V_(A), pas par le volume total."
+},
+{
+"r": "C_(A) = 4,2 × 10⁻⁴ mol·L⁻¹",
+"e": "C'est la quantité de matière versée, en mol. Il reste à diviser par le volume de la prise d'essai."
+}
+],
+"correction": "C_(A) × V_(A) = C_(B) × V_(E), donc C_(A) = {5,0 × 10⁻² × 8,4|20,0} = 2,1 × 10⁻² mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch3-q602",
+"carte": "ch3-p1-titrages-07",
+"type": "calcul",
+"theme": "Jus de pomme",
+"enonce": "La réaction support est :<br>H₂A_((aq)) + 2 HO⁻_((aq)) → A²⁻_((aq)) + 2 H₂O_((ℓ))<br>V_(A) = 20,0 mL ; C_(B) = 0,10 mol·L⁻¹ ; V_(E) = 8,4 mL.",
+"consigne": "Calculer la concentration C_(A) en acide malique H₂A.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C_(A) = 2,1 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 4,2 × 10⁻² mol·L⁻¹",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "C_(A) = 8,4 × 10⁻² mol·L⁻¹",
+"e": "Tu as multiplié par 2. Il faut diviser par 2 : chaque entité titrée consomme deux ions."
+},
+{
+"r": "C_(A) = 0,12 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "À l'équivalence, C_(A) × V_(A) = {C_(B) × V_(E)|2}. Donc C_(A) = {0,10 × 8,4|2 × 20,0} = 2,1 × 10⁻² mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration d'un diacide ou d'une dibase",
+"variantes": [
+{
+"theme": "Cristaux de soude",
+"enonce": "La réaction support est :<br>CO₃²⁻_((aq)) + 2 H₃O⁺_((aq)) → H₂CO₃_((aq)) + 2 H₂O_((ℓ))<br>V_(A) = 20,0 mL ; C_(B) = 0,20 mol·L⁻¹ ; V_(E) = 12,0 mL.",
+"consigne": "Calculer la concentration C_(A) en ions CO₃²⁻.",
+"bonne": "C_(A) = 6,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 0,12 mol·L⁻¹",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "C_(A) = 0,24 mol·L⁻¹",
+"e": "Tu as multiplié par 2. Il faut diviser par 2 : chaque entité titrée consomme deux ions."
+},
+{
+"r": "C_(A) = 0,17 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "À l'équivalence, C_(A) × V_(A) = {C_(B) × V_(E)|2}. Donc C_(A) = {0,20 × 12,0|2 × 20,0} = 6,0 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Vin",
+"enonce": "La réaction support est :<br>H₂T_((aq)) + 2 HO⁻_((aq)) → T²⁻_((aq)) + 2 H₂O_((ℓ))<br>V_(A) = 20,0 mL ; C_(B) = 0,10 mol·L⁻¹ ; V_(E) = 12,0 mL.",
+"consigne": "Calculer la concentration C_(A) en acide tartrique H₂T.",
+"bonne": "C_(A) = 3,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C_(A) = 6,0 × 10⁻² mol·L⁻¹",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "C_(A) = 0,12 mol·L⁻¹",
+"e": "Tu as multiplié par 2. Il faut diviser par 2 : chaque entité titrée consomme deux ions."
+},
+{
+"r": "C_(A) = 8,3 × 10⁻² mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "À l'équivalence, C_(A) × V_(A) = {C_(B) × V_(E)|2}. Donc C_(A) = {0,10 × 12,0|2 × 20,0} = 3,0 × 10⁻² mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch3-q616",
+"carte": "ch3-p1-titrages-05",
+"type": "expr",
+"theme": "Avant l'équivalence",
+"enonce": "On titre une quantité n₀ d'acide AH par de la soude de concentration C_(B). Les réactifs réagissent un pour un. Le volume versé V est inférieur à V_(E).",
+"consigne": "Exprimer la quantité de AH restante.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n₀ − C_(B) × V",
+"fautes": [
+{
+"r": "C_(B) × V",
+"e": "C'est la quantité de AH qui a réagi."
+},
+{
+"r": "n₀ + C_(B) × V",
+"e": "AH est consommé : sa quantité diminue."
+},
+{
+"r": "0",
+"e": "Ce serait vrai à partir de l'équivalence."
+}
+],
+"correction": "La soude apporte une quantité C_(B) × V d'ions HO⁻, qui réagit entièrement. Il reste n₀ − C_(B) × V.",
+"figCorr": null,
+"notion": "Quantités pendant le titrage",
+"variantes": [
+{
+"theme": "Après l'équivalence",
+"enonce": "On titre un acide AH par de la soude de concentration C_(B). Les réactifs réagissent un pour un. Le volume versé V est supérieur à V_(E).",
+"consigne": "Exprimer la quantité d'ions HO⁻ dans le bécher.",
+"bonne": "C_(B) × (V − V_(E))",
+"fautes": [
+{
+"r": "C_(B) × V",
+"e": "C'est la quantité totale versée. Une partie a réagi avec AH."
+},
+{
+"r": "C_(B) × V_(E)",
+"e": "C'est la quantité qui a réagi."
+},
+{
+"r": "C_(B) × (V + V_(E))",
+"e": "On retire la quantité qui a réagi, on ne l'ajoute pas."
+}
+],
+"correction": "On a versé C_(B) × V, et C_(B) × V_(E) a réagi. Il reste la différence."
+}
+]
+},
+{
+"id": "ch3-q604",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Vinaigre",
+"enonce": "On dilue 10 fois un vinaigre, puis on titre un volume V_(A) de la solution diluée. Les réactifs réagissent un pour un.<br>V_(A) = 10,0 mL ; C_(B) = 0,10 mol·L⁻¹ ; V_(E) = 13,0 mL.",
+"consigne": "Calculer la concentration C₀ de la solution de départ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C₀ = 1,3 mol·L⁻¹",
+"fautes": [
+{
+"r": "C₀ = 0,13 mol·L⁻¹",
+"e": "C'est la concentration de la solution diluée. Il faut multiplier par le facteur de dilution."
+},
+{
+"r": "C₀ = 1,3 × 10⁻² mol·L⁻¹",
+"e": "Tu as divisé par le facteur de dilution. La solution de départ est la plus concentrée."
+},
+{
+"r": "C₀ = 0,77 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "Solution diluée : {0,10 × 13,0|10,0} = 0,13 mol·L⁻¹. Donc C₀ = 10 × 0,13 = 1,3 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration avant dilution",
+"variantes": [
+{
+"theme": "Déboucheur",
+"enonce": "On dilue 50 fois un déboucheur, puis on titre un volume V_(A) de la solution diluée. Les réactifs réagissent un pour un.<br>V_(A) = 20,0 mL ; C_(B) = 0,10 mol·L⁻¹ ; V_(E) = 16,0 mL.",
+"bonne": "C₀ = 4,0 mol·L⁻¹",
+"fautes": [
+{
+"r": "C₀ = 8,0 × 10⁻² mol·L⁻¹",
+"e": "C'est la concentration de la solution diluée. Il faut multiplier par le facteur de dilution."
+},
+{
+"r": "C₀ = 1,6 × 10⁻³ mol·L⁻¹",
+"e": "Tu as divisé par le facteur de dilution. La solution de départ est la plus concentrée."
+},
+{
+"r": "C₀ = 6,3 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "Solution diluée : {0,10 × 16,0|20,0} = 8,0 × 10⁻² mol·L⁻¹. Donc C₀ = 50 × 8,0 × 10⁻² = 4,0 mol·L⁻¹."
+},
+{
+"theme": "Détartrant",
+"enonce": "On dilue 20 fois un détartrant, puis on titre un volume V_(A) de la solution diluée. Les réactifs réagissent un pour un.<br>V_(A) = 10,0 mL ; C_(B) = 5,0 × 10⁻² mol·L⁻¹ ; V_(E) = 12,0 mL.",
+"bonne": "C₀ = 1,2 mol·L⁻¹",
+"fautes": [
+{
+"r": "C₀ = 6,0 × 10⁻² mol·L⁻¹",
+"e": "C'est la concentration de la solution diluée. Il faut multiplier par le facteur de dilution."
+},
+{
+"r": "C₀ = 3,0 × 10⁻³ mol·L⁻¹",
+"e": "Tu as divisé par le facteur de dilution. La solution de départ est la plus concentrée."
+},
+{
+"r": "C₀ = 0,83 mol·L⁻¹",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "Solution diluée : {5,0 × 10⁻² × 12,0|10,0} = 6,0 × 10⁻² mol·L⁻¹. Donc C₀ = 20 × 6,0 × 10⁻² = 1,2 mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch3-q605",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Ibuprofène",
+"enonce": "On dissout un comprimé d'ibuprofène dans une fiole jaugée de 200,0 mL. On titre un volume V_(A) de cette solution. Les réactifs réagissent un pour un.<br>V_(A) = 20,0 mL ; C_(B) = 1,0 × 10⁻² mol·L⁻¹ ; V_(E) = 9,7 mL.",
+"consigne": "Calculer la masse d'ibuprofène contenue dans le comprimé.",
+"donnees": "M = 206,0 g·mol⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "m = 0,20 g",
+"fautes": [
+{
+"r": "m = 2,0 × 10⁻² g",
+"e": "C'est la masse contenue dans la prise d'essai de 20,0 mL, pas dans toute la fiole."
+},
+{
+"r": "m = 2,0 × 10⁻³ g",
+"e": "Rapport inversé : la fiole contient plus que la prise d'essai."
+},
+{
+"r": "m = 9,7 × 10⁻⁴ g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+}
+],
+"correction": "Prise d'essai : n = C_(B) × V_(E) = 9,7 × 10⁻⁵ mol. La fiole en contient 10 fois plus : 9,7 × 10⁻⁴ mol. Donc m = 9,7 × 10⁻⁴ × 206,0 = 0,20 g.",
+"figCorr": null,
+"notion": "Masse contenue dans un comprimé",
+"variantes": [
+{
+"theme": "Vitamine C",
+"enonce": "On dissout un comprimé de vitamine C dans une fiole jaugée de 100,0 mL. On titre un volume V_(A) de cette solution. Les réactifs réagissent un pour un.<br>V_(A) = 10,0 mL ; C_(B) = 2,0 × 10⁻² mol·L⁻¹ ; V_(E) = 14,0 mL.",
+"consigne": "Calculer la masse de vitamine C contenue dans le comprimé.",
+"donnees": "M = 176,0 g·mol⁻¹",
+"bonne": "m = 0,49 g",
+"fautes": [
+{
+"r": "m = 4,9 × 10⁻² g",
+"e": "C'est la masse contenue dans la prise d'essai de 10,0 mL, pas dans toute la fiole."
+},
+{
+"r": "m = 4,9 × 10⁻³ g",
+"e": "Rapport inversé : la fiole contient plus que la prise d'essai."
+},
+{
+"r": "m = 2,8 × 10⁻³ g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+}
+],
+"correction": "Prise d'essai : n = C_(B) × V_(E) = 2,8 × 10⁻⁴ mol. La fiole en contient 10 fois plus : 2,8 × 10⁻³ mol. Donc m = 2,8 × 10⁻³ × 176,0 = 0,49 g."
+},
+{
+"theme": "Aspirine",
+"enonce": "On dissout un comprimé d'aspirine dans une fiole jaugée de 250,0 mL. On titre un volume V_(A) de cette solution. Les réactifs réagissent un pour un.<br>V_(A) = 25,0 mL ; C_(B) = 2,0 × 10⁻² mol·L⁻¹ ; V_(E) = 13,8 mL.",
+"consigne": "Calculer la masse d'aspirine contenue dans le comprimé.",
+"donnees": "M = 180,0 g·mol⁻¹",
+"bonne": "m = 0,50 g",
+"fautes": [
+{
+"r": "m = 5,0 × 10⁻² g",
+"e": "C'est la masse contenue dans la prise d'essai de 25,0 mL, pas dans toute la fiole."
+},
+{
+"r": "m = 5,0 × 10⁻³ g",
+"e": "Rapport inversé : la fiole contient plus que la prise d'essai."
+},
+{
+"r": "m = 2,8 × 10⁻³ g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+}
+],
+"correction": "Prise d'essai : n = C_(B) × V_(E) = 2,8 × 10⁻⁴ mol. La fiole en contient 10 fois plus : 2,8 × 10⁻³ mol. Donc m = 2,8 × 10⁻³ × 180,0 = 0,50 g."
+}
+]
+},
+{
+"id": "ch3-q606",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Vinaigre",
+"enonce": "Un titrage donne la concentration en acide éthanoïque d'un vinaigre : C = 1,3 mol·L⁻¹.",
+"consigne": "Calculer la concentration en masse C_(m).",
+"donnees": "M = 60,0 g·mol⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "C_(m) = 78 g·L⁻¹",
+"fautes": [
+{
+"r": "C_(m) = 2,2 × 10⁻² g·L⁻¹",
+"e": "On multiplie par la masse molaire, on ne divise pas."
+},
+{
+"r": "C_(m) = 46 g·L⁻¹",
+"e": "Tu as divisé la masse molaire par C. On utilise C_(m) = C × M."
+},
+{
+"r": "C_(m) = 7,8 × 10⁻² g·L⁻¹",
+"e": "Il n'y a pas de conversion à faire : C est en mol·L⁻¹ et M en g·mol⁻¹."
+}
+],
+"correction": "C_(m) = C × M = 1,3 × 60,0 = 78 g·L⁻¹.",
+"figCorr": null,
+"notion": "Passer à la concentration en masse",
+"variantes": [
+{
+"theme": "Jus de pomme",
+"enonce": "Un titrage donne la concentration en acide malique d'un jus : C = 4,8 × 10⁻² mol·L⁻¹.",
+"donnees": "M = 134,0 g·mol⁻¹",
+"bonne": "C_(m) = 6,4 g·L⁻¹",
+"fautes": [
+{
+"r": "C_(m) = 3,6 × 10⁻⁴ g·L⁻¹",
+"e": "On multiplie par la masse molaire, on ne divise pas."
+},
+{
+"r": "C_(m) = 2790 g·L⁻¹",
+"e": "Tu as divisé la masse molaire par C. On utilise C_(m) = C × M."
+},
+{
+"r": "C_(m) = 6,4 × 10⁻³ g·L⁻¹",
+"e": "Il n'y a pas de conversion à faire : C est en mol·L⁻¹ et M en g·mol⁻¹."
+}
+],
+"correction": "C_(m) = C × M = 4,8 × 10⁻² × 134,0 = 6,4 g·L⁻¹."
+},
+{
+"theme": "Lait",
+"enonce": "Un titrage donne la concentration en acide lactique d'un lait : C = 2,1 × 10⁻² mol·L⁻¹.",
+"donnees": "M = 90,0 g·mol⁻¹",
+"bonne": "C_(m) = 1,9 g·L⁻¹",
+"fautes": [
+{
+"r": "C_(m) = 2,3 × 10⁻⁴ g·L⁻¹",
+"e": "On multiplie par la masse molaire, on ne divise pas."
+},
+{
+"r": "C_(m) = 4290 g·L⁻¹",
+"e": "Tu as divisé la masse molaire par C. On utilise C_(m) = C × M."
+},
+{
+"r": "C_(m) = 1,9 × 10⁻³ g·L⁻¹",
+"e": "Il n'y a pas de conversion à faire : C est en mol·L⁻¹ et M en g·mol⁻¹."
+}
+],
+"correction": "C_(m) = C × M = 2,1 × 10⁻² × 90,0 = 1,9 g·L⁻¹."
+}
+]
+},
+{
+"id": "ch3-q607",
+"carte": "ch3-p1-titrages-05",
+"type": "calcul",
+"theme": "Vinaigre",
+"enonce": "Un titrage donne la concentration en acide éthanoïque d'un vinaigre : C = 1,4 mol·L⁻¹.",
+"consigne": "Calculer le titre massique de cette solution, en pourcentage.",
+"donnees": "M = 60,0 g·mol⁻¹ ; ρ = 1010 g·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "w = 8,3 %",
+"fautes": [
+{
+"r": "w = 84 %",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut la diviser par la masse volumique."
+},
+{
+"r": "w = 12 %",
+"e": "Rapport inversé : on divise la masse de soluté par la masse de solution."
+},
+{
+"r": "w = 8,3 × 10⁻² %",
+"e": "C'est la valeur du rapport. Il faut multiplier par 100 pour l'avoir en pourcentage."
+}
+],
+"correction": "Un litre de solution contient 1,4 × 60,0 = 84 g de soluté et a une masse de 1010 g. Donc w = {84|1010} = 8,3 × 10⁻², soit 8,3 %.",
+"figCorr": null,
+"notion": "Titre massique après un titrage",
+"variantes": [
+{
+"theme": "Détartrant",
+"enonce": "Un titrage donne la concentration en acide lactique d'un détartrant : C = 5,6 mol·L⁻¹.",
+"donnees": "M = 90,0 g·mol⁻¹ ; ρ = 1130 g·L⁻¹",
+"bonne": "w = 45 %",
+"fautes": [
+{
+"r": "w = 504 %",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut la diviser par la masse volumique."
+},
+{
+"r": "w = 2,2 %",
+"e": "Rapport inversé : on divise la masse de soluté par la masse de solution."
+},
+{
+"r": "w = 0,45 %",
+"e": "C'est la valeur du rapport. Il faut multiplier par 100 pour l'avoir en pourcentage."
+}
+],
+"correction": "Un litre de solution contient 5,6 × 90,0 = 504 g de soluté et a une masse de 1130 g. Donc w = {504|1130} = 0,45, soit 45 %."
+},
+{
+"theme": "Eau oxygénée",
+"enonce": "Un titrage donne la concentration en peroxyde d'hydrogène d'une eau oxygénée : C = 0,90 mol·L⁻¹.",
+"donnees": "M = 34,0 g·mol⁻¹ ; ρ = 1020 g·L⁻¹",
+"bonne": "w = 3,0 %",
+"fautes": [
+{
+"r": "w = 31 %",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut la diviser par la masse volumique."
+},
+{
+"r": "w = 33 %",
+"e": "Rapport inversé : on divise la masse de soluté par la masse de solution."
+},
+{
+"r": "w = 3,0 × 10⁻² %",
+"e": "C'est la valeur du rapport. Il faut multiplier par 100 pour l'avoir en pourcentage."
+}
+],
+"correction": "Un litre de solution contient 0,90 × 34,0 = 31 g de soluté et a une masse de 1020 g. Donc w = {31|1020} = 3,0 × 10⁻², soit 3,0 %."
+}
+]
+},
+{
+"id": "ch3-q613",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Eau du robinet",
+"enonce": "On titre les ions Cl⁻ d'une eau par des ions Ag⁺. Les réactifs réagissent un pour un.<br>V_(A) = 50,0 mL ; [Ag⁺] = 5,0 × 10⁻² mol·L⁻¹ ; V_(E) = 6,0 mL.<br>Pour une eau potable, la concentration en Cl⁻ ne doit pas dépasser 250 mg·L⁻¹.",
+"consigne": "Calculer la concentration en masse en ions Cl⁻ et conclure.",
+"donnees": "M(Cl) = 35,5 g·mol⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "210 mg·L⁻¹ : la norme est respectée",
+"fautes": [
+{
+"r": "210 mg·L⁻¹ : la norme n'est pas respectée",
+"e": "Le calcul est juste, mais compare bien 210 à 250."
+},
+{
+"r": "6,0 × 10⁻³ mg·L⁻¹ : la norme est respectée",
+"e": "C'est la concentration en mol·L⁻¹. Il faut multiplier par la masse molaire, puis convertir en mg."
+},
+{
+"r": "15000 mg·L⁻¹ : la norme n'est pas respectée",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "[Cl⁻] = {5,0 × 10⁻² × 6,0|50,0} = 6,0 × 10⁻³ mol·L⁻¹. En masse : 6,0 × 10⁻³ × 35,5 = 0,21 g·L⁻¹, soit 210 mg·L⁻¹. Cette valeur est inférieure à 250 mg·L⁻¹.",
+"figCorr": null,
+"notion": "Vérifier une norme",
+"variantes": [
+{
+"theme": "Eau d'un puits",
+"enonce": "On titre les ions Cl⁻ d'une eau par des ions Ag⁺. Les réactifs réagissent un pour un.<br>V_(A) = 50,0 mL ; [Ag⁺] = 5,0 × 10⁻² mol·L⁻¹ ; V_(E) = 13,0 mL.<br>Pour une eau potable, la concentration en Cl⁻ ne doit pas dépasser 250 mg·L⁻¹.",
+"bonne": "460 mg·L⁻¹ : la norme n'est pas respectée",
+"fautes": [
+{
+"r": "460 mg·L⁻¹ : la norme est respectée",
+"e": "Le calcul est juste, mais compare bien 460 à 250."
+},
+{
+"r": "1,3 × 10⁻² mg·L⁻¹ : la norme est respectée",
+"e": "C'est la concentration en mol·L⁻¹. Il faut multiplier par la masse molaire, puis convertir en mg."
+},
+{
+"r": "6800 mg·L⁻¹ : la norme n'est pas respectée",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "[Cl⁻] = {5,0 × 10⁻² × 13,0|50,0} = 1,3 × 10⁻² mol·L⁻¹. En masse : 1,3 × 10⁻² × 35,5 = 0,46 g·L⁻¹, soit 460 mg·L⁻¹. Cette valeur est supérieure à 250 mg·L⁻¹."
+},
+{
+"theme": "Eau de brassage",
+"enonce": "On titre les ions Cl⁻ d'une eau par des ions Ag⁺. Les réactifs réagissent un pour un.<br>V_(A) = 100,0 mL ; [Ag⁺] = 2,0 × 10⁻² mol·L⁻¹ ; V_(E) = 12,0 mL.<br>Pour brasser cette bière, la concentration en Cl⁻ ne doit pas dépasser 150 mg·L⁻¹.",
+"bonne": "85 mg·L⁻¹ : la norme est respectée",
+"fautes": [
+{
+"r": "85 mg·L⁻¹ : la norme n'est pas respectée",
+"e": "Le calcul est juste, mais compare bien 85 à 150."
+},
+{
+"r": "2,4 × 10⁻³ mg·L⁻¹ : la norme est respectée",
+"e": "C'est la concentration en mol·L⁻¹. Il faut multiplier par la masse molaire, puis convertir en mg."
+},
+{
+"r": "5900 mg·L⁻¹ : la norme n'est pas respectée",
+"e": "Tu as échangé V_(A) et V_(E)."
+}
+],
+"correction": "[Cl⁻] = {2,0 × 10⁻² × 12,0|100,0} = 2,4 × 10⁻³ mol·L⁻¹. En masse : 2,4 × 10⁻³ × 35,5 = 8,5 × 10⁻² g·L⁻¹, soit 85 mg·L⁻¹. Cette valeur est inférieure à 150 mg·L⁻¹."
+}
+]
+},
+{
+"id": "ch3-q615",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Jus de pomelo",
+"enonce": "Un titrage montre qu'un jus de pomelo contient 440 mg de vitamine C par litre. Un adulte a besoin de 110 mg de vitamine C par jour.",
+"consigne": "Calculer le volume à boire pour couvrir ce besoin.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "V = 250 mL",
+"fautes": [
+{
+"r": "V = 4000 mL",
+"e": "Rapport inversé : V = {m|C_(m)}."
+},
+{
+"r": "V = 0,25 mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000."
+},
+{
+"r": "V = 25 mL",
+"e": "Erreur de conversion : 1 L = 1 000 mL."
+}
+],
+"correction": "V = {m|C_(m)} = {110|440} = 0,25 L, soit 250 mL.",
+"figCorr": null,
+"notion": "Volume pour un besoin journalier",
+"variantes": [
+{
+"theme": "Jus d'orange",
+"enonce": "Un titrage montre qu'un jus d'orange contient 500 mg de vitamine C par litre. Un adulte a besoin de 110 mg de vitamine C par jour.",
+"bonne": "V = 220 mL",
+"fautes": [
+{
+"r": "V = 4500 mL",
+"e": "Rapport inversé : V = {m|C_(m)}."
+},
+{
+"r": "V = 0,22 mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000."
+},
+{
+"r": "V = 22 mL",
+"e": "Erreur de conversion : 1 L = 1 000 mL."
+}
+],
+"correction": "V = {m|C_(m)} = {110|500} = 0,22 L, soit 220 mL."
+},
+{
+"theme": "Jus de pomme",
+"enonce": "Un titrage montre qu'un jus de pomme enrichi contient 200 mg de vitamine C par litre. Un adulte a besoin de 110 mg de vitamine C par jour.",
+"bonne": "V = 550 mL",
+"fautes": [
+{
+"r": "V = 1800 mL",
+"e": "Rapport inversé : V = {m|C_(m)}."
+},
+{
+"r": "V = 0,55 mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000."
+},
+{
+"r": "V = 55 mL",
+"e": "Erreur de conversion : 1 L = 1 000 mL."
+}
+],
+"correction": "V = {m|C_(m)} = {110|200} = 0,55 L, soit 550 mL."
+}
+]
+},
+{
+"id": "ch3-q608",
+"carte": "ch3-p1-titrages-08",
+"type": "raison",
+"theme": "Vinaigre",
+"enonce": "Un titrage donne un titre massique de 7,8 %, avec une incertitude-type u = 0,2 %. L'étiquette indique 8,0 %. Les deux valeurs sont compatibles si {écart|u} est inférieur ou égal à 2.",
+"consigne": "Indiquer, en justifiant, si les deux valeurs sont compatibles.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Oui, car {écart|u} = 1,0.",
+"fautes": [
+{
+"r": "Non, car {écart|u} = 1,0.",
+"e": "Le calcul est juste, mais la valeur est inférieure à 2 : c'est compatible."
+},
+{
+"r": "Non, car 7,8 est différent de 8,0.",
+"e": "Une mesure a toujours une incertitude : un petit écart est normal."
+},
+{
+"r": "Oui, car l'incertitude est petite.",
+"e": "Il faut comparer l'écart à l'incertitude, pas regarder l'incertitude seule."
+}
+],
+"correction": "{écart|u} = {8,0 − 7,8|0,2} = 1,0, inférieur à 2 : les deux valeurs sont compatibles.",
+"figCorr": null,
+"notion": "Comparer à l'étiquette",
+"variantes": [
+{
+"theme": "Comprimé",
+"enonce": "Un titrage donne une masse de principe actif de 470 mg, avec une incertitude-type u = 10 mg. L'étiquette indique 500 mg. Les deux valeurs sont compatibles si {écart|u} est inférieur ou égal à 2.",
+"bonne": "Non, car {écart|u} = 3,0.",
+"fautes": [
+{
+"r": "Oui, car {écart|u} = 3,0.",
+"e": "Le calcul est juste, mais la valeur est supérieure à 2 : ce n'est pas compatible."
+},
+{
+"r": "Oui, car les deux valeurs sont proches.",
+"e": "Il faut comparer l'écart à l'incertitude."
+},
+{
+"r": "Non, car l'incertitude n'est pas nulle.",
+"e": "Une mesure a toujours une incertitude. Il faut calculer {écart|u}."
+}
+],
+"correction": "{écart|u} = {500 − 470|10} = 3,0, supérieur à 2 : les deux valeurs ne sont pas compatibles."
+},
+{
+"theme": "Déboucheur",
+"enonce": "Un titrage donne une concentration de 2,35 mol·L⁻¹, avec une incertitude-type u = 0,04 mol·L⁻¹. L'étiquette indique 2,40 mol·L⁻¹. Les deux valeurs sont compatibles si {écart|u} est inférieur ou égal à 2.",
+"bonne": "Oui, car {écart|u} = 1,3.",
+"fautes": [
+{
+"r": "Non, car {écart|u} = 1,3.",
+"e": "Le calcul est juste, mais la valeur est inférieure à 2 : c'est compatible."
+},
+{
+"r": "Non, car 2,35 est différent de 2,40.",
+"e": "Une mesure a toujours une incertitude : un petit écart est normal."
+},
+{
+"r": "Oui, car l'incertitude est petite.",
+"e": "Il faut comparer l'écart à l'incertitude, pas regarder l'incertitude seule."
+}
+],
+"correction": "{écart|u} = {2,40 − 2,35|0,04} = 1,3, inférieur à 2 : les deux valeurs sont compatibles."
+}
+]
+},
+{
+"id": "ch3-q609",
+"carte": "ch3-p1-titrages-08",
+"type": "calcul",
+"theme": "Comprimé",
+"enonce": "Un titrage donne une masse de principe actif de 0,48 g. La valeur de référence est 0,50 g.",
+"consigne": "Calculer l'écart relatif, en pourcentage.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "4,0 %",
+"fautes": [
+{
+"r": "2,0 × 10⁻² %",
+"e": "C'est l'écart entre les deux valeurs. Il faut le diviser par la valeur de référence, puis multiplier par 100."
+},
+{
+"r": "96 %",
+"e": "C'est le rapport des deux valeurs. Il faut d'abord calculer leur différence."
+},
+{
+"r": "4,0 × 10⁻² %",
+"e": "Il faut multiplier par 100 pour l'avoir en pourcentage."
+}
+],
+"correction": "Écart relatif : {0,50 − 0,48|0,50} × 100 = 4,0 %.",
+"figCorr": null,
+"notion": "Calculer un écart relatif",
+"variantes": [
+{
+"theme": "Vinaigre",
+"enonce": "Un titrage donne une concentration de 1,4 mol·L⁻¹. La valeur de référence est 1,3 mol·L⁻¹.",
+"bonne": "7,7 %",
+"fautes": [
+{
+"r": "1,0 × 10⁻¹ %",
+"e": "C'est l'écart entre les deux valeurs. Il faut le diviser par la valeur de référence, puis multiplier par 100."
+},
+{
+"r": "108 %",
+"e": "C'est le rapport des deux valeurs. Il faut d'abord calculer leur différence."
+},
+{
+"r": "7,7 × 10⁻² %",
+"e": "Il faut multiplier par 100 pour l'avoir en pourcentage."
+}
+],
+"correction": "Écart relatif : {1,4 − 1,3|1,3} × 100 = 7,7 %."
+},
+{
+"theme": "Sérum physiologique",
+"enonce": "Un titrage donne une concentration de 0,14 mol·L⁻¹. La valeur de référence est 0,15 mol·L⁻¹.",
+"bonne": "6,7 %",
+"fautes": [
+{
+"r": "1,0 × 10⁻² %",
+"e": "C'est l'écart entre les deux valeurs. Il faut le diviser par la valeur de référence, puis multiplier par 100."
+},
+{
+"r": "93 %",
+"e": "C'est le rapport des deux valeurs. Il faut d'abord calculer leur différence."
+},
+{
+"r": "6,7 × 10⁻² %",
+"e": "Il faut multiplier par 100 pour l'avoir en pourcentage."
+}
+],
+"correction": "Écart relatif : {0,15 − 0,14|0,15} × 100 = 6,7 %."
+}
+]
+},
+{
+"id": "ch3-q610",
+"carte": "ch3-p1-titrages-01",
+"type": "cours",
+"theme": "Dosage par excès",
+"enonce": "On fait réagir l'espèce à doser avec un excès connu d'un réactif B. On titre ensuite B restant.",
+"consigne": "Indiquer ce que donne ce titrage.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "La quantité de B qui n'a pas réagi",
+"fautes": [
+{
+"r": "La quantité de B introduite au départ",
+"e": "Elle est déjà connue."
+},
+{
+"r": "La quantité de l'espèce à doser",
+"e": "On l'obtient ensuite, par un calcul."
+},
+{
+"r": "La quantité de B qui a réagi",
+"e": "On l'obtient ensuite, par une soustraction."
+}
+],
+"correction": "On titre B restant. La quantité de B qui a réagi est la différence entre la quantité introduite et la quantité restante.",
+"figCorr": null,
+"notion": "Principe d'un dosage par excès",
+"variantes": [
+{
+"enonce": "La vitamine C d'un jus réagit avec du diiode. Cette réaction est trop lente pour un titrage direct.",
+"consigne": "Choisir la méthode adaptée.",
+"bonne": "Ajouter un excès de diiode, attendre, puis titrer le diiode restant.",
+"fautes": [
+{
+"r": "Ajouter trop peu de diiode, attendre, puis titrer le diiode restant.",
+"e": "Le diiode disparaîtrait : il n'en resterait pas à titrer."
+},
+{
+"r": "Verser le diiode très vite avec la burette, sans attendre.",
+"e": "La réaction resterait lente : on dépasserait l'équivalence."
+},
+{
+"r": "Titrer directement le jus, avec un indicateur coloré.",
+"e": "Le problème de la réaction lente resterait le même."
+}
+],
+"correction": "On laisse à la réaction lente le temps de se terminer. On titre ensuite le diiode restant, avec une réaction rapide."
+}
+]
+},
+{
+"id": "ch3-q612",
+"carte": "ch3-p1-titrages-01",
+"type": "expr",
+"theme": "Glucose",
+"enonce": "Le glucose réagit avec le diiode, un pour un. On introduit une quantité n₀(I₂) de diiode, en excès. Il en reste n_(f)(I₂) à la fin.",
+"consigne": "Exprimer la quantité n de glucose au départ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n = n₀(I₂) − n_(f)(I₂)",
+"fautes": [
+{
+"r": "n = n₀(I₂) + n_(f)(I₂)",
+"e": "La quantité de diiode qui a réagi est une différence."
+},
+{
+"r": "n = n_(f)(I₂)",
+"e": "C'est la quantité de diiode qui n'a pas réagi."
+},
+{
+"r": "n = {n₀(I₂) − n_(f)(I₂)|2}",
+"e": "Le glucose et le diiode réagissent un pour un."
+}
+],
+"correction": "Le glucose est limitant : sa quantité est égale à celle du diiode qui a réagi, n₀(I₂) − n_(f)(I₂).",
+"figCorr": null,
+"notion": "Relation d'un dosage par excès",
+"variantes": [
+{
+"theme": "Diiode restant",
+"enonce": "On titre le diiode restant d'un dosage par excès par des ions thiosulfate :<br>I₂_((aq)) + 2 S₂O₃²⁻_((aq)) → 2 I⁻_((aq)) + S₄O₆²⁻_((aq))<br>La concentration en ions S₂O₃²⁻ est C, et le volume équivalent est V_(E).",
+"consigne": "Exprimer la quantité n de diiode restant.",
+"bonne": "n = {C × V_(E)|2}",
+"fautes": [
+{
+"r": "n = C × V_(E)",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "n = 2 × C × V_(E)",
+"e": "Une molécule I₂ consomme deux ions S₂O₃²⁻ : il faut diviser par 2."
+},
+{
+"r": "n = {C|2 × V_(E)}",
+"e": "La quantité versée est C × V, pas {C|V}."
+}
+],
+"correction": "À l'équivalence, n = {n(S₂O₃²⁻)|2} = {C × V_(E)|2}."
+}
+]
+},
+{
+"id": "ch3-q611",
+"carte": "ch3-p1-titrages-01",
+"type": "calcul",
+"theme": "Vitamine C",
+"enonce": "On dose la vitamine C d'un produit. On introduit 1,0 × 10⁻³ mol de diiode, en excès. Un titrage montre qu'il en reste 6,0 × 10⁻⁴ mol. Les réactifs réagissent un pour un.",
+"consigne": "Calculer la quantité de matière de vitamine C au départ.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "n = 4,0 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "n = 6,0 × 10⁻⁴ mol",
+"e": "C'est la quantité de diiode restante. Il faut la retirer de la quantité introduite."
+},
+{
+"r": "n = 1,6 × 10⁻³ mol",
+"e": "On soustrait la quantité restante, on ne l'ajoute pas."
+},
+{
+"r": "n = 1,0 × 10⁻³ mol",
+"e": "C'est la quantité de diiode introduite : une partie n'a pas réagi."
+}
+],
+"correction": "La quantité de diiode qui a réagi est 1,0 × 10⁻³ − 6,0 × 10⁻⁴ = 4,0 × 10⁻⁴ mol. Les réactifs réagissent un pour un. C'est donc la quantité cherchée.",
+"figCorr": null,
+"notion": "Calcul d'un dosage par excès",
+"variantes": [
+{
+"theme": "Glucose",
+"enonce": "On dose le glucose d'un produit. On introduit 2,0 × 10⁻³ mol de diiode, en excès. Un titrage montre qu'il en reste 5,0 × 10⁻⁴ mol. Les réactifs réagissent un pour un.",
+"consigne": "Calculer la quantité de matière de glucose au départ.",
+"bonne": "n = 1,5 × 10⁻³ mol",
+"fautes": [
+{
+"r": "n = 5,0 × 10⁻⁴ mol",
+"e": "C'est la quantité de diiode restante. Il faut la retirer de la quantité introduite."
+},
+{
+"r": "n = 2,5 × 10⁻³ mol",
+"e": "On soustrait la quantité restante, on ne l'ajoute pas."
+},
+{
+"r": "n = 2,0 × 10⁻³ mol",
+"e": "C'est la quantité de diiode introduite : une partie n'a pas réagi."
+}
+],
+"correction": "La quantité de diiode qui a réagi est 2,0 × 10⁻³ − 5,0 × 10⁻⁴ = 1,5 × 10⁻³ mol. Les réactifs réagissent un pour un. C'est donc la quantité cherchée."
+},
+{
+"theme": "Vitamine C d'un kiwi",
+"enonce": "On dose la vitamine C d'un produit. On introduit 8,0 × 10⁻⁴ mol de diiode, en excès. Un titrage montre qu'il en reste 3,0 × 10⁻⁴ mol. Les réactifs réagissent un pour un.",
+"bonne": "n = 5,0 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "n = 3,0 × 10⁻⁴ mol",
+"e": "C'est la quantité de diiode restante. Il faut la retirer de la quantité introduite."
+},
+{
+"r": "n = 1,1 × 10⁻³ mol",
+"e": "On soustrait la quantité restante, on ne l'ajoute pas."
+},
+{
+"r": "n = 8,0 × 10⁻⁴ mol",
+"e": "C'est la quantité de diiode introduite : une partie n'a pas réagi."
+}
+],
+"correction": "La quantité de diiode qui a réagi est 8,0 × 10⁻⁴ − 3,0 × 10⁻⁴ = 5,0 × 10⁻⁴ mol. Les réactifs réagissent un pour un. C'est donc la quantité cherchée."
+}
+]
+}
+]
+}
+]
+}

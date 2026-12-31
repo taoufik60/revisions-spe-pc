@@ -1,0 +1,10247 @@
+{
+"chapitre": 1,
+"partie": "ch1-p1-acides-bases-ph",
+"tirage": 6,
+"series": [
+{
+"titre": "Acides, bases et couples",
+"questions": [
+{
+"id": "ch1-q101",
+"carte": "ch1-p1-acides-bases-ph-01",
+"type": "cours",
+"theme": "Théorie de Brønsted",
+"enonce": "On s'intéresse aux réactions acide-base en solution aqueuse.",
+"consigne": "Définir un acide selon Brønsted.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Une espèce capable de céder un ion H⁺.",
+"fautes": [
+{
+"r": "Une espèce capable de capter un ion H⁺.",
+"e": "C'est la définition d'une base."
+},
+{
+"r": "Une espèce capable de céder un électron.",
+"e": "C'est un réducteur. En acide-base, on échange un ion H⁺."
+},
+{
+"r": "Une espèce qui contient de l'hydrogène.",
+"e": "CH₄ contient de l'hydrogène, mais ne cède pas d'ion H⁺ dans l'eau."
+}
+],
+"correction": "Un acide de Brønsted est une espèce chimique capable de céder un ion hydrogène H⁺.",
+"figCorr": null,
+"notion": "Définition d'un acide et d'une base",
+"variantes": [
+{
+"carte": "ch1-p1-acides-bases-ph-02",
+"consigne": "Définir une base selon Brønsted.",
+"bonne": "Une espèce capable de capter un ion H⁺.",
+"fautes": [
+{
+"r": "Une espèce capable de céder un ion H⁺.",
+"e": "C'est la définition d'un acide."
+},
+{
+"r": "Une espèce capable de capter un électron.",
+"e": "C'est un oxydant. En acide-base, on échange un ion H⁺."
+},
+{
+"r": "Une espèce qui contient le groupe OH.",
+"e": "L'ammoniac NH₃ est une base et ne contient pas ce groupe."
+}
+],
+"correction": "Une base de Brønsted est une espèce chimique capable de capter un ion hydrogène H⁺."
+}
+]
+},
+{
+"id": "ch1-q102",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "cours",
+"theme": "Acide méthanoïque",
+"enonce": "L'acide méthanoïque HCOOH, présent chez les fourmis, peut céder un ion H⁺ pour former l'ion méthanoate HCOO⁻.",
+"consigne": "Écrire le couple acide-base correspondant.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCOOH / HCOO⁻",
+"fautes": [
+{
+"r": "HCOO⁻ / HCOOH",
+"e": "On écrit toujours l'acide en premier."
+},
+{
+"r": "HCOOH / H⁺",
+"e": "Un couple contient un acide et sa base conjuguée, pas l'ion H⁺."
+},
+{
+"r": "HCOOH / H₃O⁺",
+"e": "H₃O⁺ appartient au couple H₃O⁺ / H₂O."
+}
+],
+"correction": "HCOOH cède un ion H⁺ : c'est l'acide. HCOO⁻ est sa base conjuguée. On écrit l'acide en premier.",
+"figCorr": null,
+"notion": "Écriture d'un couple acide-base",
+"variantes": [
+{
+"theme": "Ammoniac",
+"enonce": "Dans un produit nettoyant, l'ammoniac NH₃ peut capter un ion H⁺ pour former l'ion ammonium NH₄⁺.",
+"bonne": "NH₄⁺ / NH₃",
+"fautes": [
+{
+"r": "NH₃ / NH₄⁺",
+"e": "On écrit toujours l'acide en premier."
+},
+{
+"r": "NH₄⁺ / H⁺",
+"e": "Un couple contient un acide et sa base conjuguée, pas l'ion H⁺."
+},
+{
+"r": "NH₄⁺ / H₃O⁺",
+"e": "H₃O⁺ appartient au couple H₃O⁺ / H₂O."
+}
+],
+"correction": "NH₄⁺ cède un ion H⁺ : c'est l'acide. NH₃ est sa base conjuguée. On écrit l'acide en premier."
+},
+{
+"theme": "Eau de Javel",
+"enonce": "L'ion hypochlorite ClO⁻ de l'eau de Javel peut capter un ion H⁺ pour former l'acide hypochloreux HClO.",
+"bonne": "HClO / ClO⁻",
+"fautes": [
+{
+"r": "ClO⁻ / HClO",
+"e": "On écrit toujours l'acide en premier."
+},
+{
+"r": "HClO / H⁺",
+"e": "Un couple contient un acide et sa base conjuguée, pas l'ion H⁺."
+},
+{
+"r": "HClO / H₃O⁺",
+"e": "H₃O⁺ appartient au couple H₃O⁺ / H₂O."
+}
+],
+"correction": "HClO cède un ion H⁺ : c'est l'acide. ClO⁻ est sa base conjuguée. On écrit l'acide en premier."
+}
+]
+},
+{
+"id": "ch1-q103",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "expr",
+"theme": "Conservateur du vin",
+"enonce": "L'ion hydrogénosulfite HSO₃⁻ est présent dans le vin. Il peut jouer le rôle d'acide.",
+"consigne": "Donner la formule de la base conjuguée de HSO₃⁻.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "SO₃²⁻",
+"fautes": [
+{
+"r": "SO₃⁻",
+"e": "Tu as oublié la charge : en perdant H⁺, l'ion HSO₃⁻ devient deux fois négatif."
+},
+{
+"r": "H₂SO₃",
+"e": "C'est l'acide conjugué de HSO₃⁻ : un ion H⁺ a été ajouté."
+},
+{
+"r": "SO₃",
+"e": "Perdre H⁺ retire une charge positive : la charge passe de −1 à −2."
+}
+],
+"correction": "L'acide HSO₃⁻ cède un ion H⁺ : il perd un atome d'hydrogène et une charge positive. Sa base conjuguée est SO₃²⁻.",
+"figCorr": null,
+"notion": "Formule de la base conjuguée",
+"variantes": [
+{
+"theme": "Vitamine C",
+"enonce": "La vitamine C est l'acide ascorbique, de formule C₆H₈O₆.",
+"consigne": "Donner la formule de la base conjuguée de C₆H₈O₆.",
+"bonne": "C₆H₇O₆⁻",
+"fautes": [
+{
+"r": "C₆H₇O₆",
+"e": "Tu as oublié la charge négative."
+},
+{
+"r": "C₆H₉O₆⁺",
+"e": "C'est ce que l'on obtient en ajoutant un ion H⁺."
+},
+{
+"r": "C₆H₇O₆⁺",
+"e": "Perdre un ion H⁺ donne une charge négative, pas positive."
+}
+],
+"correction": "L'acide C₆H₈O₆ cède un ion H⁺ : il perd un atome d'hydrogène et une charge positive. Sa base conjuguée est C₆H₇O₆⁻."
+},
+{
+"theme": "Engrais",
+"enonce": "L'ion dihydrogénophosphate H₂PO₄⁻ est présent dans un engrais. Il peut jouer le rôle d'acide.",
+"consigne": "Donner la formule de la base conjuguée de H₂PO₄⁻.",
+"bonne": "HPO₄²⁻",
+"fautes": [
+{
+"r": "HPO₄⁻",
+"e": "Tu as oublié la charge : en perdant H⁺, la charge passe de −1 à −2."
+},
+{
+"r": "H₃PO₄",
+"e": "C'est l'acide conjugué : un ion H⁺ a été ajouté."
+},
+{
+"r": "PO₄³⁻",
+"e": "Tu as retiré deux ions H⁺. L'acide et sa base conjuguée diffèrent d'un seul ion H⁺."
+}
+],
+"correction": "L'acide H₂PO₄⁻ cède un ion H⁺ : il perd un atome d'hydrogène et une charge positive. Sa base conjuguée est HPO₄²⁻."
+},
+{
+"theme": "Ion ammonium",
+"enonce": "L'ion triméthylammonium (CH₃)₃NH⁺ se forme en milieu acide.",
+"consigne": "Donner la formule de la base conjuguée de (CH₃)₃NH⁺.",
+"bonne": "(CH₃)₃N",
+"fautes": [
+{
+"r": "(CH₃)₃N⁻",
+"e": "La charge passe de +1 à 0 : la base est une molécule neutre."
+},
+{
+"r": "(CH₃)₃NH",
+"e": "Il faut retirer un atome H en même temps que la charge positive."
+},
+{
+"r": "(CH₃)₃NH₂²⁺",
+"e": "Tu as ajouté un ion H⁺ au lieu d'en retirer un."
+}
+],
+"correction": "L'acide (CH₃)₃NH⁺ cède un ion H⁺ : il perd un atome d'hydrogène et une charge positive. Sa base conjuguée est (CH₃)₃N."
+}
+]
+},
+{
+"id": "ch1-q104",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "expr",
+"theme": "Ion carbonate",
+"enonce": "L'ion carbonate CO₃²⁻ est la base présente dans les cristaux de soude.",
+"consigne": "Donner la formule de l'acide conjugué de CO₃²⁻.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCO₃⁻",
+"fautes": [
+{
+"r": "HCO₃²⁻",
+"e": "Tu as oublié de modifier la charge : −2 + 1 = −1."
+},
+{
+"r": "H₂CO₃",
+"e": "Tu as ajouté deux ions H⁺. Il en faut un seul."
+},
+{
+"r": "HCO₃³⁻",
+"e": "En captant H⁺, on gagne une charge positive : −2 devient −1."
+}
+],
+"correction": "La base CO₃²⁻ capte un ion H⁺ : elle gagne un atome d'hydrogène et une charge positive. Son acide conjugué est HCO₃⁻.",
+"figCorr": null,
+"notion": "Formule de l'acide conjugué",
+"variantes": [
+{
+"theme": "Éthanamine",
+"enonce": "L'éthanamine C₂H₅NH₂ est une base utilisée en synthèse.",
+"consigne": "Donner la formule de l'acide conjugué de C₂H₅NH₂.",
+"bonne": "C₂H₅NH₃⁺",
+"fautes": [
+{
+"r": "C₂H₅NH₃",
+"e": "Tu as oublié la charge positive apportée par l'ion H⁺."
+},
+{
+"r": "C₂H₅NH⁻",
+"e": "C'est ce que l'on obtient en retirant un ion H⁺."
+},
+{
+"r": "C₂H₅NH₂⁺",
+"e": "Il faut aussi ajouter un atome d'hydrogène."
+}
+],
+"correction": "La base C₂H₅NH₂ capte un ion H⁺ : elle gagne un atome d'hydrogène et une charge positive. Son acide conjugué est C₂H₅NH₃⁺."
+},
+{
+"theme": "Fluor du dentifrice",
+"enonce": "Un dentifrice contient des ions fluorure F⁻. L'ion F⁻ est une base.",
+"consigne": "Donner la formule de l'acide conjugué de F⁻.",
+"bonne": "HF",
+"fautes": [
+{
+"r": "HF⁻",
+"e": "La charge change : −1 + 1 = 0."
+},
+{
+"r": "HF⁺",
+"e": "La charge de départ est −1 : −1 + 1 = 0."
+},
+{
+"r": "H₂F⁺",
+"e": "Tu as ajouté deux ions H⁺. Il en faut un seul."
+}
+],
+"correction": "La base F⁻ capte un ion H⁺ : elle gagne un atome d'hydrogène et une charge positive. Son acide conjugué est HF."
+},
+{
+"theme": "Lait fermenté",
+"enonce": "L'ion lactate C₃H₅O₃⁻ est une base présente dans le lait.",
+"consigne": "Donner la formule de l'acide conjugué de C₃H₅O₃⁻.",
+"bonne": "C₃H₆O₃",
+"fautes": [
+{
+"r": "C₃H₆O₃⁻",
+"e": "La charge change : −1 + 1 = 0."
+},
+{
+"r": "C₃H₄O₃²⁻",
+"e": "C'est ce que l'on obtient en retirant un ion H⁺."
+},
+{
+"r": "C₃H₆O₃⁺",
+"e": "La charge de départ est −1 : −1 + 1 = 0."
+}
+],
+"correction": "La base C₃H₅O₃⁻ capte un ion H⁺ : elle gagne un atome d'hydrogène et une charge positive. Son acide conjugué est C₃H₆O₃."
+}
+]
+},
+{
+"id": "ch1-q105",
+"carte": "ch1-p1-acides-bases-ph-08",
+"type": "raison",
+"theme": "Eau minérale",
+"enonce": "Une eau minérale contient l'ion hydrogénocarbonate HCO₃⁻. Il appartient aux couples CO₂,H₂O / HCO₃⁻ et HCO₃⁻ / CO₃²⁻.",
+"consigne": "Justifier le caractère amphotère de l'ion HCO₃⁻.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il est la base d'un couple et l'acide d'un autre couple.",
+"fautes": [
+{
+"r": "Il est l'acide des deux couples.",
+"e": "Dans le couple CO₂,H₂O / HCO₃⁻, HCO₃⁻ est écrit en second : c'est la base."
+},
+{
+"r": "Il porte une charge négative.",
+"e": "La charge ne permet pas de conclure. Il faut regarder son rôle dans chaque couple."
+},
+{
+"r": "Il peut céder deux ions H⁺.",
+"e": "Ce serait un diacide. Une espèce amphotère peut céder un ion H⁺ ou en capter un."
+}
+],
+"correction": "HCO₃⁻ est la base du couple CO₂,H₂O / HCO₃⁻ et l'acide du couple HCO₃⁻ / CO₃²⁻ : il est amphotère.",
+"figCorr": null,
+"notion": "Justifier le caractère amphotère",
+"variantes": [
+{
+"theme": "Conservateur du vin",
+"enonce": "Un vin contient l'ion hydrogénosulfite HSO₃⁻. Il appartient aux couples H₂SO₃ / HSO₃⁻ et HSO₃⁻ / SO₃²⁻.",
+"consigne": "Justifier le caractère amphotère de l'ion HSO₃⁻.",
+"fautes": [
+{
+"r": "Il est l'acide des deux couples.",
+"e": "Dans le couple H₂SO₃ / HSO₃⁻, HSO₃⁻ est écrit en second : c'est la base."
+},
+{
+"r": "Il porte une charge négative.",
+"e": "La charge ne permet pas de conclure. Il faut regarder son rôle dans chaque couple."
+},
+{
+"r": "Il peut céder deux ions H⁺.",
+"e": "Ce serait un diacide. Une espèce amphotère peut céder un ion H⁺ ou en capter un."
+}
+],
+"correction": "HSO₃⁻ est la base du couple H₂SO₃ / HSO₃⁻ et l'acide du couple HSO₃⁻ / SO₃²⁻ : il est amphotère."
+},
+{
+"theme": "Boisson au cola",
+"enonce": "Une boisson au cola contient l'ion dihydrogénophosphate H₂PO₄⁻. Il appartient aux couples H₃PO₄ / H₂PO₄⁻ et H₂PO₄⁻ / HPO₄²⁻.",
+"consigne": "Justifier le caractère amphotère de l'ion H₂PO₄⁻.",
+"fautes": [
+{
+"r": "Il est l'acide des deux couples.",
+"e": "Dans le couple H₃PO₄ / H₂PO₄⁻, H₂PO₄⁻ est écrit en second : c'est la base."
+},
+{
+"r": "Il porte une charge négative.",
+"e": "La charge ne permet pas de conclure. Il faut regarder son rôle dans chaque couple."
+},
+{
+"r": "Il peut céder deux ions H⁺.",
+"e": "Ce serait un diacide. Une espèce amphotère peut céder un ion H⁺ ou en capter un."
+}
+],
+"correction": "H₂PO₄⁻ est la base du couple H₃PO₄ / H₂PO₄⁻ et l'acide du couple H₂PO₄⁻ / HPO₄²⁻ : il est amphotère."
+}
+]
+},
+{
+"id": "ch1-q106",
+"carte": "ch1-p1-acides-bases-ph-08",
+"type": "raison",
+"theme": "Produit antirouille",
+"enonce": "L'acide oxalique H₂C₂O₄ intervient dans les couples H₂C₂O₄ / HC₂O₄⁻ et HC₂O₄⁻ / C₂O₄²⁻.",
+"consigne": "Identifier l'espèce amphotère parmi les espèces de ces couples.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HC₂O₄⁻",
+"fautes": [
+{
+"r": "H₂C₂O₄",
+"e": "Il est seulement acide : il n'est la base d'aucun des deux couples."
+},
+{
+"r": "C₂O₄²⁻",
+"e": "Il est seulement basique : il n'est l'acide d'aucun des deux couples."
+},
+{
+"r": "Aucune de ces espèces",
+"e": "Cherche l'espèce présente dans les deux couples."
+}
+],
+"correction": "HC₂O₄⁻ est la base du premier couple et l'acide du second : il est amphotère.",
+"figCorr": null,
+"notion": "Reconnaître une espèce amphotère",
+"variantes": [
+{
+"theme": "Jus de pomme",
+"enonce": "L'acide malique, noté H₂A, intervient dans les couples H₂A / HA⁻ et HA⁻ / A²⁻.",
+"bonne": "HA⁻",
+"fautes": [
+{
+"r": "H₂A",
+"e": "Il est seulement acide : il n'est la base d'aucun des deux couples."
+},
+{
+"r": "A²⁻",
+"e": "Il est seulement basique : il n'est l'acide d'aucun des deux couples."
+},
+{
+"r": "H₂A et A²⁻",
+"e": "Chacune de ces espèces n'apparaît que dans un seul couple."
+}
+],
+"correction": "HA⁻ est la base du premier couple et l'acide du second : il est amphotère."
+},
+{
+"theme": "Acide phosphorique",
+"enonce": "L'acide phosphorique intervient dans les couples H₃PO₄ / H₂PO₄⁻, H₂PO₄⁻ / HPO₄²⁻ et HPO₄²⁻ / PO₄³⁻.",
+"consigne": "Identifier, parmi les espèces de ces couples, celles qui sont amphotères.",
+"bonne": "H₂PO₄⁻ et HPO₄²⁻",
+"fautes": [
+{
+"r": "H₂PO₄⁻ uniquement",
+"e": "HPO₄²⁻ est aussi dans deux couples : base de l'un, acide de l'autre."
+},
+{
+"r": "H₃PO₄ et PO₄³⁻",
+"e": "Chacune de ces espèces n'apparaît que dans un seul couple."
+},
+{
+"r": "H₃PO₄, H₂PO₄⁻ et HPO₄²⁻",
+"e": "H₃PO₄ est seulement acide."
+}
+],
+"correction": "H₂PO₄⁻ et HPO₄²⁻ sont chacun la base d'un couple et l'acide d'un autre."
+}
+]
+},
+{
+"id": "ch1-q107",
+"carte": "ch1-p1-acides-bases-ph-09",
+"type": "cours",
+"theme": "Rôle de l'eau",
+"enonce": "L'eau est une espèce amphotère.",
+"consigne": "Donner le couple dans lequel l'eau est la base.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "H₃O⁺ / H₂O",
+"fautes": [
+{
+"r": "H₂O / HO⁻",
+"e": "Dans ce couple, l'eau est l'acide."
+},
+{
+"r": "H₂O / H₃O⁺",
+"e": "On écrit l'acide en premier, et l'acide est ici H₃O⁺."
+},
+{
+"r": "H₃O⁺ / HO⁻",
+"e": "Ces deux espèces diffèrent de deux ions H⁺ : ce n'est pas un couple."
+}
+],
+"correction": "Quand l'eau capte un ion H⁺, elle forme H₃O⁺. Elle est la base du couple H₃O⁺ / H₂O.",
+"figCorr": null,
+"notion": "Les couples de l'eau",
+"variantes": [
+{
+"consigne": "Donner le couple dans lequel l'eau est l'acide.",
+"bonne": "H₂O / HO⁻",
+"fautes": [
+{
+"r": "H₃O⁺ / H₂O",
+"e": "Dans ce couple, l'eau est la base."
+},
+{
+"r": "HO⁻ / H₂O",
+"e": "On écrit l'acide en premier, et l'acide est ici H₂O."
+},
+{
+"r": "H₃O⁺ / HO⁻",
+"e": "Ces deux espèces diffèrent de deux ions H⁺ : ce n'est pas un couple."
+}
+],
+"correction": "Quand l'eau cède un ion H⁺, elle forme HO⁻. Elle est l'acide du couple H₂O / HO⁻."
+},
+{
+"enonce": "L'ammoniac réagit avec l'eau :<br>NH₃_((aq)) + H₂O_((ℓ)) ⇄ NH₄⁺_((aq)) + HO⁻_((aq))",
+"consigne": "Donner le couple de l'eau mis en jeu.",
+"bonne": "H₂O / HO⁻",
+"fautes": [
+{
+"r": "H₃O⁺ / H₂O",
+"e": "Il ne se forme pas de H₃O⁺ ici."
+},
+{
+"r": "HO⁻ / H₂O",
+"e": "On écrit l'acide en premier : ici, c'est l'eau qui cède un ion H⁺."
+},
+{
+"r": "NH₄⁺ / NH₃",
+"e": "C'est le couple de l'ammoniac."
+}
+],
+"correction": "L'eau cède un ion H⁺ à NH₃ et devient HO⁻ : elle est l'acide du couple H₂O / HO⁻."
+}
+]
+},
+{
+"id": "ch1-q108",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "raison",
+"theme": "Acide et ammoniac",
+"enonce": "On étudie la réaction d'équation :<br>HCOOH_((aq)) + NH₃_((aq)) ⇄ HCOO⁻_((aq)) + NH₄⁺_((aq))",
+"consigne": "Identifier les deux couples acide-base mis en jeu.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCOOH / HCOO⁻ et NH₄⁺ / NH₃",
+"fautes": [
+{
+"r": "HCOO⁻ / HCOOH et NH₃ / NH₄⁺",
+"e": "Dans un couple, on écrit l'acide en premier."
+},
+{
+"r": "HCOOH / NH₃ et NH₄⁺ / HCOO⁻",
+"e": "Ce sont les réactifs d'un côté et les produits de l'autre. Un couple contient un réactif et un produit qui diffèrent d'un ion H⁺."
+},
+{
+"r": "HCOOH / NH₄⁺ et HCOO⁻ / NH₃",
+"e": "Les deux espèces d'un couple doivent différer d'un ion H⁺."
+}
+],
+"correction": "HCOOH cède un ion H⁺ et donne HCOO⁻. NH₃ capte cet ion H⁺ et donne NH₄⁺. L'acide s'écrit en premier dans chaque couple.",
+"figCorr": null,
+"notion": "Couples mis en jeu dans une réaction",
+"variantes": [
+{
+"theme": "Beurre rance",
+"enonce": "On étudie la réaction d'équation :<br>C₃H₇COOH_((aq)) + H₂O_((ℓ)) ⇄ C₃H₇COO⁻_((aq)) + H₃O⁺_((aq))",
+"bonne": "C₃H₇COOH / C₃H₇COO⁻ et H₃O⁺ / H₂O",
+"fautes": [
+{
+"r": "C₃H₇COO⁻ / C₃H₇COOH et H₂O / H₃O⁺",
+"e": "Dans un couple, on écrit l'acide en premier."
+},
+{
+"r": "C₃H₇COOH / H₂O et H₃O⁺ / C₃H₇COO⁻",
+"e": "Ce sont les réactifs d'un côté et les produits de l'autre. Un couple contient un réactif et un produit qui diffèrent d'un ion H⁺."
+},
+{
+"r": "C₃H₇COOH / H₃O⁺ et C₃H₇COO⁻ / H₂O",
+"e": "Les deux espèces d'un couple doivent différer d'un ion H⁺."
+}
+],
+"correction": "C₃H₇COOH cède un ion H⁺ et donne C₃H₇COO⁻. H₂O capte cet ion H⁺ et donne H₃O⁺. L'acide s'écrit en premier dans chaque couple."
+},
+{
+"theme": "Acide éthanoïque et soude",
+"enonce": "On étudie la réaction d'équation :<br>CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))",
+"bonne": "CH₃COOH / CH₃COO⁻ et H₂O / HO⁻",
+"fautes": [
+{
+"r": "CH₃COO⁻ / CH₃COOH et HO⁻ / H₂O",
+"e": "Dans un couple, on écrit l'acide en premier."
+},
+{
+"r": "CH₃COOH / HO⁻ et H₂O / CH₃COO⁻",
+"e": "Ce sont les réactifs d'un côté et les produits de l'autre. Un couple contient un réactif et un produit qui diffèrent d'un ion H⁺."
+},
+{
+"r": "CH₃COOH / H₂O et CH₃COO⁻ / HO⁻",
+"e": "Les deux espèces d'un couple doivent différer d'un ion H⁺."
+}
+],
+"correction": "CH₃COOH cède un ion H⁺ et donne CH₃COO⁻. HO⁻ capte cet ion H⁺ et donne H₂O. L'acide s'écrit en premier dans chaque couple."
+}
+]
+},
+{
+"id": "ch1-q109",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "raison",
+"theme": "Ion hydrogénocarbonate",
+"enonce": "On étudie la réaction d'équation :<br>HCO₃⁻_((aq)) + HO⁻_((aq)) → CO₃²⁻_((aq)) + H₂O_((ℓ))",
+"consigne": "Indiquer, en justifiant, le rôle de l'espèce HCO₃⁻.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C'est un acide : elle cède un ion H⁺.",
+"fautes": [
+{
+"r": "C'est une base : elle cède un ion H⁺.",
+"e": "Tu as bien vu le transfert, mais une espèce qui cède un ion H⁺ est un acide."
+},
+{
+"r": "C'est une base : elle capte un ion H⁺.",
+"e": "Compare HCO₃⁻ et CO₃²⁻ : il y a un H de moins après la réaction."
+},
+{
+"r": "Elle est spectatrice : elle ne réagit pas.",
+"e": "HCO₃⁻ est transformée en CO₃²⁻ : elle réagit."
+}
+],
+"correction": "HCO₃⁻ est transformée en CO₃²⁻. Elle cède un ion H⁺ : c'est un acide.",
+"figCorr": null,
+"notion": "Rôle d'une espèce dans une réaction",
+"variantes": [
+{
+"theme": "Ion hydrogénosulfite",
+"enonce": "On étudie la réaction d'équation :<br>HSO₃⁻_((aq)) + H₃O⁺_((aq)) → H₂SO₃_((aq)) + H₂O_((ℓ))",
+"consigne": "Indiquer, en justifiant, le rôle de l'espèce HSO₃⁻.",
+"bonne": "C'est une base : elle capte un ion H⁺.",
+"fautes": [
+{
+"r": "C'est un acide : elle capte un ion H⁺.",
+"e": "Tu as bien vu le transfert, mais une espèce qui capte un ion H⁺ est une base."
+},
+{
+"r": "C'est un acide : elle cède un ion H⁺.",
+"e": "Compare HSO₃⁻ et H₂SO₃ : il y a un H de plus après la réaction."
+},
+{
+"r": "Elle est spectatrice : elle ne réagit pas.",
+"e": "HSO₃⁻ est transformée en H₂SO₃ : elle réagit."
+}
+],
+"correction": "HSO₃⁻ est transformée en H₂SO₃. Elle capte un ion H⁺ : c'est une base."
+},
+{
+"theme": "Rôle de l'eau",
+"enonce": "On étudie la réaction d'équation :<br>ClO⁻_((aq)) + H₂O_((ℓ)) ⇄ HClO_((aq)) + HO⁻_((aq))",
+"consigne": "Indiquer, en justifiant, le rôle de l'espèce H₂O.",
+"fautes": [
+{
+"r": "C'est une base : elle cède un ion H⁺.",
+"e": "Tu as bien vu le transfert, mais une espèce qui cède un ion H⁺ est un acide."
+},
+{
+"r": "C'est une base : elle capte un ion H⁺.",
+"e": "Compare H₂O et HO⁻ : il y a un H de moins après la réaction."
+},
+{
+"r": "Elle est spectatrice : elle ne réagit pas.",
+"e": "H₂O est transformée en HO⁻ : elle réagit."
+}
+],
+"correction": "H₂O est transformée en HO⁻. Elle cède un ion H⁺ : c'est un acide."
+}
+]
+},
+{
+"id": "ch1-q110",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "expr",
+"theme": "Conservateur alimentaire",
+"enonce": "L'acide benzoïque C₆H₅COOH est un conservateur. Sa base conjuguée est l'ion benzoate C₆H₅COO⁻.",
+"consigne": "Écrire la demi-équation acide-base du couple C₆H₅COOH / C₆H₅COO⁻.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C₆H₅COOH = C₆H₅COO⁻ + H⁺",
+"fautes": [
+{
+"r": "C₆H₅COOH + H⁺ = C₆H₅COO⁻",
+"e": "L'acide cède un ion H⁺ : il est du côté des produits."
+},
+{
+"r": "C₆H₅COOH = C₆H₅COO⁻ + e⁻",
+"e": "C'est un ion H⁺ qui est échangé, pas un électron."
+},
+{
+"r": "C₆H₅COOH = C₆H₅COO⁻ + H",
+"e": "La charge n'est pas conservée : il faut un ion H⁺."
+}
+],
+"correction": "L'acide C₆H₅COOH cède un ion H⁺ et donne sa base conjuguée C₆H₅COO⁻. Les atomes et les charges sont conservés.",
+"figCorr": null,
+"notion": "Demi-équation d'un couple",
+"variantes": [
+{
+"theme": "Ion ammonium",
+"enonce": "L'ion ammonium NH₄⁺ est présent dans un engrais. Sa base conjuguée est l'ammoniac NH₃.",
+"consigne": "Écrire la demi-équation acide-base du couple NH₄⁺ / NH₃.",
+"bonne": "NH₄⁺ = NH₃ + H⁺",
+"fautes": [
+{
+"r": "NH₄⁺ + H⁺ = NH₃",
+"e": "L'acide cède un ion H⁺ : il est du côté des produits."
+},
+{
+"r": "NH₄⁺ = NH₃ + e⁻",
+"e": "C'est un ion H⁺ qui est échangé, pas un électron."
+},
+{
+"r": "NH₄⁺ = NH₃ + H",
+"e": "La charge n'est pas conservée : il faut un ion H⁺."
+}
+],
+"correction": "L'acide NH₄⁺ cède un ion H⁺ et donne sa base conjuguée NH₃. Les atomes et les charges sont conservés."
+},
+{
+"theme": "Eau minérale",
+"enonce": "L'ion hydrogénocarbonate HCO₃⁻ peut jouer le rôle d'acide. Sa base conjuguée est l'ion carbonate CO₃²⁻.",
+"consigne": "Écrire la demi-équation acide-base du couple HCO₃⁻ / CO₃²⁻.",
+"bonne": "HCO₃⁻ = CO₃²⁻ + H⁺",
+"fautes": [
+{
+"r": "HCO₃⁻ + H⁺ = CO₃²⁻",
+"e": "L'acide cède un ion H⁺ : il est du côté des produits."
+},
+{
+"r": "HCO₃⁻ = CO₃²⁻ + 2 H⁺",
+"e": "Un seul ion H⁺ est cédé."
+},
+{
+"r": "HCO₃⁻ + e⁻ = CO₃²⁻ + H",
+"e": "C'est un ion H⁺ qui est échangé, pas un électron."
+}
+],
+"correction": "L'acide HCO₃⁻ cède un ion H⁺ et donne sa base conjuguée CO₃²⁻. Les atomes et les charges sont conservés."
+}
+]
+},
+{
+"id": "ch1-q111",
+"carte": "ch1-p1-acides-bases-ph-01",
+"type": "raison",
+"theme": "Acide oxalique",
+"enonce": "L'acide oxalique H₂C₂O₄ est qualifié de diacide.",
+"consigne": "Justifier ce terme.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Une molécule peut céder deux ions H⁺.",
+"fautes": [
+{
+"r": "Il possède deux bases conjuguées dans un même couple.",
+"e": "Un couple contient un seul acide et une seule base."
+},
+{
+"r": "Une molécule peut capter deux ions H⁺.",
+"e": "Ce serait une dibase."
+},
+{
+"r": "Il faut deux molécules pour céder un ion H⁺.",
+"e": "C'est l'inverse : une molécule peut céder deux ions H⁺."
+}
+],
+"correction": "H₂C₂O₄ cède un premier ion H⁺ et donne HC₂O₄⁻, qui peut en céder un second et donner C₂O₄²⁻.",
+"figCorr": null,
+"notion": "Diacide et dibase",
+"variantes": [
+{
+"theme": "Ion carbonate",
+"enonce": "L'ion carbonate CO₃²⁻ est qualifié de dibase.",
+"bonne": "Un ion peut capter deux ions H⁺.",
+"fautes": [
+{
+"r": "Il porte deux charges négatives.",
+"e": "La charge ne suffit pas : l'ion SO₄²⁻ capte difficilement un seul ion H⁺."
+},
+{
+"r": "Un ion peut céder deux ions H⁺.",
+"e": "Ce serait un diacide. L'ion CO₃²⁻ ne contient pas d'hydrogène."
+},
+{
+"r": "Il faut deux ions pour capter un ion H⁺.",
+"e": "C'est l'inverse : un ion peut capter deux ions H⁺."
+}
+],
+"correction": "CO₃²⁻ capte un premier ion H⁺ et donne HCO₃⁻, qui peut en capter un second et donner CO₂,H₂O."
+},
+{
+"theme": "Acide citrique",
+"enonce": "L'acide citrique, noté H₃A, est un triacide.",
+"consigne": "Donner la formule de l'espèce obtenue quand il a cédé tous ses ions H⁺ acides.",
+"bonne": "A³⁻",
+"fautes": [
+{
+"r": "H₂A⁻",
+"e": "C'est l'espèce obtenue après la perte d'un seul ion H⁺."
+},
+{
+"r": "A⁻",
+"e": "Chaque ion H⁺ perdu retire une charge positive : il y en a trois."
+},
+{
+"r": "A³⁺",
+"e": "Perdre des ions H⁺ donne une charge négative."
+}
+],
+"correction": "H₃A cède trois ions H⁺ : il reste A, avec trois charges négatives, soit A³⁻."
+}
+]
+},
+{
+"id": "ch1-q112",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "raison",
+"theme": "Reconnaître un couple",
+"enonce": "Quatre écritures sont proposées. Une seule correspond à un couple acide-base.",
+"consigne": "Choisir le couple acide-base correctement écrit.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HNO₂ / NO₂⁻",
+"fautes": [
+{
+"r": "H₂CO₃ / CO₃²⁻",
+"e": "Ces deux espèces diffèrent de deux ions H⁺."
+},
+{
+"r": "NH₃ / NH₄⁺",
+"e": "L'acide NH₄⁺ doit être écrit en premier."
+},
+{
+"r": "H₃O⁺ / HO⁻",
+"e": "Ces deux espèces diffèrent de deux ions H⁺."
+}
+],
+"correction": "HNO₂ et NO₂⁻ diffèrent d'un seul ion H⁺, et l'acide est écrit en premier.",
+"figCorr": null,
+"notion": "Vérifier qu'il s'agit d'un couple",
+"variantes": [
+{
+"bonne": "HS⁻ / S²⁻",
+"fautes": [
+{
+"r": "H₂S / S²⁻",
+"e": "Ces deux espèces diffèrent de deux ions H⁺."
+},
+{
+"r": "HO⁻ / H₂O",
+"e": "L'acide H₂O doit être écrit en premier."
+},
+{
+"r": "Fe³⁺ / Fe²⁺",
+"e": "C'est un couple oxydant-réducteur : il y a échange d'un électron."
+}
+],
+"correction": "HS⁻ et S²⁻ diffèrent d'un seul ion H⁺, et l'acide est écrit en premier."
+},
+{
+"bonne": "HPO₄²⁻ / PO₄³⁻",
+"fautes": [
+{
+"r": "H₃PO₄ / HPO₄²⁻",
+"e": "Ces deux espèces diffèrent de deux ions H⁺."
+},
+{
+"r": "CH₃COO⁻ / CH₃COOH",
+"e": "L'acide CH₃COOH doit être écrit en premier."
+},
+{
+"r": "I₂ / I⁻",
+"e": "C'est un couple oxydant-réducteur : il y a échange d'électrons."
+}
+],
+"correction": "HPO₄²⁻ et PO₄³⁻ diffèrent d'un seul ion H⁺, et l'acide est écrit en premier."
+}
+]
+},
+{
+"id": "ch1-q113",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "cours",
+"theme": "Acide chlorhydrique",
+"enonce": "L'acide chlorhydrique contient des ions H₃O⁺ et Cl⁻.",
+"consigne": "Identifier l'espèce responsable du caractère acide de cette solution.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "H₃O⁺",
+"fautes": [
+{
+"r": "Cl⁻",
+"e": "Cl⁻ est spectateur : il assure seulement la neutralité électrique."
+},
+{
+"r": "HCl",
+"e": "HCl a totalement réagi avec l'eau : il n'y en a plus en solution."
+},
+{
+"r": "HO⁻",
+"e": "HO⁻ est une base."
+}
+],
+"correction": "H₃O⁺ peut céder un ion H⁺ : il porte le caractère acide. Cl⁻ est spectateur.",
+"figCorr": null,
+"notion": "Ion spectateur dans une solution",
+"variantes": [
+{
+"theme": "Déboucheur de canalisations",
+"enonce": "Un déboucheur est une solution qui contient des ions Na⁺ et HO⁻.",
+"consigne": "Identifier l'espèce responsable du caractère basique de cette solution.",
+"bonne": "HO⁻",
+"fautes": [
+{
+"r": "Na⁺",
+"e": "Na⁺ est spectateur : il assure seulement la neutralité électrique."
+},
+{
+"r": "NaOH",
+"e": "NaOH s'est totalement dissous : il n'y a plus que des ions."
+},
+{
+"r": "H₃O⁺",
+"e": "H₃O⁺ est un acide."
+}
+],
+"correction": "HO⁻ peut capter un ion H⁺ : il porte le caractère basique. Na⁺ est spectateur."
+},
+{
+"theme": "Bicarbonate de sodium",
+"enonce": "Une solution de bicarbonate de sodium contient des ions Na⁺ et HCO₃⁻. On y verse un acide.",
+"consigne": "Identifier l'ion spectateur.",
+"bonne": "Na⁺",
+"fautes": [
+{
+"r": "HCO₃⁻",
+"e": "HCO₃⁻ est une base : il capte un ion H⁺ de l'acide."
+},
+{
+"r": "Na⁺ et HCO₃⁻",
+"e": "HCO₃⁻ réagit avec l'acide."
+},
+{
+"r": "Aucun",
+"e": "Na⁺ n'est ni un acide ni une base : il ne réagit pas."
+}
+],
+"correction": "HCO₃⁻ réagit avec l'acide. Na⁺ n'intervient pas : il est spectateur."
+}
+]
+},
+{
+"id": "ch1-q114",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "cours",
+"theme": "Noms des espèces",
+"enonce": "L'acide propanoïque est utilisé comme conservateur dans le pain.",
+"consigne": "Nommer sa base conjuguée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "L'ion propanoate",
+"fautes": [
+{
+"r": "L'ion propanol",
+"e": "Le propanol est un alcool."
+},
+{
+"r": "Le propanoate de méthyle",
+"e": "C'est un ester, pas la base conjuguée."
+},
+{
+"r": "L'ion propylammonium",
+"e": "C'est l'acide conjugué d'une amine."
+}
+],
+"correction": "La base conjuguée d'un acide carboxylique est un ion carboxylate : son nom se termine par -oate.",
+"figCorr": null,
+"notion": "Nommer l'espèce conjuguée",
+"variantes": [
+{
+"enonce": "L'ammoniac NH₃ est une base.",
+"consigne": "Nommer son acide conjugué.",
+"bonne": "L'ion ammonium",
+"fautes": [
+{
+"r": "L'ion nitrate",
+"e": "L'ion nitrate est NO₃⁻."
+},
+{
+"r": "L'ammoniaque",
+"e": "C'est le nom de la solution aqueuse d'ammoniac."
+},
+{
+"r": "L'ion oxonium",
+"e": "L'ion oxonium est H₃O⁺, l'acide conjugué de l'eau."
+}
+],
+"correction": "NH₃ capte un ion H⁺ et devient NH₄⁺, l'ion ammonium."
+},
+{
+"enonce": "L'ion hydroxyde HO⁻ est une base.",
+"consigne": "Nommer son acide conjugué.",
+"bonne": "L'eau",
+"fautes": [
+{
+"r": "L'ion oxonium",
+"e": "H₃O⁺ et HO⁻ diffèrent de deux ions H⁺."
+},
+{
+"r": "L'ion hydrogène",
+"e": "Un acide conjugué se forme quand la base capte l'ion H⁺."
+},
+{
+"r": "L'hydroxyde de sodium",
+"e": "C'est un solide ionique qui contient HO⁻, pas son acide conjugué."
+}
+],
+"correction": "HO⁻ capte un ion H⁺ et devient H₂O : son acide conjugué est l'eau."
+}
+]
+},
+{
+"id": "ch1-q115",
+"carte": "ch1-p1-acides-bases-ph-02",
+"type": "raison",
+"theme": "Avis d'un élève",
+"enonce": "Un élève affirme : « Une base porte toujours une charge négative. »",
+"consigne": "Choisir l'espèce qui montre que cette affirmation est fausse.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "NH₃",
+"fautes": [
+{
+"r": "CH₃COO⁻",
+"e": "C'est une base chargée négativement : elle va dans le sens de l'affirmation."
+},
+{
+"r": "NH₄⁺",
+"e": "C'est un acide : il ne dit rien sur les bases."
+},
+{
+"r": "HO⁻",
+"e": "C'est une base chargée négativement : elle va dans le sens de l'affirmation."
+}
+],
+"correction": "NH₃ capte un ion H⁺ : c'est une base, et c'est une molécule neutre.",
+"figCorr": null,
+"notion": "Discuter une affirmation sur les acides et les bases",
+"variantes": [
+{
+"enonce": "Un élève affirme : « Un acide est toujours une molécule neutre. »",
+"bonne": "NH₄⁺",
+"fautes": [
+{
+"r": "CH₃COOH",
+"e": "C'est un acide neutre : il va dans le sens de l'affirmation."
+},
+{
+"r": "HCOO⁻",
+"e": "C'est une base : cet ion ne dit rien sur les acides."
+},
+{
+"r": "HClO",
+"e": "C'est un acide neutre : il va dans le sens de l'affirmation."
+}
+],
+"correction": "NH₄⁺ peut céder un ion H⁺ : c'est un acide, et il porte une charge positive."
+}
+]
+},
+{
+"id": "ch1-q116",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "raison",
+"theme": "Tableau de couples",
+"enonce": "Le tableau donne l'acide et la base de trois couples. Une formule est remplacée par un point d'interrogation.",
+"consigne": "Déterminer la formule manquante.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Acide",
+"Base"
+],
+"lignes": [
+[
+"HCOOH",
+"HCOO⁻"
+],
+[
+"H₂SO₃",
+"HSO₃⁻"
+],
+[
+"?",
+"HPO₄²⁻"
+]
+]
+},
+"bonne": "H₂PO₄⁻",
+"fautes": [
+{
+"r": "PO₄³⁻",
+"e": "C'est la base conjuguée de HPO₄²⁻. On cherche son acide conjugué."
+},
+{
+"r": "H₂PO₄²⁻",
+"e": "La charge change aussi : −2 + 1 = −1."
+},
+{
+"r": "H₃PO₄",
+"e": "Il y a deux ions H⁺ d'écart."
+}
+],
+"correction": "On ajoute un ion H⁺ à HPO₄²⁻ : on obtient H₂PO₄⁻.",
+"figCorr": null,
+"notion": "Compléter un tableau de couples",
+"variantes": [
+{
+"tableau": {
+"tete": [
+"Acide",
+"Base"
+],
+"lignes": [
+[
+"HClO",
+"ClO⁻"
+],
+[
+"H₂S",
+"?"
+],
+[
+"NH₄⁺",
+"NH₃"
+]
+]
+},
+"bonne": "HS⁻",
+"fautes": [
+{
+"r": "S²⁻",
+"e": "Il y a deux ions H⁺ d'écart."
+},
+{
+"r": "HS",
+"e": "Tu as oublié la charge négative."
+},
+{
+"r": "H₃S⁺",
+"e": "Tu as ajouté un ion H⁺ au lieu d'en retirer un."
+}
+],
+"correction": "Chaque base s'obtient en retirant un ion H⁺ à l'acide. On retire H⁺ à H₂S : on obtient HS⁻."
+},
+{
+"tableau": {
+"tete": [
+"Acide",
+"Base"
+],
+"lignes": [
+[
+"H₃O⁺",
+"H₂O"
+],
+[
+"?",
+"(CH₃)₂NH"
+],
+[
+"HF",
+"F⁻"
+]
+]
+},
+"bonne": "(CH₃)₂NH₂⁺",
+"fautes": [
+{
+"r": "(CH₃)₂N⁻",
+"e": "C'est ce que l'on obtient en retirant un ion H⁺."
+},
+{
+"r": "(CH₃)₂NH₂",
+"e": "Tu as oublié la charge positive."
+},
+{
+"r": "(CH₃)₂NH⁺",
+"e": "Il faut ajouter un atome H en même temps que la charge."
+}
+],
+"correction": "On ajoute un ion H⁺ à (CH₃)₂NH : on obtient (CH₃)₂NH₂⁺."
+}
+]
+},
+{
+"id": "ch1-q117",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "schema",
+"theme": "Acide chlorhydrique",
+"enonce": "Le chlorure d'hydrogène HCl réagit totalement avec l'eau pour former de l'acide chlorhydrique. On ne représente pas l'eau.",
+"consigne": "Choisir le schéma qui représente la solution obtenue.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"H₃O⁺",
+"Cl⁻",
+"HCl"
+],
+"n": [
+4,
+4,
+0
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"H₃O⁺",
+"Cl⁻",
+"HCl"
+],
+"n": [
+0,
+0,
+6
+]
+},
+"e": "La transformation est totale : il ne reste pas de HCl."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"H₃O⁺",
+"Cl⁻",
+"HCl"
+],
+"n": [
+3,
+3,
+2
+]
+},
+"e": "La transformation est totale : il ne doit plus rester de HCl."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"H₃O⁺",
+"Cl⁻",
+"HCl"
+],
+"n": [
+5,
+2,
+0
+]
+},
+"e": "Une solution est électriquement neutre : il faut autant de charges positives que de charges négatives."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"H₃O⁺",
+"Cl⁻",
+"HCl"
+],
+"n": [
+6,
+0,
+0
+]
+},
+"e": "Il manque les ions de charge opposée : une solution est électriquement neutre."
+}
+],
+"correction": "HCl a disparu. La solution contient autant d'ions H₃O⁺ que d'ions Cl⁻ : elle est électriquement neutre.",
+"figCorr": null,
+"notion": "Ions présents dans une solution",
+"variantes": [
+{
+"theme": "Solution de soude",
+"enonce": "L'hydroxyde de sodium NaOH se dissout totalement dans l'eau. On ne représente pas l'eau.",
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Na⁺",
+"HO⁻",
+"NaOH"
+],
+"n": [
+4,
+4,
+0
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Na⁺",
+"HO⁻",
+"NaOH"
+],
+"n": [
+0,
+0,
+6
+]
+},
+"e": "La transformation est totale : il ne reste pas de NaOH."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Na⁺",
+"HO⁻",
+"NaOH"
+],
+"n": [
+3,
+3,
+2
+]
+},
+"e": "La transformation est totale : il ne doit plus rester de NaOH."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Na⁺",
+"HO⁻",
+"NaOH"
+],
+"n": [
+5,
+2,
+0
+]
+},
+"e": "Une solution est électriquement neutre : il faut autant de charges positives que de charges négatives."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"Na⁺",
+"HO⁻",
+"NaOH"
+],
+"n": [
+0,
+6,
+0
+]
+},
+"e": "Il manque les ions de charge opposée : une solution est électriquement neutre."
+}
+],
+"correction": "NaOH a disparu. La solution contient autant d'ions Na⁺ que d'ions HO⁻ : elle est électriquement neutre."
+}
+]
+},
+{
+"id": "ch1-q118",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "cours",
+"theme": "Dioxyde de carbone dissous",
+"enonce": "Le dioxyde de carbone dissous, noté CO₂,H₂O, est un acide.",
+"consigne": "Donner le couple dans lequel il intervient.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "CO₂,H₂O / HCO₃⁻",
+"fautes": [
+{
+"r": "CO₂,H₂O / CO₃²⁻",
+"e": "Ces deux espèces diffèrent de deux ions H⁺."
+},
+{
+"r": "HCO₃⁻ / CO₂,H₂O",
+"e": "CO₂,H₂O est l'acide : on l'écrit en premier."
+},
+{
+"r": "HCO₃⁻ / CO₃²⁻",
+"e": "Ce couple existe, mais CO₂,H₂O n'y figure pas."
+}
+],
+"correction": "CO₂,H₂O équivaut à H₂CO₃. En cédant un ion H⁺, il donne l'ion hydrogénocarbonate HCO₃⁻.",
+"figCorr": null,
+"notion": "Couples du dioxyde de carbone dissous",
+"variantes": [
+{
+"enonce": "L'ion hydrogénocarbonate HCO₃⁻ est présent dans l'eau de mer.",
+"consigne": "Donner le couple dans lequel il est l'acide.",
+"bonne": "HCO₃⁻ / CO₃²⁻",
+"fautes": [
+{
+"r": "CO₂,H₂O / HCO₃⁻",
+"e": "Dans ce couple, HCO₃⁻ est la base."
+},
+{
+"r": "CO₃²⁻ / HCO₃⁻",
+"e": "On écrit l'acide en premier."
+},
+{
+"r": "HCO₃⁻ / H₂O",
+"e": "HCO₃⁻ cède un ion H⁺ et donne CO₃²⁻, pas H₂O."
+}
+],
+"correction": "En cédant un ion H⁺, HCO₃⁻ donne l'ion carbonate CO₃²⁻ : le couple est HCO₃⁻ / CO₃²⁻."
+}
+]
+}
+]
+},
+{
+"titre": "Schémas de Lewis et formules",
+"questions": [
+{
+"id": "ch1-q208",
+"carte": "ch1-p1-acides-bases-ph-02",
+"type": "cours",
+"theme": "Doublets non liants",
+"enonce": "On s'intéresse à l'atome d'azote de la molécule d'ammoniac NH₃.",
+"consigne": "Indiquer le nombre de doublets non liants portés par cet atome.",
+"donnees": "Électrons de valence : H (1), N (5), O (6)",
+"fig": null,
+"tableau": null,
+"bonne": "1",
+"fautes": [
+{
+"r": "0",
+"e": "L'atome N ne serait entouré que de 6 électrons."
+},
+{
+"r": "2",
+"e": "L'atome N serait entouré de 10 électrons."
+},
+{
+"r": "3",
+"e": "Ce sont les trois doublets liants, avec les atomes H."
+}
+],
+"correction": "N a 5 électrons de valence. Il en utilise 3 pour ses liaisons : il en reste 2, soit un doublet non liant.",
+"figCorr": null,
+"notion": "Doublets non liants d'un atome",
+"variantes": [
+{
+"enonce": "On s'intéresse à l'atome d'oxygène de l'ion hydroxyde HO⁻.",
+"bonne": "3",
+"fautes": [
+{
+"r": "2",
+"e": "C'est le cas dans la molécule d'eau. L'ion HO⁻ a une liaison de moins."
+},
+{
+"r": "1",
+"e": "L'atome O ne serait entouré que de 4 électrons."
+},
+{
+"r": "4",
+"e": "Avec la liaison O–H, l'atome O serait entouré de 10 électrons."
+}
+],
+"correction": "O est entouré de 4 doublets : un doublet liant avec H et trois doublets non liants."
+},
+{
+"enonce": "On s'intéresse à l'atome d'oxygène de l'ion oxonium H₃O⁺.",
+"fautes": [
+{
+"r": "2",
+"e": "C'est le cas dans la molécule d'eau. Un doublet a servi à fixer l'ion H⁺."
+},
+{
+"r": "0",
+"e": "L'atome O ne serait entouré que de 6 électrons."
+},
+{
+"r": "3",
+"e": "Ce sont les trois doublets liants, avec les atomes H."
+}
+],
+"correction": "O est entouré de 4 doublets : trois doublets liants avec les atomes H et un doublet non liant."
+}
+]
+},
+{
+"id": "ch1-q201",
+"carte": "ch1-p1-acides-bases-ph-02",
+"type": "schema",
+"theme": "Ammoniac",
+"enonce": "On s'intéresse à la molécule d'ammoniac NH₃.",
+"consigne": "Choisir son schéma de Lewis.",
+"donnees": "Électrons de valence : H (1), N (5), O (6)",
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"N",
+1,
+1,
+"h",
+""
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+],
+[
+"H",
+1,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+],
+[
+0,
+3,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"N",
+1,
+1,
+"",
+""
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+],
+[
+"H",
+1,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+],
+[
+0,
+3,
+1
+]
+]
+},
+"e": "Il manque un doublet non liant : l'atome N n'est entouré que de 6 électrons."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"N",
+1,
+1,
+"",
+"+"
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+],
+[
+"H",
+1,
+2
+],
+[
+"H",
+1,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+],
+[
+0,
+3,
+1
+],
+[
+0,
+4,
+1
+]
+]
+},
+"e": "C'est l'ion ammonium NH₄⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"N",
+1,
+1,
+"hb",
+"−"
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+]
+]
+},
+"e": "Il n'y a que deux atomes H : ce n'est pas la molécule NH₃."
+}
+],
+"correction": "L'atome N a 5 électrons de valence. Il forme trois liaisons et garde un doublet non liant : il est entouré de 8 électrons.",
+"figCorr": null,
+"notion": "Schéma de Lewis d'une petite molécule",
+"variantes": [
+{
+"theme": "Molécule d'eau",
+"enonce": "On s'intéresse à la molécule d'eau H₂O.",
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"O",
+1,
+1,
+"hb",
+""
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"O",
+1,
+1,
+"",
+""
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+]
+]
+},
+"e": "Il manque les doublets non liants des atomes d'oxygène."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"O",
+1,
+1,
+"h",
+""
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+]
+]
+},
+"e": "L'atome O a 6 électrons de valence : il reste deux doublets non liants, pas un."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"O",
+1,
+1,
+"h",
+"+"
+],
+[
+"H",
+0,
+1
+],
+[
+"H",
+2,
+1
+],
+[
+"H",
+1,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+0,
+2,
+1
+],
+[
+0,
+3,
+1
+]
+]
+},
+"e": "C'est l'ion oxonium H₃O⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"O",
+1,
+1,
+"hbd",
+"−"
+],
+[
+"H",
+0,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+]
+]
+},
+"e": "C'est l'ion hydroxyde HO⁻."
+}
+],
+"correction": "L'atome O a 6 électrons de valence. Il forme deux liaisons et garde deux doublets non liants : il est entouré de 8 électrons."
+}
+]
+},
+{
+"id": "ch1-q209",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "calcul",
+"theme": "Acide méthanoïque",
+"enonce": "On veut établir le schéma de Lewis de l'acide méthanoïque HCOOH.",
+"consigne": "Calculer le nombre total de doublets, liants et non liants.",
+"donnees": "Électrons de valence : H (1), C (4), N (5), O (6)",
+"fig": null,
+"tableau": null,
+"bonne": "9 doublets",
+"fautes": [
+{
+"r": "18 doublets",
+"e": "C'est le nombre d'électrons. Un doublet contient deux électrons : il faut diviser par 2."
+},
+{
+"r": "5 doublets",
+"e": "Tu as compté seulement les doublets liants."
+},
+{
+"r": "4 doublets",
+"e": "Tu as compté seulement les doublets non liants."
+}
+],
+"correction": "Nombre d'électrons de valence : 2 × 1 + 4 + 2 × 6 = 18. Il y a donc {18|2} = 9 doublets.",
+"figCorr": null,
+"notion": "Compter les doublets d'une espèce",
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "On veut établir le schéma de Lewis de l'acide éthanoïque CH₃COOH.",
+"bonne": "12 doublets",
+"fautes": [
+{
+"r": "24 doublets",
+"e": "C'est le nombre d'électrons. Un doublet contient deux électrons : il faut diviser par 2."
+},
+{
+"r": "8 doublets",
+"e": "Tu as compté seulement les doublets liants."
+},
+{
+"r": "4 doublets",
+"e": "Tu as compté seulement les doublets non liants."
+}
+],
+"correction": "Nombre d'électrons de valence : 4 × 1 + 2 × 4 + 2 × 6 = 24. Il y a donc {24|2} = 12 doublets."
+},
+{
+"theme": "Méthanamine",
+"enonce": "On veut établir le schéma de Lewis de la méthanamine CH₃NH₂.",
+"bonne": "7 doublets",
+"fautes": [
+{
+"r": "14 doublets",
+"e": "C'est le nombre d'électrons. Un doublet contient deux électrons : il faut diviser par 2."
+},
+{
+"r": "6 doublets",
+"e": "Tu as compté seulement les doublets liants."
+},
+{
+"r": "1 doublet",
+"e": "Tu as compté seulement les doublets non liants."
+}
+],
+"correction": "Nombre d'électrons de valence : 5 × 1 + 4 + 5 = 14. Il y a donc {14|2} = 7 doublets."
+},
+{
+"theme": "Ion méthanoate",
+"enonce": "On veut établir le schéma de Lewis de l'ion méthanoate HCOO⁻.",
+"fautes": [
+{
+"r": "18 doublets",
+"e": "C'est le nombre d'électrons. Un doublet contient deux électrons : il faut diviser par 2."
+},
+{
+"r": "4 doublets",
+"e": "Tu as compté seulement les doublets liants."
+},
+{
+"r": "5 doublets",
+"e": "Tu as compté seulement les doublets non liants."
+}
+],
+"correction": "Nombre d'électrons de valence : 1 + 4 + 2 × 6 + 1 = 18, en ajoutant un électron pour la charge négative. Il y a donc {18|2} = 9 doublets."
+}
+]
+},
+{
+"id": "ch1-q202",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "schema",
+"theme": "Acide méthanoïque",
+"enonce": "On s'intéresse à la molécule d'acide méthanoïque HCOOH.",
+"consigne": "Choisir son schéma de Lewis.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"hb",
+""
+],
+[
+"H",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"",
+""
+],
+[
+"O",
+2,
+1,
+"",
+""
+],
+[
+"H",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+1
+]
+]
+},
+"e": "Il manque les doublets non liants des atomes d'oxygène."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"hgd",
+""
+],
+[
+"O",
+2,
+1,
+"hb",
+""
+],
+[
+"H",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+1
+]
+]
+},
+"e": "L'atome C ne forme que trois liaisons : il lui en faut quatre, donc une double liaison C=O."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"hbd",
+"−"
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+]
+]
+},
+"e": "C'est la base conjuguée : l'atome H lié à O a été cédé."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"",
+""
+],
+[
+"H",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+1
+]
+]
+},
+"e": "Il manque les deux doublets non liants de l'atome O du groupe O–H."
+}
+],
+"correction": "Chaque atome O est entouré de deux liaisons et de deux doublets non liants. L'atome C forme quatre liaisons.",
+"figCorr": null,
+"notion": "Schéma de Lewis d'un acide carboxylique",
+"variantes": [
+{
+"theme": "Acide éthanoïque",
+"enonce": "On s'intéresse à la molécule d'acide éthanoïque CH₃COOH.",
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"hb",
+""
+],
+[
+"H",
+4,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+],
+[
+6,
+7,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"",
+""
+],
+[
+"O",
+3,
+1,
+"",
+""
+],
+[
+"H",
+4,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+],
+[
+6,
+7,
+1
+]
+]
+},
+"e": "Il manque les doublets non liants des atomes d'oxygène."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"hgd",
+""
+],
+[
+"O",
+3,
+1,
+"hb",
+""
+],
+[
+"H",
+4,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+6,
+7,
+1
+]
+]
+},
+"e": "L'atome C ne forme que trois liaisons : il lui en faut quatre, donc une double liaison C=O."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"hbd",
+"−"
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+]
+]
+},
+"e": "C'est la base conjuguée : l'atome H lié à O a été cédé."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"",
+""
+],
+[
+"H",
+4,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+],
+[
+6,
+7,
+1
+]
+]
+},
+"e": "Il manque les deux doublets non liants de l'atome O du groupe O–H."
+}
+]
+}
+]
+},
+{
+"id": "ch1-q203",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "schema",
+"theme": "Ion éthanoate",
+"enonce": "L'ion éthanoate CH₃COO⁻ est la base conjuguée de l'acide CH₃COOH.",
+"consigne": "Choisir son schéma de Lewis.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"hbd",
+"−"
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"hbd",
+""
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+]
+]
+},
+"e": "Il manque la charge négative. L'atome O a trois doublets non liants et une liaison : il porte la charge −."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"hb",
+"−"
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+]
+]
+},
+"e": "Il manque un doublet non liant : l'atome O n'est entouré que de 6 électrons."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"hb",
+""
+],
+[
+"H",
+4,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+],
+[
+6,
+7,
+1
+]
+]
+},
+"e": "C'est l'acide CH₃COOH : il n'a pas cédé son ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+"−"
+],
+[
+"O",
+3,
+1,
+"hbd",
+""
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+]
+]
+},
+"e": "L'atome O de la double liaison est neutre. La charge est portée par l'atome O qui a perdu H⁺."
+}
+],
+"correction": "Le doublet de la liaison O–H cédée reste sur l'atome O. Il a alors trois doublets non liants et porte la charge négative.",
+"figCorr": null,
+"notion": "Schéma de Lewis d'un ion carboxylate",
+"variantes": [
+{
+"theme": "Ion méthanoate",
+"enonce": "L'ion méthanoate HCOO⁻ est la base conjuguée de l'acide HCOOH.",
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"hbd",
+"−"
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"hbd",
+""
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+]
+]
+},
+"e": "Il manque la charge négative. L'atome O a trois doublets non liants et une liaison : il porte la charge −."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"hb",
+"−"
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+]
+]
+},
+"e": "Il manque un doublet non liant : l'atome O n'est entouré que de 6 électrons."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"hb",
+""
+],
+[
+"H",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+1
+]
+]
+},
+"e": "C'est l'acide HCOOH : il n'a pas cédé son ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+"−"
+],
+[
+"O",
+2,
+1,
+"hbd",
+""
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+]
+]
+},
+"e": "L'atome O de la double liaison est neutre. La charge est portée par l'atome O qui a perdu H⁺."
+}
+]
+}
+]
+},
+{
+"id": "ch1-q204",
+"carte": "ch1-p1-acides-bases-ph-02",
+"type": "schema",
+"theme": "Méthanamine",
+"enonce": "La méthanamine CH₃NH₂ est une amine.",
+"consigne": "Choisir son schéma de Lewis.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"b",
+""
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"",
+""
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+]
+]
+},
+"e": "Il manque le doublet non liant de l'atome N : il n'est entouré que de 6 électrons."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"",
+"+"
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+]
+]
+},
+"e": "C'est l'ion ammonium correspondant : l'amine a capté un ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"b",
+"+"
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+]
+]
+},
+"e": "L'atome N forme trois liaisons et porte un doublet non liant : il est neutre."
+}
+],
+"correction": "L'atome N a 5 électrons de valence. Il forme trois liaisons et garde un doublet non liant.",
+"figCorr": null,
+"notion": "Schéma de Lewis d'une amine",
+"variantes": [
+{
+"theme": "Éthanamine",
+"enonce": "L'éthanamine C₂H₅NH₂ est une amine.",
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"b",
+""
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"",
+""
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+]
+]
+},
+"e": "Il manque le doublet non liant de l'atome N : il n'est entouré que de 6 électrons."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"",
+"+"
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+],
+[
+"H",
+3,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+],
+[
+7,
+10,
+1
+]
+]
+},
+"e": "C'est l'ion ammonium correspondant : l'amine a capté un ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"b",
+"+"
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+]
+]
+},
+"e": "L'atome N forme trois liaisons et porte un doublet non liant : il est neutre."
+}
+]
+}
+]
+},
+{
+"id": "ch1-q205",
+"carte": "ch1-p1-acides-bases-ph-07",
+"type": "schema",
+"theme": "Ion méthylammonium",
+"enonce": "L'ion méthylammonium CH₃NH₃⁺ est l'acide conjugué d'une amine.",
+"consigne": "Choisir son schéma de Lewis.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"",
+"+"
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"",
+""
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+]
+]
+},
+"e": "Il manque la charge positive apportée par l'ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"b",
+""
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+]
+]
+},
+"e": "C'est l'amine : elle n'a pas encore capté d'ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"",
+"−"
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+]
+]
+},
+"e": "L'ion H⁺ apporte une charge positive, pas négative."
+}
+],
+"correction": "Le doublet non liant de l'atome N sert à former la quatrième liaison N–H. L'atome N porte alors une charge positive.",
+"figCorr": null,
+"notion": "Schéma de Lewis d'un ion ammonium",
+"variantes": [
+{
+"theme": "Ion éthylammonium",
+"enonce": "L'ion éthylammonium C₂H₅NH₃⁺ est l'acide conjugué d'une amine.",
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"",
+"+"
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+],
+[
+"H",
+3,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+],
+[
+7,
+10,
+1
+]
+]
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"",
+""
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+],
+[
+"H",
+3,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+],
+[
+7,
+10,
+1
+]
+]
+},
+"e": "Il manque la charge positive apportée par l'ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"b",
+""
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+]
+]
+},
+"e": "C'est l'amine : elle n'a pas encore capté d'ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1
+],
+[
+"H",
+2,
+0
+],
+[
+"H",
+2,
+2
+],
+[
+"N",
+3,
+1,
+"",
+"−"
+],
+[
+"H",
+4,
+1
+],
+[
+"H",
+3,
+0
+],
+[
+"H",
+3,
+2
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+],
+[
+4,
+7,
+1
+],
+[
+7,
+8,
+1
+],
+[
+7,
+9,
+1
+],
+[
+7,
+10,
+1
+]
+]
+},
+"e": "L'ion H⁺ apporte une charge positive, pas négative."
+}
+]
+}
+]
+},
+{
+"id": "ch1-q216",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "schema",
+"theme": "Ion éthanoate",
+"enonce": "Un élève a représenté l'ion éthanoate CH₃COO⁻. Son schéma contient une erreur.",
+"consigne": "À l'aide de la figure, identifier l'erreur.",
+"donnees": null,
+"fig": {
+"type": "mol",
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"C",
+2,
+1,
+""
+],
+[
+"O",
+2,
+0,
+"gd",
+""
+],
+[
+"O",
+3,
+1,
+"hbd",
+""
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+]
+]
+},
+"tableau": null,
+"bonne": "La charge négative n'est pas indiquée.",
+"fautes": [
+{
+"r": "Il manque un doublet non liant sur un atome O.",
+"e": "Les atomes O sont chacun entourés de 8 électrons."
+},
+{
+"r": "L'atome C de droite forme trop de liaisons.",
+"e": "Il en forme quatre, dont une double : c'est correct."
+},
+{
+"r": "Il manque un atome H.",
+"e": "La formule CH₃COO⁻ contient bien trois atomes H."
+}
+],
+"correction": "L'atome O qui forme une seule liaison a trois doublets non liants : il porte une charge négative, qu'il faut écrire.",
+"figCorr": null,
+"notion": "Corriger un schéma de Lewis",
+"variantes": [
+{
+"theme": "Ion méthylammonium",
+"enonce": "Un élève a représenté l'ion méthylammonium CH₃NH₃⁺. Son schéma contient une erreur.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"H",
+1,
+0
+],
+[
+"H",
+1,
+2
+],
+[
+"N",
+2,
+1,
+"b",
+"+"
+],
+[
+"H",
+3,
+1
+],
+[
+"H",
+2,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+1,
+4,
+1
+],
+[
+4,
+5,
+1
+],
+[
+4,
+6,
+1
+]
+]
+},
+"bonne": "Le doublet non liant de N doit être remplacé par une liaison N–H.",
+"fautes": [
+{
+"r": "L'atome N devrait porter une charge négative.",
+"e": "L'ion a capté H⁺ : il porte une charge positive."
+},
+{
+"r": "Il manque un doublet non liant sur l'atome C.",
+"e": "L'atome C forme quatre liaisons : il n'a pas de doublet non liant."
+},
+{
+"r": "L'atome N devrait former une double liaison avec C.",
+"e": "L'atome C formerait alors cinq liaisons."
+}
+],
+"correction": "Dans CH₃NH₃⁺, l'atome N est lié à trois atomes H et à C : il forme quatre liaisons et n'a plus de doublet non liant."
+},
+{
+"theme": "Acide méthanoïque",
+"enonce": "Un élève a représenté l'acide méthanoïque HCOOH. Son schéma contient une erreur.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"H",
+0,
+1
+],
+[
+"C",
+1,
+1,
+""
+],
+[
+"O",
+1,
+0,
+"gd",
+""
+],
+[
+"O",
+2,
+1,
+"",
+""
+],
+[
+"H",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+1
+]
+]
+},
+"bonne": "Il manque deux doublets non liants sur un atome O.",
+"fautes": [
+{
+"r": "Il manque une charge négative sur un atome O.",
+"e": "L'acide méthanoïque est une molécule neutre."
+},
+{
+"r": "L'atome C devrait porter un doublet non liant.",
+"e": "L'atome C forme quatre liaisons : il n'a pas de doublet non liant."
+},
+{
+"r": "La liaison C=O devrait être simple.",
+"e": "L'atome C ne formerait plus que trois liaisons."
+}
+],
+"correction": "L'atome O du groupe O–H forme deux liaisons : il doit porter deux doublets non liants pour être entouré de 8 électrons."
+}
+]
+},
+{
+"id": "ch1-q210",
+"carte": "ch1-p1-acides-bases-ph-02",
+"type": "raison",
+"theme": "Ammoniac",
+"enonce": "L'ammoniac NH₃ est une base de Brønsted.",
+"consigne": "Expliquer, à partir de la structure, pourquoi cette espèce est une base.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "L'atome N porte un doublet non liant qui peut former une liaison avec H⁺.",
+"fautes": [
+{
+"r": "Les liaisons N–H sont polarisées, donc un ion H⁺ peut partir.",
+"e": "Tu expliques comment céder un ion H⁺. Une base en capte un."
+},
+{
+"r": "La molécule contient trois atomes H, qui attirent l'ion H⁺.",
+"e": "L'ion H⁺ se lie grâce à un doublet d'électrons, porté par N."
+},
+{
+"r": "L'atome N porte une charge négative qui attire l'ion H⁺.",
+"e": "NH₃ est une molécule neutre : l'atome N ne porte pas de charge."
+}
+],
+"correction": "L'ion H⁺ n'a pas d'électron. Le doublet non liant de N forme une liaison avec lui : NH₃ capte H⁺.",
+"figCorr": null,
+"notion": "Expliquer le caractère basique",
+"variantes": [
+{
+"theme": "Triméthylamine",
+"enonce": "La triméthylamine (CH₃)₃N, à l'odeur de poisson, est une base de Brønsted.",
+"fautes": [
+{
+"r": "Les atomes H des groupes CH₃ peuvent partir sous forme H⁺.",
+"e": "Tu expliques comment céder un ion H⁺. Une base en capte un."
+},
+{
+"r": "La molécule contient neuf atomes H, qui attirent l'ion H⁺.",
+"e": "L'ion H⁺ se lie grâce à un doublet d'électrons, porté par N."
+},
+{
+"r": "L'atome N forme quatre liaisons et porte une charge positive.",
+"e": "C'est le cas après avoir capté H⁺, dans l'acide conjugué."
+}
+],
+"correction": "Le doublet non liant de N forme une liaison avec l'ion H⁺ : la molécule capte H⁺."
+}
+]
+},
+{
+"id": "ch1-q211",
+"carte": "ch1-p1-acides-bases-ph-01",
+"type": "raison",
+"theme": "Acide éthanoïque",
+"enonce": "L'acide éthanoïque CH₃COOH est un acide de Brønsted.",
+"consigne": "Expliquer pourquoi l'atome H du groupe O–H peut être cédé.",
+"donnees": "Électronégativités : χ(H) = 2,2 ; χ(C) = 2,6 ; χ(N) = 3,0 ; χ(O) = 3,4",
+"fig": null,
+"tableau": null,
+"bonne": "La liaison O–H est très polarisée, car O est plus électronégatif que H.",
+"fautes": [
+{
+"r": "La liaison O–H est très polarisée, car H est plus électronégatif que O.",
+"e": "Regarde les données : c'est O qui attire le plus les électrons."
+},
+{
+"r": "La liaison O–H n'est pas polarisée, donc elle se casse facilement.",
+"e": "L'écart d'électronégativité vaut 1,2 : la liaison est polarisée."
+},
+{
+"r": "L'atome H porte un doublet non liant qui le détache de la molécule.",
+"e": "L'atome H n'a pas de doublet non liant."
+}
+],
+"correction": "O attire vers lui le doublet de la liaison O–H. La liaison est fragilisée et H peut partir sans son électron, sous la forme H⁺.",
+"figCorr": null,
+"notion": "Expliquer le caractère acide",
+"variantes": [
+{
+"enonce": "Dans l'eau, l'acide éthanoïque CH₃COOH cède l'atome H du groupe O–H, mais pas ceux du groupe CH₃.",
+"consigne": "Expliquer cette différence.",
+"bonne": "La liaison C–H est beaucoup moins polarisée que la liaison O–H.",
+"fautes": [
+{
+"r": "La liaison C–H est beaucoup plus polarisée que la liaison O–H.",
+"e": "Compare les écarts : 0,4 pour C–H et 1,2 pour O–H."
+},
+{
+"r": "L'atome C a des doublets non liants qui retiennent les atomes H.",
+"e": "L'atome C forme quatre liaisons : il n'a pas de doublet non liant."
+},
+{
+"r": "Les atomes H du groupe CH₃ sont trop nombreux pour être cédés.",
+"e": "Leur nombre n'intervient pas : c'est la polarisation de la liaison qui compte."
+}
+],
+"correction": "L'écart d'électronégativité vaut 1,2 pour O–H et 0,4 pour C–H. Seul l'atome H lié à O est cédé facilement."
+}
+]
+},
+{
+"id": "ch1-q212",
+"carte": "ch1-p1-acides-bases-ph-01",
+"type": "schema",
+"theme": "Acide lactique",
+"enonce": "On donne la formule de l'acide lactique. Quatre groupes d'atomes sont numérotés.",
+"consigne": "Identifier le groupe qui cède l'ion H⁺ quand cette espèce joue le rôle d'acide.",
+"donnees": null,
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"OH",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58,
+"num": [
+[
+0,
+1,
+6,
+26
+],
+[
+1,
+2,
+6,
+26
+],
+[
+2,
+3,
+6,
+-24
+],
+[
+5,
+4,
+6,
+26
+]
+]
+},
+"tableau": null,
+"bonne": "Le groupe 4",
+"fautes": [
+{
+"r": "Le groupe 1",
+"e": "Les atomes H liés à un atome C ne sont pas acides : la liaison C–H est très peu polarisée."
+},
+{
+"r": "Le groupe 2",
+"e": "Les atomes H liés à un atome C ne sont pas acides : la liaison C–H est très peu polarisée."
+},
+{
+"r": "Le groupe 3",
+"e": "C'est un groupe hydroxyle d'alcool : dans l'eau, il ne cède pas son ion H⁺. C'est le groupe carboxyle qui est acide."
+}
+],
+"correction": "C'est le groupe 4 : l'atome H est lié à l'atome O du groupe carboxyle –COOH.",
+"figCorr": null,
+"notion": "Repérer l'hydrogène acide",
+"variantes": [
+{
+"theme": "Alanine",
+"enonce": "On donne la formule de l'alanine. Quatre groupes d'atomes sont numérotés.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"NH₂",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58,
+"num": [
+[
+0,
+4,
+6,
+26
+],
+[
+1,
+3,
+6,
+26
+],
+[
+2,
+1,
+6,
+-24
+],
+[
+5,
+2,
+6,
+26
+]
+]
+},
+"bonne": "Le groupe 2",
+"fautes": [
+{
+"r": "Le groupe 4",
+"e": "Les atomes H liés à un atome C ne sont pas acides : la liaison C–H est très peu polarisée."
+},
+{
+"r": "Le groupe 3",
+"e": "Les atomes H liés à un atome C ne sont pas acides : la liaison C–H est très peu polarisée."
+},
+{
+"r": "Le groupe 1",
+"e": "Le groupe amino –NH₂ est basique : il capte un ion H⁺ grâce au doublet non liant de N."
+}
+],
+"correction": "C'est le groupe 2 : l'atome H est lié à l'atome O du groupe carboxyle –COOH."
+},
+{
+"theme": "Acide 3-hydroxybutanoïque",
+"enonce": "On donne la formule de l'acide 3-hydroxybutanoïque. Quatre groupes d'atomes sont numérotés.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"OH",
+1,
+0
+],
+[
+"CH₂",
+2,
+1
+],
+[
+"C",
+3,
+1
+],
+[
+"O",
+3,
+0
+],
+[
+"OH",
+4,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+1
+],
+[
+4,
+5,
+2
+],
+[
+4,
+6,
+1
+]
+],
+"u": 58,
+"num": [
+[
+0,
+2,
+6,
+26
+],
+[
+2,
+1,
+6,
+-24
+],
+[
+3,
+4,
+6,
+26
+],
+[
+6,
+3,
+6,
+26
+]
+]
+},
+"bonne": "Le groupe 3",
+"fautes": [
+{
+"r": "Le groupe 2",
+"e": "Les atomes H liés à un atome C ne sont pas acides : la liaison C–H est très peu polarisée."
+},
+{
+"r": "Le groupe 4",
+"e": "Les atomes H liés à un atome C ne sont pas acides : la liaison C–H est très peu polarisée."
+},
+{
+"r": "Le groupe 1",
+"e": "C'est un groupe hydroxyle d'alcool : dans l'eau, il ne cède pas son ion H⁺. C'est le groupe carboxyle qui est acide."
+}
+],
+"correction": "C'est le groupe 3 : l'atome H est lié à l'atome O du groupe carboxyle –COOH."
+}
+]
+},
+{
+"id": "ch1-q206",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "schema",
+"theme": "Acide lactique",
+"enonce": "On donne la formule semi-développée de l'acide lactique.",
+"consigne": "Choisir la formule semi-développée de sa base conjuguée.",
+"donnees": null,
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"OH",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58
+},
+"tableau": null,
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"OH",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O⁻",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"O⁻",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"e": "C'est le groupe carboxyle qui cède l'ion H⁺, pas le groupe hydroxyle."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"OH",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"e": "Il manque la charge négative."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"⁻CH₂",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"OH",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"e": "Les atomes H liés à C ne sont pas acides."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"O⁻",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O⁻",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"e": "Un seul ion H⁺ est cédé."
+}
+],
+"correction": "Le groupe carboxyle –COOH cède son ion H⁺ et devient le groupe carboxylate –COO⁻. Le reste de la molécule ne change pas.",
+"figCorr": null,
+"notion": "Formule semi-développée de la base conjuguée",
+"variantes": [
+{
+"theme": "Acide propanoïque",
+"enonce": "On donne la formule semi-développée de l'acide propanoïque.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH₂",
+1,
+1
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+2,
+3,
+2
+],
+[
+2,
+4,
+1
+]
+],
+"u": 58
+},
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH₂",
+1,
+1
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O⁻",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+2,
+3,
+2
+],
+[
+2,
+4,
+1
+]
+],
+"u": 40
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"⁻CH₂",
+0,
+1
+],
+[
+"CH₂",
+1,
+1
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+2,
+3,
+2
+],
+[
+2,
+4,
+1
+]
+],
+"u": 40
+},
+"e": "Les atomes H liés à C ne sont pas acides."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH₂",
+1,
+1
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+2,
+3,
+2
+],
+[
+2,
+4,
+1
+]
+],
+"u": 40
+},
+"e": "Il manque la charge négative."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH₂",
+1,
+1
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH₂⁺",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+2,
+3,
+2
+],
+[
+2,
+4,
+1
+]
+],
+"u": 40
+},
+"e": "C'est ce que l'on obtient en ajoutant un ion H⁺."
+}
+]
+},
+{
+"theme": "Acide 2-chloropropanoïque",
+"enonce": "On donne la formule semi-développée de l'acide 2-chloropropanoïque.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"Cl",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58
+},
+"bonne": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"Cl",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O⁻",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"fautes": [
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"Cl",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"e": "Il manque la charge négative."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"Cl",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH₂⁺",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"e": "C'est ce que l'on obtient en ajoutant un ion H⁺."
+},
+{
+"r": {
+"type": "mol",
+"petit": true,
+"at": [
+[
+"⁻CH₂",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"Cl",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 40
+},
+"e": "Les atomes H liés à C ne sont pas acides."
+}
+]
+}
+]
+},
+{
+"id": "ch1-q207",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "schema",
+"theme": "Acide lactique",
+"enonce": "On donne la formule semi-développée de l'acide lactique.",
+"consigne": "Nommer les deux groupes caractéristiques de cette molécule.",
+"donnees": null,
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"OH",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58
+},
+"tableau": null,
+"bonne": "Hydroxyle et carboxyle",
+"fautes": [
+{
+"r": "Hydroxyle et carbonyle",
+"e": "Le groupe C=O est lié à OH sur le même atome C : c'est un groupe carboxyle."
+},
+{
+"r": "Hydroxyle et ester",
+"e": "Dans un ester, l'atome O est lié à un atome C, pas à H."
+},
+{
+"r": "Deux groupes hydroxyle",
+"e": "Le groupe OH de droite est lié à C=O : l'ensemble est un groupe carboxyle."
+}
+],
+"correction": "–OH, porté par l'atome C du milieu, est un groupe hydroxyle. –COOH est un groupe carboxyle.",
+"figCorr": null,
+"notion": "Groupes caractéristiques d'une molécule",
+"variantes": [
+{
+"theme": "Alanine",
+"enonce": "On donne la formule semi-développée de l'alanine.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH",
+1,
+1
+],
+[
+"NH₂",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58
+},
+"bonne": "Amino et carboxyle",
+"fautes": [
+{
+"r": "Amide et hydroxyle",
+"e": "Dans un amide, l'atome N est lié à un groupe C=O. Ici, il est lié au groupe CH."
+},
+{
+"r": "Amino et carbonyle",
+"e": "Le groupe C=O est lié à OH sur le même atome C : c'est un groupe carboxyle."
+},
+{
+"r": "Amino et hydroxyle",
+"e": "Le groupe OH est lié à C=O : l'ensemble est un groupe carboxyle."
+}
+],
+"correction": "–NH₂ est un groupe amino. –COOH est un groupe carboxyle."
+},
+{
+"theme": "Acide pyruvique",
+"enonce": "On donne la formule semi-développée de l'acide pyruvique.",
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"C",
+1,
+1
+],
+[
+"O",
+1,
+0
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"OH",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+2
+],
+[
+1,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58
+},
+"bonne": "Carbonyle et carboxyle",
+"fautes": [
+{
+"r": "Deux groupes carbonyle",
+"e": "Le groupe C=O de droite est lié à OH : c'est un groupe carboxyle."
+},
+{
+"r": "Carbonyle et hydroxyle",
+"e": "Le groupe OH est lié à C=O : l'ensemble est un groupe carboxyle."
+},
+{
+"r": "Ester et hydroxyle",
+"e": "Aucun atome O n'est lié à deux atomes C : il n'y a pas d'ester."
+}
+],
+"correction": "Le premier C=O, lié à deux atomes C, est un groupe carbonyle. –COOH est un groupe carboxyle."
+}
+]
+},
+{
+"id": "ch1-q214",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "schema",
+"theme": "Famille chimique",
+"enonce": "On donne la formule semi-développée d'une espèce chimique.",
+"consigne": "Nommer la famille à laquelle elle appartient.",
+"donnees": null,
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH₂",
+1,
+1
+],
+[
+"C",
+2,
+1
+],
+[
+"O",
+2,
+0
+],
+[
+"O⁻",
+3,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+2,
+3,
+2
+],
+[
+2,
+4,
+1
+]
+],
+"u": 58
+},
+"tableau": null,
+"bonne": "Un ion carboxylate",
+"fautes": [
+{
+"r": "Un acide carboxylique",
+"e": "Un acide carboxylique contient le groupe –COOH."
+},
+{
+"r": "Une amine",
+"e": "Une amine contient un atome N lié à trois atomes ou groupes, sans charge."
+},
+{
+"r": "Un ion ammonium",
+"e": "Un ion ammonium contient un atome N qui forme quatre liaisons et porte une charge positive."
+}
+],
+"correction": "L'espèce contient le groupe –COO⁻ : c'est un ion carboxylate, base conjuguée d'un acide carboxylique.",
+"figCorr": null,
+"notion": "Reconnaître la famille d'une espèce",
+"variantes": [
+{
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+0
+],
+[
+"CH₂",
+1,
+0
+],
+[
+"NH₃⁺",
+2,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+]
+],
+"u": 62
+},
+"bonne": "Un ion ammonium",
+"fautes": [
+{
+"r": "Un acide carboxylique",
+"e": "Un acide carboxylique contient le groupe –COOH."
+},
+{
+"r": "Un ion carboxylate",
+"e": "Un ion carboxylate contient le groupe –COO⁻."
+},
+{
+"r": "Une amine",
+"e": "Une amine contient un atome N lié à trois atomes ou groupes, sans charge."
+}
+],
+"correction": "L'atome N forme quatre liaisons et porte une charge positive : c'est un ion ammonium, acide conjugué d'une amine."
+},
+{
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+0
+],
+[
+"NH",
+1,
+0
+],
+[
+"CH₃",
+2,
+0
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+]
+],
+"u": 62
+},
+"bonne": "Une amine",
+"fautes": [
+{
+"r": "Un acide carboxylique",
+"e": "Un acide carboxylique contient le groupe –COOH."
+},
+{
+"r": "Un ion carboxylate",
+"e": "Un ion carboxylate contient le groupe –COO⁻."
+},
+{
+"r": "Un ion ammonium",
+"e": "Un ion ammonium contient un atome N qui forme quatre liaisons et porte une charge positive."
+}
+],
+"correction": "L'atome N forme trois liaisons et ne porte pas de charge : c'est une amine."
+},
+{
+"fig": {
+"type": "mol",
+"at": [
+[
+"CH₃",
+0,
+1
+],
+[
+"CH₂",
+1,
+1
+],
+[
+"CH₂",
+2,
+1
+],
+[
+"C",
+3,
+1
+],
+[
+"O",
+3,
+0
+],
+[
+"OH",
+4,
+1
+]
+],
+"li": [
+[
+0,
+1,
+1
+],
+[
+1,
+2,
+1
+],
+[
+2,
+3,
+1
+],
+[
+3,
+4,
+2
+],
+[
+3,
+5,
+1
+]
+],
+"u": 58
+},
+"bonne": "Un acide carboxylique",
+"fautes": [
+{
+"r": "Un ion carboxylate",
+"e": "Un ion carboxylate contient le groupe –COO⁻."
+},
+{
+"r": "Une amine",
+"e": "Une amine contient un atome N lié à trois atomes ou groupes, sans charge."
+},
+{
+"r": "Un ion ammonium",
+"e": "Un ion ammonium contient un atome N qui forme quatre liaisons et porte une charge positive."
+}
+],
+"correction": "L'espèce contient le groupe –COOH : c'est un acide carboxylique."
+}
+]
+},
+{
+"id": "ch1-q215",
+"carte": "ch1-p1-acides-bases-ph-03",
+"type": "expr",
+"theme": "Acide propanoïque",
+"enonce": "L'acide propanoïque a pour formule CH₃–CH₂–COOH.",
+"consigne": "Donner la formule brute de la base conjuguée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C₃H₅O₂⁻",
+"fautes": [
+{
+"r": "C₃H₆O₂⁻",
+"e": "C'est la formule brute de l'acide, avec une charge. Il faut aussi retirer un atome H."
+},
+{
+"r": "C₃H₅O₂",
+"e": "Tu as oublié la charge négative."
+},
+{
+"r": "C₂H₅O₂⁻",
+"e": "Compte aussi l'atome C du groupe –COOH."
+}
+],
+"correction": "L'acide a pour formule brute C₃H₆O₂. Il cède un ion H⁺ : la base conjuguée est C₃H₅O₂⁻.",
+"figCorr": null,
+"notion": "Formule brute d'une base conjuguée",
+"variantes": [
+{
+"theme": "Acide lactique",
+"enonce": "L'acide lactique a pour formule CH₃–CH(OH)–COOH.",
+"bonne": "C₃H₅O₃⁻",
+"fautes": [
+{
+"r": "C₃H₆O₃⁻",
+"e": "C'est la formule brute de l'acide, avec une charge. Il faut aussi retirer un atome H."
+},
+{
+"r": "C₃H₄O₃²⁻",
+"e": "Un seul ion H⁺ est cédé, celui du groupe –COOH."
+},
+{
+"r": "C₃H₅O₂⁻",
+"e": "Compte aussi l'atome O du groupe hydroxyle."
+}
+],
+"correction": "L'acide a pour formule brute C₃H₆O₃. Il cède un ion H⁺ : la base conjuguée est C₃H₅O₃⁻."
+},
+{
+"theme": "Acide butanoïque",
+"enonce": "L'acide butanoïque a pour formule CH₃–CH₂–CH₂–COOH.",
+"bonne": "C₄H₇O₂⁻",
+"fautes": [
+{
+"r": "C₄H₈O₂⁻",
+"e": "C'est la formule brute de l'acide, avec une charge. Il faut aussi retirer un atome H."
+},
+{
+"r": "C₄H₇O₂",
+"e": "Tu as oublié la charge négative."
+},
+{
+"r": "C₃H₇O₂⁻",
+"e": "Compte aussi l'atome C du groupe –COOH."
+}
+],
+"correction": "L'acide a pour formule brute C₄H₈O₂. Il cède un ion H⁺ : la base conjuguée est C₄H₇O₂⁻."
+}
+]
+},
+{
+"id": "ch1-q217",
+"carte": "ch1-p1-acides-bases-ph-07",
+"type": "expr",
+"theme": "Éthanamine",
+"enonce": "L'éthanamine CH₃–CH₂–NH₂ joue le rôle de base.",
+"consigne": "Écrire le couple acide-base auquel elle appartient.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "CH₃–CH₂–NH₃⁺ / CH₃–CH₂–NH₂",
+"fautes": [
+{
+"r": "CH₃–CH₂–NH₂ / CH₃–CH₂–NH₃⁺",
+"e": "L'acide conjugué, qui porte H⁺, s'écrit en premier."
+},
+{
+"r": "CH₃–CH₂–NH₂ / CH₃–CH₂–NH⁻",
+"e": "L'éthanamine est ici la base : elle capte un ion H⁺."
+},
+{
+"r": "CH₃–CH₂–NH₃ / CH₃–CH₂–NH₂",
+"e": "Il manque la charge positive de l'ion ammonium."
+}
+],
+"correction": "La base capte un ion H⁺ sur l'atome N. L'acide conjugué est CH₃–CH₂–NH₃⁺.",
+"figCorr": null,
+"notion": "Acide conjugué d'une amine",
+"variantes": [
+{
+"theme": "Diméthylamine",
+"enonce": "La diméthylamine CH₃–NH–CH₃ joue le rôle de base.",
+"bonne": "CH₃–NH₂⁺–CH₃ / CH₃–NH–CH₃",
+"fautes": [
+{
+"r": "CH₃–NH–CH₃ / CH₃–NH₂⁺–CH₃",
+"e": "L'acide conjugué, qui porte H⁺, s'écrit en premier."
+},
+{
+"r": "CH₃–NH–CH₃ / CH₃–N⁻–CH₃",
+"e": "La diméthylamine est ici la base : elle capte un ion H⁺."
+},
+{
+"r": "CH₃–NH₂–CH₃ / CH₃–NH–CH₃",
+"e": "Il manque la charge positive de l'ion ammonium."
+}
+],
+"correction": "La base capte un ion H⁺ sur l'atome N. L'acide conjugué est CH₃–NH₂⁺–CH₃."
+}
+]
+},
+{
+"id": "ch1-q213",
+"carte": "ch1-p1-acides-bases-ph-04",
+"type": "raison",
+"theme": "Ammoniac",
+"enonce": "L'ammoniac NH₃ est un gaz très soluble dans l'eau.",
+"consigne": "Justifier cette grande solubilité.",
+"donnees": "Électronégativités : χ(H) = 2,2 ; χ(C) = 2,6 ; χ(N) = 3,0 ; χ(O) = 3,4",
+"fig": null,
+"tableau": null,
+"bonne": "NH₃ est polaire et forme des liaisons hydrogène avec l'eau.",
+"fautes": [
+{
+"r": "NH₃ est apolaire et forme des liaisons hydrogène avec l'eau.",
+"e": "Les liaisons N–H sont polarisées et la molécule est pyramidale : elle est polaire."
+},
+{
+"r": "NH₃ est un gaz, et tous les gaz se dissolvent bien dans l'eau.",
+"e": "Le dioxygène est un gaz très peu soluble dans l'eau."
+},
+{
+"r": "NH₃ est polaire, alors que l'eau est un solvant apolaire.",
+"e": "L'eau est un solvant polaire : c'est pour cela qu'elle dissout les espèces polaires."
+}
+],
+"correction": "L'eau est polaire. NH₃ l'est aussi, et des liaisons hydrogène se forment entre les deux molécules.",
+"figCorr": null,
+"notion": "Expliquer la solubilité dans l'eau",
+"variantes": [
+{
+"theme": "Dioxyde de carbone",
+"enonce": "Le dioxyde de carbone CO₂ est une molécule linéaire, peu soluble dans l'eau.",
+"consigne": "Justifier cette faible solubilité.",
+"bonne": "CO₂ est apolaire, alors que l'eau est un solvant polaire.",
+"fautes": [
+{
+"r": "CO₂ est polaire, alors que l'eau est un solvant apolaire.",
+"e": "L'eau est un solvant polaire. CO₂ est apolaire, car sa molécule est linéaire."
+},
+{
+"r": "Les liaisons C=O ne sont pas polarisées.",
+"e": "Elles sont polarisées, mais leurs effets se compensent, car la molécule est linéaire."
+},
+{
+"r": "CO₂ forme trop de liaisons hydrogène avec l'eau.",
+"e": "Des liaisons hydrogène augmenteraient la solubilité."
+}
+],
+"correction": "Les liaisons C=O sont polarisées, mais la molécule est linéaire : elle est apolaire. Elle se dissout mal dans un solvant polaire comme l'eau."
+}
+]
+}
+]
+},
+{
+"titre": "Équations acide-base",
+"questions": [
+{
+"id": "ch1-q301",
+"carte": "ch1-p1-acides-bases-ph-06",
+"type": "expr",
+"theme": "Acide méthanoïque",
+"enonce": "L'acide méthanoïque HCOOH est utilisé contre les verrues. Il réagit avec l'eau.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCOOH_((aq)) + H₂O_((ℓ)) ⇄ HCOO⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "HCOOH_((aq)) + H₂O_((ℓ)) ⇄ HCOO⁻_((aq)) + HO⁻_((aq))",
+"e": "L'eau capte l'ion H⁺ : elle devient H₃O⁺, pas HO⁻."
+},
+{
+"r": "HCOOH_((aq)) + H₂O_((ℓ)) ⇄ HCOOH₂⁺_((aq)) + HO⁻_((aq))",
+"e": "Ici, HCOOH capte un ion H⁺. Un acide doit en céder un."
+},
+{
+"r": "HCOOH_((aq)) + HO⁻_((aq)) ⇄ HCOO⁻_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion hydroxyde."
+}
+],
+"correction": "L'acide HCOOH cède un ion H⁺ à l'eau. Couples : HCOOH / HCOO⁻ et H₃O⁺ / H₂O.",
+"figCorr": null,
+"notion": "Réaction d'un acide avec l'eau",
+"variantes": [
+{
+"theme": "Conservateur E210",
+"enonce": "L'acide benzoïque C₆H₅COOH est un conservateur. Il réagit avec l'eau.",
+"bonne": "C₆H₅COOH_((aq)) + H₂O_((ℓ)) ⇄ C₆H₅COO⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "C₆H₅COOH_((aq)) + H₂O_((ℓ)) ⇄ C₆H₅COO⁻_((aq)) + HO⁻_((aq))",
+"e": "L'eau capte l'ion H⁺ : elle devient H₃O⁺, pas HO⁻."
+},
+{
+"r": "C₆H₅COOH_((aq)) + H₂O_((ℓ)) ⇄ C₆H₅COOH₂⁺_((aq)) + HO⁻_((aq))",
+"e": "Ici, C₆H₅COOH capte un ion H⁺. Un acide doit en céder un."
+},
+{
+"r": "C₆H₅COOH_((aq)) + HO⁻_((aq)) ⇄ C₆H₅COO⁻_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion hydroxyde."
+}
+],
+"correction": "L'acide C₆H₅COOH cède un ion H⁺ à l'eau. Couples : C₆H₅COOH / C₆H₅COO⁻ et H₃O⁺ / H₂O."
+},
+{
+"theme": "Lait fermenté",
+"enonce": "L'acide lactique C₃H₆O₃ se forme dans le lait. Il réagit avec l'eau.",
+"bonne": "C₃H₆O₃_((aq)) + H₂O_((ℓ)) ⇄ C₃H₅O₃⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "C₃H₆O₃_((aq)) + H₂O_((ℓ)) ⇄ C₃H₅O₃⁻_((aq)) + HO⁻_((aq))",
+"e": "L'eau capte l'ion H⁺ : elle devient H₃O⁺, pas HO⁻."
+},
+{
+"r": "C₃H₆O₃_((aq)) + H₂O_((ℓ)) ⇄ C₃H₇O₃⁺_((aq)) + HO⁻_((aq))",
+"e": "Ici, C₃H₆O₃ capte un ion H⁺. Un acide doit en céder un."
+},
+{
+"r": "C₃H₆O₃_((aq)) + HO⁻_((aq)) ⇄ C₃H₅O₃⁻_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion hydroxyde."
+}
+],
+"correction": "L'acide C₃H₆O₃ cède un ion H⁺ à l'eau. Couples : C₃H₆O₃ / C₃H₅O₃⁻ et H₃O⁺ / H₂O."
+},
+{
+"theme": "Eau de Javel",
+"enonce": "L'acide hypochloreux HClO désinfecte l'eau des piscines. Il réagit avec l'eau.",
+"bonne": "HClO_((aq)) + H₂O_((ℓ)) ⇄ ClO⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "HClO_((aq)) + H₂O_((ℓ)) ⇄ ClO⁻_((aq)) + HO⁻_((aq))",
+"e": "L'eau capte l'ion H⁺ : elle devient H₃O⁺, pas HO⁻."
+},
+{
+"r": "HClO_((aq)) + H₂O_((ℓ)) ⇄ H₂ClO⁺_((aq)) + HO⁻_((aq))",
+"e": "Ici, HClO capte un ion H⁺. Un acide doit en céder un."
+},
+{
+"r": "HClO_((aq)) + HO⁻_((aq)) ⇄ ClO⁻_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion hydroxyde."
+}
+],
+"correction": "L'acide HClO cède un ion H⁺ à l'eau. Couples : HClO / ClO⁻ et H₃O⁺ / H₂O."
+}
+]
+},
+{
+"id": "ch1-q302",
+"carte": "ch1-p1-acides-bases-ph-07",
+"type": "expr",
+"theme": "Ammoniac",
+"enonce": "L'ammoniac NH₃ est présent dans un produit ménager. C'est une base, qui réagit avec l'eau.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "NH₃_((aq)) + H₂O_((ℓ)) ⇄ NH₄⁺_((aq)) + HO⁻_((aq))",
+"fautes": [
+{
+"r": "NH₃_((aq)) + H₂O_((ℓ)) ⇄ NH₄⁺_((aq)) + H₃O⁺_((aq))",
+"e": "L'eau cède l'ion H⁺ : elle devient HO⁻, pas H₃O⁺."
+},
+{
+"r": "NH₃_((aq)) + H₃O⁺_((aq)) ⇄ NH₄⁺_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion oxonium."
+},
+{
+"r": "NH₄⁺_((aq)) + HO⁻_((aq)) ⇄ NH₃_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : le réactif doit être NH₃."
+}
+],
+"correction": "La base NH₃ capte un ion H⁺ cédé par l'eau. Couples : NH₄⁺ / NH₃ et H₂O / HO⁻.",
+"figCorr": null,
+"notion": "Réaction d'une base avec l'eau",
+"variantes": [
+{
+"theme": "Lessive de cendre",
+"enonce": "L'ion carbonate CO₃²⁻ est présent dans la lessive de cendre. C'est une base, qui réagit avec l'eau.",
+"bonne": "CO₃²⁻_((aq)) + H₂O_((ℓ)) ⇄ HCO₃⁻_((aq)) + HO⁻_((aq))",
+"fautes": [
+{
+"r": "CO₃²⁻_((aq)) + H₂O_((ℓ)) ⇄ HCO₃⁻_((aq)) + H₃O⁺_((aq))",
+"e": "L'eau cède l'ion H⁺ : elle devient HO⁻, pas H₃O⁺."
+},
+{
+"r": "CO₃²⁻_((aq)) + H₃O⁺_((aq)) ⇄ HCO₃⁻_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion oxonium."
+},
+{
+"r": "HCO₃⁻_((aq)) + HO⁻_((aq)) ⇄ CO₃²⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : le réactif doit être CO₃²⁻."
+}
+],
+"correction": "La base CO₃²⁻ capte un ion H⁺ cédé par l'eau. Couples : HCO₃⁻ / CO₃²⁻ et H₂O / HO⁻."
+},
+{
+"theme": "Eau de Javel",
+"enonce": "L'ion hypochlorite ClO⁻ est présent dans l'eau de Javel. C'est une base, qui réagit avec l'eau.",
+"bonne": "ClO⁻_((aq)) + H₂O_((ℓ)) ⇄ HClO_((aq)) + HO⁻_((aq))",
+"fautes": [
+{
+"r": "ClO⁻_((aq)) + H₂O_((ℓ)) ⇄ HClO_((aq)) + H₃O⁺_((aq))",
+"e": "L'eau cède l'ion H⁺ : elle devient HO⁻, pas H₃O⁺."
+},
+{
+"r": "ClO⁻_((aq)) + H₃O⁺_((aq)) ⇄ HClO_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion oxonium."
+},
+{
+"r": "HClO_((aq)) + HO⁻_((aq)) ⇄ ClO⁻_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : le réactif doit être ClO⁻."
+}
+],
+"correction": "La base ClO⁻ capte un ion H⁺ cédé par l'eau. Couples : HClO / ClO⁻ et H₂O / HO⁻."
+},
+{
+"theme": "Méthanamine",
+"enonce": "La méthanamine CH₃NH₂ a une odeur de poisson. C'est une base, qui réagit avec l'eau.",
+"bonne": "CH₃NH₂_((aq)) + H₂O_((ℓ)) ⇄ CH₃NH₃⁺_((aq)) + HO⁻_((aq))",
+"fautes": [
+{
+"r": "CH₃NH₂_((aq)) + H₂O_((ℓ)) ⇄ CH₃NH₃⁺_((aq)) + H₃O⁺_((aq))",
+"e": "L'eau cède l'ion H⁺ : elle devient HO⁻, pas H₃O⁺."
+},
+{
+"r": "CH₃NH₂_((aq)) + H₃O⁺_((aq)) ⇄ CH₃NH₃⁺_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion oxonium."
+},
+{
+"r": "CH₃NH₃⁺_((aq)) + HO⁻_((aq)) ⇄ CH₃NH₂_((aq)) + H₂O_((ℓ))",
+"e": "C'est la réaction inverse : le réactif doit être CH₃NH₂."
+}
+],
+"correction": "La base CH₃NH₂ capte un ion H⁺ cédé par l'eau. Couples : CH₃NH₃⁺ / CH₃NH₂ et H₂O / HO⁻."
+}
+]
+},
+{
+"id": "ch1-q309",
+"carte": "ch1-p1-acides-bases-ph-10",
+"type": "cours",
+"theme": "Eau pure",
+"enonce": "Dans l'eau pure, des molécules d'eau réagissent entre elles.",
+"consigne": "Écrire l'équation de cette réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "2 H₂O_((ℓ)) ⇄ H₃O⁺_((aq)) + HO⁻_((aq))",
+"fautes": [
+{
+"r": "H₂O_((ℓ)) ⇄ H⁺_((aq)) + HO⁻_((aq))",
+"e": "Dans l'eau, l'ion H⁺ est capté par une autre molécule d'eau et forme H₃O⁺."
+},
+{
+"r": "2 H₂O_((ℓ)) ⇄ 2 H₃O⁺_((aq)) + HO⁻_((aq))",
+"e": "Les atomes et les charges ne sont pas conservés."
+},
+{
+"r": "2 H₂O_((ℓ)) ⇄ 2 H₂_((g)) + O₂_((g))",
+"e": "C'est l'électrolyse de l'eau, pas une réaction acide-base."
+}
+],
+"correction": "Une molécule d'eau cède un ion H⁺ à une autre : il se forme H₃O⁺ et HO⁻.",
+"figCorr": null,
+"notion": "Autoprotolyse de l'eau",
+"variantes": [
+{
+"enonce": "L'eau réagit avec elle-même :<br>2 H₂O_((ℓ)) ⇄ H₃O⁺_((aq)) + HO⁻_((aq))",
+"consigne": "Expliquer pourquoi cette réaction est possible.",
+"bonne": "L'eau est amphotère : une molécule cède H⁺ et une autre le capte.",
+"fautes": [
+{
+"r": "L'eau est un acide : les deux molécules cèdent un ion H⁺.",
+"e": "Il faut aussi une base pour capter l'ion H⁺."
+},
+{
+"r": "L'eau est une base : les deux molécules captent un ion H⁺.",
+"e": "Il faut aussi un acide pour céder l'ion H⁺."
+},
+{
+"r": "L'eau est neutre : elle contient toujours des ions H⁺ libres.",
+"e": "L'ion H⁺ n'existe pas seul dans l'eau : il est transféré d'une molécule à l'autre."
+}
+],
+"correction": "L'eau est l'acide du couple H₂O / HO⁻ et la base du couple H₃O⁺ / H₂O."
+}
+]
+},
+{
+"id": "ch1-q307",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "cours",
+"theme": "Acide et ammoniac",
+"enonce": "On étudie la réaction d'équation :<br>CH₃COOH_((aq)) + NH₃_((aq)) ⇄ CH₃COO⁻_((aq)) + NH₄⁺_((aq))",
+"consigne": "Décrire le transfert d'ion H⁺ au cours de cette réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "CH₃COOH cède un ion H⁺ à NH₃.",
+"fautes": [
+{
+"r": "NH₃ cède un ion H⁺ à CH₃COOH.",
+"e": "NH₃ devient NH₄⁺ : il a gagné un ion H⁺."
+},
+{
+"r": "CH₃COOH cède un électron à NH₃.",
+"e": "En acide-base, on échange un ion H⁺."
+},
+{
+"r": "CH₃COO⁻ cède un ion H⁺ à NH₃.",
+"e": "CH₃COO⁻ est un produit : il s'est formé quand CH₃COOH a cédé H⁺."
+}
+],
+"correction": "CH₃COOH devient CH₃COO⁻ : il a cédé un ion H⁺. NH₃ devient NH₄⁺ : il l'a capté.",
+"figCorr": null,
+"notion": "Décrire le transfert d'ion hydrogène",
+"variantes": [
+{
+"theme": "Ions ammonium et soude",
+"enonce": "On étudie la réaction d'équation :<br>NH₄⁺_((aq)) + HO⁻_((aq)) → NH₃_((aq)) + H₂O_((ℓ))",
+"bonne": "NH₄⁺ cède un ion H⁺ à HO⁻.",
+"fautes": [
+{
+"r": "HO⁻ cède un ion H⁺ à NH₄⁺.",
+"e": "HO⁻ devient H₂O : il a gagné un ion H⁺."
+},
+{
+"r": "NH₄⁺ cède un ion HO⁻ à l'eau.",
+"e": "En acide-base, on échange un ion H⁺."
+},
+{
+"r": "H₂O cède un ion H⁺ à NH₃.",
+"e": "Ce serait la réaction inverse : H₂O et NH₃ sont ici des produits."
+}
+],
+"correction": "NH₄⁺ devient NH₃ : il a cédé un ion H⁺. HO⁻ devient H₂O : il l'a capté."
+},
+{
+"theme": "Ion carbonate dans l'eau",
+"enonce": "On étudie la réaction d'équation :<br>CO₃²⁻_((aq)) + H₂O_((ℓ)) ⇄ HCO₃⁻_((aq)) + HO⁻_((aq))",
+"bonne": "H₂O cède un ion H⁺ à CO₃²⁻.",
+"fautes": [
+{
+"r": "CO₃²⁻ cède un ion H⁺ à H₂O.",
+"e": "CO₃²⁻ ne contient pas d'hydrogène : il ne peut pas céder H⁺."
+},
+{
+"r": "H₂O capte un ion H⁺ de CO₃²⁻.",
+"e": "H₂O devient HO⁻ : l'eau a perdu un ion H⁺."
+},
+{
+"r": "CO₃²⁻ cède un électron à H₂O.",
+"e": "En acide-base, on échange un ion H⁺."
+}
+],
+"correction": "H₂O devient HO⁻ : l'eau a cédé un ion H⁺. CO₃²⁻ devient HCO₃⁻ : il l'a capté."
+}
+]
+},
+{
+"id": "ch1-q303",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "expr",
+"theme": "Acide et ammoniac",
+"enonce": "L'acide méthanoïque HCOOH réagit avec l'ammoniac NH₃. Les couples sont HCOOH / HCOO⁻ et NH₄⁺ / NH₃.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCOOH_((aq)) + NH₃_((aq)) ⇄ HCOO⁻_((aq)) + NH₄⁺_((aq))",
+"fautes": [
+{
+"r": "HCOO⁻_((aq)) + NH₄⁺_((aq)) ⇄ HCOOH_((aq)) + NH₃_((aq))",
+"e": "C'est la réaction inverse : les réactifs s'écrivent à gauche."
+},
+{
+"r": "HCOOH_((aq)) + NH₄⁺_((aq)) ⇄ HCOO⁻_((aq)) + NH₃_((aq))",
+"e": "Un acide réagit avec la base de l'autre couple, pas avec un autre acide."
+},
+{
+"r": "HCOOH_((aq)) + HCOO⁻_((aq)) ⇄ NH₄⁺_((aq)) + NH₃_((aq))",
+"e": "L'acide réagit avec la base de l'autre couple, pas avec sa propre base conjuguée."
+}
+],
+"correction": "L'acide HCOOH cède un ion H⁺ à la base NH₃. Il se forme HCOO⁻ et NH₄⁺.",
+"figCorr": null,
+"notion": "Réaction entre deux couples",
+"variantes": [
+{
+"theme": "Vinaigre et Javel",
+"enonce": "L'acide éthanoïque CH₃COOH réagit avec l'ion hypochlorite ClO⁻. Les couples sont CH₃COOH / CH₃COO⁻ et HClO / ClO⁻.",
+"bonne": "CH₃COOH_((aq)) + ClO⁻_((aq)) ⇄ CH₃COO⁻_((aq)) + HClO_((aq))",
+"fautes": [
+{
+"r": "CH₃COO⁻_((aq)) + HClO_((aq)) ⇄ CH₃COOH_((aq)) + ClO⁻_((aq))",
+"e": "C'est la réaction inverse : les réactifs s'écrivent à gauche."
+},
+{
+"r": "CH₃COOH_((aq)) + HClO_((aq)) ⇄ CH₃COO⁻_((aq)) + ClO⁻_((aq))",
+"e": "Un acide réagit avec la base de l'autre couple, pas avec un autre acide."
+},
+{
+"r": "CH₃COOH_((aq)) + CH₃COO⁻_((aq)) ⇄ HClO_((aq)) + ClO⁻_((aq))",
+"e": "L'acide réagit avec la base de l'autre couple, pas avec sa propre base conjuguée."
+}
+],
+"correction": "L'acide CH₃COOH cède un ion H⁺ à la base ClO⁻. Il se forme CH₃COO⁻ et HClO."
+},
+{
+"theme": "Acide lactique",
+"enonce": "L'acide lactique, noté AH, réagit avec l'ion carbonate CO₃²⁻. Les couples sont AH / A⁻ et HCO₃⁻ / CO₃²⁻.",
+"bonne": "AH_((aq)) + CO₃²⁻_((aq)) ⇄ A⁻_((aq)) + HCO₃⁻_((aq))",
+"fautes": [
+{
+"r": "A⁻_((aq)) + HCO₃⁻_((aq)) ⇄ AH_((aq)) + CO₃²⁻_((aq))",
+"e": "C'est la réaction inverse : les réactifs s'écrivent à gauche."
+},
+{
+"r": "AH_((aq)) + HCO₃⁻_((aq)) ⇄ A⁻_((aq)) + CO₃²⁻_((aq))",
+"e": "Un acide réagit avec la base de l'autre couple, pas avec un autre acide."
+},
+{
+"r": "AH_((aq)) + A⁻_((aq)) ⇄ HCO₃⁻_((aq)) + CO₃²⁻_((aq))",
+"e": "L'acide réagit avec la base de l'autre couple, pas avec sa propre base conjuguée."
+}
+],
+"correction": "L'acide AH cède un ion H⁺ à la base CO₃²⁻. Il se forme A⁻ et HCO₃⁻."
+}
+]
+},
+{
+"id": "ch1-q304",
+"carte": "ch1-p1-acides-bases-ph-07",
+"type": "expr",
+"theme": "Bicarbonate et acide",
+"enonce": "On verse de l'acide chlorhydrique sur une solution contenant des ions hydrogénocarbonate HCO₃⁻. On observe un dégagement de dioxyde de carbone.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCO₃⁻_((aq)) + H₃O⁺_((aq)) → CO₂_((g)) + 2 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "HCO₃⁻_((aq)) + H₃O⁺_((aq)) → CO₃²⁻_((aq)) + 2 H₂O_((ℓ))",
+"e": "HCO₃⁻ capte ici un ion H⁺ : il ne donne pas CO₃²⁻. La charge n'est pas conservée."
+},
+{
+"r": "HCO₃⁻_((aq)) + H₃O⁺_((aq)) → CO₂_((g)) + H₂O_((ℓ))",
+"e": "Les atomes H et O ne sont pas conservés : il se forme 2 H₂O."
+},
+{
+"r": "HCO₃⁻_((aq)) + HO⁻_((aq)) → CO₂_((g)) + 2 H₂O_((ℓ))",
+"e": "L'acide chlorhydrique apporte des ions H₃O⁺, pas des ions HO⁻."
+}
+],
+"correction": "HCO₃⁻ capte un ion H⁺ et donne CO₂ et H₂O. H₃O⁺ cède H⁺ et donne une deuxième molécule d'eau.",
+"figCorr": null,
+"notion": "Réaction avec dégagement de dioxyde de carbone",
+"variantes": [
+{
+"theme": "Bicarbonate et vinaigre",
+"enonce": "On mélange du vinaigre, qui contient de l'acide éthanoïque CH₃COOH, et des ions hydrogénocarbonate HCO₃⁻. On observe un dégagement de dioxyde de carbone.",
+"bonne": "CH₃COOH_((aq)) + HCO₃⁻_((aq)) → CH₃COO⁻_((aq)) + CO₂_((g)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "CH₃COOH_((aq)) + HCO₃⁻_((aq)) → CH₃COO⁻_((aq)) + CO₂_((g))",
+"e": "Les atomes H et O ne sont pas conservés : il se forme aussi de l'eau."
+},
+{
+"r": "CH₃COO⁻_((aq)) + HCO₃⁻_((aq)) → CH₃COOH_((aq)) + CO₂_((g)) + H₂O_((ℓ))",
+"e": "Le vinaigre contient l'acide CH₃COOH : c'est lui le réactif."
+},
+{
+"r": "CH₃COOH_((aq)) + HCO₃⁻_((aq)) → CH₃COO⁻_((aq)) + H₂_((g)) + CO₂_((g))",
+"e": "Le gaz formé est seulement CO₂. L'autre produit est l'eau."
+}
+],
+"correction": "CH₃COOH cède un ion H⁺ à HCO₃⁻. Il se forme CH₃COO⁻, CO₂ et H₂O."
+},
+{
+"theme": "Calcaire et acide",
+"enonce": "On verse de l'acide chlorhydrique sur du calcaire CaCO₃. On observe un dégagement de dioxyde de carbone.",
+"bonne": "CaCO₃_((s)) + 2 H₃O⁺_((aq)) → Ca²⁺_((aq)) + CO₂_((g)) + 3 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "CaCO₃_((s)) + H₃O⁺_((aq)) → Ca²⁺_((aq)) + CO₂_((g)) + 2 H₂O_((ℓ))",
+"e": "Les charges et les atomes ne sont pas conservés : il faut deux ions H₃O⁺."
+},
+{
+"r": "CaCO₃_((s)) + 2 H₃O⁺_((aq)) → Ca²⁺_((aq)) + CO₂_((g)) + 2 H₂O_((ℓ))",
+"e": "Compte les atomes O : 5 à gauche, 4 à droite. Il se forme 3 H₂O."
+},
+{
+"r": "CaCO₃_((s)) + 2 HO⁻_((aq)) → Ca²⁺_((aq)) + CO₂_((g)) + H₂O_((ℓ))",
+"e": "L'acide chlorhydrique apporte des ions H₃O⁺, pas des ions HO⁻."
+}
+],
+"correction": "L'ion CO₃²⁻ du calcaire capte deux ions H⁺, cédés par deux ions H₃O⁺. Il se forme CO₂ et 3 H₂O."
+}
+]
+},
+{
+"id": "ch1-q305",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "raison",
+"theme": "Lavage d'une phase organique",
+"enonce": "Une phase organique contient un reste d'acide éthanoïque. On ajoute une solution d'ions hydrogénocarbonate HCO₃⁻. On observe une effervescence.",
+"consigne": "Expliquer cette observation.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCO₃⁻ capte un ion H⁺ de l'acide : du dioxyde de carbone se dégage.",
+"fautes": [
+{
+"r": "HCO₃⁻ cède un ion H⁺ à l'acide : du dihydrogène se dégage.",
+"e": "L'acide cède l'ion H⁺, et le gaz formé est CO₂."
+},
+{
+"r": "L'acide se vaporise : de l'acide éthanoïque gazeux se dégage.",
+"e": "L'effervescence vient d'une réaction chimique, pas d'un changement d'état."
+},
+{
+"r": "HCO₃⁻ réagit avec l'eau : du dioxygène se dégage.",
+"e": "HCO₃⁻ réagit avec l'acide, et le gaz formé est CO₂."
+}
+],
+"correction": "Dans le couple CO₂,H₂O / HCO₃⁻, la base HCO₃⁻ capte un ion H⁺ et forme CO₂, un gaz.",
+"figCorr": null,
+"notion": "Interpréter une observation",
+"variantes": [
+{
+"theme": "Sel d'ammonium et soude",
+"enonce": "On ajoute de la soude à une solution contenant des ions ammonium NH₄⁺. Il se dégage un gaz à l'odeur piquante.",
+"consigne": "Identifier ce gaz et expliquer sa formation.",
+"bonne": "C'est NH₃ : l'ion NH₄⁺ a cédé un ion H⁺ à HO⁻.",
+"fautes": [
+{
+"r": "C'est NH₃ : l'ion NH₄⁺ a capté un ion H⁺ de HO⁻.",
+"e": "Le gaz est bien NH₃, mais NH₄⁺ perd un ion H⁺ pour le former."
+},
+{
+"r": "C'est H₂ : la soude a réagi avec l'eau.",
+"e": "La soude ne forme pas de H₂ avec l'eau, et H₂ n'a pas d'odeur."
+},
+{
+"r": "C'est CO₂ : la soude a réagi avec NH₄⁺.",
+"e": "Il n'y a pas d'atome de carbone dans les réactifs."
+}
+],
+"correction": "NH₄⁺ est l'acide du couple NH₄⁺ / NH₃. Il cède un ion H⁺ à HO⁻ : il se forme NH₃ et H₂O."
+}
+]
+},
+{
+"id": "ch1-q306",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "expr",
+"theme": "Acide oxalique et soude",
+"enonce": "L'acide oxalique H₂C₂O₄ est un diacide. Il réagit avec les ions HO⁻ en excès : ses deux acidités réagissent.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "H₂C₂O₄_((aq)) + 2 HO⁻_((aq)) → C₂O₄²⁻_((aq)) + 2 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "H₂C₂O₄_((aq)) + HO⁻_((aq)) → HC₂O₄⁻_((aq)) + H₂O_((ℓ))",
+"e": "Une seule acidité a réagi. L'énoncé indique que les deux réagissent."
+},
+{
+"r": "H₂C₂O₄_((aq)) + 2 HO⁻_((aq)) → C₂O₄²⁻_((aq)) + H₂O_((ℓ))",
+"e": "Les atomes H et O ne sont pas conservés : il se forme 2 H₂O."
+},
+{
+"r": "H₂C₂O₄_((aq)) + 2 HO⁻_((aq)) → C₂O₄²⁻_((aq)) + 2 H₃O⁺_((aq))",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O, pas H₃O⁺."
+}
+],
+"correction": "H₂C₂O₄ cède deux ions H⁺. Chaque ion HO⁻ en capte un et forme une molécule d'eau.",
+"figCorr": null,
+"notion": "Réaction d'un diacide ou d'une dibase",
+"variantes": [
+{
+"theme": "Acide tartrique et soude",
+"enonce": "L'acide tartrique, noté H₂T, est un diacide. Il réagit avec les ions HO⁻ en excès : ses deux acidités réagissent.",
+"bonne": "H₂T_((aq)) + 2 HO⁻_((aq)) → T²⁻_((aq)) + 2 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "H₂T_((aq)) + HO⁻_((aq)) → HT⁻_((aq)) + H₂O_((ℓ))",
+"e": "Une seule acidité a réagi. L'énoncé indique que les deux réagissent."
+},
+{
+"r": "H₂T_((aq)) + HO⁻_((aq)) → T²⁻_((aq)) + H₂O_((ℓ))",
+"e": "Les atomes H et les charges ne sont pas conservés : il faut 2 HO⁻."
+},
+{
+"r": "H₂T_((aq)) + 2 HO⁻_((aq)) → T²⁻_((aq)) + 2 H₃O⁺_((aq))",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O, pas H₃O⁺."
+}
+],
+"correction": "H₂T cède deux ions H⁺. Chaque ion HO⁻ en capte un et forme une molécule d'eau."
+},
+{
+"theme": "Ion sulfure et acide",
+"enonce": "L'ion sulfure S²⁻ est une dibase. Il réagit avec les ions H₃O⁺ en excès et capte deux ions H⁺.",
+"bonne": "S²⁻_((aq)) + 2 H₃O⁺_((aq)) → H₂S_((aq)) + 2 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "S²⁻_((aq)) + H₃O⁺_((aq)) → HS⁻_((aq)) + H₂O_((ℓ))",
+"e": "Un seul ion H⁺ a été capté. L'énoncé en indique deux."
+},
+{
+"r": "S²⁻_((aq)) + H₃O⁺_((aq)) → H₂S_((aq)) + H₂O_((ℓ))",
+"e": "Les atomes H et les charges ne sont pas conservés : il faut 2 H₃O⁺."
+},
+{
+"r": "S²⁻_((aq)) + 2 H₃O⁺_((aq)) → H₂S_((aq)) + 2 HO⁻_((aq))",
+"e": "H₃O⁺ cède un ion H⁺ : il donne H₂O, pas HO⁻."
+}
+],
+"correction": "S²⁻ capte deux ions H⁺, cédés par deux ions H₃O⁺, qui deviennent deux molécules d'eau."
+}
+]
+},
+{
+"id": "ch1-q308",
+"carte": "ch1-p1-acides-bases-ph-07",
+"type": "schema",
+"theme": "Ammoniac et acide",
+"enonce": "L'ammoniac réagit totalement avec les ions oxonium :<br>NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + H₂O_((ℓ))<br>Au départ, un bécher contient 4 NH₃ et 3 H₃O⁺. On ne représente ni l'eau ni les ions spectateurs.",
+"consigne": "Choisir le schéma de l'état final.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+1,
+0,
+3
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+4,
+3,
+0
+]
+},
+"e": "C'est l'état initial : aucune entité n'a réagi."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+1,
+0,
+4
+]
+},
+"e": "Le nombre d'ions NH₄⁺ formés est égal au nombre d'entités H₃O⁺ qui ont réagi."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+2,
+1,
+2
+]
+},
+"e": "La transformation est totale : H₃O⁺ doit avoir disparu."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+0,
+0,
+3
+]
+},
+"e": "NH₃ est en excès : il doit en rester."
+}
+],
+"correction": "H₃O⁺ est le réactif limitant : il disparaît. Il se forme 3 ions NH₄⁺ et il reste 1 NH₃.",
+"figCorr": null,
+"notion": "État final d'une réaction acide-base",
+"variantes": [
+{
+"enonce": "L'ammoniac réagit totalement avec les ions oxonium :<br>NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + H₂O_((ℓ))<br>Au départ, un bécher contient 2 NH₃ et 5 H₃O⁺. On ne représente ni l'eau ni les ions spectateurs.",
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+0,
+3,
+2
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+2,
+5,
+0
+]
+},
+"e": "C'est l'état initial : aucune entité n'a réagi."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+0,
+3,
+5
+]
+},
+"e": "Le nombre d'ions NH₄⁺ formés est égal au nombre d'entités NH₃ qui ont réagi."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+1,
+4,
+1
+]
+},
+"e": "La transformation est totale : NH₃ doit avoir disparu."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+0,
+0,
+2
+]
+},
+"e": "H₃O⁺ est en excès : il doit en rester."
+}
+],
+"correction": "NH₃ est le réactif limitant : il disparaît. Il se forme 2 ions NH₄⁺ et il reste 3 H₃O⁺."
+},
+{
+"enonce": "L'ammoniac réagit totalement avec les ions oxonium :<br>NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + H₂O_((ℓ))<br>Au départ, un bécher contient 5 NH₃ et 3 H₃O⁺. On ne représente ni l'eau ni les ions spectateurs.",
+"bonne": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+2,
+0,
+3
+]
+},
+"fautes": [
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+5,
+3,
+0
+]
+},
+"e": "C'est l'état initial : aucune entité n'a réagi."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+2,
+0,
+5
+]
+},
+"e": "Le nombre d'ions NH₄⁺ formés est égal au nombre d'entités H₃O⁺ qui ont réagi."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+3,
+1,
+2
+]
+},
+"e": "La transformation est totale : H₃O⁺ doit avoir disparu."
+},
+{
+"r": {
+"type": "becher",
+"petit": true,
+"noms": [
+"NH₃",
+"H₃O⁺",
+"NH₄⁺"
+],
+"n": [
+0,
+0,
+3
+]
+},
+"e": "NH₃ est en excès : il doit en rester."
+}
+],
+"correction": "H₃O⁺ est le réactif limitant : il disparaît. Il se forme 3 ions NH₄⁺ et il reste 2 NH₃."
+}
+]
+},
+{
+"id": "ch1-q310",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "expr",
+"theme": "Acide chlorhydrique et soude",
+"enonce": "On mélange de l'acide chlorhydrique (H₃O⁺, Cl⁻) et de la soude (Na⁺, HO⁻).",
+"consigne": "Écrire l'équation de la réaction acide-base, sans les ions spectateurs.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))",
+"fautes": [
+{
+"r": "H₃O⁺_((aq)) + HO⁻_((aq)) → H₂O_((ℓ))",
+"e": "Les atomes H et O ne sont pas conservés : il se forme 2 H₂O."
+},
+{
+"r": "Na⁺_((aq)) + Cl⁻_((aq)) → NaCl_((s))",
+"e": "Na⁺ et Cl⁻ sont spectateurs : ils restent en solution."
+},
+{
+"r": "2 H₂O_((ℓ)) → H₃O⁺_((aq)) + HO⁻_((aq))",
+"e": "C'est la réaction inverse : H₃O⁺ et HO⁻ sont ici les réactifs."
+}
+],
+"correction": "H₃O⁺ cède un ion H⁺ à HO⁻ : il se forme deux molécules d'eau. Na⁺ et Cl⁻ sont spectateurs.",
+"figCorr": null,
+"notion": "Réaction entre un acide et la soude",
+"variantes": [
+{
+"theme": "Vinaigre et soude",
+"enonce": "On mélange une solution d'acide éthanoïque CH₃COOH et de la soude (Na⁺, HO⁻).",
+"bonne": "CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "H₃O⁺_((aq)) + HO⁻_((aq)) → 2 H₂O_((ℓ))",
+"e": "Le réactif acide apporté est CH₃COOH, pas H₃O⁺."
+},
+{
+"r": "CH₃COOH_((aq)) + HO⁻_((aq)) → CH₃COO⁻_((aq)) + H₃O⁺_((aq))",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O, pas H₃O⁺."
+},
+{
+"r": "CH₃COOH_((aq)) + Na⁺_((aq)) → CH₃COO⁻_((aq)) + H₂O_((ℓ))",
+"e": "Na⁺ est spectateur : c'est HO⁻ qui réagit."
+}
+],
+"correction": "CH₃COOH cède un ion H⁺ à HO⁻ : il se forme CH₃COO⁻ et H₂O. Na⁺ est spectateur."
+}
+]
+},
+{
+"id": "ch1-q311",
+"carte": "ch1-p1-acides-bases-ph-06",
+"type": "expr",
+"theme": "Chlorure d'hydrogène",
+"enonce": "Le chlorure d'hydrogène HCl est un gaz qui réagit totalement avec l'eau pour former de l'acide chlorhydrique.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCl_((g)) + H₂O_((ℓ)) → H₃O⁺_((aq)) + Cl⁻_((aq))",
+"fautes": [
+{
+"r": "HCl_((g)) + H₂O_((ℓ)) → H₂Cl⁺_((aq)) + HO⁻_((aq))",
+"e": "HCl est un acide : il cède un ion H⁺ à l'eau."
+},
+{
+"r": "HCl_((g)) → HCl_((aq))",
+"e": "HCl réagit avec l'eau : il se forme des ions."
+},
+{
+"r": "HCl_((g)) + HO⁻_((aq)) → Cl⁻_((aq)) + H₂O_((ℓ))",
+"e": "Le réactif est l'eau H₂O, pas l'ion hydroxyde."
+}
+],
+"correction": "HCl cède un ion H⁺ à l'eau : il se forme H₃O⁺ et Cl⁻.",
+"figCorr": null,
+"notion": "Mise en solution d'un acide ou d'une base",
+"variantes": [
+{
+"theme": "Hydroxyde de calcium",
+"enonce": "L'hydroxyde de calcium Ca(OH)₂ est un solide ionique. Sa dissolution dans l'eau est totale.",
+"bonne": "Ca(OH)₂_((s)) → Ca²⁺_((aq)) + 2 HO⁻_((aq))",
+"fautes": [
+{
+"r": "Ca(OH)₂_((s)) → Ca²⁺_((aq)) + HO⁻_((aq))",
+"e": "Le solide contient deux ions HO⁻ pour un ion Ca²⁺."
+},
+{
+"r": "Ca(OH)₂_((s)) → Ca⁺_((aq)) + 2 HO⁻_((aq))",
+"e": "Le solide est neutre : pour deux HO⁻, il faut un ion Ca²⁺."
+},
+{
+"r": "Ca(OH)₂_((s)) + 2 H₂O_((ℓ)) → Ca²⁺_((aq)) + 2 H₃O⁺_((aq))",
+"e": "Le solide libère des ions HO⁻, pas des ions H₃O⁺."
+}
+],
+"correction": "Le solide libère ses ions : un ion Ca²⁺ pour deux ions HO⁻."
+},
+{
+"theme": "Acide nitrique",
+"enonce": "L'acide nitrique HNO₃ réagit totalement avec l'eau.",
+"bonne": "HNO₃_((ℓ)) + H₂O_((ℓ)) → H₃O⁺_((aq)) + NO₃⁻_((aq))",
+"fautes": [
+{
+"r": "HNO₃_((ℓ)) + H₂O_((ℓ)) → H₂NO₃⁺_((aq)) + HO⁻_((aq))",
+"e": "HNO₃ est un acide : il cède un ion H⁺ à l'eau."
+},
+{
+"r": "HNO₃_((ℓ)) → HNO₃_((aq))",
+"e": "La réaction est totale : il ne reste pas de HNO₃, il se forme des ions."
+},
+{
+"r": "HNO₃_((ℓ)) + H₂O_((ℓ)) → H₃O⁺_((aq)) + NO₂⁻_((aq))",
+"e": "Les atomes O ne sont pas conservés : la base conjuguée est l'ion nitrate NO₃⁻."
+}
+],
+"correction": "HNO₃ cède un ion H⁺ à l'eau : il se forme H₃O⁺ et l'ion nitrate NO₃⁻."
+}
+]
+},
+{
+"id": "ch1-q312",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "raison",
+"theme": "Équation à vérifier",
+"enonce": "Un élève écrit l'équation suivante, qui contient une erreur :<br>CO₃²⁻_((aq)) + H₂O_((ℓ)) ⇄ HCO₃⁻_((aq)) + H₃O⁺_((aq))",
+"consigne": "Identifier l'erreur.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Il se forme HO⁻ et non H₃O⁺.",
+"fautes": [
+{
+"r": "Il se forme CO₂ et non HCO₃⁻.",
+"e": "CO₃²⁻ capte un seul ion H⁺ de l'eau : il donne bien HCO₃⁻."
+},
+{
+"r": "Il faut écrire 2 H₂O à gauche.",
+"e": "Les charges ne seraient toujours pas conservées : −2 à gauche, 0 à droite."
+},
+{
+"r": "CO₃²⁻ est un acide et doit céder H⁺.",
+"e": "CO₃²⁻ ne contient pas d'hydrogène : c'est une base."
+}
+],
+"correction": "L'eau cède un ion H⁺ à CO₃²⁻ : elle devient HO⁻. Les charges sont alors conservées : −2 de chaque côté.",
+"figCorr": null,
+"notion": "Trouver l'erreur dans une équation",
+"variantes": [
+{
+"enonce": "Un élève écrit l'équation suivante, qui contient une erreur :<br>CH₃NH₂_((aq)) + H₂O_((ℓ)) ⇄ CH₃NH₃_((aq)) + HO⁻_((aq))",
+"bonne": "Il manque la charge positive de CH₃NH₃⁺.",
+"fautes": [
+{
+"r": "Il se forme H₃O⁺ et non HO⁻.",
+"e": "CH₃NH₂ est une base : elle capte un ion H⁺ de l'eau, qui devient bien HO⁻."
+},
+{
+"r": "Il se forme CH₃NH⁻ et non CH₃NH₃.",
+"e": "CH₃NH₂ est une base : elle capte un ion H⁺ et gagne un atome H."
+},
+{
+"r": "Il faut écrire 2 H₂O à gauche.",
+"e": "Les atomes sont déjà conservés. C'est la charge qui ne l'est pas."
+}
+],
+"correction": "La charge totale vaut 0 à gauche et −1 à droite. En captant H⁺, l'amine devient l'ion CH₃NH₃⁺."
+},
+{
+"enonce": "Un élève écrit l'équation suivante, qui contient une erreur :<br>H₂SO₃_((aq)) + 2 HO⁻_((aq)) → SO₃²⁻_((aq)) + H₂O_((ℓ))",
+"bonne": "Il se forme 2 H₂O et non une seule.",
+"fautes": [
+{
+"r": "Il se forme HSO₃⁻ et non SO₃²⁻.",
+"e": "Avec deux ions HO⁻, deux ions H⁺ sont cédés : SO₃²⁻ est correct."
+},
+{
+"r": "Il faut un seul ion HO⁻ à gauche.",
+"e": "Les charges ne seraient plus conservées : −1 à gauche, −2 à droite."
+},
+{
+"r": "Il se forme H₃O⁺ et non H₂O.",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O."
+}
+],
+"correction": "Il y a 4 atomes H à gauche et 2 à droite. Deux ions HO⁻ captent chacun un ion H⁺ : il se forme 2 H₂O."
+}
+]
+},
+{
+"id": "ch1-q313",
+"carte": "ch1-p0-formules-calcul-01",
+"type": "raison",
+"theme": "Bicarbonate et acide",
+"enonce": "On étudie la réaction totale d'équation :<br>HCO₃⁻_((aq)) + H₃O⁺_((aq)) → CO₂_((g)) + 2 H₂O_((ℓ))<br>Au départ, n₁(HCO₃⁻) = 5,0 × 10⁻³ mol et n₂(H₃O⁺) = 3,0 × 10⁻³ mol.",
+"consigne": "Déterminer le réactif limitant. Justifier.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "H₃O⁺, car n₂ < n₁.",
+"fautes": [
+{
+"r": "HCO₃⁻, car n₂ < n₁.",
+"e": "La comparaison est juste, mais la plus petite valeur correspond à H₃O⁺."
+},
+{
+"r": "HCO₃⁻, car n₁ > n₂.",
+"e": "Le réactif limitant est celui qui disparaît en premier, pas le plus abondant."
+},
+{
+"r": "Aucun, car les deux réactifs disparaissent.",
+"e": "Il faudrait n₁ = n₂ : ce n'est pas le cas ici."
+}
+],
+"correction": "On compare n₁ = 5,0 × 10⁻³ mol et n₂ = 3,0 × 10⁻³ mol. La plus petite valeur correspond au réactif limitant : H₃O⁺.",
+"figCorr": null,
+"notion": "Réactif limitant d'une réaction acide-base",
+"variantes": [
+{
+"theme": "Calcaire et acide",
+"enonce": "On étudie la réaction totale d'équation :<br>CaCO₃_((s)) + 2 H₃O⁺_((aq)) → Ca²⁺_((aq)) + CO₂_((g)) + 3 H₂O_((ℓ))<br>Au départ, n₁(CaCO₃) = 4,0 × 10⁻³ mol et n₂(H₃O⁺) = 6,0 × 10⁻³ mol.",
+"bonne": "H₃O⁺, car {n₂|2} < n₁.",
+"fautes": [
+{
+"r": "CaCO₃, car {n₂|2} < n₁.",
+"e": "La comparaison est juste, mais la plus petite valeur correspond à H₃O⁺."
+},
+{
+"r": "CaCO₃, car n₁ < n₂.",
+"e": "Il faut tenir compte des nombres stœchiométriques."
+},
+{
+"r": "Aucun, car les deux réactifs disparaissent.",
+"e": "Il faudrait n₁ = {n₂|2} : ce n'est pas le cas ici."
+}
+],
+"correction": "On compare n₁ = 4,0 × 10⁻³ mol et {n₂|2} = 3,0 × 10⁻³ mol. La plus petite valeur correspond au réactif limitant : H₃O⁺."
+},
+{
+"theme": "Détartrage",
+"enonce": "On étudie la réaction totale d'équation :<br>CaCO₃_((s)) + 2 H₃O⁺_((aq)) → Ca²⁺_((aq)) + CO₂_((g)) + 3 H₂O_((ℓ))<br>Au départ, n₁(CaCO₃) = 2,0 × 10⁻² mol et n₂(H₃O⁺) = 5,0 × 10⁻² mol.",
+"bonne": "CaCO₃, car n₁ < {n₂|2}.",
+"fautes": [
+{
+"r": "H₃O⁺, car n₁ < {n₂|2}.",
+"e": "La comparaison est juste, mais la plus petite valeur correspond à CaCO₃."
+},
+{
+"r": "H₃O⁺, car n₂ > n₁.",
+"e": "Le réactif limitant n'est pas celui dont la quantité est la plus grande."
+},
+{
+"r": "Aucun, car les deux réactifs disparaissent.",
+"e": "Il faudrait n₁ = {n₂|2} : ce n'est pas le cas ici."
+}
+],
+"correction": "On compare n₁ = 2,0 × 10⁻² mol et {n₂|2} = 2,5 × 10⁻² mol. La plus petite valeur correspond au réactif limitant : CaCO₃."
+}
+]
+},
+{
+"id": "ch1-q314",
+"carte": "ch1-p0-formules-calcul-04",
+"type": "calcul",
+"theme": "Ammoniac et acide",
+"enonce": "On étudie la réaction totale d'équation :<br>NH₃_((aq)) + H₃O⁺_((aq)) → NH₄⁺_((aq)) + H₂O_((ℓ))<br>On veut faire réagir 2,0 × 10⁻³ mol de NH₃ avec une solution d'ions H₃O⁺, de concentration C = 0,10 mol·L⁻¹.",
+"consigne": "Calculer le volume minimal de solution à verser.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "V = 20 mL",
+"fautes": [
+{
+"r": "V = 50 mL",
+"e": "Rapport inversé : V = {n|C}."
+},
+{
+"r": "V = 0,20 mL",
+"e": "Tu as multiplié n par C. On utilise C = {n|V}, donc V = {n|C}."
+},
+{
+"r": "V = 2,0 × 10⁻² mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000 pour l'avoir en mL."
+}
+],
+"correction": "D'après l'équation, il faut n(H₃O⁺) = 2,0 × 10⁻³ mol. Donc V = {n(H₃O⁺)|C} = {2,0 × 10⁻³|0,10} = 2,0 × 10⁻² L, soit 20 mL.",
+"figCorr": null,
+"notion": "Volume de solution nécessaire",
+"variantes": [
+{
+"theme": "Détartrage",
+"enonce": "On étudie la réaction totale d'équation :<br>CaCO₃_((s)) + 2 H₃O⁺_((aq)) → Ca²⁺_((aq)) + CO₂_((g)) + 3 H₂O_((ℓ))<br>On veut faire réagir 1,0 × 10⁻² mol de CaCO₃ avec une solution d'ions H₃O⁺, de concentration C = 0,50 mol·L⁻¹.",
+"bonne": "V = 40 mL",
+"fautes": [
+{
+"r": "V = 20 mL",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "V = 10 mL",
+"e": "Tu as multiplié n par C. On utilise C = {n|V}, donc V = {n|C}."
+},
+{
+"r": "V = 4,0 × 10⁻² mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000 pour l'avoir en mL."
+}
+],
+"correction": "D'après l'équation, il faut n(H₃O⁺) = 2 × 1,0 × 10⁻² = 2,0 × 10⁻² mol. Donc V = {n(H₃O⁺)|C} = {2,0 × 10⁻²|0,50} = 4,0 × 10⁻² L, soit 40 mL."
+},
+{
+"theme": "Acide oxalique et soude",
+"enonce": "On étudie la réaction totale d'équation :<br>H₂C₂O₄_((aq)) + 2 HO⁻_((aq)) → C₂O₄²⁻_((aq)) + 2 H₂O_((ℓ))<br>On veut faire réagir 1,5 × 10⁻³ mol de H₂C₂O₄ avec une solution d'ions HO⁻, de concentration C = 0,20 mol·L⁻¹.",
+"bonne": "V = 15 mL",
+"fautes": [
+{
+"r": "V = 7,5 mL",
+"e": "Tu as oublié le nombre stœchiométrique 2."
+},
+{
+"r": "V = 0,60 mL",
+"e": "Tu as multiplié n par C. On utilise C = {n|V}, donc V = {n|C}."
+},
+{
+"r": "V = 1,5 × 10⁻² mL",
+"e": "C'est la valeur en litres. Il faut multiplier par 1 000 pour l'avoir en mL."
+}
+],
+"correction": "D'après l'équation, il faut n(HO⁻) = 2 × 1,5 × 10⁻³ = 3,0 × 10⁻³ mol. Donc V = {n(HO⁻)|C} = {3,0 × 10⁻³|0,20} = 1,5 × 10⁻² L, soit 15 mL."
+}
+]
+},
+{
+"id": "ch1-q315",
+"carte": "ch1-p1-acides-bases-ph-05",
+"type": "raison",
+"theme": "Types de réactions",
+"enonce": "Quatre équations de réaction sont proposées. Une seule modélise une réaction acide-base.",
+"consigne": "Choisir l'équation de la réaction acide-base.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HF_((aq)) + H₂O_((ℓ)) ⇄ F⁻_((aq)) + H₃O⁺_((aq))",
+"fautes": [
+{
+"r": "Cu²⁺_((aq)) + Zn_((s)) → Cu_((s)) + Zn²⁺_((aq))",
+"e": "C'est une réaction d'oxydoréduction : il y a échange d'électrons."
+},
+{
+"r": "Ag⁺_((aq)) + Cl⁻_((aq)) → AgCl_((s))",
+"e": "C'est une précipitation : aucun ion H⁺ n'est échangé."
+},
+{
+"r": "NaCl_((s)) → Na⁺_((aq)) + Cl⁻_((aq))",
+"e": "C'est une dissolution : aucun ion H⁺ n'est échangé."
+}
+],
+"correction": "HF cède un ion H⁺ à l'eau : c'est une réaction acide-base.",
+"figCorr": null,
+"notion": "Reconnaître une réaction acide-base",
+"variantes": [
+{
+"bonne": "HCOO⁻_((aq)) + H₃O⁺_((aq)) → HCOOH_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "Fe_((s)) + 2 H⁺_((aq)) → Fe²⁺_((aq)) + H₂_((g))",
+"e": "H⁺ intervient, mais il gagne un électron : c'est une oxydoréduction."
+},
+{
+"r": "Fe³⁺_((aq)) + 3 HO⁻_((aq)) → Fe(OH)₃_((s))",
+"e": "HO⁻ intervient, mais c'est une précipitation : aucun ion H⁺ n'est transféré."
+},
+{
+"r": "2 H₂_((g)) + O₂_((g)) → 2 H₂O_((ℓ))",
+"e": "C'est une oxydoréduction : il n'y a pas de transfert d'ion H⁺."
+}
+],
+"correction": "H₃O⁺ cède un ion H⁺ à HCOO⁻ : c'est une réaction acide-base."
+}
+]
+},
+{
+"id": "ch1-q316",
+"carte": "ch1-p1-acides-bases-ph-08",
+"type": "expr",
+"theme": "Ion hydrogénocarbonate",
+"enonce": "L'ion hydrogénocarbonate HCO₃⁻ appartient aux couples CO₂,H₂O / HCO₃⁻ et HCO₃⁻ / CO₃²⁻. On le fait réagir avec des ions hydroxyde HO⁻.",
+"consigne": "Écrire l'équation de la réaction.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "HCO₃⁻_((aq)) + HO⁻_((aq)) → CO₃²⁻_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "HCO₃⁻_((aq)) + HO⁻_((aq)) → CO₂_((g)) + 2 H₂O_((ℓ))",
+"e": "HO⁻ est une base : HCO₃⁻ joue le rôle d'acide et cède un ion H⁺."
+},
+{
+"r": "HCO₃⁻_((aq)) + HO⁻_((aq)) → CO₃²⁻_((aq)) + H₃O⁺_((aq))",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O, pas H₃O⁺."
+},
+{
+"r": "HCO₃⁻_((aq)) + H₂O_((ℓ)) → CO₃²⁻_((aq)) + H₃O⁺_((aq))",
+"e": "Le réactif est l'ion hydroxyde HO⁻, pas l'eau."
+}
+],
+"correction": "Face à la base HO⁻, l'ion HCO₃⁻ joue le rôle d'acide : il cède un ion H⁺ et devient CO₃²⁻.",
+"figCorr": null,
+"notion": "Équation avec une espèce amphotère",
+"variantes": [
+{
+"theme": "Ion hydrogénosulfite",
+"enonce": "L'ion hydrogénosulfite HSO₃⁻ appartient aux couples H₂SO₃ / HSO₃⁻ et HSO₃⁻ / SO₃²⁻. On le fait réagir avec des ions oxonium H₃O⁺.",
+"bonne": "HSO₃⁻_((aq)) + H₃O⁺_((aq)) → H₂SO₃_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "HSO₃⁻_((aq)) + H₃O⁺_((aq)) → SO₃²⁻_((aq)) + H₂O_((ℓ))",
+"e": "H₃O⁺ est un acide : HSO₃⁻ joue le rôle de base et capte un ion H⁺."
+},
+{
+"r": "HSO₃⁻_((aq)) + H₃O⁺_((aq)) → H₂SO₃_((aq)) + HO⁻_((aq))",
+"e": "H₃O⁺ cède un ion H⁺ : il donne H₂O, pas HO⁻."
+},
+{
+"r": "HSO₃⁻_((aq)) + H₂O_((ℓ)) → H₂SO₃_((aq)) + HO⁻_((aq))",
+"e": "Le réactif est l'ion oxonium H₃O⁺, pas l'eau."
+}
+],
+"correction": "Face à l'acide H₃O⁺, l'ion HSO₃⁻ joue le rôle de base : il capte un ion H⁺ et devient H₂SO₃."
+},
+{
+"theme": "Ion dihydrogénophosphate",
+"enonce": "L'ion H₂PO₄⁻ appartient aux couples H₃PO₄ / H₂PO₄⁻ et H₂PO₄⁻ / HPO₄²⁻. On le fait réagir avec des ions hydroxyde HO⁻.",
+"bonne": "H₂PO₄⁻_((aq)) + HO⁻_((aq)) → HPO₄²⁻_((aq)) + H₂O_((ℓ))",
+"fautes": [
+{
+"r": "H₂PO₄⁻_((aq)) + HO⁻_((aq)) → H₃PO₄_((aq)) + O²⁻_((aq))",
+"e": "HO⁻ est une base : H₂PO₄⁻ joue le rôle d'acide et cède un ion H⁺."
+},
+{
+"r": "H₂PO₄⁻_((aq)) + HO⁻_((aq)) → HPO₄²⁻_((aq)) + H₃O⁺_((aq))",
+"e": "HO⁻ capte un ion H⁺ : il donne H₂O, pas H₃O⁺."
+},
+{
+"r": "H₂PO₄⁻_((aq)) + H₂O_((ℓ)) → HPO₄²⁻_((aq)) + H₃O⁺_((aq))",
+"e": "Le réactif est l'ion hydroxyde HO⁻, pas l'eau."
+}
+],
+"correction": "Face à la base HO⁻, l'ion H₂PO₄⁻ joue le rôle d'acide : il cède un ion H⁺ et devient HPO₄²⁻."
+}
+]
+}
+]
+},
+{
+"titre": "pH et concentrations",
+"questions": [
+{
+"id": "ch1-q401",
+"carte": "ch1-p1-acides-bases-ph-12",
+"type": "cours",
+"theme": "Définition du pH",
+"enonce": "On note c° = 1 mol·L⁻¹ la concentration standard.",
+"consigne": "Donner la relation entre le pH et la concentration en ions oxonium.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "pH = −log({[H₃O⁺]|c°})",
+"fautes": [
+{
+"r": "pH = log({[H₃O⁺]|c°})",
+"e": "Il manque le signe − : le pH serait négatif."
+},
+{
+"r": "pH = 10^(−[H₃O⁺])",
+"e": "C'est un logarithme qui permet de passer de [H₃O⁺] au pH."
+},
+{
+"r": "pH = −log({c°|[H₃O⁺]})",
+"e": "Rapport inversé : c° est au dénominateur."
+}
+],
+"correction": "pH = −log({[H₃O⁺]|c°}). Le signe − donne un pH positif quand [H₃O⁺] est inférieure à 1 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Relation entre pH et concentration",
+"variantes": [
+{
+"consigne": "Exprimer la concentration en ions oxonium en fonction du pH.",
+"bonne": "[H₃O⁺] = c° × 10^(−pH)",
+"fautes": [
+{
+"r": "[H₃O⁺] = c° × 10^(pH)",
+"e": "Il manque le signe − dans l'exposant."
+},
+{
+"r": "[H₃O⁺] = −c° × log(pH)",
+"e": "La fonction réciproque de log est 10ˣ."
+},
+{
+"r": "[H₃O⁺] = {10^(−pH)|c°}",
+"e": "[H₃O⁺] doit être en mol·L⁻¹ : on multiplie par c°."
+}
+],
+"correction": "pH = −log({[H₃O⁺]|c°}), donc {[H₃O⁺]|c°} = 10^(−pH) et [H₃O⁺] = c° × 10^(−pH)."
+}
+]
+},
+{
+"id": "ch1-q406",
+"carte": "ch1-p1-acides-bases-ph-14",
+"type": "cours",
+"theme": "Nature d'une solution",
+"enonce": "À 25 °C, une solution a un pH égal à 5,2.",
+"consigne": "Comparer les concentrations en ions H₃O⁺ et HO⁻.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "[H₃O⁺] > [HO⁻]",
+"fautes": [
+{
+"r": "[H₃O⁺] < [HO⁻]",
+"e": "Ce serait une solution basique, de pH supérieur à 7."
+},
+{
+"r": "[H₃O⁺] = [HO⁻]",
+"e": "Ce serait une solution neutre, de pH égal à 7."
+},
+{
+"r": "[HO⁻] = 0",
+"e": "Toute solution aqueuse contient des ions HO⁻, même en très petite quantité."
+}
+],
+"correction": "Le pH est inférieur à 7 : la solution est acide. Il y a plus d'ions H₃O⁺ que d'ions HO⁻.",
+"figCorr": null,
+"notion": "Solution acide, neutre ou basique",
+"variantes": [
+{
+"enonce": "À 25 °C, une solution contient plus d'ions HO⁻ que d'ions H₃O⁺.",
+"consigne": "Indiquer ce que l'on peut dire de son pH.",
+"bonne": "pH > 7",
+"fautes": [
+{
+"r": "pH < 7",
+"e": "Ce serait une solution acide, avec plus d'ions H₃O⁺."
+},
+{
+"r": "pH = 7",
+"e": "Ce serait une solution neutre, avec autant d'ions H₃O⁺ que d'ions HO⁻."
+},
+{
+"r": "pH > 14",
+"e": "La solution est basique, mais rien n'indique un pH aussi grand."
+}
+],
+"correction": "Il y a plus d'ions HO⁻ que d'ions H₃O⁺ : la solution est basique, son pH est supérieur à 7."
+},
+{
+"enonce": "À 25 °C, une eau pure a un pH égal à 7,0.",
+"bonne": "[H₃O⁺] = [HO⁻]",
+"fautes": [
+{
+"r": "[H₃O⁺] > [HO⁻]",
+"e": "Ce serait une solution acide, de pH inférieur à 7."
+},
+{
+"r": "[H₃O⁺] = [HO⁻] = 0",
+"e": "L'autoprotolyse de l'eau forme un peu d'ions H₃O⁺ et HO⁻."
+},
+{
+"r": "[H₃O⁺] < [HO⁻]",
+"e": "Ce serait une solution basique, de pH supérieur à 7."
+}
+],
+"correction": "Le pH est égal à 7 : l'eau est neutre. L'autoprotolyse forme autant d'ions H₃O⁺ que d'ions HO⁻."
+}
+]
+},
+{
+"id": "ch1-q405",
+"carte": "ch1-p1-acides-bases-ph-14",
+"type": "schema",
+"theme": "Quatre solutions",
+"enonce": "On place sur l'échelle de pH quatre solutions A, B, C et D.",
+"consigne": "À l'aide de la figure, identifier la solution la plus acide.",
+"donnees": null,
+"fig": {
+"type": "axeph",
+"pos": [
+[
+"A",
+2.5
+],
+[
+"B",
+5.0
+],
+[
+"C",
+8.5
+],
+[
+"D",
+12.0
+]
+]
+},
+"tableau": null,
+"bonne": "La solution A",
+"fautes": [
+{
+"r": "La solution B",
+"e": "Le pH de B vaut 5,0. Il faut chercher le pH le plus petit."
+},
+{
+"r": "La solution C",
+"e": "Le pH de C vaut 8,5. Il faut chercher le pH le plus petit."
+},
+{
+"r": "La solution D",
+"e": "Le pH de D vaut 12,0. Il faut chercher le pH le plus petit."
+}
+],
+"correction": "La solution A a un pH égal à 2,5 : c'est le plus petit des quatre.",
+"figCorr": null,
+"notion": "Lire l'échelle de pH",
+"variantes": [
+{
+"consigne": "À l'aide de la figure, identifier la solution qui a la plus grande concentration en ions H₃O⁺.",
+"fig": {
+"type": "axeph",
+"pos": [
+[
+"A",
+11.0
+],
+[
+"B",
+3.0
+],
+[
+"C",
+6.0
+],
+[
+"D",
+9.0
+]
+]
+},
+"bonne": "La solution B",
+"fautes": [
+{
+"r": "La solution A",
+"e": "Le pH de A vaut 11,0. Plus le pH est petit, plus [H₃O⁺] est grande."
+},
+{
+"r": "La solution C",
+"e": "Le pH de C vaut 6,0. Plus le pH est petit, plus [H₃O⁺] est grande."
+},
+{
+"r": "La solution D",
+"e": "Le pH de D vaut 9,0. Plus le pH est petit, plus [H₃O⁺] est grande."
+}
+],
+"correction": "La solution B a un pH égal à 3,0 : c'est le plus petit, donc [H₃O⁺] est la plus grande."
+},
+{
+"consigne": "À l'aide de la figure, identifier la solution la plus basique.",
+"fig": {
+"type": "axeph",
+"pos": [
+[
+"A",
+9.5
+],
+[
+"B",
+13.0
+],
+[
+"C",
+1.5
+],
+[
+"D",
+6.5
+]
+]
+},
+"bonne": "La solution B",
+"fautes": [
+{
+"r": "La solution A",
+"e": "Le pH de A vaut 9,5. Il faut chercher le pH le plus grand."
+},
+{
+"r": "La solution C",
+"e": "Le pH de C vaut 1,5. Il faut chercher le pH le plus grand."
+},
+{
+"r": "La solution D",
+"e": "Le pH de D vaut 6,5. Il faut chercher le pH le plus grand."
+}
+],
+"correction": "La solution B a un pH égal à 13,0 : c'est le plus grand des quatre."
+},
+{
+"consigne": "À l'aide de la figure, identifier la solution neutre à 25 °C.",
+"fig": {
+"type": "axeph",
+"pos": [
+[
+"A",
+4.0
+],
+[
+"B",
+7.0
+],
+[
+"C",
+10.0
+],
+[
+"D",
+1.0
+]
+]
+},
+"bonne": "La solution B",
+"fautes": [
+{
+"r": "La solution A",
+"e": "Le pH de A vaut 4,0. À 25 °C, une solution neutre a un pH égal à 7."
+},
+{
+"r": "La solution C",
+"e": "Le pH de C vaut 10,0. À 25 °C, une solution neutre a un pH égal à 7."
+},
+{
+"r": "La solution D",
+"e": "Le pH de D vaut 1,0. À 25 °C, une solution neutre a un pH égal à 7."
+}
+],
+"correction": "La solution B a un pH égal à 7,0 : elle est neutre."
+}
+]
+},
+{
+"id": "ch1-q402",
+"carte": "ch1-p1-acides-bases-ph-12",
+"type": "calcul",
+"theme": "Jus de fruits",
+"enonce": "On étudie un jus de fruits. On mesure [H₃O⁺] = 2,5 × 10⁻⁴ mol·L⁻¹.",
+"consigne": "Calculer le pH de cette solution.",
+"donnees": "c° = 1 mol·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "pH = 3,6",
+"fautes": [
+{
+"r": "pH = 8,3",
+"e": "Tu as utilisé la touche ln. Il faut le logarithme décimal, la touche log."
+},
+{
+"r": "pH = −3,6",
+"e": "Tu as oublié le signe − de la formule : pH = −log({[H₃O⁺]|c°})."
+},
+{
+"r": "pH = 4,0",
+"e": "Tu as gardé seulement l'exposant de 10. Il faut calculer −log(2,5 × 10⁻⁴)."
+}
+],
+"correction": "pH = −log({[H₃O⁺]|c°}) = −log(2,5 × 10⁻⁴) = 3,6.",
+"figCorr": null,
+"notion": "Calculer un pH",
+"variantes": [
+{
+"theme": "Boisson au cola",
+"enonce": "On étudie une boisson au cola. On mesure [H₃O⁺] = 2,5 × 10⁻³ mol·L⁻¹.",
+"bonne": "pH = 2,6",
+"fautes": [
+{
+"r": "pH = 6,0",
+"e": "Tu as utilisé la touche ln. Il faut le logarithme décimal, la touche log."
+},
+{
+"r": "pH = −2,6",
+"e": "Tu as oublié le signe − de la formule : pH = −log({[H₃O⁺]|c°})."
+},
+{
+"r": "pH = 3,0",
+"e": "Tu as gardé seulement l'exposant de 10. Il faut calculer −log(2,5 × 10⁻³)."
+}
+],
+"correction": "pH = −log({[H₃O⁺]|c°}) = −log(2,5 × 10⁻³) = 2,6."
+},
+{
+"theme": "Eau de pluie",
+"enonce": "On étudie une eau de pluie. On mesure [H₃O⁺] = 4,0 × 10⁻⁶ mol·L⁻¹.",
+"bonne": "pH = 5,4",
+"fautes": [
+{
+"r": "pH = 12,4",
+"e": "Tu as utilisé la touche ln. Il faut le logarithme décimal, la touche log."
+},
+{
+"r": "pH = −5,4",
+"e": "Tu as oublié le signe − de la formule : pH = −log({[H₃O⁺]|c°})."
+},
+{
+"r": "pH = 6,0",
+"e": "Tu as gardé seulement l'exposant de 10. Il faut calculer −log(4,0 × 10⁻⁶)."
+}
+],
+"correction": "pH = −log({[H₃O⁺]|c°}) = −log(4,0 × 10⁻⁶) = 5,4."
+},
+{
+"theme": "Détartrant",
+"enonce": "On étudie un détartrant dilué. On mesure [H₃O⁺] = 5,0 × 10⁻² mol·L⁻¹.",
+"bonne": "pH = 1,3",
+"fautes": [
+{
+"r": "pH = 3,0",
+"e": "Tu as utilisé la touche ln. Il faut le logarithme décimal, la touche log."
+},
+{
+"r": "pH = −1,3",
+"e": "Tu as oublié le signe − de la formule : pH = −log({[H₃O⁺]|c°})."
+},
+{
+"r": "pH = 2,0",
+"e": "Tu as gardé seulement l'exposant de 10. Il faut calculer −log(5,0 × 10⁻²)."
+}
+],
+"correction": "pH = −log({[H₃O⁺]|c°}) = −log(5,0 × 10⁻²) = 1,3."
+}
+]
+},
+{
+"id": "ch1-q403",
+"carte": "ch1-p1-acides-bases-ph-13",
+"type": "calcul",
+"theme": "Jus de citron",
+"enonce": "On étudie un jus de citron. Son pH est égal à 2,4.",
+"consigne": "Calculer la concentration en ions oxonium.",
+"donnees": "c° = 1 mol·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "[H₃O⁺] = 4,0 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "[H₃O⁺] = 2,5 × 10² mol·L⁻¹",
+"e": "Tu as oublié le signe − : [H₃O⁺] = c° × 10^(−pH)."
+},
+{
+"r": "[H₃O⁺] = 9,1 × 10⁻² mol·L⁻¹",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+},
+{
+"r": "[H₃O⁺] = 1,0 × 10⁻² mol·L⁻¹",
+"e": "Tu as arrondi le pH à 2. Il faut garder le chiffre après la virgule."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 1 × 10^(−2,4) = 4,0 × 10⁻³ mol·L⁻¹.",
+"figCorr": null,
+"notion": "Calculer une concentration à partir du pH",
+"variantes": [
+{
+"theme": "Yaourt",
+"enonce": "On étudie un yaourt. Son pH est égal à 4,6.",
+"bonne": "[H₃O⁺] = 2,5 × 10⁻⁵ mol·L⁻¹",
+"fautes": [
+{
+"r": "[H₃O⁺] = 4,0 × 10⁴ mol·L⁻¹",
+"e": "Tu as oublié le signe − : [H₃O⁺] = c° × 10^(−pH)."
+},
+{
+"r": "[H₃O⁺] = 1,0 × 10⁻² mol·L⁻¹",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+},
+{
+"r": "[H₃O⁺] = 1,0 × 10⁻⁴ mol·L⁻¹",
+"e": "Tu as arrondi le pH à 4. Il faut garder le chiffre après la virgule."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 1 × 10^(−4,6) = 2,5 × 10⁻⁵ mol·L⁻¹."
+},
+{
+"theme": "Vin",
+"enonce": "On étudie un vin blanc. Son pH est égal à 3,2.",
+"bonne": "[H₃O⁺] = 6,3 × 10⁻⁴ mol·L⁻¹",
+"fautes": [
+{
+"r": "[H₃O⁺] = 1,6 × 10³ mol·L⁻¹",
+"e": "Tu as oublié le signe − : [H₃O⁺] = c° × 10^(−pH)."
+},
+{
+"r": "[H₃O⁺] = 4,1 × 10⁻² mol·L⁻¹",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+},
+{
+"r": "[H₃O⁺] = 1,0 × 10⁻³ mol·L⁻¹",
+"e": "Tu as arrondi le pH à 3. Il faut garder le chiffre après la virgule."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 1 × 10^(−3,2) = 6,3 × 10⁻⁴ mol·L⁻¹."
+},
+{
+"theme": "Eau de pluie",
+"enonce": "On étudie une eau de pluie. Son pH est égal à 5,6.",
+"bonne": "[H₃O⁺] = 2,5 × 10⁻⁶ mol·L⁻¹",
+"fautes": [
+{
+"r": "[H₃O⁺] = 4,0 × 10⁵ mol·L⁻¹",
+"e": "Tu as oublié le signe − : [H₃O⁺] = c° × 10^(−pH)."
+},
+{
+"r": "[H₃O⁺] = 3,7 × 10⁻³ mol·L⁻¹",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+},
+{
+"r": "[H₃O⁺] = 1,0 × 10⁻⁵ mol·L⁻¹",
+"e": "Tu as arrondi le pH à 5. Il faut garder le chiffre après la virgule."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−pH) = 1 × 10^(−5,6) = 2,5 × 10⁻⁶ mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch1-q404",
+"carte": "ch1-p1-acides-bases-ph-14",
+"type": "raison",
+"theme": "Traitement d'une piscine",
+"enonce": "On ajoute un produit dans l'eau d'une piscine trop acide. Le pH passe de 6,0 à 7,0.",
+"consigne": "Indiquer comment évolue la concentration en ions H₃O⁺.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Elle est divisée par 10.",
+"fautes": [
+{
+"r": "Elle est multipliée par 10.",
+"e": "Le pH augmente : [H₃O⁺] diminue."
+},
+{
+"r": "Elle est divisée par 2.",
+"e": "Une unité de pH correspond à un facteur 10, pas à une unité."
+},
+{
+"r": "Elle est divisée par 100.",
+"e": "Pour 1 unité de pH, le facteur est 10."
+}
+],
+"correction": "[H₃O⁺] passe de 10^(−6,0) à 10^(−7,0) mol·L⁻¹ : elle est divisée par 10.",
+"figCorr": null,
+"notion": "Effet d'une variation de pH",
+"variantes": [
+{
+"theme": "Pluies acides",
+"enonce": "Une région est touchée par une pollution de l'air. L'eau de pluie s'acidifie. Le pH passe de 5,6 à 3,6.",
+"bonne": "Elle est multipliée par 100.",
+"fautes": [
+{
+"r": "Elle est divisée par 100.",
+"e": "Le pH diminue : [H₃O⁺] augmente."
+},
+{
+"r": "Elle est multipliée par 2.",
+"e": "Une unité de pH correspond à un facteur 10, pas à une unité."
+},
+{
+"r": "Elle est multipliée par 20.",
+"e": "Pour 2 unités de pH, le facteur est 10² = 100."
+}
+],
+"correction": "[H₃O⁺] passe de 10^(−5,6) à 10^(−3,6) mol·L⁻¹ : elle est multipliée par 100."
+},
+{
+"theme": "Neutralisation",
+"enonce": "On ajoute de la soude dans un effluent acide. Le pH passe de 2,0 à 5,0.",
+"bonne": "Elle est divisée par 1 000.",
+"fautes": [
+{
+"r": "Elle est multipliée par 1 000.",
+"e": "Le pH augmente : [H₃O⁺] diminue."
+},
+{
+"r": "Elle est divisée par 3.",
+"e": "Une unité de pH correspond à un facteur 10, pas à une unité."
+},
+{
+"r": "Elle est divisée par 30.",
+"e": "Pour 3 unités de pH, le facteur est 10³ = 1 000."
+}
+],
+"correction": "[H₃O⁺] passe de 10^(−2,0) à 10^(−5,0) mol·L⁻¹ : elle est divisée par 1 000."
+}
+]
+},
+{
+"id": "ch1-q414",
+"carte": "ch1-p1-acides-bases-ph-12",
+"type": "cours",
+"theme": "Mesure de pH",
+"enonce": "On veut connaître le pH d'une solution avec un chiffre après la virgule.",
+"consigne": "Choisir le matériel adapté.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Un pH-mètre étalonné",
+"fautes": [
+{
+"r": "Du papier pH",
+"e": "Il donne le pH à une unité près environ."
+},
+{
+"r": "Un indicateur coloré",
+"e": "Il indique seulement si le pH est avant ou après sa zone de virage."
+},
+{
+"r": "Un conductimètre",
+"e": "Il mesure la conductivité de la solution, pas son pH."
+}
+],
+"correction": "Le pH-mètre donne une valeur précise, à condition d'être étalonné avec des solutions de pH connu.",
+"figCorr": null,
+"notion": "Choisir un moyen de mesurer le pH",
+"variantes": [
+{
+"enonce": "Avant une série de mesures avec un pH-mètre, on plonge la sonde dans des solutions de pH connu.",
+"consigne": "Donner le but de cette étape.",
+"bonne": "Étalonner le pH-mètre.",
+"fautes": [
+{
+"r": "Diluer la solution étudiée.",
+"e": "La solution étudiée n'intervient pas à cette étape."
+},
+{
+"r": "Rincer la sonde.",
+"e": "On rince la sonde avec de l'eau distillée."
+},
+{
+"r": "Neutraliser la solution étudiée.",
+"e": "La solution étudiée n'intervient pas à cette étape."
+}
+],
+"correction": "Les solutions de pH connu servent à régler l'appareil : c'est l'étalonnage."
+}
+]
+},
+{
+"id": "ch1-q415",
+"carte": "ch1-p1-acides-bases-ph-14",
+"type": "raison",
+"theme": "Solution inconnue",
+"enonce": "On verse quelques gouttes d'indicateur coloré dans des échantillons d'une même solution. Elle est jaune avec l'hélianthine et jaune avec le BBT.",
+"consigne": "À l'aide du tableau, encadrer le pH de la solution.",
+"donnees": null,
+"fig": null,
+"tableau": {
+"tete": [
+"Indicateur",
+"Avant le virage",
+"Zone de virage",
+"Après le virage"
+],
+"lignes": [
+[
+"Hélianthine",
+"rouge",
+"3,1 – 4,4",
+"jaune"
+],
+[
+"BBT",
+"jaune",
+"6,0 – 7,6",
+"bleu"
+],
+[
+"Phénolphtaléine",
+"incolore",
+"8,2 – 10,0",
+"rose"
+]
+]
+},
+"bonne": "4,4 < pH < 6,0",
+"fautes": [
+{
+"r": "3,1 < pH < 6,0",
+"e": "L'hélianthine n'est franchement jaune qu'au-dessus de 4,4."
+},
+{
+"r": "pH > 7,6",
+"e": "Le BBT serait bleu."
+},
+{
+"r": "pH < 3,1",
+"e": "L'hélianthine serait rouge."
+}
+],
+"correction": "Hélianthine jaune : pH > 4,4. BBT jaune : pH < 6,0.",
+"figCorr": null,
+"notion": "Encadrer un pH avec des indicateurs colorés",
+"variantes": [
+{
+"theme": "Eau de mer",
+"enonce": "On verse quelques gouttes d'indicateur coloré dans des échantillons d'une même solution. Elle est bleue avec le BBT et incolore avec la phénolphtaléine.",
+"bonne": "7,6 < pH < 8,2",
+"fautes": [
+{
+"r": "6,0 < pH < 8,2",
+"e": "Le BBT n'est franchement bleu qu'au-dessus de 7,6."
+},
+{
+"r": "pH > 10,0",
+"e": "La phénolphtaléine serait rose."
+},
+{
+"r": "pH < 6,0",
+"e": "Le BBT serait jaune."
+}
+],
+"correction": "BBT bleu : pH > 7,6. Phénolphtaléine incolore : pH < 8,2."
+},
+{
+"theme": "Produit ménager",
+"enonce": "On verse quelques gouttes d'indicateur coloré dans des échantillons d'une même solution. Elle est bleue avec le BBT et rose avec la phénolphtaléine.",
+"bonne": "pH > 10,0",
+"fautes": [
+{
+"r": "7,6 < pH < 8,2",
+"e": "La phénolphtaléine serait incolore."
+},
+{
+"r": "6,0 < pH < 7,6",
+"e": "Le BBT serait vert : c'est sa zone de virage."
+},
+{
+"r": "pH < 8,2",
+"e": "La phénolphtaléine serait incolore."
+}
+],
+"correction": "Phénolphtaléine franchement rose : pH > 10,0. Le BBT bleu est en accord avec ce résultat."
+}
+]
+},
+{
+"id": "ch1-q407",
+"carte": "ch1-p0-formules-calcul-14",
+"type": "raison",
+"theme": "Dilution d'un acide",
+"enonce": "Un acide chlorhydrique a un pH égal à 2,0. On le dilue 10 fois. On rappelle que [H₃O⁺] est égale à la concentration de l'acide chlorhydrique.",
+"consigne": "Déterminer le pH de la solution diluée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "pH = 3,0",
+"fautes": [
+{
+"r": "pH = 1,0",
+"e": "En diluant, [H₃O⁺] diminue : le pH augmente."
+},
+{
+"r": "pH = 2,0",
+"e": "La dilution diminue [H₃O⁺] : le pH change."
+},
+{
+"r": "pH = 0,20",
+"e": "On ne divise pas le pH par 10 : c'est la concentration qui est divisée par 10."
+}
+],
+"correction": "[H₃O⁺] est divisée par 10 : le pH augmente de 1 unité. pH = 2,0 + 1 = 3,0.",
+"figCorr": null,
+"notion": "Effet d'une dilution sur le pH",
+"variantes": [
+{
+"enonce": "Un acide chlorhydrique a un pH égal à 1,4. On le dilue 100 fois. On rappelle que [H₃O⁺] est égale à la concentration de l'acide chlorhydrique.",
+"bonne": "pH = 3,4",
+"fautes": [
+{
+"r": "pH = −0,6",
+"e": "En diluant, [H₃O⁺] diminue : le pH augmente."
+},
+{
+"r": "pH = 1,4",
+"e": "La dilution diminue [H₃O⁺] : le pH change."
+},
+{
+"r": "pH = 0,014",
+"e": "On ne divise pas le pH par 100 : c'est la concentration qui est divisée par 100."
+}
+],
+"correction": "[H₃O⁺] est divisée par 100 = 10² : le pH augmente de 2 unités. pH = 1,4 + 2 = 3,4."
+},
+{
+"enonce": "Un acide chlorhydrique a un pH égal à 2,6. On le dilue 10 fois. On rappelle que [H₃O⁺] est égale à la concentration de l'acide chlorhydrique.",
+"bonne": "pH = 3,6",
+"fautes": [
+{
+"r": "pH = 1,6",
+"e": "En diluant, [H₃O⁺] diminue : le pH augmente."
+},
+{
+"r": "pH = 2,6",
+"e": "La dilution diminue [H₃O⁺] : le pH change."
+},
+{
+"r": "pH = 0,26",
+"e": "On ne divise pas le pH par 10 : c'est la concentration qui est divisée par 10."
+}
+],
+"correction": "[H₃O⁺] est divisée par 10 : le pH augmente de 1 unité. pH = 2,6 + 1 = 3,6."
+}
+]
+},
+{
+"id": "ch1-q408",
+"carte": "ch1-p1-acides-bases-ph-12",
+"type": "schema",
+"theme": "Dilutions d'un acide chlorhydrique",
+"enonce": "On prépare des solutions d'acide chlorhydrique de concentration C. On représente leur pH en fonction de −log(C / c°).",
+"consigne": "À l'aide de la figure, choisir la relation vérifiée par ces solutions.",
+"donnees": null,
+"fig": {
+"type": "droite",
+"x": [
+0,
+5
+],
+"y": [
+0,
+5
+],
+"px": 1,
+"py": 1,
+"xl": "−log(C / c°)",
+"yl": "pH",
+"k": 1,
+"pts": [
+[
+1,
+1,
+""
+],
+[
+1.5,
+1.5,
+""
+],
+[
+2,
+2,
+""
+],
+[
+2.5,
+2.5,
+""
+],
+[
+3,
+3,
+""
+],
+[
+4,
+4,
+""
+]
+]
+},
+"tableau": null,
+"bonne": "pH = −log({C|c°})",
+"fautes": [
+{
+"r": "pH = log({C|c°})",
+"e": "L'axe horizontal porte −log(C / c°), avec un signe −."
+},
+{
+"r": "pH = 2 × −log({C|c°})",
+"e": "Lis un point : pour −log(C / c°) = 2, le pH vaut 2."
+},
+{
+"r": "pH = {C|c°}",
+"e": "Le pH est égal à −log(C / c°), pas à C / c°."
+}
+],
+"correction": "Les points sont sur la droite passant par l'origine et de pente 1 : le pH est égal à −log(C / c°).",
+"figCorr": null,
+"notion": "Exploiter un graphique de pH",
+"variantes": [
+{
+"consigne": "À l'aide de la figure, déterminer la concentration de la solution de pH égal à 2,5.",
+"bonne": "C = 3,2 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 2,5 mol·L⁻¹",
+"e": "On lit −log(C / c°) = 2,5. Il faut encore calculer C."
+},
+{
+"r": "C = 3,2 × 10² mol·L⁻¹",
+"e": "Tu as oublié le signe − : C = c° × 10^(−2,5)."
+},
+{
+"r": "C = 8,2 × 10⁻² mol·L⁻¹",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+}
+],
+"correction": "Pour pH = 2,5, on lit −log(C / c°) = 2,5. Donc C = c° × 10^(−2,5) = 3,2 × 10⁻³ mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch1-q409",
+"carte": "ch1-p1-acides-bases-ph-13",
+"type": "calcul",
+"theme": "Jus de citron",
+"enonce": "On presse un citron. Le volume de la solution est V = 50 mL et son pH est égal à 2,3.",
+"consigne": "Calculer la quantité de matière d'ions H₃O⁺ dans cette solution.",
+"donnees": "c° = 1 mol·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "n = 2,5 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "n = 5,0 × 10⁻³ mol",
+"e": "C'est la concentration, en mol·L⁻¹. Il reste à la multiplier par le volume."
+},
+{
+"r": "n = 2,5 × 10⁻¹ mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "n = 1,0 × 10⁻¹ mol",
+"e": "n = [H₃O⁺] × V : on multiplie par le volume."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−2,3) = 5,0 × 10⁻³ mol·L⁻¹. Donc n = [H₃O⁺] × V = 5,0 × 10⁻³ × 0,050 = 2,5 × 10⁻⁴ mol.",
+"figCorr": null,
+"notion": "Quantité d'ions oxonium à partir du pH",
+"variantes": [
+{
+"theme": "Vinaigre dilué",
+"enonce": "On dilue du vinaigre. Le volume de la solution est V = 200 mL et son pH est égal à 3,1.",
+"bonne": "n = 1,6 × 10⁻⁴ mol",
+"fautes": [
+{
+"r": "n = 7,9 × 10⁻⁴ mol",
+"e": "C'est la concentration, en mol·L⁻¹. Il reste à la multiplier par le volume."
+},
+{
+"r": "n = 1,6 × 10⁻¹ mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "n = 4,0 × 10⁻³ mol",
+"e": "n = [H₃O⁺] × V : on multiplie par le volume."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−3,1) = 7,9 × 10⁻⁴ mol·L⁻¹. Donc n = [H₃O⁺] × V = 7,9 × 10⁻⁴ × 0,200 = 1,6 × 10⁻⁴ mol."
+},
+{
+"theme": "Eau gazeuse",
+"enonce": "On ouvre une bouteille d'eau gazeuse. Le volume de la solution est V = 500 mL et son pH est égal à 5,4.",
+"bonne": "n = 2,0 × 10⁻⁶ mol",
+"fautes": [
+{
+"r": "n = 4,0 × 10⁻⁶ mol",
+"e": "C'est la concentration, en mol·L⁻¹. Il reste à la multiplier par le volume."
+},
+{
+"r": "n = 2,0 × 10⁻³ mol",
+"e": "Le volume doit être exprimé en litres."
+},
+{
+"r": "n = 8,0 × 10⁻⁶ mol",
+"e": "n = [H₃O⁺] × V : on multiplie par le volume."
+}
+],
+"correction": "[H₃O⁺] = c° × 10^(−5,4) = 4,0 × 10⁻⁶ mol·L⁻¹. Donc n = [H₃O⁺] × V = 4,0 × 10⁻⁶ × 0,500 = 2,0 × 10⁻⁶ mol."
+}
+]
+},
+{
+"id": "ch1-q410",
+"carte": "ch1-p1-acides-bases-ph-12",
+"type": "calcul",
+"theme": "Acide chlorhydrique",
+"enonce": "On dissout 2,0 × 10⁻³ mol de chlorure d'hydrogène HCl dans l'eau pour obtenir 500 mL de solution. La réaction est totale :<br>HCl_((g)) + H₂O_((ℓ)) → H₃O⁺_((aq)) + Cl⁻_((aq))",
+"consigne": "Calculer le pH de la solution.",
+"donnees": "pH = −log({[H₃O⁺]|c°}), avec c° = 1 mol·L⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "pH = 2,4",
+"fautes": [
+{
+"r": "pH = 2,7",
+"e": "Tu as utilisé la quantité de matière. Il faut d'abord calculer la concentration C = {n|V}."
+},
+{
+"r": "pH = 3,0",
+"e": "Tu as multiplié n par V. La concentration est C = {n|V}."
+},
+{
+"r": "pH = 5,5",
+"e": "Tu as utilisé la touche ln. Il faut le logarithme décimal, la touche log."
+}
+],
+"correction": "La réaction est totale : [H₃O⁺] = {n|V} = {2,0 × 10⁻³|0,500} = 4,0 × 10⁻³ mol·L⁻¹. Donc pH = −log(4,0 × 10⁻³) = 2,4.",
+"figCorr": null,
+"notion": "pH d'un acide chlorhydrique",
+"variantes": [
+{
+"enonce": "On dissout 5,0 × 10⁻³ mol de chlorure d'hydrogène HCl dans l'eau pour obtenir 200 mL de solution. La réaction est totale :<br>HCl_((g)) + H₂O_((ℓ)) → H₃O⁺_((aq)) + Cl⁻_((aq))",
+"bonne": "pH = 1,6",
+"fautes": [
+{
+"r": "pH = 2,3",
+"e": "Tu as utilisé la quantité de matière. Il faut d'abord calculer la concentration C = {n|V}."
+},
+{
+"r": "pH = 3,0",
+"e": "Tu as multiplié n par V. La concentration est C = {n|V}."
+},
+{
+"r": "pH = 3,7",
+"e": "Tu as utilisé la touche ln. Il faut le logarithme décimal, la touche log."
+}
+],
+"correction": "La réaction est totale : [H₃O⁺] = {n|V} = {5,0 × 10⁻³|0,200} = 2,5 × 10⁻² mol·L⁻¹. Donc pH = −log(2,5 × 10⁻²) = 1,6."
+},
+{
+"enonce": "On dissout 1,0 × 10⁻³ mol de chlorure d'hydrogène HCl dans l'eau pour obtenir 250 mL de solution. La réaction est totale :<br>HCl_((g)) + H₂O_((ℓ)) → H₃O⁺_((aq)) + Cl⁻_((aq))",
+"fautes": [
+{
+"r": "pH = 3,0",
+"e": "Tu as utilisé la quantité de matière. Il faut d'abord calculer la concentration C = {n|V}."
+},
+{
+"r": "pH = 3,6",
+"e": "Tu as multiplié n par V. La concentration est C = {n|V}."
+},
+{
+"r": "pH = 5,5",
+"e": "Tu as utilisé la touche ln. Il faut le logarithme décimal, la touche log."
+}
+],
+"correction": "La réaction est totale : [H₃O⁺] = {n|V} = {1,0 × 10⁻³|0,250} = 4,0 × 10⁻³ mol·L⁻¹. Donc pH = −log(4,0 × 10⁻³) = 2,4."
+}
+]
+},
+{
+"id": "ch1-q411",
+"carte": "ch1-p0-formules-calcul-04",
+"type": "calcul",
+"theme": "Vitamine C",
+"enonce": "Un comprimé contient 500 mg d'acide ascorbique. On le dissout dans l'eau pour obtenir 200 mL de solution.",
+"consigne": "Calculer la concentration en quantité de matière C en acide ascorbique.",
+"donnees": "M(acide ascorbique) = 176,0 g·mol⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "C = 1,4 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 2,5 mol·L⁻¹",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut encore diviser par la masse molaire."
+},
+{
+"r": "C = 2,8 × 10⁻³ mol·L⁻¹",
+"e": "C'est la quantité de matière, en mol. Il reste à diviser par le volume."
+},
+{
+"r": "C = 14 mol·L⁻¹",
+"e": "La masse doit être exprimée en grammes."
+}
+],
+"correction": "n = {m|M} = {0,500|176,0} = 2,84 × 10⁻³ mol. Donc C = {n|V} = {2,84 × 10⁻³|0,200} = 1,4 × 10⁻² mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration à partir d'une masse",
+"variantes": [
+{
+"theme": "Aspirine",
+"enonce": "Un comprimé contient 400 mg d'acide acétylsalicylique. On le dissout dans l'eau pour obtenir 250 mL de solution.",
+"consigne": "Calculer la concentration en quantité de matière C en acide acétylsalicylique.",
+"donnees": "M(acide acétylsalicylique) = 180,0 g·mol⁻¹",
+"bonne": "C = 8,9 × 10⁻³ mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 1,6 mol·L⁻¹",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut encore diviser par la masse molaire."
+},
+{
+"r": "C = 2,2 × 10⁻³ mol·L⁻¹",
+"e": "C'est la quantité de matière, en mol. Il reste à diviser par le volume."
+},
+{
+"r": "C = 8,9 mol·L⁻¹",
+"e": "La masse doit être exprimée en grammes."
+}
+],
+"correction": "n = {m|M} = {0,400|180,0} = 2,22 × 10⁻³ mol. Donc C = {n|V} = {2,22 × 10⁻³|0,250} = 8,9 × 10⁻³ mol·L⁻¹."
+},
+{
+"theme": "Acide citrique",
+"enonce": "Un sachet contient 900 mg d'acide citrique. On le dissout dans l'eau pour obtenir 150 mL de solution.",
+"consigne": "Calculer la concentration en quantité de matière C en acide citrique.",
+"donnees": "M(acide citrique) = 192,0 g·mol⁻¹",
+"bonne": "C = 3,1 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 6,0 mol·L⁻¹",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il faut encore diviser par la masse molaire."
+},
+{
+"r": "C = 4,7 × 10⁻³ mol·L⁻¹",
+"e": "C'est la quantité de matière, en mol. Il reste à diviser par le volume."
+},
+{
+"r": "C = 31 mol·L⁻¹",
+"e": "La masse doit être exprimée en grammes."
+}
+],
+"correction": "n = {m|M} = {0,900|192,0} = 4,69 × 10⁻³ mol. Donc C = {n|V} = {4,69 × 10⁻³|0,150} = 3,1 × 10⁻² mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch1-q412",
+"carte": "ch1-p0-formules-calcul-13",
+"type": "calcul",
+"theme": "Vinaigre",
+"enonce": "On prélève 10 mL d'une solution d'acide éthanoïque, de concentration 1,2 mol·L⁻¹. On les verse dans une fiole jaugée de 100 mL et on complète avec de l'eau distillée.",
+"consigne": "Calculer la concentration de la solution diluée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C = 0,12 mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 12 mol·L⁻¹",
+"e": "Rapport inversé : après une dilution, la concentration diminue."
+},
+{
+"r": "C = 1,2 mol·L⁻¹",
+"e": "La concentration diminue quand on ajoute de l'eau."
+},
+{
+"r": "C = 0,11 mol·L⁻¹",
+"e": "Le volume final est celui de la fiole jaugée : on n'ajoute pas le volume prélevé."
+}
+],
+"correction": "La quantité de matière se conserve : C_(mère) × V_(mère) = C_(fille) × V_(fille). Donc C_(fille) = {1,2 × 10|100} = 0,12 mol·L⁻¹.",
+"figCorr": null,
+"notion": "Concentration après une dilution",
+"variantes": [
+{
+"theme": "Acide lactique",
+"enonce": "On prélève 20 mL d'une solution d'acide lactique, de concentration 0,50 mol·L⁻¹. On les verse dans une fiole jaugée de 200 mL et on complète avec de l'eau distillée.",
+"bonne": "C = 5,0 × 10⁻² mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 5,0 mol·L⁻¹",
+"e": "Rapport inversé : après une dilution, la concentration diminue."
+},
+{
+"r": "C = 0,50 mol·L⁻¹",
+"e": "La concentration diminue quand on ajoute de l'eau."
+},
+{
+"r": "C = 4,5 × 10⁻² mol·L⁻¹",
+"e": "Le volume final est celui de la fiole jaugée : on n'ajoute pas le volume prélevé."
+}
+],
+"correction": "La quantité de matière se conserve : C_(mère) × V_(mère) = C_(fille) × V_(fille). Donc C_(fille) = {0,50 × 20|200} = 5,0 × 10⁻² mol·L⁻¹."
+},
+{
+"theme": "Ammoniaque",
+"enonce": "On prélève 5 mL d'une solution d'ammoniac, de concentration 2,0 mol·L⁻¹. On les verse dans une fiole jaugée de 100 mL et on complète avec de l'eau distillée.",
+"bonne": "C = 0,10 mol·L⁻¹",
+"fautes": [
+{
+"r": "C = 40 mol·L⁻¹",
+"e": "Rapport inversé : après une dilution, la concentration diminue."
+},
+{
+"r": "C = 2,0 mol·L⁻¹",
+"e": "La concentration diminue quand on ajoute de l'eau."
+},
+{
+"r": "C = 1,0 × 10⁻² mol·L⁻¹",
+"e": "C'est la quantité de matière prélevée, en mol. Il reste à diviser par le volume de la fiole."
+}
+],
+"correction": "La quantité de matière se conserve : C_(mère) × V_(mère) = C_(fille) × V_(fille). Donc C_(fille) = {2,0 × 5|100} = 0,10 mol·L⁻¹."
+}
+]
+},
+{
+"id": "ch1-q413",
+"carte": "ch1-p0-formules-calcul-01",
+"type": "calcul",
+"theme": "Lait fermenté",
+"enonce": "On étudie un lait fermenté. La concentration en acide lactique est C = 2,5 × 10⁻² mol·L⁻¹.",
+"consigne": "Calculer la masse d'acide lactique contenue dans 125 mL de cette solution.",
+"donnees": "M(acide lactique) = 90,0 g·mol⁻¹",
+"fig": null,
+"tableau": null,
+"bonne": "m = 0,28 g",
+"fautes": [
+{
+"r": "m = 3,1 × 10⁻³ g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+},
+{
+"r": "m = 2,3 g",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il reste à multiplier par le volume."
+},
+{
+"r": "m = 3,5 × 10⁻⁵ g",
+"e": "m = n × M : on multiplie par la masse molaire."
+}
+],
+"correction": "m = n × M = C × V × M = 2,5 × 10⁻² × 0,125 × 90,0 = 0,28 g.",
+"figCorr": null,
+"notion": "Masse à partir d'une concentration",
+"variantes": [
+{
+"theme": "Vinaigre",
+"enonce": "On étudie un vinaigre dilué. La concentration en acide éthanoïque est C = 0,15 mol·L⁻¹.",
+"consigne": "Calculer la masse d'acide éthanoïque contenue dans 200 mL de cette solution.",
+"donnees": "M(acide éthanoïque) = 60,0 g·mol⁻¹",
+"bonne": "m = 1,8 g",
+"fautes": [
+{
+"r": "m = 3,0 × 10⁻² g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+},
+{
+"r": "m = 9,0 g",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il reste à multiplier par le volume."
+},
+{
+"r": "m = 5,0 × 10⁻⁴ g",
+"e": "m = n × M : on multiplie par la masse molaire."
+}
+],
+"correction": "m = n × M = C × V × M = 0,15 × 0,200 × 60,0 = 1,8 g."
+},
+{
+"theme": "Détartrant",
+"enonce": "On étudie un détartrant. La concentration en acide méthanoïque est C = 0,80 mol·L⁻¹.",
+"consigne": "Calculer la masse d'acide méthanoïque contenue dans 50 mL de cette solution.",
+"donnees": "M(acide méthanoïque) = 46,0 g·mol⁻¹",
+"bonne": "m = 1,8 g",
+"fautes": [
+{
+"r": "m = 4,0 × 10⁻² g",
+"e": "C'est la quantité de matière, en mol. Il reste à multiplier par la masse molaire."
+},
+{
+"r": "m = 37 g",
+"e": "C'est la concentration en masse, en g·L⁻¹. Il reste à multiplier par le volume."
+},
+{
+"r": "m = 8,7 × 10⁻⁴ g",
+"e": "m = n × M : on multiplie par la masse molaire."
+}
+],
+"correction": "m = n × M = C × V × M = 0,80 × 0,050 × 46,0 = 1,8 g."
+}
+]
+},
+{
+"id": "ch1-q416",
+"carte": "ch1-p1-acides-bases-ph-13",
+"type": "calcul",
+"theme": "Fermentation du lait",
+"enonce": "Le lait s'acidifie au cours de sa fermentation. Le pH passe de 6,6 à 4,6.",
+"consigne": "Calculer le facteur par lequel la concentration en ions H₃O⁺ est multipliée.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "Environ 100",
+"fautes": [
+{
+"r": "Environ 2,0",
+"e": "C'est la différence des pH. Il faut calculer 10 à cette puissance."
+},
+{
+"r": "Environ 20",
+"e": "Tu as multiplié la différence des pH par 10. Il faut calculer 10 à cette puissance."
+},
+{
+"r": "Environ 7,4",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+}
+],
+"correction": "{[H₃O⁺]_(final)|[H₃O⁺]_(initial)} = {10^(−4,6)|10^(−6,6)} = 10^(2,0) ≈ 100.",
+"figCorr": null,
+"notion": "Comparer deux concentrations à partir du pH",
+"variantes": [
+{
+"theme": "Pluies acides",
+"enonce": "Dans une zone polluée, l'eau de pluie s'acidifie. Le pH passe de 5,6 à 4,2.",
+"bonne": "Environ 25",
+"fautes": [
+{
+"r": "Environ 1,4",
+"e": "C'est la différence des pH. Il faut calculer 10 à cette puissance."
+},
+{
+"r": "Environ 14",
+"e": "Tu as multiplié la différence des pH par 10. Il faut calculer 10 à cette puissance."
+},
+{
+"r": "Environ 4,1",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+}
+],
+"correction": "{[H₃O⁺]_(final)|[H₃O⁺]_(initial)} = {10^(−4,2)|10^(−5,6)} = 10^(1,4) ≈ 25."
+},
+{
+"theme": "Aquarium",
+"enonce": "L'eau d'un aquarium s'acidifie. Le pH passe de 8,3 à 7,5.",
+"bonne": "Environ 6,3",
+"fautes": [
+{
+"r": "Environ 0,80",
+"e": "C'est la différence des pH. Il faut calculer 10 à cette puissance."
+},
+{
+"r": "Environ 8,0",
+"e": "Tu as multiplié la différence des pH par 10. Il faut calculer 10 à cette puissance."
+},
+{
+"r": "Environ 2,2",
+"e": "Tu as utilisé la touche eˣ. Il faut la touche 10ˣ."
+}
+],
+"correction": "{[H₃O⁺]_(final)|[H₃O⁺]_(initial)} = {10^(−7,5)|10^(−8,3)} = 10^(0,8) ≈ 6,3."
+}
+]
+},
+{
+"id": "ch1-q417",
+"carte": "ch1-p1-acides-bases-ph-14",
+"type": "raison",
+"theme": "Avis d'un élève",
+"enonce": "Un élève écrit : « Une solution de pH 3 est deux fois plus acide qu'une solution de pH 6. »",
+"consigne": "Choisir le commentaire correct.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "C'est faux : [H₃O⁺] y est 1 000 fois plus grande.",
+"fautes": [
+{
+"r": "C'est vrai : 6 est le double de 3.",
+"e": "Le pH est un logarithme : on compare [H₃O⁺], pas les valeurs de pH."
+},
+{
+"r": "C'est faux : [H₃O⁺] y est 1 000 fois plus petite.",
+"e": "Plus le pH est petit, plus [H₃O⁺] est grande."
+},
+{
+"r": "C'est faux : [H₃O⁺] y est 3 fois plus grande.",
+"e": "Trois unités de pH correspondent à un facteur 10³."
+}
+],
+"correction": "[H₃O⁺] vaut 10⁻³ mol·L⁻¹ à pH 3 et 10⁻⁶ mol·L⁻¹ à pH 6 : le rapport est 10³ = 1 000.",
+"figCorr": null,
+"notion": "Discuter une affirmation sur le pH",
+"variantes": [
+{
+"enonce": "Un élève écrit : « Pour [H₃O⁺] = 1,0 × 10⁻³ mol·L⁻¹, le pH vaut 3,0 mol·L⁻¹. »",
+"bonne": "La valeur est juste, mais le pH n'a pas d'unité.",
+"fautes": [
+{
+"r": "Le résultat est entièrement juste.",
+"e": "Dans la formule, [H₃O⁺] est divisée par c° : le pH n'a pas d'unité."
+},
+{
+"r": "La valeur est fausse : le pH vaut −3,0.",
+"e": "La formule contient un signe − : pH = −log(10⁻³) = 3,0."
+},
+{
+"r": "La valeur est fausse : le pH vaut 11,0.",
+"e": "Tu as calculé 14 − 3. Le pH est égal à −log(10⁻³) = 3,0."
+}
+],
+"correction": "pH = −log({[H₃O⁺]|c°}). Le rapport n'a pas d'unité, donc le pH non plus : pH = 3,0."
+},
+{
+"enonce": "Un élève écrit : « Si on ajoute beaucoup d'eau à un acide chlorhydrique de pH 3, on peut atteindre un pH de 9. »",
+"bonne": "C'est faux : le pH se rapproche de 7 sans le dépasser.",
+"fautes": [
+{
+"r": "C'est vrai : chaque dilution par 10 ajoute 1 au pH.",
+"e": "Cette règle n'est plus valable quand la solution devient presque de l'eau pure."
+},
+{
+"r": "C'est faux : le pH ne change pas quand on dilue.",
+"e": "La dilution diminue [H₃O⁺] : le pH augmente."
+},
+{
+"r": "C'est faux : le pH diminue quand on dilue.",
+"e": "La dilution diminue [H₃O⁺] : le pH augmente."
+}
+],
+"correction": "En diluant beaucoup, on se rapproche de l'eau pure, de pH 7. Ajouter de l'eau ne peut pas rendre un acide basique."
+}
+]
+},
+{
+"id": "ch1-q418",
+"carte": "ch1-p1-acides-bases-ph-12",
+"type": "expr",
+"theme": "Acide chlorhydrique",
+"enonce": "On dissout une quantité de matière n de HCl dans l'eau. Le volume de la solution est V. HCl réagit totalement avec l'eau et forme autant d'ions H₃O⁺.",
+"consigne": "Exprimer le pH en fonction de n, V et c°.",
+"donnees": null,
+"fig": null,
+"tableau": null,
+"bonne": "pH = −log({n|V × c°})",
+"fautes": [
+{
+"r": "pH = −log({n × V|c°})",
+"e": "La concentration est C = {n|V} : on divise par V."
+},
+{
+"r": "pH = −log({V × c°|n})",
+"e": "Rapport inversé : [H₃O⁺] = {n|V} est au numérateur."
+},
+{
+"r": "pH = log({n|V × c°})",
+"e": "Il manque le signe − de la définition du pH."
+}
+],
+"correction": "[H₃O⁺] = {n|V}. On remplace dans pH = −log({[H₃O⁺]|c°}) : pH = −log({n|V × c°}).",
+"figCorr": null,
+"notion": "Exprimer un pH en fonction des données",
+"variantes": [
+{
+"enonce": "On mesure le pH d'un acide chlorhydrique de volume V. HCl a totalement réagi avec l'eau et formé autant d'ions H₃O⁺.",
+"consigne": "Exprimer la quantité de matière n de HCl dissoute en fonction du pH, de V et de c°.",
+"bonne": "n = c° × 10^(−pH) × V",
+"fautes": [
+{
+"r": "n = {c° × 10^(−pH)|V}",
+"e": "n = C × V : on multiplie par le volume."
+},
+{
+"r": "n = c° × 10^(pH) × V",
+"e": "Il manque le signe − dans l'exposant."
+},
+{
+"r": "n = −log(pH) × V",
+"e": "La fonction réciproque de log est 10ˣ."
+}
+],
+"correction": "n = [H₃O⁺] × V et [H₃O⁺] = c° × 10^(−pH), donc n = c° × 10^(−pH) × V."
+}
+]
+}
+]
+}
+]
+}

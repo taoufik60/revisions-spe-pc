@@ -1,7 +1,9 @@
 /* PC Lab v2 — QCM : séries par partie, correction immédiate, essais gardés dans la base (table qcm_essais) */
 'use strict';
 const QCM = {};                       // slug de la partie -> { series: [...] }
-const QCM_FICHIERS = { 'ch6-p1-kepler': 'qcm-ch6', 'ch7-p1-evolution-spontanee': 'qcm-ch7', 'ch8-p1-force-acides-bases': 'qcm-ch8' };
+const QCM_FICHIERS = { 'ch6-p1-kepler': 'qcm-ch6', 'ch7-p1-evolution-spontanee': 'qcm-ch7', 'ch8-p1-force-acides-bases': 'qcm-ch8', 'ch1-p1-acides-bases-ph': 'qcm-ch1', 'ch3-p1-titrages': 'qcm-ch3', 'ch4-p1-cinematique': 'qcm-ch4' };
+const QCM_SERIES = { 'ch3-p1-titrages': 6, 'ch4-p1-cinematique': 6 };   // nombre de séries, quand il est différent de 4
+const nbSeries = slug => QCM_SERIES[slug] || 4;
 const QCM_MELANGE = 10;
 async function loadQcm(slug) {
   if (!QCM_FICHIERS[slug]) return null;
@@ -16,7 +18,7 @@ function math(s) {
     .replace(/_\(\((ℓ|aq|g|s)\)\)/g, '<sub class="et">($1)</sub>')
     .replace(/_\(([^()]*)\)/g, '<sub>$1</sub>').replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>')
     .replace(/\{([^{}|]*)\|([^{}|]*)\}/g, '<span class="fr"><span>$1</span><span>$2</span></span>')
-    .replace(/√\[([^\[\]]*)\]/g, '<span class="racine"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5L2.4 11.2L5.4 19L10 .5" vector-effect="non-scaling-stroke"/></svg><span>$1</span></span>')
+    .replace(/√\[([^\[\]]*)\]/g, (_, c) => `<span class="racine"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5L2.4 11.2L5.4 19L10 .5" vector-effect="non-scaling-stroke"/></svg><span>${c.includes('class="fr"') ? c : `<span>${c}</span>`}</span></span>`)
     .replace(/~([^~]+)~(<sub>[^<]*<\/sub>)?/g, '<span class="nw"><span class="vec">$1</span>$2</span>')
     .replace(/(p?)K(A[12]?|e)(?![a-zà-ü])/g, '<span class="nw">$1K<sub>$2</sub></span>').replace(/\u0001/g, '<span class="nw">').replace(/\u0002/g, '</span>')
     .replace(/<sub class="et">/g, '<sub class="et m">').replace(/<(sub|sup)>/g, '<$1 class="m">'); // classe « m » : ne change pas les indices des flashcards
@@ -175,7 +177,7 @@ function aFaire(slug, nb) {
   return f(ks.find(k => jour(cleSerie(slug, k))), 'Reprendre') || f(ks.find(k => !l(k).length), 'Commencer') || f(ks.find(k => etatSerie(l(k)) === 'arefaire'), 'Refaire');
 }
 const resumeQcm = slug => { const e = etatsPartie(slug), n = e.filter(x => x === 'reussi').length, r = e.filter(x => x === 'arefaire').length;
-  return [n ? `${n} série${n > 1 ? 's' : ''} réussie${n > 1 ? 's' : ''} sur ${NB_SERIES}` : '', r ? `${r} à refaire` : ''].filter(Boolean).join(' · ') || `${NB_SERIES} séries de 6 questions`; };
+  return [n ? `${n} série${n > 1 ? 's' : ''} réussie${n > 1 ? 's' : ''} sur ${nbSeries(slug)}` : '', r ? `${r} à refaire` : ''].filter(Boolean).join(' · ') || `${nbSeries(slug)} séries de 6 questions`; };
 async function vQcm(slug) {
   if (!qcmDispo(slug)) return vAccueil();
   if (lireJson(cleQ('temps'), []).length) envoyerQcm(); // série quittée en route : son temps part quand même
@@ -199,8 +201,7 @@ async function vQcmEssais(slug, k) {
 }
 
 /* ---------- page « Ma progression » ---------- */
-const NB_SERIES = 4;
-const etatsPartie = slug => Array.from({ length: NB_SERIES }, (_, k) => etatSerie(essais(cleSerie(slug, k))));
+const etatsPartie = slug => Array.from({ length: nbSeries(slug) }, (_, k) => etatSerie(essais(cleSerie(slug, k))));
 const partiesQcm = c => c.parties.filter(p => qcmDispo(p.slug));
 const traits = e => `<span class="pg-q">${e.map(x => `<i class="${x}"></i>`).join('')}</span>`;
 const jaugeQcm = slug => qcmDispo(slug) ? `<span class="jg"><span>QCM</span>${traits(etatsPartie(slug))}</span>` : '';

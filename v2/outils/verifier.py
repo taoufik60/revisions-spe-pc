@@ -18,6 +18,9 @@ PAGES = [
   ('eleve', 'qcmessais/ch6-p1-kepler/0'), ('eleve', 'qcmmelange/6'), ('eleve', 'qcmexamen/6'),
   ('prof', 'chapitre/6'), ('prof', 'qcm/6'), ('prof', 'qcm/6/questions'), ('prof', 'qcmeleve/e01/6'), ('prof', 'qcmquestions/6/0'),
   ('prof', 'qcmquestions/7/1'), ('prof', 'qcmquestions/8/2'),
+  ('eleve', 'qcm/ch1-p1-acides-bases-ph'), ('eleve', 'qcmserie/ch1-p1-acides-bases-ph/0'), ('eleve', 'qcm/ch3-p1-titrages'), ('eleve', 'qcmserie/ch3-p1-titrages/0'),
+  ('eleve', 'qcmserie/ch3-p1-titrages/5'), ('eleve', 'qcm/ch4-p1-cinematique'), ('eleve', 'qcmserie/ch4-p1-cinematique/0'), ('eleve', 'qcmserie/ch4-p1-cinematique/5'),
+  ('prof', 'qcm/1'), ('prof', 'qcmquestions/1/0'), ('prof', 'qcm/3'), ('prof', 'qcmeleve/e01/3'), ('prof', 'qcmquestions/3/0'), ('prof', 'qcm/4'), ('prof', 'qcmquestions/4/0'),
   ('eleve', 'progression'), ('eleve', 'bonus'), ('eleve', 'profil'), ('eleve', 'cartes/partie/ch1-p0-formules-calcul', 'serie'),
 ]
 
