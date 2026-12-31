@@ -69,10 +69,28 @@ function envoyerQcm() { // envoie les essais en attente, un par un ; renvoie vra
       if (error) { tout = false; console.warn('Essai de QCM en attente', error); }
       else ecrireJson(cle, lireJson(cle, []).filter(x => x.id !== e.id));
     }
+    // temps de travail : renvoyer la même séance ne compte pas double (la base garde le plus grand temps)
+    for (const b of lireJson(cleQ('temps'), [])) {
+      try { const { error } = await sb.rpc('enregistrer_temps_qcm', { p_id: b.id, p_chapitre: b.ch, p_secondes: Math.round(b.s), p_questions: b.n, p_age: Math.max(0, Math.round((Date.now() - b.t) / 1000)) });
+        if (!error) ecrireJson(cleQ('temps'), lireJson(cleQ('temps'), []).filter(x => x.id !== b.id || x.s !== b.s || x.n !== b.n)); } catch (x) { }
+    }
     return tout;
   });
 }
 window.addEventListener('online', () => envoyerQcm());
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && S.qcmOK && lireJson(cleQ('temps'), []).length) envoyerQcm(); });
+
+/* ---------- temps de travail ----------
+   Temps passé sur chaque question, correction comprise : 4 minutes au plus ; une pause de plus de 10 minutes compte 1 minute.
+   Une ligne par chapitre et par séance de travail, complétée à chaque question. */
+function noterTemps(s, q, nb) {
+  const d = (Date.now() - s.t0) / 1000, sec = Math.max(s.ts, d > 600 ? 60 : Math.min(d, 240)), plus = sec - s.ts; s.ts = sec;
+  if (S.apercu || !(plus > 0 || nb)) return;
+  const ch = +q.id.match(/^ch(\d+)/)[1], t = S.qcmT = S.qcmT || {}; let b = t[ch];
+  if (!b || b.jour !== auj() || b.n >= 100) b = t[ch] = { id: uuid(), ch, jour: auj(), s: 0, n: 0 };
+  b.s += plus; b.n += nb; b.t = Date.now();
+  ecrireJson(cleQ('temps'), [...lireJson(cleQ('temps'), []).filter(x => x.id !== b.id), b]);
+}
 /* un lien vers la page déjà ouverte (refaire la même série) relance bien la page */
 document.addEventListener('click', e => { const a = e.target.closest('a[href^="#/qcm"]'); if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); } });
 
@@ -160,6 +178,7 @@ const resumeQcm = slug => { const e = etatsPartie(slug), n = e.filter(x => x ===
   return [n ? `${n} série${n > 1 ? 's' : ''} réussie${n > 1 ? 's' : ''} sur ${NB_SERIES}` : '', r ? `${r} à refaire` : ''].filter(Boolean).join(' · ') || `${NB_SERIES} séries de 6 questions`; };
 async function vQcm(slug) {
   if (!qcmDispo(slug)) return vAccueil();
+  if (lireJson(cleQ('temps'), []).length) envoyerQcm(); // série quittée en route : son temps part quand même
   const d = await loadQcm(slug), info = partInfo(slug); if (!d || !info) return vAccueil();
   const items = d.series.map((s, k) => {
     const cle = cleSerie(slug, k), l = essais(cle), e = etatSerie(l), m = meilleur(l), j = jour(cle), reste = j ? j.q.length - j.pos : 0;
@@ -233,15 +252,15 @@ function drawQcm() {
   <div class="q-pr${typeof q.bonne === 'object' && q.bonne.petit ? ' grille' : ''}" role="radiogroup" aria-label="Propositions">${props.map((p, i) => `<button class="pr" role="radio" aria-checked="false" data-i="${i}"><span class="lt">${'ABCD'[i]}</span><span class="tx">${choix(p.r)}</span></button>`).join('')}</div>
   <div id="corr" aria-live="polite"></div>
   <button class="btn-main ${s.color}" id="val" hidden></button></div>`, 'accueil');
-  s.reprise = false;
+  s.reprise = false; s.t0 = Date.now(); s.ts = 0;
   const val = document.getElementById('val'), btns = [...APP.querySelectorAll('.pr')];
-  val.onclick = () => { s.pos++; drawQcm(); };
+  val.onclick = () => { noterTemps(s, q, 0); s.pos++; drawQcm(); };
   let fait = false;
   btns.forEach((b, i) => b.onclick = () => { if (!fait) { fait = true; b.setAttribute('aria-checked', 'true'); corriger(i); } });
   const corriger = sel => {
     const p = props[sel], juste = !!p.ok;
     btns.forEach((b, i) => { b.classList.add(props[i].ok ? 'bon' : i === sel ? 'faux' : 'eteint'); b.setAttribute('aria-disabled', 'true'); b.querySelector('.lt').textContent = props[i].ok ? '✓' : i === sel ? '✗' : 'ABCD'[i]; });
-    retenir(q, juste, s.tour);
+    retenir(q, juste, s.tour); noterTemps(s, q, 1);
     if (!juste) { s.rates.push(s.pos); s.rep[s.pos] = q.fautes.indexOf(p); }
     noterJour(s, s.pos + 1);
     document.getElementById('corr').innerHTML = `<div class="corr ${juste ? 'bon' : 'faux'}"><b class="co-ti">${juste ? 'Bonne réponse' : 'Pas encore'}</b>${juste ? '' : `<p>${math(p.e)}</p>`}<p>${juste ? '' : '<b>Correction.</b> '}${math(q.correction)}</p>${FIG(q.figCorr)}</div>`;
@@ -285,6 +304,6 @@ function finQcm() {
   }
   page(enteteQcm(s) + `<div class="done fin-q${nr ? ' avec-fiche' : ''}">${h}<p class="fin-att" id="attente" role="status" hidden><b>Pas de connexion.</b> Ton score est gardé sur cet appareil et partira tout seul.</p><a class="link-discret" href="${s.back}">M'arrêter là</a></div>${mesErreurs(s)}`, 'accueil');
   const on = (id, g) => { const b = document.getElementById(id); if (b) b.onclick = g; }; on('retravailler', retravailler); on('refaire', () => vQcmSerie(s.slug, s.k)); on('autre', s.relance);
-  if (s.cle) envoyerQcm().then(tout => { const a = document.getElementById('attente'); if (a && !tout) a.hidden = false; });
+  envoyerQcm().then(tout => { const a = document.getElementById('attente'); if (a && !tout && s.cle) a.hidden = false; });
   if (!s.tour) nr ? bulleQcm('qcm_err', nr <= ERREURS_MAX ? '#retravailler' : '.mes-err h2') : bulleQcm('qcm_ok', '.fin-q .score');
 }

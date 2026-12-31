@@ -33,6 +33,7 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
   D.qcm = []; let gq = 7; const alq = () => (gq = (gq * 16807) % 2147483647) / 2147483647;
   D.el.forEach((e, i) => { if (i % 2) return; for (let s = 1; s <= 4; s++) for (let a = Math.floor(alq() * 3.4); a > 0; a--) { const q = Array.from({ length: 6 }, (_, j) => [`ch6-q${s}${String(1 + (j * 2 + a) % 12).padStart(2, '0')}`, 0, alq() < .7 ? 1 : 0]); D.qcm.push({ id: `t-${i}-${s}-${a}`, eleve_id: e.id, slug: 'ch6-p1-kepler', serie: s, ok: q.filter(x => x[2]).length, n: 6, questions: q, fait_le: new Date(Date.now() - (a * 2 + s) * 864e5 - i * 37e5).toISOString() }); } });
   D.qcm.sort((a, b) => a.fait_le < b.fait_le ? -1 : 1); window.TEST_D = D;
+  D.tq = []; if (QCM_TEST !== 'absent') D.qcm.forEach(x => { const d = x.fait_le, n = 6; D.tq.push({ id: 't' + x.id, eleve_id: x.eleve_id, jour: jourIso(new Date(d)), chapitre: 6, secondes: 240 + Math.floor(alq() * 700), questions: n, derniere: d }); });
   // ---- requêtes « tables »
   function Q(t) { this.t = t; this.f = {}; }
   ['select', 'order', 'limit'].forEach(m => Q.prototype[m] = function () { return this; });
@@ -79,6 +80,12 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
       if (window.PANNE || QCM_TEST === 'absent') return Promise.resolve({ data: null, error: { code: '', message: 'TypeError: Failed to fetch' } });
       if (!D.qcm.some(x => x.id === a.p_id)) D.qcm.push({ id: a.p_id, eleve_id: moi.id, slug: a.p_slug, serie: a.p_serie, ok: a.p_questions.filter(x => x[2]).length, n: a.p_questions.length, questions: a.p_questions, fait_le: new Date(Date.now() - a.p_age * 1000).toISOString() });
       return Promise.resolve({ data: null, error: null });
+    }
+    if (n === 'prof_temps_qcm') { const absent = QCM_TEST === 'absent', p = Promise.resolve(absent ? { data: null, error: { code: 'PGRST202', message: 'Could not find the function' } } : reponse(D.tq)); p.range = (x, y) => absent ? p : Promise.resolve(reponse(D.tq.slice(x, y + 1))); return p; }
+    if (n === 'enregistrer_temps_qcm') {
+      if (window.PANNE || QCM_TEST === 'absent') return Promise.resolve({ data: null, error: { code: '', message: 'TypeError: Failed to fetch' } });
+      const o = D.tq.find(x => x.id === a.p_id) || { id: a.p_id, eleve_id: moi.id, jour: jourIso(new Date()), chapitre: a.p_chapitre, secondes: 0, questions: 0 }; if (!D.tq.includes(o)) D.tq.push(o);
+      o.secondes = Math.max(o.secondes, a.p_secondes); o.questions = Math.max(o.questions, a.p_questions); o.derniere = new Date().toISOString(); return Promise.resolve({ data: null, error: null });
     }
     if (n === 'prof_activite') { const l = D.act.slice(); const p = Promise.resolve(reponse(l)); p.range = (x, y) => Promise.resolve(reponse(l.slice(x, y + 1))); return p; }
     const r = {

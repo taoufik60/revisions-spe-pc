@@ -84,6 +84,9 @@ a { color: inherit; }
 .banner .txt2 { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .banner .txt2 small { font-size: 13px; opacity: .9; }
 .banner .txt2 b { font-size: 18px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.choix-ch { display: block; padding: 12px; } .choix-ch small { display: block; padding: 0 4px 8px; font-size: 14px; font-weight: 700; }
+.cc-b { display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 10px; border-radius: 14px; background: #fff; color: var(--dark); box-shadow: 0 3px 0 rgba(0,0,0,.22); } [data-mode="dark"] .cc-b { color: #12292A; }
+.cc-b b { flex: 1; min-width: 0; font-size: 17px; font-weight: 800; line-height: 1.25; } .cc-b svg { flex-shrink: 0; } .cc-n { padding: 9px 10px; border-radius: 10px; background: var(--ch); color: #fff; font-size: 15px; font-weight: 800; white-space: nowrap; }
 .pill { font-size: 13px; font-weight: 700; padding: 6px 10px; border-radius: 999px; background: rgba(255,255,255,.2); }
 
 /* Listes */

@@ -46,6 +46,7 @@ async function chargerClasses() {
   P.classes = data || [];
   const memo = localStorage.getItem('pclab_prof_classe');
   P.classeId = (P.classes.find(c => c.id === memo) || P.classes[0] || {}).id || null;
+  reglagesClasse(classe());
 }
 async function charger(force) {
   if (!P.classes.length) await chargerClasses();
@@ -75,12 +76,16 @@ async function charger(force) {
   P.act = [];
   for (let from = 0; ; from += 1000) {
     const { data, error } = await sb.rpc('prof_activite', { p_classe: id }).range(from, from + 999);
-    if (error || !data) break; P.act.push(...data);
+    if (error || !data) break; P.act.push(...data.map(t => ({ ...t, questions: 0 })));
+    if (data.length < 1000) break;
+  }
+  P.tempsQcm = false;
+  for (let from = 0; ; from += 1000) { // sans la mise à jour 5, seules les flashcards comptent
+    const { data, error } = await sb.rpc('prof_temps_qcm', { p_classe: id }).range(from, from + 999);
+    if (error || !data) break; P.tempsQcm = true; P.act.push(...data.map(t => ({ ...t, cartes: 0, qcm: true })));
     if (data.length < 1000) break;
   }
   P.qcm = await essaisClasse(ids);
-  // un QCM compte aussi comme dernière révision (sinon un élève qui ne fait que des QCM semblerait décroché)
-  (P.qcm || []).forEach(x => { const e = P.el.find(y => y.eleve_id === x.eleve_id); if (e && (!e.derniere || new Date(e.derniere) < x.t)) e.derniere = new Date(x.t).toISOString(); });
   P.charge = Date.now();
   return true;
 }
@@ -105,11 +110,25 @@ const jourFr = (j, opt = { weekday: 'long', day: 'numeric', month: 'long' }) => 
 const heureFr = t => new Date(t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).replace(':', ' h ');
 const tempsDe = id => (P.act || []).filter(t => t.eleve_id === id);
 const somme = (l, k = 'secondes') => l.reduce((a, t) => a + t[k], 0);
+/* temps des flashcards et temps des QCM */
+const tFlash = l => somme(l.filter(t => !t.qcm)), tQcm = l => somme(l.filter(t => t.qcm));
+const partage = l => `<span class="partage"><span><i class="f"></i>Flashcards <b>${duree(tFlash(l))}</b></span><span><i class="q"></i>QCM <b>${duree(tQcm(l))}</b></span></span>`;
+const legTemps = () => P.tempsQcm ? '<span class="partage"><span><i class="f"></i>Flashcards</span><span><i class="q"></i>QCM</span></span>' : '';
+/* barre à deux couleurs : flashcards en bas, QCM au-dessus */
+const barreT = (l, max, cls = '', mini = 4) => { const t = somme(l), q = tQcm(l); return `<div class="barre ${cls}${q ? ' deux' : ''}" style="height:${t ? Math.max(mini, pct(t, max)) : 0}%"${t ? ` title="${q ? `Flashcards ${duree(t - q)} · QCM ${duree(q)}` : duree(t)}"` : ''}>${q ? `<i class="q" style="height:${pct(q, t)}%"></i>${t > q ? '<i class="f"></i>' : ''}` : ''}</div>`; };
+/* tableau semaine par semaine, du plus récent au plus ancien, avec le cumul depuis la rentrée */
+function tableSemaines(l) {
+  const sem = {}; l.forEach(t => (sem[lundiDe(t.jour)] ||= []).push(t));
+  const cles = Object.keys(sem).sort(); if (!cles.length) return '<p class="petit">Aucun travail pour le moment.</p>';
+  let cumul = 0; const v = x => x ? duree(x) : '–';
+  const lignes = cles.map(w => { const x = sem[w]; cumul += somme(x); return `<tr><td>${jourFr(w, { day: 'numeric', month: 'short' })}</td>${P.tempsQcm ? `<td>${v(tFlash(x))}</td><td>${v(tQcm(x))}</td>` : ''}<td><b>${duree(somme(x))}</b></td><td>${duree(cumul)}</td></tr>`; }).reverse();
+  return `<div class="sv-d"><table class="sv-t t-sem"><thead><tr><th>Semaine</th>${P.tempsQcm ? '<th>Flashcards</th><th>QCM</th>' : ''}<th>Total</th><th>Cumul</th></tr></thead><tbody>${lignes.join('')}</tbody></table></div>`;
+}
 /* résumé d'une journée pour un élève */
 function jourEleve(id, j) {
   const l = (P.act || []).filter(t => t.eleve_id === id && t.jour === j);
   if (!l.length) return null;
-  return { sec: somme(l), cartes: somme(l, 'cartes'), chaps: [...new Set(l.map(t => t.chapitre))].filter(Boolean).sort((a, b) => a - b), der: l.map(t => t.derniere).sort().pop() };
+  return { l, sec: somme(l), cartes: somme(l, 'cartes'), chaps: [...new Set(l.map(t => t.chapitre))].filter(Boolean).sort((a, b) => a - b), der: l.map(t => t.derniere).sort().pop() };
 }
 
 /* ---------- statut d'un élève (phrase simple + couleur) ---------- */
@@ -155,7 +174,7 @@ async function vProfAccueil() {
   (matin ? [carte, suivre] : [suivre, carte]).filter(Boolean).forEach(x => act.push(x));
   // la semaine de la classe : temps par jour
   const l = lundiDe(a), jours = Array.from({ length: 7 }, (_, i) => jourPlus(l, i));
-  const parJ = jours.map(j => somme((P.act || []).filter(t => t.jour === j)));
+  const actJ = jours.map(j => (P.act || []).filter(t => t.jour === j)), parJ = actJ.map(x => somme(x));
   const maxJ = Math.max(600, ...parJ), atteint = P.el.filter(e => e.s0 >= obj).length;
   pageProf(`<div class="top home"><div><h1>Espace professeur</h1><p class="row-classe">Classe : ${choixClasse}</p></div>${BADGE}</div>
   <div class="grid2 mx" style="margin-top:4px">
@@ -166,14 +185,15 @@ async function vProfAccueil() {
     <div class="col">
       <section class="panel" id="zoneMsg">${blocMessage(cl)}</section>
       <section class="panel"><b class="ptitre">La semaine de la classe</b>
-        <div class="barres jours semaine-cl">${jours.map((j, i) => `<div class="barre-col"><div class="barre-val">${parJ[i] ? duree(parJ[i]).replace(' min', '′') : ''}</div><div class="barre ${j > a ? 'futur' : ''}" style="height:${parJ[i] ? Math.max(4, pct(parJ[i], maxJ)) : 0}%"></div><div class="barre-lab">${'LMMJVSD'[i]}</div></div>`).join('')}</div>
+        <div class="barres jours semaine-cl">${jours.map((j, i) => `<div class="barre-col"><div class="barre-val">${parJ[i] ? duree(parJ[i]).replace(' min', '′') : ''}</div>${barreT(actJ[i], maxJ, j > a ? 'futur' : '')}<div class="barre-lab">${'LMMJVSD'[i]}</div></div>`).join('')}</div>
+        ${P.tempsQcm ? partage(actJ.flat()) : ''}
         <p class="petit">Temps de travail de la classe par jour. <b>${atteint} / ${n}</b> ont déjà atteint l'objectif de ${pluriel(obj, 'séance')}.</p></section>
     </div>
   </div>`, 'accueil');
   document.getElementById('selClasse')?.addEventListener('change', e => changerClasse(e.target.value));
   brancherMessage();
 }
-async function changerClasse(id) { P.classeId = id; localStorage.setItem('pclab_prof_classe', id); P.el = null; await vProfAccueil(); }
+async function changerClasse(id) { P.classeId = id; reglagesClasse(classe()); localStorage.setItem('pclab_prof_classe', id); P.el = null; await vProfAccueil(); }
 
 /* ---------- message aux élèves ---------- */
 function blocMessage(cl) {
@@ -189,7 +209,7 @@ function brancherMessage() {
   const maj = async (message) => {
     const { error } = await sb.from('classes').update({ message, message_le: message ? new Date().toISOString() : null }).eq('id', cl.id);
     if (error) return toast('Impossible d\'enregistrer le message.');
-    cl.message = message; cl.message_le = new Date().toISOString(); z.innerHTML = blocMessage(cl); brancherMessage();
+    cl.message = message; cl.message_le = new Date().toISOString(); reglagesClasse(cl); z.innerHTML = blocMessage(cl); brancherMessage();
     toast(message ? 'Message publié.' : 'Message retiré.');
   };
   document.getElementById('msgPublier')?.addEventListener('click', () => { const t = document.getElementById('msgTxt').value.trim(); if (t) maj(t); });
@@ -221,10 +241,10 @@ const kpi = (v, t) => `<div class="kpi"><div class="kpi-v">${v}</div><div class=
 
 function exporterCSV() {
   const ch = chapOuverts();
-  const ent = ['Identifiant', 'Prénom', 'Statut', 'Dernière révision', 'Séances cette semaine', 'Séances sem. -1', 'Séances sem. -2', 'Séances sem. -3', 'Cartes vues', 'Cartes maîtrisées', 'Cartes à consolider', ...ch.map(c => `Ch. ${c.num} maîtrisé (%)`)];
+  const ent = ['Identifiant', 'Prénom', 'Statut', 'Dernière révision', 'Séances cette semaine', 'Séances sem. -1', 'Séances sem. -2', 'Séances sem. -3', 'Temps flashcards (min)', 'Temps QCM (min)', 'Cartes vues', 'Cartes maîtrisées', 'Cartes à consolider', ...ch.map(c => `Ch. ${c.num} maîtrisé (%)`)];
   const lignes = P.el.map(e => {
     const st = statut(e), s = P.suivi.filter(x => x.eleve_id === e.eleve_id);
-    return [e.identifiant, e.prenom || '', LIB[st.c], e.derniere ? new Date(e.derniere).toLocaleDateString('fr-FR') : '', e.s0, e.s1, e.s2, e.s3, e.vues, e.acquises, e.a_consolider,
+    return [e.identifiant, e.prenom || '', LIB[st.c], e.derniere ? new Date(e.derniere).toLocaleDateString('fr-FR') : '', e.s0, e.s1, e.s2, e.s3, Math.round(tFlash(tempsDe(e.eleve_id)) / 60), Math.round(tQcm(tempsDe(e.eleve_id)) / 60), e.vues, e.acquises, e.a_consolider,
       ...ch.map(c => { const ids = new Set(idsChap(c)); return pct(s.filter(x => ids.has(x.carte_id) && x.boite >= 4 && !x.a_consolider).length, ids.size); })];
   });
   const csv = [ent, ...lignes].map(l => l.map(v => `"${String(v).replace(/"/g, '""')}"`).join(';')).join('\r\n');
@@ -254,7 +274,8 @@ async function cartesVuesPeriode(debut, fin) {
    LES ÉLÈVES : une seule liste
    ===================================================================== */
 const PERIODES = [['jour', "Aujourd'hui"], ['semaine', 'Semaine'], ['total', 'Depuis le début']];
-const TRIS = [['der', 'Connexion'], ['temps', 'Temps'], ['vues', 'Cartes vues'], ['rep', 'Réponses']];
+const TRIS = [['der', 'Connexion'], ['temps', 'Temps'], ['vues', 'Cartes vues'], ['rep', 'Réponses'], ['quest', 'Questions']];
+const GENRES = [['tout', 'Tout'], ['cartes', 'Flashcards'], ['qcm', 'QCM']];
 async function vProfEleves(arg, date) {
   // « Voir » les élèves à suivre (depuis l'accueil) : la semaine, les moins actifs en premier, inactifs dépliés
   if (arg === 'suivre') { P.periode = 'semaine'; P.date = null; P.tri = { cle: 'temps', sens: 1 }; P.inactifs = true; history.replaceState(null, '', '#/prof/eleves'); }
@@ -275,34 +296,38 @@ async function vProfEleves(arg, date) {
     lib = `Du ${jourFr(l, { day: 'numeric', month: l.slice(5, 7) === jourPlus(l, 6).slice(5, 7) ? undefined : 'long' })} au ${jourFr(jourPlus(l, 6), { day: 'numeric', month: 'long' })}`;
     prec = jourPlus(l, -7); suiv = l < lundiDe(a) ? jourPlus(l, 7) : ''; const fin = jourPlus(l, 6); filtreT = t => t.jour >= l && t.jour <= fin;
   } else filtreT = () => true;
+  const genre = P.tempsQcm ? P.genre || 'tout' : 'tout', filtreG = t => genre === 'tout' || !!t.qcm === (genre === 'qcm');
   const q = P.cherche.toLowerCase();
   const rows = P.el.map(e => {
-    const t = tempsDe(e.eleve_id).filter(filtreT);
-    return { e, st: statut(e), sec: somme(t), cartes: somme(t, 'cartes'), chaps: [...new Set(t.map(x => x.chapitre))].filter(Boolean).sort((x, y) => x - y), der: t.map(x => x.derniere).sort().pop(), t };
+    const t = tempsDe(e.eleve_id).filter(filtreT).filter(filtreG);
+    return { e, st: statut(e), sec: somme(t), cartes: somme(t, 'cartes'), quest: somme(t, 'questions'), chaps: [...new Set(t.map(x => x.chapitre))].filter(Boolean).sort((x, y) => x - y), der: t.map(x => x.derniere).sort().pop(), t };
   });
   const actifs = rows.filter(r => r.sec);
   const l7 = per === 'semaine' ? Array.from({ length: 7 }, (_, i) => jourPlus(P.date, i)) : [];
   const max7 = Math.max(900, ...rows.flatMap(r => l7.map(j => somme(r.t.filter(x => x.jour === j)))));
   const mini = r => `<span class="mini7" title="Lundi → dimanche">${l7.map(j => { const v = somme(r.t.filter(x => x.jour === j)); return `<span style="height:${v ? Math.max(12, pct(v, max7)) : 4}%" class="${v ? '' : 'vide'}"></span>`; }).join('')}</span>`;
-  const vuesP = per === 'total' ? null : await cartesVuesPeriode(P.date, per === 'jour' ? P.date : jourPlus(P.date, 6));
+  const vuesP = per === 'total' || genre === 'qcm' ? null : await cartesVuesPeriode(P.date, per === 'jour' ? P.date : jourPlus(P.date, 6));
   const nbVues = r => vuesP ? `${pluriel(vuesP[r.e.eleve_id]?.size || 0, 'carte vue', 'cartes vues')}<br>` : '';
   // tri ; la dernière connexion (dernière carte répondue) n'a de sens que dans la vue jour
-  const tris = TRIS.filter(([k]) => per === 'jour' || k !== 'der');
+  const tris = TRIS.filter(([k]) => (per === 'jour' || k !== 'der') && (genre === 'qcm' ? k !== 'vues' && k !== 'rep' : k !== 'quest'));
   const tri = tris.some(([k]) => k === P.tri.cle) ? P.tri : { cle: 'temps', sens: -1 };
   const val = {
     der: r => r.der || '',
     temps: r => r.sec,
     vues: r => per === 'total' ? r.e.vues : (vuesP?.[r.e.eleve_id]?.size || 0),
     rep: r => r.cartes,
+    quest: r => r.quest,
   }[tri.cle];
   const nomTri = r => r.e.prenom || r.e.identifiant;
   const trouves = rows.filter(r => !q || (r.e.identifiant + ' ' + (r.e.prenom || '')).toLowerCase().includes(q));
   const vus = trouves.filter(r => r.sec).sort((x, y) => { const a1 = val(x), b1 = val(y); return (a1 > b1 ? 1 : a1 < b1 ? -1 : 0) * tri.sens || nomTri(x).localeCompare(nomTri(y)); });
   // les élèves sans activité sur la période sont regroupés en bas, repliés
   const sans = trouves.filter(r => !r.sec).sort((x, y) => x.st.ordre - y.st.ordre || nomTri(x).localeCompare(nomTri(y)));
+  const deux = r => genre === 'tout' && tQcm(r.t) ? `<br>${partage(r.t)}` : '';
   const meta = r => !r.sec ? esc(r.st.t)
-    : per === 'jour' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}${r.chaps.length ? `<br>Ch. ${r.chaps.join(', ')}` : ''}<br>${heureFr(r.der)}`
-    : per === 'semaine' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}<br>${mini(r)}` : `${pluriel(r.e.vues, 'carte vue', 'cartes vues')}<br>${pluriel(r.cartes, 'réponse')}`;
+    : genre === 'qcm' ? `${pluriel(r.quest, 'question')}${r.chaps.length ? `<br>Ch. ${r.chaps.join(', ')}` : ''}${per === 'jour' ? `<br>${heureFr(r.der)}` : per === 'semaine' ? `<br>${mini(r)}` : ''}`
+    : per === 'jour' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}${r.chaps.length ? `<br>Ch. ${r.chaps.join(', ')}` : ''}<br>${heureFr(r.der)}${deux(r)}`
+    : per === 'semaine' ? `${nbVues(r)}${pluriel(r.cartes, 'réponse')}<br>${mini(r)}${deux(r)}` : `${pluriel(r.e.vues, 'carte vue', 'cartes vues')}<br>${pluriel(r.cartes, 'réponse')}${deux(r)}`;
   if (!P.vueT) P.vueT = localStorage.getItem('pclab_prof_vue') || 'liste';
   const grille = per === 'total' && P.vueT === 'grille';
   const ligne = r => `<a class="item el ${r.sec ? '' : 'inactif'}" href="#/prof/eleve/${r.e.eleve_id}"><span class="dot ${r.st.c}" title="${LIB[r.st.c]}"></span>
@@ -312,8 +337,10 @@ async function vProfEleves(arg, date) {
   <div class="mx outils"><label class="field" style="flex:1">${ICON.search}<input id="cherche" placeholder="Chercher un élève" value="${esc(P.cherche)}"></label></div>
   <div class="seg mx" role="tablist">${PERIODES.map(([k, l]) => `<button class="${per === k ? 'on' : ''}" data-per="${k}">${l}</button>`).join('')}</div>
   ${per !== 'total' ? `<div class="nav-jour mx"><button class="btn-nav" data-date="${prec}" aria-label="Précédent">‹</button><b>${lib}</b>${suiv ? `<button class="btn-nav" data-date="${suiv}" aria-label="Suivant">›</button>` : '<span class="btn-nav off">›</span>'}</div>` : ''}
+  ${P.tempsQcm && !grille ? `<div class="chips mx" role="group" aria-label="Type de travail">${GENRES.map(([k, l]) => `<button class="chip ${genre === k ? 'on' : ''}" data-genre="${k}">${l}</button>`).join('')}</div>` : ''}
   ${per === 'total' ? `<div class="seg deux mx" role="tablist">${[['liste', 'Liste'], ['grille', 'Par chapitre']].map(([k, l]) => `<button class="${P.vueT === k ? 'on' : ''}" data-vue="${k}">${l}</button>`).join('')}</div>` : ''}
-  ${grille ? grilleChapitres(trouves.map(r => r.e).sort((x, y) => nomTri({ e: x }).localeCompare(nomTri({ e: y })))) : `<p class="resume mx"><b>${actifs.length} / ${n}</b> ${per === 'total' ? 'ont déjà travaillé' : 'ont travaillé'} · <b>${duree(somme(actifs, 'sec'))}</b> au total</p>
+  ${grille ? grilleChapitres(trouves.map(r => r.e).sort((x, y) => nomTri({ e: x }).localeCompare(nomTri({ e: y })))) : `<p class="resume mx"><b>${actifs.length} / ${n}</b> ${per === 'total' ? 'ont déjà travaillé' : 'ont travaillé'} · <b>${duree(somme(actifs, 'sec'))}</b> au total${P.tempsQcm && genre === 'tout' ? partage(actifs.flatMap(r => r.t)) : ''}</p>
+  ${per === 'total' ? `<details class="panel mx repli" id="semCl" ${P.semCl ? 'open' : ''}><summary><b>Temps de la classe par semaine</b></summary>${tableSemaines((P.act || []).filter(filtreG))}</details>` : ''}
   <p class="petit mx" style="margin:0 16px">Trier par</p>
   <div class="chips tris mx">${tris.map(([k, l]) => `<button class="chip ${tri.cle === k ? 'on' : ''}" data-tri="${k}">${l}${tri.cle === k ? (tri.sens < 0 ? ' ↓' : ' ↑') : ''}</button>`).join('')}</div>
   <div class="mx liste-el">${vus.map(ligne).join('') || `<p class="note">${q && !sans.length ? 'Aucun élève trouvé.' : 'Aucun élève actif ici.'}</p>`}</div>
@@ -321,6 +348,8 @@ async function vProfEleves(arg, date) {
   <p class="note">À droite : temps de travail sur la période. Pastille <span class="dot vert in"></span> révise régulièrement · <span class="dot orange in"></span> à relancer · <span class="dot rouge in"></span> rien depuis 10 jours.</p>`}`, 'eleves');
   const re = () => surPlaceP(() => vProfEleves());
   APP.querySelectorAll('[data-vue]').forEach(b => b.onclick = () => { P.vueT = b.dataset.vue; localStorage.setItem('pclab_prof_vue', P.vueT); re(); });
+  APP.querySelectorAll('[data-genre]').forEach(b => b.onclick = () => { P.genre = b.dataset.genre; re(); });
+  document.getElementById('semCl')?.addEventListener('toggle', e => { P.semCl = e.target.open; });
   APP.querySelectorAll('[data-per]').forEach(b => b.onclick = () => { P.periode = b.dataset.per; localStorage.setItem('pclab_prof_periode', P.periode); P.date = null; re(); });
   APP.querySelectorAll('[data-date]').forEach(b => b.onclick = () => { P.date = b.dataset.date; re(); });
   const rep = APP.querySelector('details.sans-activite'); if (rep) rep.addEventListener('toggle', () => { if (!q) P.inactifs = rep.open; });
@@ -370,19 +399,19 @@ async function vProfEleve(id) {
   const nomJ = j => jourFr(j, { weekday: 'narrow' }) + '<br>' + +j.slice(8);
   const debut = lundiDe([...(P.act || []).map(x => x.jour), '2026-09-01'].sort()[0]);
   const semaines = []; for (let w = debut; w <= l; w = jourPlus(w, 7)) semaines.push(w);
-  const semT = w => somme(t.filter(x => lundiDe(x.jour) === w)), nb = P.el.length || 1;
+  const semL = w => t.filter(x => lundiDe(x.jour) === w), semT = w => somme(semL(w)), nb = P.el.length || 1;
   const moyClasse = w => somme((P.act || []).filter(x => lundiDe(x.jour) === w)) / nb;
   const maxS = Math.max(900, ...semaines.map(w => Math.max(semT(w), moyClasse(w))));
   pageProf(head('#/prof/eleves', 'Les élèves', e.prenom ? esc(e.prenom) : esc(e.identifiant), e.prenom ? esc(e.identifiant) : '') + `
   <div class="mx statut-ligne"><span class="dot ${st.c}"></span><span><b>${LIB[st.c]}</b> · ${esc(st.t)}</span></div>
-  <div class="kpis mx">${kpi(duree(parJour[a] || 0), 'aujourd\'hui')}${kpi(duree(somme(t.filter(x => x.jour >= l))), 'cette semaine')}${kpi(duree(somme(t)), 'depuis le début')}</div>
+  <div class="kpis mx">${[[t.filter(x => x.jour === a), 'aujourd\'hui'], [t.filter(x => x.jour >= l), 'cette semaine'], [t, 'depuis le début']].map(([x, lb]) => kpi(duree(somme(x)), lb + (P.tempsQcm ? `<span class="partage"><span><i class="f"></i>${duree(tFlash(x))}</span><span><i class="q"></i>${duree(tQcm(x))}</span></span>` : ''))).join('')}</div>${P.tempsQcm ? `<div class="mx leg-kpi">${legTemps()}</div>` : ''}
   <div class="grid2 mx">
     <section class="panel"><b class="ptitre">Régularité</b>
       <div class="mini-barres">${sem.map(([k, lb]) => `<div class="barre-col"><div class="barre-val">${e[k]}</div><div class="barre ${e[k] >= obj ? '' : 'faible'}" style="height:${Math.max(4, Math.min(100, pct(e[k], Math.max(obj, 5))))}%"></div><div class="barre-lab">${lb}</div></div>`).join('')}</div>
       <p class="petit">Séances par semaine (objectif : ${obj}). Dernière révision : ${e.derniere ? dateFr(e.derniere) : 'jamais'}.</p></section>
     <section class="panel"><b class="ptitre">Temps par jour</b>
-      <div class="barres jours">${jours.map(j => `<div class="barre-col"><div class="barre-val">${parJour[j] ? Math.round(parJour[j] / 60) : ''}</div><div class="barre" style="height:${parJour[j] ? Math.max(4, pct(parJour[j], maxJ)) : 0}%"></div><div class="barre-lab">${nomJ(j)}</div></div>`).join('')}</div>
-      <p class="petit">Les 14 derniers jours, en minutes.</p></section>
+      <div class="barres jours">${jours.map(j => `<div class="barre-col"><div class="barre-val">${parJour[j] ? Math.round(parJour[j] / 60) : ''}</div>${barreT(t.filter(x => x.jour === j), maxJ)}<div class="barre-lab">${nomJ(j)}</div></div>`).join('')}</div>
+      ${legTemps()}<p class="petit">Les 14 derniers jours, en minutes.</p></section>
   </div>
   <section class="panel mx"><b class="ptitre">Chapitres</b>
     <p class="petit legende"><span class="l acq"></span>maîtrisées <span class="l cours"></span>en cours <span class="l cons"></span>à consolider</p>
@@ -392,8 +421,8 @@ async function vProfEleve(id) {
     ${cartes.length ? cartes.filter(Boolean).map(c => `<div class="ligne-carte"><span class="chn-mini">Ch. ${chapDe(c.id).num}</span>${esc(c.titre)}</div>`).join('') : '<p class="petit">Aucune carte à consolider.</p>'}
     ${aCons.length > 40 ? `<p class="petit">… et ${aCons.length - 40} autres.</p>` : ''}</section>
   <details class="panel mx repli noprint"><summary><b>Temps par semaine depuis la rentrée</b></summary>
-    <p class="petit">En minutes. Le trait pointillé : moyenne de la classe.</p>
-    <div class="defile"><div class="barres semaines" style="min-width:${semaines.length * 46}px">${semaines.map(w => `<div class="barre-col"><div class="barre-val">${semT(w) ? Math.round(semT(w) / 60) : ''}</div><div class="barre-zone"><div class="barre" style="height:${semT(w) ? Math.max(3, pct(semT(w), maxS)) : 0}%"></div><div class="moy" style="bottom:${pct(moyClasse(w), maxS)}%"></div></div><div class="barre-lab">${+w.slice(8)}/${+w.slice(5, 7)}</div></div>`).join('')}</div></div></details>
+    <p class="petit">En minutes. Le trait pointillé : moyenne de la classe.</p>${legTemps()}
+    <div class="defile"><div class="barres semaines" style="min-width:${semaines.length * 46}px">${semaines.map(w => `<div class="barre-col"><div class="barre-val">${semT(w) ? Math.round(semT(w) / 60) : ''}</div><div class="barre-zone">${barreT(semL(w), maxS, '', 3)}<div class="moy" style="bottom:${pct(moyClasse(w), maxS)}%"></div></div><div class="barre-lab">${+w.slice(8)}/${+w.slice(5, 7)}</div></div>`).join('')}</div></div>${tableSemaines(t)}</details>
   <div class="btns mx noprint"><button class="btn-sec plein" id="imprimer">${IC.print} Imprimer la fiche</button></div>
   <section class="panel mx noprint"><b class="ptitre">Compte de l'élève</b>
     <div class="btns"><button class="btn-sec" id="prenom">${e.prenom ? 'Modifier le prénom' : 'Ajouter le prénom'}</button><button class="btn-sec" id="pin">Nouveau code de connexion</button></div>
@@ -593,7 +622,7 @@ async function vProfReglages(sous) {
     const b = document.getElementById('cons'), v = cl.consulter === false;
     const { error } = await sb.from('classes').update({ consulter: v }).eq('id', cl.id);
     if (error) return toast('Enregistrement impossible : lancez d\'abord la mise à jour 4 dans Supabase.');
-    cl.consulter = v; b.setAttribute('aria-checked', v);
+    cl.consulter = v; reglagesClasse(cl); b.setAttribute('aria-checked', v);
     document.getElementById('consTxt').textContent = v ? 'Les élèves peuvent lire les cartes et leurs réponses' : 'Masqué pour les élèves';
     toast(v ? '« Consulter les cartes » est de nouveau visible.' : '« Consulter les cartes » est masqué pour les élèves.');
   };
@@ -657,7 +686,7 @@ async function vRegClasse() {
     const { error } = await sb.from('classes').update({ nom: v }).eq('id', cl.id); if (error) return toast('Enregistrement impossible.');
     cl.nom = v; toast('Classe renommée.');
   };
-  APP.querySelectorAll('[data-c]').forEach(b => b.onclick = async () => { P.classeId = b.dataset.c; localStorage.setItem('pclab_prof_classe', P.classeId); P.el = null; await vRegClasse(); });
+  APP.querySelectorAll('[data-c]').forEach(b => b.onclick = async () => { P.classeId = b.dataset.c; reglagesClasse(classe()); localStorage.setItem('pclab_prof_classe', P.classeId); P.el = null; await vRegClasse(); });
   document.getElementById('cCreer').onclick = creerClasse;
 }
 

@@ -101,3 +101,9 @@ button.pg-l .chev { transform: rotate(90deg); } button.pg-l[aria-expanded="true"
 /* espace professeur : tableaux des QCM */
 .sv-d { overflow-x: auto; } .rl-l { display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 760px; margin: 0 auto; }
 .fin-att { margin: 0; padding: 10px 14px; border-radius: 12px; background: var(--g1bg); color: var(--g1tx); font-size: 15px; line-height: 1.45; } .fin-att[hidden] { display: none; }
+:root { --tq: #D9822B; }
+.partage { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 4px; font-size: 13px; line-height: 1.5; color: var(--muted); } .partage > span { display: inline-flex; align-items: center; white-space: nowrap; } .partage b { margin-left: 5px; } .partage b { color: var(--ink); } .partage i { width: 10px; height: 10px; border-radius: 3px; margin: 0 6px 0 0; flex-shrink: 0; } .partage i.f { background: var(--gen); } .partage i.q { background: var(--tq); }
+.kpi .partage { flex-direction: column; gap: 0; font-size: 12px; } .meta .partage { font-size: 12.5px; }
+.barre.deux { background: none; display: flex; flex-direction: column; gap: 2px; border-radius: 0; } .barre.deux i { display: block; width: 100%; margin: 0; padding: 0; } .barre.deux i.q { background: var(--tq); border-radius: 6px 6px 0 0; flex-shrink: 0; min-height: 3px; } .barre.deux i.q:last-child { border-radius: 6px 6px 3px 3px; } .barre.deux i.f { background: var(--gen); border-radius: 0 0 3px 3px; flex: 1; min-height: 3px; }
+.t-sem { margin-top: 8px; } .t-sem td:first-child { font-weight: 600; } @media (max-width: 480px) { .sv-t.t-sem { font-size: 13px; } .sv-t.t-sem th { font-size: 11.5px; } .sv-t.t-sem th, .sv-t.t-sem td { padding: 9px 2px; } }
+.leg-kpi { margin-top: -8px; } .leg-kpi .partage { margin: 0 4px; }

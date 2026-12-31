@@ -243,7 +243,7 @@ function vChapitre(n) {
     return `<a class="item mx" href="#/partie/${p.slug}"><span class="num">${i + 1}</span><span class="body"><span class="tt">${esc(p.titre)}</span><span class="jg"><span>Flashcards</span>${barre(r, p.n, 8)}</span>${jaugeQcm(p.slug)}</span>${ICON.chev}</a>`;
   }).join('');
   page(`<div class="top" style="padding-bottom:58px"><div class="top-row"><a class="back" href="#/accueil">${ICON.back}Accueil</a>${BADGE}</div><h1>Travailler un chapitre</h1></div>
-  <a class="banner" href="#/chapitres"><span class="chn">Ch.&#160;${c.num}</span><span class="txt2"><small>Chapitre travaillé</small><b>${esc(c.titre)}</b></span><span class="pill">Changer</span></a>
+  <a class="banner choix-ch" href="#/chapitres"><small>Choisis ton chapitre</small><span class="cc-b"><span class="cc-n">Ch.&#160;${c.num}</span><b>${esc(c.titre)}</b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></a>
   <p class="label">Les parties du chapitre</p>${parts}
   <a class="soft mx" href="#/complet/${c.num}"><span class="ic2" style="color:var(--ch)">${ICON.book}</span><span style="flex:1;display:flex;flex-direction:column;gap:2px"><b style="font-size:16px">Réviser tout le chapitre</b><small style="font-size:13px;color:var(--dark2)">Toutes les parties mélangées</small></span>${ICON.chev}</a>`, 'accueil');
 }
@@ -265,15 +265,10 @@ function vComplet(n) {
   ${partiesQcm(c).length ? big('mid', `#/qcmmelange/${c.num}`, ICON.qcm, 'QCM du chapitre', `${QCM_MELANGE} questions, séries mélangées`) : big('mid off', '#', ICON.qcm, 'QCM du chapitre', 'Bientôt disponible')}
   <a class="row-link mx" href="#/cartes/difficiles/${c.num}"><span><b>Revoir mes cartes difficiles</b><small>${diff} carte${diff > 1 ? 's' : ''} à consolider dans ce chapitre</small></span>${ICON.chev}</a>`, 'accueil');
 }
-async function vRevisions() {
-  const all = await loadAll();
-  const due = all.filter(x => aRevoir(x.id)), dif = all.filter(x => etat(x.id) === 'consolider').length;
-  const retard = due.length > MAX_RETARD, n = Math.min(due.length, MAX_RETARD), min = Math.max(1, Math.round(n * 0.6));
+async function vRevisions() { // la mission du jour est sur l'accueil
+  const all = await loadAll(), dif = all.filter(x => etat(x.id) === 'consolider').length;
   page(head('#/accueil', 'Accueil', 'Révisions générales', 'Tous les chapitres déjà vus en classe') + `<div style="height:4px"></div>
-  ${n ? big('gen', '#/cartes/jour', ICON.cards, 'Mission du jour', `${n} carte${n > 1 ? 's' : ''} · environ ${min} minute${min > 1 ? 's' : ''}`)
-      : `<div class="mx" style="background:var(--doneBg);border-radius:18px;padding:20px;display:flex;gap:14px;align-items:center;color:var(--doneTx)"><b style="font-size:18px">Cartes du jour : c'est fait</b></div>`}
-  ${retard ? `<p class="note" style="text-align:left;margin:0 20px;color:var(--muted)">Tu as pris un peu de retard, ce n'est pas grave : ta mission, c'est ${MAX_RETARD} cartes, les plus fragiles d'abord. Tu pourras en faire plus en bonus.</p>` : ''}
-  <a class="big genmid mx" href="#/examen"><span class="row"><span style="flex:1;display:flex;flex-direction:column;gap:3px"><span style="font-size:17px;font-weight:800">Préparer un examen</span><span style="font-size:14px;color:var(--genText)">Choisis tes chapitres : DS, bac blanc, bac</span></span><span class="go">${ICON.go}</span></span></a>
+  ${big('gen', '#/examen', ICON.cal, 'Préparer un examen', 'Choisis tes chapitres : DS, bac blanc, bac')}
   <a class="row-link mx" href="#/cartes/difficiles/tous"><span><b>Mes cartes à consolider</b><small>${dif} carte${dif > 1 ? 's' : ''}, tous chapitres</small></span>${ICON.chev}</a>`, 'accueil');
 }
 function vExamen() {
@@ -611,6 +606,9 @@ function vLoginProf(msg = '') {
   };
 }
 
+/* réglages de la classe vus par l'élève : message du professeur, « Consulter les cartes » (aussi dans l'aperçu du professeur) */
+function reglagesClasse(cl) { S.message = cl && cl.message ? cl : null; S.consulter = !cl || cl.consulter !== false; }
+
 /* ---------- démarrage ---------- */
 async function demarrer() {
   APP.innerHTML = '<div class="scroll" style="align-items:center;justify-content:center"><span class="spin"></span></div>';
@@ -629,11 +627,12 @@ async function demarrer() {
     S.apercu = true; S.prof = prof;
     if (!location.hash || location.hash === '#/' || location.hash === '#/accueil') history.replaceState(null, '', '#/prof');
     try { S.suivi = JSON.parse(localStorage.getItem('pclab_apercu_suivi') || '{}'); } catch (e) { S.suivi = {}; }
+    try { await chargerClasses(); } catch (e) { }
     await chargerQcm();
   } else {
     S.theme = S.eleve.theme || 'ocean';
     const qcm = chargerQcm();
-    try { const { data: cl } = await sb.from('classes').select('*').eq('id', S.eleve.classe_id).maybeSingle(); S.message = cl && cl.message ? cl : null; S.consulter = !cl || cl.consulter !== false; } catch (e) { }
+    try { const { data: cl } = await sb.from('classes').select('*').eq('id', S.eleve.classe_id).maybeSingle(); reglagesClasse(cl); } catch (e) { }
     const { data: cc } = await sb.from('classe_chapitres').select('chapter_id').eq('classe_id', S.eleve.classe_id).eq('active', true);
     S.ouverts = (cc || []).map(x => +x.chapter_id);
     try { const { data: pm, error } = await sb.from('classe_parties_masquees').select('slug').eq('classe_id', S.eleve.classe_id); if (!error) masquerParties(new Set((pm || []).map(x => x.slug))); } catch (e) { }
