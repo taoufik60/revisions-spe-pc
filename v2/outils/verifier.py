@@ -16,7 +16,7 @@ PAGES = [
   ('eleve', 'revisions'), ('eleve', 'examen'), ('eleve', 'cartes/jour'), ('eleve', 'cartes/difficiles/tous'),
   ('eleve', 'chapitre/6'), ('eleve', 'partie/ch6-p1-kepler'), ('eleve', 'qcm/ch6-p1-kepler'), ('eleve', 'qcmserie/ch6-p1-kepler/0'),
   ('eleve', 'qcmessais/ch6-p1-kepler/0'), ('eleve', 'qcmmelange/6'), ('eleve', 'qcmexamen/6'),
-  ('prof', 'chapitre/6'), ('prof', 'qcm/6'), ('prof', 'qcm/6/questions'), ('prof', 'qcmeleve/e01/6'), ('prof', 'qcmquestions/6/0'),
+  ('prof', 'chapitre/6'), ('prof', 'qcm/6'), ('prof', 'direct'), ('prof', 'qcm/6/questions'), ('prof', 'qcmeleve/e01/6'), ('prof', 'qcmquestions/6/0'),
   ('prof', 'qcmquestions/7/1'), ('prof', 'qcmquestions/8/2'),
   ('eleve', 'qcm/ch1-p1-acides-bases-ph'), ('eleve', 'qcmserie/ch1-p1-acides-bases-ph/0'), ('eleve', 'qcm/ch3-p1-titrages'), ('eleve', 'qcmserie/ch3-p1-titrages/0'),
   ('eleve', 'qcmserie/ch3-p1-titrages/5'), ('eleve', 'qcm/ch4-p1-cinematique'), ('eleve', 'qcmserie/ch4-p1-cinematique/0'), ('eleve', 'qcmserie/ch4-p1-cinematique/5'),

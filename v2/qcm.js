@@ -61,25 +61,52 @@ async function chargerQcm() {
   if (S.qcmOK) { fusionnerMemoire(); envoyerQcm(); }
 }
 let envoiQcm = null;
+/* un envoi sans réponse au bout de 12 s est abandonné, puis refait : il ne bloque plus les suivants */
+const delai = p => Promise.race([p, new Promise((_, ko) => setTimeout(() => ko(new Error('délai dépassé')), 12000))]);
 function envoyerQcm() { // envoie les essais en attente, un par un ; renvoie vrai si tout est parti
   if (S.apercu || !S.eleve || !S.qcmOK) return Promise.resolve(true);
   return envoiQcm = (envoiQcm || Promise.resolve()).then(async () => {
     const cle = cleQ('attente'), vus = new Set(); let tout = true, e;
     while ((e = lireJson(cle, []).find(x => !vus.has(x.id)))) {
       vus.add(e.id); let error = null; const [slug, serie] = e.cle.split('/');
-      try { ({ error } = await sb.rpc('enregistrer_qcm', { p_id: e.id, p_slug: slug, p_serie: +serie, p_questions: e.q, p_age: Math.max(0, Math.round((Date.now() - e.t) / 1000)) })); } catch (x) { error = x; }
+      try { ({ error } = await delai(sb.rpc('enregistrer_qcm', { p_id: e.id, p_slug: slug, p_serie: +serie, p_questions: e.q, p_age: Math.max(0, Math.round((Date.now() - e.t) / 1000)) }))); } catch (x) { error = x; }
       if (error) { tout = false; console.warn('Essai de QCM en attente', error); }
       else ecrireJson(cle, lireJson(cle, []).filter(x => x.id !== e.id));
     }
+    await envoyerDirect();
     // temps de travail : renvoyer la même séance ne compte pas double (la base garde le plus grand temps)
     for (const b of lireJson(cleQ('temps'), [])) {
-      try { const { error } = await sb.rpc('enregistrer_temps_qcm', { p_id: b.id, p_chapitre: b.ch, p_secondes: Math.round(b.s), p_questions: b.n, p_age: Math.max(0, Math.round((Date.now() - b.t) / 1000)) });
+      try { const { error } = await delai(sb.rpc('enregistrer_temps_qcm', { p_id: b.id, p_chapitre: b.ch, p_secondes: Math.round(b.s), p_questions: b.n, p_age: Math.max(0, Math.round((Date.now() - b.t) / 1000)) }));
         if (!error) ecrireJson(cleQ('temps'), lireJson(cleQ('temps'), []).filter(x => x.id !== b.id || x.s !== b.s || x.n !== b.n)); } catch (x) { }
     }
     return tout;
   });
 }
 window.addEventListener('online', () => envoyerQcm());
+/* ce qui n'est pas parti est renvoyé toutes les 20 secondes, sans attendre la fin d'une série */
+setInterval(() => { if (!S.apercu && S.eleve && S.qcmOK && document.visibilityState === 'visible' && ['attente', 'direct'].some(k => lireJson(cleQ(k), []).length)) envoyerQcm(); }, 20000);
+
+/* ---------- suivi en direct (mise à jour 6) ----------
+   Après chaque réponse, le professeur voit où en est l'élève : questions faites et justes, jamais la réponse choisie.
+   Séries en cours, QCM mélangés et notions retravaillées. Une série finie est remplacée par son essai (même identifiant).
+   Tant que la mise à jour 6 n'a pas été lancée, rien n'est envoyé et le reste marche comme avant. */
+function noterDirect(s, fait) {
+  if (S.apercu || S.directKO) return;
+  const autres = lireJson(cleQ('direct'), []).filter(x => x.id !== s.sid && Date.now() - x.t < 7 * 864e5), [slug, serie] = s.cle ? s.cle.split('/') : [null, null];
+  const fini = s.cle && !s.tour && fait >= s.questions.length;
+  ecrireJson(cleQ('direct'), fini ? autres : [...autres, { id: s.sid, g: s.tour ? 'retravail' : s.cle ? 'serie' : 'melange', slug, serie: serie ? +serie : null, ch: s.ch || null, fait, ok: fait - s.rates.length, n: s.questions.length, t: Date.now() }]);
+  if (!fini) envoyerQcm(); // une série finie est envoyée par noterEssai
+}
+async function envoyerDirect() {
+  for (const d of S.directKO ? [] : lireJson(cleQ('direct'), [])) {
+    try {
+      const { error } = await delai(sb.rpc('enregistrer_qcm_cours', { p_id: d.id, p_genre: d.g, p_slug: d.slug, p_serie: d.serie, p_chapitre: d.ch, p_fait: d.fait, p_ok: d.ok, p_n: d.n, p_age: Math.max(0, Math.round((Date.now() - d.t) / 1000)) }));
+      if (error && tableAbsente(error)) { S.directKO = true; ecrireJson(cleQ('direct'), []); return; }
+      if (!error) ecrireJson(cleQ('direct'), lireJson(cleQ('direct'), []).filter(x => x.id !== d.id || x.fait !== d.fait));
+      else return;
+    } catch (x) { return; }
+  }
+}
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && S.qcmOK && lireJson(cleQ('temps'), []).length) envoyerQcm(); });
 
 /* ---------- temps de travail ----------
@@ -218,7 +245,7 @@ async function vQcmSerie(slug, k) {
   const d = await loadQcm(slug), info = partInfo(slug); k = +k; if (!d || !info || !d.series[k]) return vAccueil();
   const s = d.series[k], cle = cleSerie(slug, k), j0 = jour(cle), j = j0 && j0.q.every(([id, v]) => { const y = s.questions.find(z => z.id === id); return y && v < nbVersions(y); }) ? j0 : null; // série commencée, si ses questions existent toujours
   const questions = j ? j.q.map(([id, v]) => version(s.questions.find(y => y.id === id), v)) : tirer(s.questions, d.tirage).map(versionNeuve);
-  S.qcm = { cle, slug, k, nb: d.series.length, questions, titre: s.titre, sub: `Série ${k + 1} / ${d.series.length}`, back: `#/qcm/${slug}`, backLabel: 'QCM', color: 'ch', pos: 0, rates: [], rep: {}, tour: 0 };
+  S.qcm = { cle, slug, k, nb: d.series.length, questions, titre: s.titre, sub: `Série ${k + 1} / ${d.series.length}`, back: `#/qcm/${slug}`, backLabel: 'QCM', color: 'ch', pos: 0, rates: [], rep: {}, tour: 0, sid: (j && j.id) || uuid(), ch: info.c.num };
   if (j) Object.assign(S.qcm, { pos: j.pos, rates: j.rates, rep: j.rep || {}, reprise: j.pos > 0 });
   drawQcm();
 }
@@ -230,7 +257,7 @@ async function lancerMelange(nums, back, backLabel, color, titre) {
   // une question par série au moins, puis complété ; à chaque fois selon la mémoire de l'élève
   const pris = series.map(s => tirer(s.questions, QCM_MELANGE)), rang = l => melanger(l), un = rang(pris.map(l => melanger(l.filter(q => !memoire()[q.id])).concat(l)[0]));
   const reste = rang(pris.flatMap(l => l.filter(q => !un.includes(q))));
-  S.qcm = { cle: null, questions: melanger([...un, ...reste].slice(0, QCM_MELANGE)).map(versionNeuve), titre, sub: 'Séries mélangées', back, backLabel, color, pos: 0, rates: [], rep: {}, tour: 0, relance: () => lancerMelange(nums, back, backLabel, color, titre) };
+  S.qcm = { cle: null, questions: melanger([...un, ...reste].slice(0, QCM_MELANGE)).map(versionNeuve), titre, sub: 'Séries mélangées', back, backLabel, color, pos: 0, rates: [], rep: {}, tour: 0, sid: uuid(), ch: nums.length === 1 ? nums[0] : null, relance: () => lancerMelange(nums, back, backLabel, color, titre) };
   drawQcm();
 }
 
@@ -263,7 +290,7 @@ function drawQcm() {
     btns.forEach((b, i) => { b.classList.add(props[i].ok ? 'bon' : i === sel ? 'faux' : 'eteint'); b.setAttribute('aria-disabled', 'true'); b.querySelector('.lt').textContent = props[i].ok ? '✓' : i === sel ? '✗' : 'ABCD'[i]; });
     retenir(q, juste, s.tour); noterTemps(s, q, 1);
     if (!juste) { s.rates.push(s.pos); s.rep[s.pos] = q.fautes.indexOf(p); }
-    noterJour(s, s.pos + 1);
+    noterJour(s, s.pos + 1); noterDirect(s, s.pos + 1);
     document.getElementById('corr').innerHTML = `<div class="corr ${juste ? 'bon' : 'faux'}"><b class="co-ti">${juste ? 'Bonne réponse' : 'Pas encore'}</b>${juste ? '' : `<p>${math(p.e)}</p>`}<p>${juste ? '' : '<b>Correction.</b> '}${math(q.correction)}</p>${FIG(q.figCorr)}</div>`;
     document.getElementById('pg').style.width = Math.round(100 * (s.pos + 1) / s.questions.length) + '%';
     val.hidden = false; val.textContent = s.pos + 1 < s.questions.length ? 'Question suivante' : 'Voir mon résultat';
@@ -276,8 +303,8 @@ function jour(cle) { const c = lireJson(cleQ('cours'), {})[cle]; return c && c.j
 function noterJour(s, pos) {
   if (!s.cle || s.tour) return;
   const t = lireJson(cleQ('cours'), {});
-  if (pos < s.questions.length) t[s.cle] = { jour: auj(), pos, rates: s.rates, rep: s.rep, q: s.questions.map(q => [q.id, q.v || 0]) };
-  else { delete t[s.cle]; noterEssai({ id: uuid(), cle: s.cle, t: Date.now(), ok: pos - s.rates.length, n: pos, q: s.questions.map((q, i) => [q.id, q.v || 0, s.rates.includes(i) ? 0 : 1]) }); }
+  if (pos < s.questions.length) t[s.cle] = { id: s.sid, jour: auj(), pos, rates: s.rates, rep: s.rep, q: s.questions.map(q => [q.id, q.v || 0]) };
+  else { delete t[s.cle]; noterEssai({ id: s.sid, cle: s.cle, t: Date.now(), ok: pos - s.rates.length, n: pos, q: s.questions.map((q, i) => [q.id, q.v || 0, s.rates.includes(i) ? 0 : 1]) }); }
   ecrireJson(cleQ('cours'), t);
 }
 
@@ -285,7 +312,7 @@ function noterJour(s, pos) {
    1 ou 2 erreurs : retravailler ces notions (sans changer le score). Plus de 2 : refaire une série de 6. */
 function retravailler() {
   const s = S.qcm, l = s.rates.map(i => s.questions[i]), prises = l.map(q => q.id);
-  S.qcm = { ...s, questions: l.map(q => { const x = autreQuestion(q, prises); prises.push(x.id); return x; }), pos: 0, rates: [], rep: {}, tour: 1, score: `${s.questions.length - l.length} / ${s.questions.length}`, reprise: false }; drawQcm();
+  S.qcm = { ...s, questions: l.map(q => { const x = autreQuestion(q, prises); prises.push(x.id); return x; }), pos: 0, rates: [], rep: {}, tour: 1, sid: uuid(), score: `${s.questions.length - l.length} / ${s.questions.length}`, reprise: false }; drawQcm();
 }
 const COCHE = '<span class="coche"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg></span>';
 /* une ligne par erreur ; on l'ouvre pour revoir la question et sa réponse, puis on ouvre la bonne réponse */

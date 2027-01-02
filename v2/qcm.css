@@ -107,3 +107,11 @@ button.pg-l .chev { transform: rotate(90deg); } button.pg-l[aria-expanded="true"
 .barre.deux { background: none; display: flex; flex-direction: column; gap: 2px; border-radius: 0; } .barre.deux i { display: block; width: 100%; margin: 0; padding: 0; } .barre.deux i.q { background: var(--tq); border-radius: 6px 6px 0 0; flex-shrink: 0; min-height: 3px; } .barre.deux i.q:last-child { border-radius: 6px 6px 3px 3px; } .barre.deux i.f { background: var(--gen); border-radius: 0 0 3px 3px; flex: 1; min-height: 3px; }
 .t-sem { margin-top: 8px; } .t-sem td:first-child { font-weight: 600; } @media (max-width: 480px) { .sv-t.t-sem { font-size: 13px; } .sv-t.t-sem th { font-size: 11.5px; } .sv-t.t-sem th, .sv-t.t-sem td { padding: 9px 2px; } }
 .leg-kpi { margin-top: -8px; } .leg-kpi .partage { margin: 0 4px; }
+
+/* QCM en direct (professeur) */
+.dir { display: flex; flex-direction: column; gap: 12px; padding-bottom: 20px; } .dir-e { margin: 4px 0 0; } .dir-e.ko { color: var(--g0tx); font-weight: 700; }
+.dir-r { flex-direction: row; flex-wrap: wrap; gap: 6px 24px; font-size: 15px; } .dir-r b { font-size: 22px; }
+.dir-l { list-style: none; margin: 0; padding: 4px 16px; gap: 0; } .dir-l li { border-bottom: 1px solid var(--line2); } .dir-l li:last-child { border-bottom: none; }
+.dir-l a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 0; color: inherit; text-decoration: none; }
+.dir-n { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .dir-n > b { font-size: 16px; } .dir-l small { font-size: 13.5px; color: var(--muted); } .dir-s { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap; }
+.et-q.cours { background: var(--d2); color: var(--k2); } .dir-p { margin: 0; font-size: 15px; line-height: 1.6; }

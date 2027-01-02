@@ -34,6 +34,9 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
   D.el.forEach((e, i) => { if (i % 2) return; for (let s = 1; s <= 4; s++) for (let a = Math.floor(alq() * 3.4); a > 0; a--) { const q = Array.from({ length: 6 }, (_, j) => [`ch6-q${s}${String(1 + (j * 2 + a) % 12).padStart(2, '0')}`, 0, alq() < .7 ? 1 : 0]); D.qcm.push({ id: `t-${i}-${s}-${a}`, eleve_id: e.id, slug: 'ch6-p1-kepler', serie: s, ok: q.filter(x => x[2]).length, n: 6, questions: q, fait_le: new Date(Date.now() - (a * 2 + s) * 864e5 - i * 37e5).toISOString() }); } });
   D.qcm.sort((a, b) => a.fait_le < b.fait_le ? -1 : 1); window.TEST_D = D;
   D.tq = []; if (QCM_TEST !== 'absent') D.qcm.forEach(x => { const d = x.fait_le, n = 6; D.tq.push({ id: 't' + x.id, eleve_id: x.eleve_id, jour: jourIso(new Date(d)), chapitre: 6, secondes: 240 + Math.floor(alq() * 700), questions: n, derniere: d }); });
+  // QCM commencés aujourd'hui, mélangés et retravaillés
+  D.cours = D.el.slice(2, 15).map((e, i) => { const g = i % 6 === 4 ? 'melange' : i % 6 === 5 ? 'retravail' : 'serie', n = g === 'melange' ? 10 : g === 'retravail' ? 2 : 6, fait = g === 'retravail' ? 2 : 1 + i % (n - 1);
+    return { id: 'd' + i, eleve_id: e.id, genre: g, slug: g === 'melange' ? null : 'ch6-p1-kepler', serie: g === 'melange' ? null : 1 + i % 4, chapitre: 6, fait, ok: Math.max(0, fait - i % 3), n, maj_le: new Date(Date.now() - (i % 4 === 3 ? 9 : .3) * 6e4).toISOString() }; });
   // ---- requêtes « tables »
   function Q(t) { this.t = t; this.f = {}; }
   ['select', 'order', 'limit'].forEach(m => Q.prototype[m] = function () { return this; });
@@ -54,7 +57,8 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
     let d = null; const t = this.t;
     if (t === 'qcm_essais' && QCM_TEST === 'absent') return Promise.resolve({ data: null, error: { code: 'PGRST205', message: "Could not find the table 'public.qcm_essais' in the schema cache" } }).then(ok, ko);
     if (t === 'qcm_essais' && window.PANNE) return Promise.resolve({ data: null, error: { code: '', message: 'TypeError: Failed to fetch' } }).then(ok, ko);
-    const table = { classes: D.classes, eleves: D.el, classe_chapitres: D.cc, classe_parties_masquees: D.masq, carte_suivi: D.suivi, qcm_essais: D.qcm, carte_reponses: t === 'carte_reponses' ? lesReponses() : null }[t];
+    if (t === 'qcm_cours' && ['absent', 'sans6'].includes(QCM_TEST)) return Promise.resolve({ data: null, error: { code: 'PGRST205', message: 'schema cache' } }).then(ok, ko);
+    const table = { qcm_cours: D.cours, classes: D.classes, eleves: D.el, classe_chapitres: D.cc, classe_parties_masquees: D.masq, carte_suivi: D.suivi, qcm_essais: D.qcm, carte_reponses: t === 'carte_reponses' ? lesReponses() : null }[t];
     if (t === 'profs') d = ROLE === 'prof' ? { id: 'p', nom: 'Test' } : null;
     else if (this.w === 'insert') { const v = { ...this.v }; if (t === 'classes') v.id = 'c' + (D.classes.length + 1); if (t === 'eleves') { v.id = v.eleve_id = 'n' + D.el.length; v.actif = true; } table && table.push(v); d = v; }
     else if (this.w === 'update') { filtre(table, this.f).forEach(o => Object.assign(o, this.v)); }
@@ -80,6 +84,12 @@ const SUPABASE_URL = 'test', SUPABASE_KEY = 'test', EMAIL_DOMAIN = '@test.invali
       if (window.PANNE || QCM_TEST === 'absent') return Promise.resolve({ data: null, error: { code: '', message: 'TypeError: Failed to fetch' } });
       if (!D.qcm.some(x => x.id === a.p_id)) D.qcm.push({ id: a.p_id, eleve_id: moi.id, slug: a.p_slug, serie: a.p_serie, ok: a.p_questions.filter(x => x[2]).length, n: a.p_questions.length, questions: a.p_questions, fait_le: new Date(Date.now() - a.p_age * 1000).toISOString() });
       return Promise.resolve({ data: null, error: null });
+    }
+    if (n === 'enregistrer_qcm_cours') {
+      if (QCM_TEST === 'sans6') return Promise.resolve({ data: null, error: { code: 'PGRST202', message: 'schema cache' } });
+      if (window.PANNE) return Promise.resolve({ data: null, error: { code: '', message: 'TypeError: Failed to fetch' } });
+      const o = D.cours.find(x => x.id === a.p_id), v = { id: a.p_id, eleve_id: moi.id, genre: a.p_genre, slug: a.p_slug, serie: a.p_serie, chapitre: a.p_chapitre, fait: a.p_fait, ok: a.p_ok, n: a.p_n, maj_le: new Date(Date.now() - a.p_age * 1000).toISOString() };
+      if (!o) D.cours.push(v); else if (v.fait > o.fait) Object.assign(o, v); return Promise.resolve({ data: null, error: null });
     }
     if (n === 'prof_temps_qcm') { const absent = QCM_TEST === 'absent', p = Promise.resolve(absent ? { data: null, error: { code: 'PGRST202', message: 'Could not find the function' } } : reponse(D.tq)); p.range = (x, y) => absent ? p : Promise.resolve(reponse(D.tq.slice(x, y + 1))); return p; }
     if (n === 'enregistrer_temps_qcm') {

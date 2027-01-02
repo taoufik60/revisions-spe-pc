@@ -86,6 +86,7 @@ async function charger(force) {
     if (data.length < 1000) break;
   }
   P.qcm = await essaisClasse(ids);
+  P.cours = await coursClasse(ids);
   P.charge = Date.now();
   return true;
 }
@@ -96,6 +97,17 @@ async function essaisClasse(ids) {
     const { data, error } = await sb.from('qcm_essais').select('eleve_id,' + ESSAI_SQL).in('eleve_id', ids.slice(i, i + 40)).order('fait_le').range(from, from + 999);
     if (error || !data) return null;
     l.push(...data.map(x => ({ ...essaiDe(x), eleve_id: x.eleve_id }))); if (data.length < 1000) break;
+  }
+  return l;
+}
+/* QCM commencés, mélangés ou retravaillés ; null tant que la mise à jour 6 n'a pas été lancée dans Supabase */
+async function coursClasse(ids, depuis) {
+  const l = [];
+  for (let i = 0; i < ids.length; i += 40) for (let from = 0; ; from += 1000) {
+    let r = sb.from('qcm_cours').select('id,eleve_id,genre,slug,serie,chapitre,fait,ok,n,maj_le').in('eleve_id', ids.slice(i, i + 40)); if (depuis) r = r.gte('maj_le', depuis);
+    const { data, error } = await r.order('maj_le').range(from, from + 999);
+    if (error || !data) return null;
+    l.push(...data.map(x => ({ ...x, cle: x.slug ? `${x.slug}/${x.serie}` : null, t: new Date(x.maj_le).getTime() }))); if (data.length < 1000) break;
   }
   return l;
 }
@@ -180,6 +192,7 @@ async function vProfAccueil() {
   <div class="grid2 mx" style="margin-top:4px">
     <div class="col">
       <a class="panel jour-ligne" href="#/prof/eleves/jour"><span><span class="petit">Aujourd'hui</span><b class="gros">${duJour.length}<small> / ${n}</small></b><span class="petit">${duJour.length ? `élève${duJour.length > 1 ? 's ont' : ' a'} travaillé · ${duree(somme(duJour, 'sec'))}` : 'personne n\'a encore travaillé'}</span></span>${ICON.chev}</a>
+      ${P.cours ? `<a class="panel jour-ligne" href="#/prof/direct"><span><b class="ptitre">QCM en direct</b><span class="petit">Suivre les réponses de la classe pendant la séance</span></span>${ICON.chev}</a>` : ''}
       <section class="panel"><b class="ptitre">À faire</b>${act.join('') || '<p class="petit">Rien d\'urgent : tout va bien.</p>'}</section>
     </div>
     <div class="col">
@@ -523,20 +536,23 @@ const partieQcm = c => c && c.parties.find(p => QCM_FICHIERS[p.slug]);
 const essaisDe = (id, slug, k) => (P.qcm || []).filter(x => x.eleve_id === id && x.cle === cleSerie(slug, k));
 const nomCourt = e => esc(e.prenom || e.identifiant);
 const parNom = l => l.slice().sort((x, y) => (x.prenom || x.identifiant).localeCompare(y.prenom || y.identifiant, 'fr', { numeric: true }));
-const cellule = l => { const m = meilleur(l); return m ? `${pastille(etatSerie(l), `${m.ok} / ${m.n}`)}<small>${pluriel(l.length, 'essai')}</small>` : '<span class="rien" aria-label="pas fait">–</span>'; };
+/* série commencée mais pas finie : la plus avancée, si aucun essai complet ne l'a remplacée */
+const coursDe = (id, slug, k) => { const finis = new Set((P.qcm || []).map(x => x.id)); return (P.cours || []).filter(x => x.eleve_id === id && x.genre === 'serie' && x.cle === cleSerie(slug, k) && !finis.has(x.id)); };
+const faites = x => `${pluriel(x.fait, 'faite')} sur ${x.n}, ${pluriel(x.ok, 'juste')}`;
+const cellule = (l, c = []) => { const m = meilleur(l); return !m && c.length ? `${pastille('pasfait', 'Pas finie')}<small>${c[c.length - 1].fait} sur ${c[c.length - 1].n}</small>` : m ? `${pastille(etatSerie(l), `${m.ok} / ${m.n}`)}<small>${pluriel(l.length, 'essai')}</small>` : '<span class="rien" aria-label="pas fait">–</span>'; };
 /* encadré sur la page d'un chapitre */
 function qcmChapitre(cc) {
   const p = partieQcm(cc); if (!p) return '';
   if (!P.qcm) return `<section class="panel mx"><b class="ptitre">QCM</b><p class="petit">Pour activer les QCM, collez une fois le script <b>mise_a_jour_5.sql</b> dans Supabase.</p></section>`;
   const l = P.qcm.filter(x => x.cle.startsWith(p.slug + '/')), n = new Set(l.map(x => x.eleve_id)).size;
   return `<section class="panel mx"><b class="ptitre">QCM</b><p class="petit">${n ? `<b>${n} / ${P.el.length}</b> ${n > 1 ? 'élèves ont' : 'élève a'} fait au moins une série · ${pluriel(l.length, 'essai')}` : 'Aucun essai pour le moment.'}</p>
-    <div class="btns"><a class="btn-sec plein" href="#/prof/qcm/${cc.num}">Voir les résultats</a><a class="btn-sec" href="#/prof/qcmquestions/${cc.num}/0">Questions et réponses</a></div></section>`;
+    <div class="btns"><a class="btn-sec plein" href="#/prof/qcm/${cc.num}">Voir les résultats</a>${P.cours ? '<a class="btn-sec" href="#/prof/direct">En direct</a>' : ''}<a class="btn-sec" href="#/prof/qcmquestions/${cc.num}/0">Questions et réponses</a></div></section>`;
 }
 /* section de la fiche élève : un chapitre par ligne */
 function qcmFiche(id) {
   const ch = chapOuverts().filter(partieQcm); if (!P.qcm || !ch.length) return '';
   const ks = Array.from({ length: Math.max(...ch.map(c => nbSeries(partieQcm(c).slug))) }, (_, k) => k);
-  return `<section class="panel mx sv"><b class="ptitre">QCM</b><div class="sv-d"><table class="sv-t"><thead><tr><th>Chapitre</th>${ks.map(k => `<th>${ks.length > 4 ? 'S' : 'Série '}${k + 1}</th>`).join('')}</tr></thead><tbody>${ch.map(c => `<tr><td><a href="#/prof/qcmeleve/${id}/${c.num}">Ch. ${c.num}</a></td>${ks.map(k => `<td>${k < nbSeries(partieQcm(c).slug) ? cellule(essaisDe(id, partieQcm(c).slug, k)) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="petit">Meilleur score et nombre d'essais. Touchez un chapitre pour voir tous les essais.</p></section>`;
+  return `<section class="panel mx sv"><b class="ptitre">QCM</b><div class="sv-d"><table class="sv-t"><thead><tr><th>Chapitre</th>${ks.map(k => `<th>${ks.length > 4 ? 'S' : 'Série '}${k + 1}</th>`).join('')}</tr></thead><tbody>${ch.map(c => `<tr><td><a href="#/prof/qcmeleve/${id}/${c.num}">Ch. ${c.num}</a></td>${ks.map(k => `<td>${k < nbSeries(partieQcm(c).slug) ? cellule(essaisDe(id, partieQcm(c).slug, k), coursDe(id, partieQcm(c).slug, k)) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="petit">Meilleur score et nombre d'essais. Touchez un chapitre pour voir tous les essais.</p></section>`;
 }
 async function vProfQcm(num, vue = 'classe') {
   if (!frais()) attente('chapitres'); await charger();
@@ -547,7 +563,7 @@ async function vProfQcm(num, vue = 'classe') {
     const l = d.series.flatMap((s, k) => s.questions.map(q => ({ q, k, ...t[q.id] }))).filter(o => o.rates && o.rates.size).sort((x, y) => y.rates.size - x.rates.size || y.rates.size / y.vus.size - x.rates.size / x.vus.size).slice(0, 10);
     h = l.map(o => `<article class="panel mx sv"><h2>${math(esc(o.q.notion))}</h2><p>${math(o.q.consigne)}</p><small>Série ${o.k + 1} · ratée par ${pluriel(o.rates.size, 'élève')} sur ${o.vus.size}</small></article>`).join('') || '<p class="note">Aucune question ratée pour le moment.</p>';
   } else h = `<p class="note" style="margin:0 20px">Meilleur score et nombre d'essais. Touchez un élève pour voir tous ses essais.</p>
-    <div class="panel mx sv" style="padding:6px 12px"><div class="sv-d"><table class="sv-t"><thead><tr><th>Élève</th>${d.series.map((s, k) => `<th>${d.series.length > 4 ? 'S' : 'Série '}${k + 1}</th>`).join('')}</tr></thead><tbody>${parNom(P.el).map(e => `<tr><td><a href="#/prof/qcmeleve/${e.eleve_id}/${cc.num}">${nomCourt(e)}</a></td>${d.series.map((s, k) => `<td>${cellule(essaisDe(e.eleve_id, p.slug, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
+    <div class="panel mx sv" style="padding:6px 12px"><div class="sv-d"><table class="sv-t"><thead><tr><th>Élève</th>${d.series.map((s, k) => `<th>${d.series.length > 4 ? 'S' : 'Série '}${k + 1}</th>`).join('')}</tr></thead><tbody>${parNom(P.el).map(e => `<tr><td><a href="#/prof/qcmeleve/${e.eleve_id}/${cc.num}">${nomCourt(e)}</a></td>${d.series.map((s, k) => `<td>${cellule(essaisDe(e.eleve_id, p.slug, k), coursDe(e.eleve_id, p.slug, k))}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>
     <p class="note">${d.series.map((s, k) => `Série ${k + 1} : ${math(esc(s.titre))}`).join('<br>')}</p>`;
   pageProf(head(`#/prof/chapitre/${cc.num}`, `Chapitre ${cc.num}`, 'QCM', `Ch. ${cc.num} · ${esc(classe().nom)}`) + `<div class="chips mx" style="margin-top:4px">${[['classe', 'Ma classe'], ['questions', 'Questions ratées']].map(([v, t]) => `<a class="chip lien-chip ${v === vue ? 'on' : ''}" href="#/prof/qcm/${cc.num}/${v}">${t}</a>`).join('')}</div>${h}`, 'chapitres');
 }
@@ -556,9 +572,48 @@ async function vProfQcmEleve(id, num) {
   if (!frais()) attente('chapitres'); await charger();
   const e = P.el.find(x => x.eleve_id === id), cc = chapComplet(num), p = partieQcm(cc); if (!e || !p || !P.qcm) return vProfEleves();
   const d = await loadQcm(p.slug);
-  pageProf(head(`#/prof/eleve/${id}`, 'Fiche élève', nomCourt(e), `QCM · Ch. ${cc.num} ${esc(cc.titre)}`) + `<div style="height:4px"></div>` + d.series.map((s, k) => { const l = essaisDe(id, p.slug, k), m = meilleur(l);
-    return `<section class="panel mx ess"><h2>Série ${k + 1} · ${math(esc(s.titre))}</h2>${l.length ? `<ul>${l.map(x => `<li>${pastille(reussi(x) ? 'reussi' : 'arefaire', `${x.ok} / ${x.n}`)}<span>${quandEssai(x.t)}</span>${x === m && l.length > 1 ? '<b>Meilleur score</b>' : ''}</li>`).join('')}</ul>` : `<p style="margin:0">${pastille('pasfait')}</p>`}</section>`; }).join('')
+  pageProf(head(`#/prof/eleve/${id}`, 'Fiche élève', nomCourt(e), `QCM · Ch. ${cc.num} ${esc(cc.titre)}`) + `<div style="height:4px"></div>` + d.series.map((s, k) => { const l = essaisDe(id, p.slug, k), m = meilleur(l), c = coursDe(id, p.slug, k).map(x => `<li>${pastille('pasfait', 'Pas finie')}<span>${faites(x)}<br>${quandEssai(x.t)}</span></li>`).join('');
+    return `<section class="panel mx ess"><h2>Série ${k + 1} · ${math(esc(s.titre))}</h2>${l.length ? `<ul>${l.map(x => `<li>${pastille(reussi(x) ? 'reussi' : 'arefaire', `${x.ok} / ${x.n}`)}<span>${quandEssai(x.t)}</span>${x === m && l.length > 1 ? '<b>Meilleur score</b>' : ''}</li>`).join('')}${c}</ul>` : c ? `<ul>${c}</ul>` : `<p style="margin:0">${pastille('pasfait')}</p>`}</section>`; }).join('') + autresQcm(id, cc.num)
     + `<div class="btns mx"><a class="btn-sec" href="#/prof/qcm/${cc.num}">Voir toute la classe</a></div>`, 'eleves');
+}
+/* QCM mélangés et notions retravaillées : ils comptent dans le temps de travail, pas dans les scores des séries */
+const nomCours = x => x.genre === 'melange' ? `QCM mélangé${x.chapitre ? '' : ', plusieurs chapitres'}` : `Erreurs retravaillées${x.serie ? `, série ${x.serie}` : ''}`;
+function autresQcm(id, num) {
+  const l = (P.cours || []).filter(x => x.eleve_id === id && x.genre !== 'serie' && (x.chapitre === null || x.chapitre === +num)).reverse(); if (!l.length) return '';
+  return `<section class="panel mx ess"><h2>QCM mélangés et erreurs retravaillées</h2><ul>${l.slice(0, 20).map(x => `<li><span><strong>${nomCours(x)}</strong><br>${faites(x)}<br>${quandEssai(x.t)}</span></li>`).join('')}</ul></section>`;
+}
+/* ---------- en direct : ce que fait la classe aujourd'hui, mis à jour tout seul ---------- */
+const surDirect = () => location.hash === '#/prof/direct';
+let minuteurDirect = null;
+async function vProfDirect() {
+  if (!frais()) attente('accueil'); await charger(); if (!P.cours || !P.el) return vProfAccueil();
+  pageProf(head('#/prof', 'Accueil', 'QCM en direct', esc(classe().nom)) + '<div class="mx dir" id="direct"></div>', 'accueil');
+  const moi = {}; P.direct = moi; clearTimeout(minuteurDirect);
+  const tour = async () => {
+    if (P.direct !== moi || !surDirect() || !document.getElementById('direct')) return;
+    if (document.visibilityState === 'visible') { try { await relireDirect(moi); } catch (e) { etatDirect(false); } }
+    if (P.direct === moi) minuteurDirect = setTimeout(tour, 8000);
+  };
+  await tour();
+}
+const etatDirect = ok => { const z = document.getElementById('direct'), e = document.getElementById('dir-etat'), t = ok ? `Mis à jour à ${heureFr(Date.now())}` : 'Connexion perdue, nouvel essai dans quelques secondes'; if (e) { e.textContent = t; e.classList.toggle('ko', !ok); } else if (z) z.innerHTML = `<p class="petit dir-e${ok ? '' : ' ko'}" id="dir-etat">${t}</p>`; };
+async function relireDirect(moi) {
+  const ids = P.el.map(e => e.eleve_id), minuit = new Date(new Date().setHours(0, 0, 0, 0)).toISOString(), essais = [];
+  const cours = await delai(coursClasse(ids, minuit));
+  for (let i = 0; i < ids.length; i += 40) { const { data, error } = await delai(sb.from('qcm_essais').select('eleve_id,' + ESSAI_SQL).in('eleve_id', ids.slice(i, i + 40)).gte('fait_le', minuit).order('fait_le').range(0, 999)); if (error || !data) return etatDirect(false); essais.push(...data.map(x => ({ ...essaiDe(x), eleve_id: x.eleve_id, fini: true }))); }
+  const z = document.getElementById('direct'); if (!cours || !z) return etatDirect(false); if (P.direct !== moi) return;
+  const finis = new Set(essais.map(x => x.id)), tout = [...cours.filter(x => !finis.has(x.id)), ...essais].sort((a, b) => b.t - a.t);
+  const par = {}; tout.forEach(x => (par[x.eleve_id] ||= []).push(x));
+  const actif = x => !x.fini && x.fait < x.n && Date.now() - x.t < 5 * 6e4, chS = x => x.cle ? `Ch. ${x.cle.match(/^ch(\d+)/)[1]}, série ${x.cle.split('/')[1]}` : '';
+  const quoi = x => x.fini || x.genre === 'serie' ? chS(x) : x.genre === 'melange' ? `${x.chapitre ? `Ch. ${x.chapitre}, ` : ''}QCM mélangé` : `${x.chapitre ? `Ch. ${x.chapitre}, ` : ''}erreurs retravaillées`;
+  const ilya = t => { const m = Math.floor((Date.now() - t) / 6e4); return m < 1 ? 'à l\'instant' : m < 60 ? `il y a ${m} min` : `à ${heureFr(t)}`; };
+  const la = parNom(P.el).filter(e => par[e.eleve_id]), pas = parNom(P.el).filter(e => !par[e.eleve_id]), nbA = la.filter(e => actif(par[e.eleve_id][0])).length;
+  z.innerHTML = `<p class="petit dir-e" id="dir-etat">Mis à jour à ${heureFr(Date.now())}</p>
+  <section class="panel dir-r"><span><b>${nbA}</b> en train de répondre</span><span><b>${essais.length}</b> ${essais.length > 1 ? 'séries finies' : 'série finie'} aujourd'hui</span></section>
+  ${la.length ? `<ul class="panel dir-l">${la.map(e => { const [x, ...r] = par[e.eleve_id], avant = r.filter(y => y.fini).slice(0, 4);
+    return `<li><a href="#/prof/eleve/${e.eleve_id}"><span class="dir-n"><b>${nomCourt(e)}</b><small>${quoi(x)}, ${ilya(x.t)}</small>${avant.length ? `<small>Avant : ${avant.map(y => `${chS(y).replace(', série ', ' S')} <b>${y.ok} / ${y.n}</b>`).join(' ; ')}</small>` : ''}</span>
+    <span class="dir-s">${x.fini ? pastille(reussi(x) ? 'reussi' : 'arefaire', `${x.ok} / ${x.n}`) : `${actif(x) ? '<span class="et-q cours">En cours</span>' : pastille('pasfait', x.fait < x.n ? 'Arrêté' : 'Fini')}<small>${x.fait < x.n ? `${x.fait} sur ${x.n}, ` : ''}${pluriel(x.ok, 'juste')}${x.fait < x.n ? '' : ` sur ${x.n}`}</small>`}</span></a></li>`; }).join('')}</ul>` : '<p class="note">Aucun QCM commencé aujourd\'hui.</p>'}
+  ${pas.length && la.length ? `<section class="panel"><b class="ptitre">Pas commencé aujourd'hui (${pas.length})</b><p class="dir-p">${pas.map(nomCourt).join(', ')}</p></section>` : ''}`;
 }
 /* toutes les questions d'une série, avec réponses, erreurs expliquées et autres versions */
 async function vProfQcmQuestions(num, k = 0) {
@@ -709,6 +764,7 @@ ROUTES.prof = async (sous, a, b) => {
     case 'chapitres': return vProfChapitres();
     case 'chapitre': return vProfChapitre(a);
     case 'projection': return vProfProjection(a, b);
+    case 'direct': return vProfDirect();
     case 'qcm': return vProfQcm(a, b);
     case 'qcmeleve': return vProfQcmEleve(a, b);
     case 'qcmquestions': return vProfQcmQuestions(a, b);
