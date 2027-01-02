@@ -14,3 +14,5 @@ déjà en ligne : les essais des élèves y font référence.
 
 Les pages `test_prof.html` et `test_eleve.html` utilisent `tests/faux_supabase.js` :
 données inventées, aucune connexion à la vraie base.
+
+- `mise_a_jour_6.sql` : suivi des QCM en direct (table `qcm_cours`, page « QCM en direct » du professeur). Sans ce script, le site marche comme avant.
